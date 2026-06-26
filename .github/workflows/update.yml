@@ -1,0 +1,89 @@
+name: Update radio playlists
+
+
+
+on:
+
+  schedule:
+
+    - cron: "7,17,27,37,47,57 * * * *"
+
+  workflow_dispatch:
+
+
+
+permissions:
+
+  contents: write
+
+
+
+jobs:
+
+  update:
+
+    runs-on: ubuntu-latest
+
+
+
+    steps:
+
+      - name: Haal repo op
+
+        uses: actions/checkout@v4
+
+
+
+      - name: Zet Python klaar
+
+        uses: actions/setup-python@v5
+
+        with:
+
+          python-version: "3.11"
+
+
+
+      - name: Installeer packages
+
+        run: pip install -r requirements.txt
+
+
+
+      - name: Run script
+
+        run: python radio_to_spotify.py
+
+        env:
+
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+
+          SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
+
+          SPOTIFY_PLAYLIST_ID_STUBRU: ${{ secrets.SPOTIFY_PLAYLIST_ID_STUBRU }}
+
+
+
+      - name: Bewaar state.json als die veranderd is
+
+        run: |
+
+          if git diff --quiet; then
+
+            echo "Geen wijzigingen"
+
+          else
+
+            git config user.name "github-actions[bot]"
+
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+            git add state.json
+
+            git commit -m "Update radio state"
+
+            git push
+
+          fi
