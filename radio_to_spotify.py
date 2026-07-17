@@ -49,6 +49,19 @@ def fetch_nuopderadio_tracks(station):
     )
     response.raise_for_status()
 
+    def fetch_nuopderadio_tracks(station):
+    response = requests.get(
+        station["url"],
+        headers={"User-Agent": "radio-to-spotify personal script"},
+        timeout=30,
+    )
+    response.raise_for_status()
+
+    print(f"DEBUG lengte response: {len(response.text)}")
+    print(f"DEBUG eerste 1000 tekens:\n{response.text[:1000]}")
+
+    soup = BeautifulSoup(response.text, "html.parser")
+
     soup = BeautifulSoup(response.text, "html.parser")
     lines = [clean_text(x) for x in soup.get_text("\n").splitlines()]
     lines = [x for x in lines if x]
