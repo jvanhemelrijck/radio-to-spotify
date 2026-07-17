@@ -57,12 +57,13 @@ def fetch_nuopderadio_tracks(station):
     )
     response.raise_for_status()
 
-    print(f"DEBUG lengte response: {len(response.text)}")
-    print(f"DEBUG eerste 1000 tekens:\n{response.text[:1000]}")
-
-    soup = BeautifulSoup(response.text, "html.parser")
+soup = BeautifulSoup(response.text, "html.parser")
     lines = [clean_text(x) for x in soup.get_text("\n").splitlines()]
     lines = [x for x in lines if x]
+
+    print("DEBUG eerste 60 regels:")
+    for i, l in enumerate(lines[:60]):
+        print(f"{i}: {repr(l)}")
 
     time_pattern = re.compile(r"^\d{1,2}:\d{2}$")
     tracks = []
