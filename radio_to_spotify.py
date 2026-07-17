@@ -106,7 +106,14 @@ def get_spotify_access_token():
         timeout=30,
     )
     response.raise_for_status()
-    return response.json()["access_token"]
+    res_data = response.json()
+    
+    # --- EXPERT DIAGNOSE: SCOPES IN GITHUB CONTROLEREN ---
+    print("\n=======================================================")
+    print(f" ACTIEVE RECHTEN IN GITHUB ACTION: {res_data.get('scope')}")
+    print("=======================================================")
+    
+    return res_data["access_token"]
 
 
 def search_spotify_track(access_token, artist, title):
@@ -147,7 +154,6 @@ def add_tracks_to_playlist(access_token, playlist_id, uris):
     else:
         print(f"\n--- KON ACCOUNTINFO NIET OPHALEN: {me_test.text} ---")
 
-    # --- CRUCIALE DIAGNOSE STAP ---
     print(f"\n[DIAGNOSE] Gegevens opvragen voor Playlist ID: {playlist_id} ...")
     playlist_test = requests.get(
         f"https://api.spotify.com/v1/playlists/{playlist_id}",
@@ -165,13 +171,8 @@ def add_tracks_to_playlist(access_token, playlist_id, uris):
         print(f" COLLABORATIVE (GEMEENSCHAPPELIJK): {pl_data.get('collaborative')}")
         print(f" PUBLIC: {pl_data.get('public')}")
         print("=======================================================")
-        
-        if str(owner_id) != str(my_id):
-            print("\n  ONTDEKT: Je API-account is NIET de eigenaar van deze afspeellijst!")
-            print("  De Spotify API blokkeert schrijven naar lijsten van anderen, zelfs als ze collaborative zijn.\n")
     else:
         print(f"\n[DIAGNOSE FOUT] Spotify weigert playlist info te geven. Status: {playlist_test.status_code}")
-        print(f"Melding: {playlist_test.text}\n")
 
     if not uris:
         print("Geen nieuwe nummers om toe te voegen.")
