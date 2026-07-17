@@ -36,7 +36,6 @@ def save_state(state):
 def clean_text(text):
     return " ".join(text.strip().split())
 
-
 def make_key(station_name, artist, title):
     return f"{station_name}|{artist}|{title}".lower()
 
@@ -52,10 +51,6 @@ def fetch_nuopderadio_tracks(station):
     lines = [clean_text(x) for x in soup.get_text("\n").splitlines()]
     lines = [x for x in lines if x]
 
-    print("DEBUG eerste 60 regels:")
-    for i, l in enumerate(lines[:60]):
-        print(f"{i}: {repr(l)}")
-
     time_pattern = re.compile(r"^\d{1,2}:\d{2}$")
     tracks = []
 
@@ -63,20 +58,18 @@ def fetch_nuopderadio_tracks(station):
         if not time_pattern.match(line):
             continue
 
-        if index + 1 >= len(lines):
+        if index + 3 >= len(lines):
             continue
 
-        song_line = lines[index + 1]
+        artist_line = lines[index + 1]
+        dash_line = lines[index + 2]
+        title_line = lines[index + 3]
 
-        if " – " in song_line:
-            artist, title = song_line.split(" – ", 1)
-        elif " - " in song_line:
-            artist, title = song_line.split(" - ", 1)
-        else:
+        if dash_line not in ("–", "-"):
             continue
 
-        artist = clean_text(artist)
-        title = clean_text(title)
+        artist = clean_text(artist_line)
+        title = clean_text(title_line)
 
         if artist and title:
             tracks.append({
