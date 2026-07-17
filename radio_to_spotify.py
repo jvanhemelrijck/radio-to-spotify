@@ -36,8 +36,10 @@ def save_state(state):
 def clean_text(text):
     return " ".join(text.strip().split())
 
+
 def make_key(station_name, artist, title):
     return f"{station_name}|{artist}|{title}".lower()
+
 
 def fetch_nuopderadio_tracks(station):
     response = requests.get(
@@ -79,13 +81,13 @@ def fetch_nuopderadio_tracks(station):
             })
 
     tracks.reverse()
-
     return tracks
 
+
 def get_spotify_access_token():
-    client_id = os.environ["SPOTIFY_CLIENT_ID"]
-    client_secret = os.environ["SPOTIFY_CLIENT_SECRET"]
-    refresh_token = os.environ["SPOTIFY_REFRESH_TOKEN"]
+    client_id = os.environ["SPOTIFY_CLIENT_ID"].strip()
+    client_secret = os.environ["SPOTIFY_CLIENT_SECRET"].strip()
+    refresh_token = os.environ["SPOTIFY_REFRESH_TOKEN"].strip()
 
     basic = base64.b64encode(
         f"{client_id}:{client_secret}".encode("utf-8")
@@ -104,7 +106,6 @@ def get_spotify_access_token():
         timeout=30,
     )
     response.raise_for_status()
-
     return response.json()["access_token"]
 
 
@@ -131,7 +132,6 @@ def search_spotify_track(access_token, artist, title):
         response.raise_for_status()
 
         items = response.json().get("tracks", {}).get("items", [])
-
         if items:
             return items[0]["uri"]
 
@@ -139,17 +139,18 @@ def search_spotify_track(access_token, artist, title):
 
 
 def add_tracks_to_playlist(access_token, playlist_id, uris):
-    me_test = requests.get("https://api.spotify.com/v1/me", headers={"Authorization": f"Bearer {access_token}"})
+    me_test = requests.get("https://api.spotify.com/v1/me", headers={"Authorization": f"Bearer {access_token}"}, timeout=30)
     if me_test.status_code == 200:
-        print(f"\n--- INGELOGD ACCOUNT: {me_test.json().get('display_name')} (ID: {me_test.json().get('id')}) ---")
-        # Dit gaat ons vertellen welke rechten Spotify écht ziet:
-        print(f"--- ACTIEVE RECHTEN VAN TOKEN: {me_test.headers.get('X-OAuth-Scopes')} ---\n")
+        print(f"\n--- API ACCOUNT: {me_test.json().get('display_name')} (ID: {me_test.json().get('id')}) ---")
     else:
         print(f"\n--- KON ACCOUNTINFO NIET OPHALEN: {me_test.text} ---")
 
     if not uris:
+        print("Geen nieuwe nummers om toe te voegen.")
         return
 
+    print(f"Poging tot toevoegen aan playlist: {playlist_id}")
+    
     response = requests.post(
         f"https://api.spotify.com/v1/playlists/{playlist_id}/tracks",
         headers={
@@ -163,18 +164,6 @@ def add_tracks_to_playlist(access_token, playlist_id, uris):
         print(f"\n--- SPOTIFY FOUTMELDING ---\n{response.text}\n")
     response.raise_for_status()
 
-    response = requests.post(
-        f"https://api.spotify.com/v1/playlists/{playlist_id}/tracks",
-        headers={
-            "Authorization": f"Bearer {access_token}",
-            "Content-Type": "application/json",
-        },
-        json={"uris": uris},
-        timeout=30,
-    )
-    if response.status_code not in [200, 201]:
-        print(f"\n--- SPOTIFY FOUTMELDING ---\n{response.text}\n")
-    response.raise_for_status()
 
 def fetch_tracks_for_station(station):
     if station["type"] == "nuopderadio":
@@ -194,12 +183,17 @@ def main():
 
     for station in STATIONS:
         station_name = station["name"]
-        playlist_id = os.environ[station["playlist_id_env"]]
+        
+        # Sloop eventuele witruimte of volledige URL's uit de secret
+        raw_playlist_id = os.environ[station["playlist_id_env"]].strip()
+        if "playlist/" in raw_playlist_id:
+            playlist_id = raw_playlist_id.split("playlist/")[1].split("?")[0].strip()
+        else:
+            playlist_id = raw_playlist_id
 
         print(f"\nStation: {station_name}")
 
         tracks = fetch_tracks_for_station(station)
-
         new_uris = []
 
         for track in tracks:
@@ -231,7 +225,6 @@ def main():
     state["last_run_utc"] = datetime.now(timezone.utc).isoformat()
 
     save_state(state)
-
     print(f"\nKlaar. Totaal toegevoegd: {total_added}")
 
 
