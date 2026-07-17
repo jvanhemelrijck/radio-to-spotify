@@ -40,7 +40,6 @@ def clean_text(text):
 def make_key(station_name, artist, title):
     return f"{station_name}|{artist}|{title}".lower()
 
-
 def fetch_nuopderadio_tracks(station):
     response = requests.get(
         station["url"],
@@ -49,15 +48,7 @@ def fetch_nuopderadio_tracks(station):
     )
     response.raise_for_status()
 
-def fetch_nuopderadio_tracks(station):
-    response = requests.get(
-        station["url"],
-        headers={"User-Agent": "radio-to-spotify personal script"},
-        timeout=30,
-    )
-    response.raise_for_status()
-
-soup = BeautifulSoup(response.text, "html.parser")
+    soup = BeautifulSoup(response.text, "html.parser")
     lines = [clean_text(x) for x in soup.get_text("\n").splitlines()]
     lines = [x for x in lines if x]
 
@@ -97,7 +88,6 @@ soup = BeautifulSoup(response.text, "html.parser")
     tracks.reverse()
 
     return tracks
-
 
 def get_spotify_access_token():
     client_id = os.environ["SPOTIFY_CLIENT_ID"]
