@@ -139,6 +139,11 @@ def search_spotify_track(access_token, artist, title):
 
 
 def add_tracks_to_playlist(access_token, playlist_id, uris):
+    me_test = requests.get("https://api.spotify.com/v1/me", headers={"Authorization": f"Bearer {access_token}"})
+    if me_test.status_code == 200:
+        print(f"\n--- INGELOGD ACCOUNT: {me_test.json().get('display_name')} (ID: {me_test.json().get('id')}) ---")
+    else:
+        print(f"\n--- KON ACCOUNTINFO NIET OPHALEN: {me_test.text} ---")
     if not uris:
         return
 
