@@ -151,8 +151,9 @@ def add_tracks_to_playlist(access_token, playlist_id, uris):
         json={"uris": uris},
         timeout=30,
     )
+    if response.status_code not in [200, 201]:
+        print(f"\n--- SPOTIFY FOUTMELDING ---\n{response.text}\n")
     response.raise_for_status()
-
 
 def fetch_tracks_for_station(station):
     if station["type"] == "nuopderadio":
