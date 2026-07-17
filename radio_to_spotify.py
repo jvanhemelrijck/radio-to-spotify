@@ -1,119 +1,222 @@
 import base64
-
-import sys
-
-import urllib.parse
+import json
+import os
+import re
+from datetime import datetime, timezone
 
 import requests
+from bs4 import BeautifulSoup
 
+STATE_FILE = "state.json"
 
+STATIONS = [
+    {
+        "name": "stubru",
+        "type": "nuopderadio",
+        "url": "https://nuopderadio.be/stubru/",
+        "playlist_id_env": "SPOTIFY_PLAYLIST_ID_STUBRU",
+    }
+]
 
-REDIRECT_URI = "http://127.0.0.1:8888/callback"
 
-SCOPES = "playlist-modify-private playlist-read-private"
+def load_state():
+    if not os.path.exists(STATE_FILE):
+        return {"seen": []}
 
+    with open(STATE_FILE, "r", encoding="utf-8") as f:
+        return json.load(f)
 
 
-client_id = input("Spotify Client ID: ").strip()
+def save_state(state):
+    with open(STATE_FILE, "w", encoding="utf-8") as f:
+        json.dump(state, f, ensure_ascii=False, indent=2)
+        f.write("\n")
 
-client_secret = input("Spotify Client Secret: ").strip()
 
+def clean_text(text):
+    return " ".join(text.strip().split())
 
 
-params = {
+def make_key(station_name, artist, title):
+    return f"{station_name}|{artist}|{title}".lower()
 
-    "client_id": client_id,
 
-    "response_type": "code",
+def fetch_nuopderadio_tracks(station):
+    response = requests.get(
+        station["url"],
+        headers={"User-Agent": "radio-to-spotify personal script"},
+        timeout=30,
+    )
+    response.raise_for_status()
 
-    "redirect_uri": REDIRECT_URI,
+    soup = BeautifulSoup(response.text, "html.parser")
+    lines = [clean_text(x) for x in soup.get_text("\n").splitlines()]
+    lines = [x for x in lines if x]
 
-    "scope": SCOPES,
+    time_pattern = re.compile(r"^\d{1,2}:\d{2}$")
+    tracks = []
 
-    "show_dialog": "true",
+    for index, line in enumerate(lines):
+        if not time_pattern.match(line):
+            continue
 
-}
+        if index + 1 >= len(lines):
+            continue
 
+        song_line = lines[index + 1]
 
+        if " – " in song_line:
+            artist, title = song_line.split(" – ", 1)
+        elif " - " in song_line:
+            artist, title = song_line.split(" - ", 1)
+        else:
+            continue
 
-auth_url = "https://accounts.spotify.com/authorize?" + urllib.parse.urlencode(params)
+        artist = clean_text(artist)
+        title = clean_text(title)
 
+        if artist and title:
+            tracks.append({
+                "artist": artist,
+                "title": title,
+                "source_time": line,
+            })
 
+    tracks.reverse()
 
-print("\n1) Open deze link in je browser:\n")
+    return tracks
 
-print(auth_url)
 
+def get_spotify_access_token():
+    client_id = os.environ["SPOTIFY_CLIENT_ID"]
+    client_secret = os.environ["SPOTIFY_CLIENT_SECRET"]
+    refresh_token = os.environ["SPOTIFY_REFRESH_TOKEN"]
 
+    basic = base64.b64encode(
+        f"{client_id}:{client_secret}".encode("utf-8")
+    ).decode("utf-8")
 
-print("\n2) Log in bij Spotify en geef toestemming.")
+    response = requests.post(
+        "https://accounts.spotify.com/api/token",
+        headers={
+            "Authorization": f"Basic {basic}",
+            "Content-Type": "application/x-www-form-urlencoded",
+        },
+        data={
+            "grant_type": "refresh_token",
+            "refresh_token": refresh_token,
+        },
+        timeout=30,
+    )
+    response.raise_for_status()
 
-print("3) Je browser komt waarschijnlijk op een foutpagina. Dat is normaal.")
+    return response.json()["access_token"]
 
-print("4) Kopieer daarna de volledige URL uit de adresbalk.")
 
+def search_spotify_track(access_token, artist, title):
+    headers = {"Authorization": f"Bearer {access_token}"}
 
+    search_queries = [
+        f'track:"{title}" artist:"{artist}"',
+        f"{artist} {title}",
+    ]
 
-redirected = input("\nPlak hier de volledige URL uit je browser:\n").strip()
+    for query in search_queries:
+        response = requests.get(
+            "https://api.spotify.com/v1/search",
+            headers=headers,
+            params={
+                "q": query,
+                "type": "track",
+                "limit": 1,
+                "market": "BE",
+            },
+            timeout=30,
+        )
+        response.raise_for_status()
 
+        items = response.json().get("tracks", {}).get("items", [])
 
+        if items:
+            return items[0]["uri"]
 
-query = urllib.parse.urlparse(redirected).query
+    return None
 
-code_list = urllib.parse.parse_qs(query).get("code")
 
+def add_tracks_to_playlist(access_token, playlist_id, uris):
+    if not uris:
+        return
 
+    response = requests.post(
+        f"https://api.spotify.com/v1/playlists/{playlist_id}/tracks",
+        headers={
+            "Authorization": f"Bearer {access_token}",
+            "Content-Type": "application/json",
+        },
+        json={"uris": uris},
+        timeout=30,
+    )
+    response.raise_for_status()
 
-if not code_list:
 
-    print("\nGeen code gevonden. Je moet de volledige URL uit je browser plakken.")
+def fetch_tracks_for_station(station):
+    if station["type"] == "nuopderadio":
+        return fetch_nuopderadio_tracks(station)
 
-    sys.exit(1)
+    raise ValueError(f"Unknown station type: {station['type']}")
 
 
+def main():
+    state = load_state()
+    seen = set(state.get("seen", []))
 
-code = code_list[0]
+    access_token = get_spotify_access_token()
 
+    all_seen = list(state.get("seen", []))
+    total_added = 0
 
+    for station in STATIONS:
+        station_name = station["name"]
+        playlist_id = os.environ[station["playlist_id_env"]]
 
-token_url = "https://accounts.spotify.com/api/token"
+        print(f"\nStation: {station_name}")
 
-basic = base64.b64encode(f"{client_id}:{client_secret}".encode("utf-8")).decode("utf-8")
+        tracks = fetch_tracks_for_station(station)
 
+        new_uris = []
 
+        for track in tracks:
+            artist = track["artist"]
+            title = track["title"]
 
-headers = {
+            key = make_key(station_name, artist, title)
 
-    "Authorization": f"Basic {basic}",
+            if key in seen:
+                continue
 
-    "Content-Type": "application/x-www-form-urlencoded",
+            uri = search_spotify_track(access_token, artist, title)
 
-}
+            if uri:
+                new_uris.append(uri)
+                print(f"OK: {artist} – {title}")
+            else:
+                print(f"Niet gevonden op Spotify: {artist} – {title}")
 
+            seen.add(key)
+            all_seen.append(key)
 
+        add_tracks_to_playlist(access_token, playlist_id, new_uris)
 
-data = {
+        print(f"Toegevoegd voor {station_name}: {len(new_uris)}")
+        total_added += len(new_uris)
 
-    "grant_type": "authorization_code",
+    state["seen"] = all_seen[-3000:]
+    state["last_run_utc"] = datetime.now(timezone.utc).isoformat()
 
-    "code": code,
+    save_state(state)
 
-    "redirect_uri": REDIRECT_URI,
+    print(f"\nKlaar. Totaal toegevoegd: {total_added}")
 
-}
 
-
-
-r = requests.post(token_url, data=data, headers=headers, timeout=30)
-
-r.raise_for_status()
-
-
-
-payload = r.json()
-
-
-
-print("\nJouw refresh token is:\n")
-
-print(payload["refresh_token"])
+if __name__ == "__main__":
+    main()
