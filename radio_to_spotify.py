@@ -139,18 +139,44 @@ def search_spotify_track(access_token, artist, title):
 
 
 def add_tracks_to_playlist(access_token, playlist_id, uris):
+    my_id = "ONBEKEND"
     me_test = requests.get("https://api.spotify.com/v1/me", headers={"Authorization": f"Bearer {access_token}"}, timeout=30)
     if me_test.status_code == 200:
-        print(f"\n--- API ACCOUNT: {me_test.json().get('display_name')} (ID: {me_test.json().get('id')}) ---")
+        my_id = me_test.json().get('id')
+        print(f"\n--- API ACCOUNT: {me_test.json().get('display_name')} (ID: {my_id}) ---")
     else:
         print(f"\n--- KON ACCOUNTINFO NIET OPHALEN: {me_test.text} ---")
+
+    # --- CRUCIALE DIAGNOSE STAP ---
+    print(f"\n[DIAGNOSE] Gegevens opvragen voor Playlist ID: {playlist_id} ...")
+    playlist_test = requests.get(
+        f"https://api.spotify.com/v1/playlists/{playlist_id}",
+        headers={"Authorization": f"Bearer {access_token}"},
+        timeout=30
+    )
+    
+    if playlist_test.status_code == 200:
+        pl_data = playlist_test.json()
+        owner_id = pl_data.get("owner", {}).get("id")
+        owner_name = pl_data.get("owner", {}).get("display_name")
+        print("=======================================================")
+        print(f" PLAYLIST NAAM: {pl_data.get('name')}")
+        print(f" PLAYLIST EIGENAAR VOLGENS SPOTIFY: {owner_name} (ID: {owner_id})")
+        print(f" COLLABORATIVE (GEMEENSCHAPPELIJK): {pl_data.get('collaborative')}")
+        print(f" PUBLIC: {pl_data.get('public')}")
+        print("=======================================================")
+        
+        if str(owner_id) != str(my_id):
+            print("\n  ONTDEKT: Je API-account is NIET de eigenaar van deze afspeellijst!")
+            print("  De Spotify API blokkeert schrijven naar lijsten van anderen, zelfs als ze collaborative zijn.\n")
+    else:
+        print(f"\n[DIAGNOSE FOUT] Spotify weigert playlist info te geven. Status: {playlist_test.status_code}")
+        print(f"Melding: {playlist_test.text}\n")
 
     if not uris:
         print("Geen nieuwe nummers om toe te voegen.")
         return
 
-    print(f"Poging tot toevoegen aan playlist: {playlist_id}")
-    
     response = requests.post(
         f"https://api.spotify.com/v1/playlists/{playlist_id}/tracks",
         headers={
@@ -184,7 +210,6 @@ def main():
     for station in STATIONS:
         station_name = station["name"]
         
-        # Sloop eventuele witruimte of volledige URL's uit de secret
         raw_playlist_id = os.environ[station["playlist_id_env"]].strip()
         if "playlist/" in raw_playlist_id:
             playlist_id = raw_playlist_id.split("playlist/")[1].split("?")[0].strip()
