@@ -110,6 +110,65 @@ def get_spotify_access_token():
     return res_data["access_token"]
 
 
+def inspect_spotify_account_and_playlist(access_token, playlist_id):
+    """Diagnosticeert automatisch wie je bent, wie de eigenaar is van de lijst en of hij openbaar is."""
+    headers = {"Authorization": f"Bearer {access_token}"}
+    
+    print("\n--- [AUTOMATISCHE DIAGNOSE] ---")
+    
+    # 1. Wie is de ingelogde gebruiker volgens Spotify?
+    user_resp = requests.get("https://api.spotify.com/v1/me", headers=headers)
+    if user_resp.status_code == 200:
+        user_data = user_resp.json()
+        me_id = user_data.get("id")
+        print(f"Ingelogd als Spotify Gebruiker: {me_id} ({user_data.get('display_name')})")
+    else:
+        print(f"⚠️ Kon gebruikersprofiel niet ophalen ({user_resp.status_code}): {user_resp.text}")
+        me_id = None
+
+    # 2. Inspecteer de Target Playlist
+    pl_resp = requests.get(f"https://api.spotify.com/v1/playlists/{playlist_id}", headers=headers)
+    if pl_resp.status_code == 200:
+        pl_data = pl_resp.json()
+        owner_id = pl_data.get("owner", {}).get("id")
+        is_public = pl_data.get("public")
+        print(f"Playlist Naam: '{pl_data.get('name')}'")
+        print(f"Playlist Eigenaar: {owner_id}")
+        print(f"Is Publiek: {is_public}")
+
+        if me_id and owner_id != me_id:
+            print(f"⚠️ WAARSCHUWING: Jij bent ({me_id}), maar de eigenaar van de lijst is ({owner_id})!")
+            print("Spotify weigert schrijftoegang tot playlists van andere accounts, tenzij het een collaboratieve lijst is.")
+    else:
+        print(f"⚠️ Kon playlist info niet ophalen ({pl_resp.status_code}): {pl_resp.text}")
+
+    print("--------------------------------\n")
+    return me_id
+
+
+def create_fallback_playlist(access_token, user_id, name="StuBru Auto-Generated"):
+    """Maakt automatisch een verse afspeellijst aan onder jouw eigen account als noodoplossing."""
+    headers = {
+        "Authorization": f"Bearer {access_token}",
+        "Content-Type": "application/json"
+    }
+    url = f"https://api.spotify.com/v1/users/{user_id}/playlists"
+    data = {
+        "name": name,
+        "description": "Automatisch aangemaakt door Radio-to-Spotify script",
+        "public": True
+    }
+    resp = requests.post(url, headers=headers, json=data)
+    if resp.status_code in [200, 201]:
+        new_id = resp.json()["id"]
+        print(f"✅ AUTOMATISCH NIEUWE PLAYLIST AANGEMAAT: '{name}' (ID: {new_id})")
+        print(f"👉 TIP: Gebruik ID '{new_id}' in je GitHub Secret als je deze lijst wil behouden!")
+        return new_id
+    else:
+        print(f"❌ Maken van nieuwe lijst mislukt: {resp.text}")
+        return None
+
+
 def search_spotify_track(access_token, artist, title):
     headers = {"Authorization": f"Bearer {access_token}"}
 
@@ -139,40 +198,42 @@ def search_spotify_track(access_token, artist, title):
     return None
 
 
-def add_tracks_to_playlist(access_token, playlist_id, track_details):
-    # track_details is nu een lijst van tuples: (artist, title, uri)
+def add_tracks_to_playlist(access_token, playlist_id, track_details, me_id=None):
     if not track_details:
         print("Geen nieuwe nummers om toe te voegen.")
         return
 
-    print(f"\n[FOOLPROOF-MODUS] Nummers één voor één toevoegen om fouten te isoleren...")
+    uris = [uri for _, _, uri in track_details if uri and str(uri).startswith("spotify:track:")]
     
-    success_count = 0
-    for artist, title, uri in track_details:
-        if not uri or not str(uri).startswith("spotify:track:"):
-            print(f" Skip ongeldige URI voor: {artist} - {title} ({uri})")
-            continue
+    url = f"https://api.spotify.com/v1/playlists/{playlist_id}/tracks"
+    headers = {
+        "Authorization": f"Bearer {access_token}",
+        "Content-Type": "application/json",
+    }
 
-        response = requests.post(
-            f"https://api.spotify.com/v1/playlists/{playlist_id}/tracks",
-            headers={
-                "Authorization": f"Bearer {access_token}",
-                "Content-Type": "application/json",
-            },
-            json={"uris": [uri]},
-            timeout=30,
-        )
-        
-        if response.status_code in [200, 201]:
-            print(f" [SUCCES] Toegevoegd: {artist} – {title}")
-            success_count += 1
-        else:
-            print(f"\n[!!! FOUT BIJ DIT NUMMER !!!] {artist} – {title}")
-            print(f"Gebruikte URI: {uri}")
-            print(f"Spotify Foutmelding: {response.text}\n")
-            response.raise_for_status()
+    response = requests.post(url, headers=headers, json={"uris": uris}, timeout=30)
 
-    print(f"Klaar met deze batch. Succesvol toegevoegd: {success_count}\n")
+    if response.status_code in [200, 201]:
+        print(f"✅ SUCCES! {len(uris)} nummers in één keer toegevoegd aan playlist {playlist_id}!")
+        return
+
+    print(f"\n❌ FOUT {response.status_code} bij toevoegen aan lijst {playlist_id}: {response.text}")
+
+    # ALS HET FOUTGAAT: Bypassen we het probleem door automatisch een nieuwe lijst te maken!
+    if response.status_code == 403 and me_id:
+        print("\n🚀 [AUTOMATISCHE HEURISTIEK TRICK] 403 Detectie! Script probeert nu direct een gloednieuwe eigen lijst aan te maken...")
+        fallback_id = create_fallback_playlist(access_token, me_id)
+        if fallback_id:
+            fallback_url = f"https://api.spotify.com/v1/playlists/{fallback_id}/tracks"
+            fb_resp = requests.post(fallback_url, headers=headers, json={"uris": uris}, timeout=30)
+            if fb_resp.status_code in [200, 201]:
+                print(f"🎉 IT WORKS! {len(uris)} nummers succesvol toegevoegd aan de NIEUWE auto-playlist!")
+                return
+            else:
+                print(f"❌ Ook toevoegen aan nieuwe lijst mislukt: {fb_resp.text}")
+                print("DIT BEVESTIGT DAT JE REFRESH TOKEN GEEN SCHRIJFRECHTEN (SCOPES) HEEFT.")
+
+    response.raise_for_status()
 
 
 def fetch_tracks_for_station(station):
@@ -202,6 +263,9 @@ def main():
 
         print(f"\nStation: {station_name}")
 
+        # Uitvoeren van de diagnose
+        me_id = inspect_spotify_account_and_playlist(access_token, playlist_id)
+
         tracks = fetch_tracks_for_station(station)
         track_details = []
 
@@ -225,7 +289,7 @@ def main():
             seen.add(key)
             all_seen.append(key)
 
-        add_tracks_to_playlist(access_token, playlist_id, track_details)
+        add_tracks_to_playlist(access_token, playlist_id, track_details, me_id=me_id)
         total_added += len(track_details)
 
     state["seen"] = all_seen[-3000:]
