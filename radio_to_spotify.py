@@ -1,14 +1,10 @@
 """
-StuBru -> Spotify Sync (Chronologische Radio Sync)
+StuBru -> Spotify Sync via NuOpDeRadio API
 
 Elke run:
-1. Haalt het momenteel afgespeelde nummer op via de VRT Onnow API.
-2. Zoekt de juiste Track URI via de Spotify Search API.
-3. Controleert enkel of het nummer NIEUWER is dan het allernieuwste nummer in de lijst
-   (voorkomt dubbele toevoegingen als de cron-job meerdere keren tijdens hetzelfde nummer draait).
-4. Als het nummer eerder deze week al speelde, wordt het gewoon opnieuw toegevoegd
-   zodat de lijst de actuele radio-volgorde blijft weerspiegelen.
-5. Zorgt dat de afspeellijst PUBLIEK is.
+1. Haalt de meest recente track op van Studio Brussel via NuOpDeRadio.
+2. Zoekt het nummer op via Spotify Search.
+3. Voegt het toe aan de playlist "StuBru Zonder Praat" als het nog niet als laatste instaat.
 
 Dependencies:
     pip install pynacl requests
@@ -18,16 +14,15 @@ import base64
 import os
 import sys
 import time
-
 import requests
 from nacl import public
 
 SPOTIFY_API = "https://api.spotify.com/v1"
 GITHUB_API = "https://api.github.com"
-VRT_STUBRU_API = "https://onnow.vrt.be/onnow/v2/channels/stubru"
+NUOPDERADIO_STUBRU_API = "https://nuopderadio.be/api/v1/channels/stubru/current"
 
-PLAYLIST_NAME = "StuBru - Radio Automation"
-PLAYLIST_DESCRIPTION = "Live en chronologisch bijgewerkte nummers van Studio Brussel."
+PLAYLIST_NAME = "StuBru Zonder Praat"
+PLAYLIST_DESCRIPTION = "Automatisch bijgewerkte nummers van Studio Brussel."
 
 
 def env(name: str, required: bool = True) -> str:
@@ -38,39 +33,21 @@ def env(name: str, required: bool = True) -> str:
     return val
 
 
-def request_with_retry(
-    method, url, headers=None, data=None, json_body=None, max_retries=5
-):
-    """Voert een request uit met retry op 429 (rate limit) en 5xx serverfouten."""
+def request_with_retry(method, url, headers=None, data=None, json_body=None, max_retries=5):
     resp = None
     for attempt in range(1, max_retries + 1):
-        resp = requests.request(
-            method,
-            url,
-            headers=headers,
-            data=data,
-            json=json_body,
-            timeout=30,
-        )
-
+        resp = requests.request(method, url, headers=headers, data=data, json=json_body, timeout=30)
         if resp.status_code == 429:
             retry_after = int(resp.headers.get("Retry-After", 2))
-            print(
-                f"⏳ Rate limited (429). Wacht {retry_after}s (poging {attempt}/{max_retries})..."
-            )
+            print(f"⏳ Rate limited (429). Wacht {retry_after}s...")
             time.sleep(retry_after)
             continue
-
         if resp.status_code >= 500:
-            wait = 2**attempt
-            print(
-                f"⚠️ Server fout {resp.status_code}. Retry over {wait}s (poging {attempt}/{max_retries})..."
-            )
+            wait = 2 ** attempt
+            print(f"⚠️ Server fout {resp.status_code}. Retry over {wait}s...")
             time.sleep(wait)
             continue
-
         return resp
-
     return resp
 
 
@@ -94,55 +71,57 @@ def get_spotify_access_token() -> str:
     )
 
     if resp.status_code != 200:
-        print(
-            f"❌ Kon geen access token ophalen: {resp.status_code} - {resp.text}"
-        )
+        print(f"❌ Kon geen access token ophalen: {resp.status_code} - {resp.text}")
         sys.exit(1)
 
     return resp.json()["access_token"]
 
 
 def get_current_stubru_track() -> tuple[str, str] | None:
-    """Haalt de live track informatie op van Studio Brussel via de VRT API."""
+    """Haalt de actuele StuBru track op via NuOpDeRadio / VRT Broadcast API."""
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+    
+    # Poging 1: NuOpDeRadio API
     try:
-        resp = requests.get(VRT_STUBRU_API, timeout=15)
-        if resp.status_code != 200:
-            print(f"⚠️ VRT API fout: {resp.status_code}")
-            return None
-
-        data = resp.json()
-        title = data.get("title", "").strip()
-        artist = data.get("artist", "").strip()
-
-        # Negeer nieuws, nieuwsbulletins of lege meldingen
-        if not title or not artist or "nieuws" in title.lower():
-            print(
-                f"ℹ️ Geen geldig nummer op de radio momenteel ('{artist} - {title}')."
-            )
-            return None
-
-        print(f"📻 Nu op StuBru: {artist} - {title}")
-        return artist, title
+        resp = requests.get("https://nuopderadio.be/api/v1/channels/stubru/current", headers=headers, timeout=10)
+        if resp.status_code == 200:
+            data = resp.json()
+            artist = data.get("artist", "").strip()
+            title = data.get("title", "").strip()
+            if artist and title and "nieuws" not in title.lower():
+                print(f"📻 Nu op StuBru (NuOpDeRadio): {artist} - {title}")
+                return artist, title
     except Exception as e:
-        print(f"❌ Fout bij ophalen StuBru data: {e}")
-        return None
+        print(f"⚠️ NuOpDeRadio API niet bereikbaar: {e}")
+
+    # Fallback: VRT Direct Broadcast Endpoint
+    try:
+        resp = requests.get("https://www.vrt.be/vrtnu-api/broadcasts/now?channel=stubru", headers=headers, timeout=10)
+        if resp.status_code == 200:
+            data = resp.json()
+            broadcast = data.get("current", {})
+            artist = broadcast.get("artist", "").strip()
+            title = broadcast.get("title", "").strip()
+            if artist and title and "nieuws" not in title.lower():
+                print(f"📻 Nu op StuBru (VRT Fallback): {artist} - {title}")
+                return artist, title
+    except Exception as e:
+        print(f"⚠️ VRT Fallback API fout: {e}")
+
+    print("ℹ️ Geen geldige muziek-track gevonden op de radio momenteel.")
+    return None
 
 
-def search_spotify_track(
-    headers: dict, artist: str, title: str
-) -> str | None:
-    """Zoekt een track op via de Spotify Search API."""
+def search_spotify_track(headers: dict, artist: str, title: str) -> str | None:
     query = f"artist:{artist} track:{title}"
     url = f"{SPOTIFY_API}/search?q={requests.utils.quote(query)}&type=track&limit=1"
 
     resp = request_with_retry("GET", url, headers=headers)
     if resp.status_code != 200:
-        print(f"⚠️ Spotify Search mislukt: {resp.status_code}")
         return None
 
     items = resp.json().get("tracks", {}).get("items", [])
     if not items:
-        # Fallback zoekopdracht zonder veldzoekers voor moeilijke titels
         fallback_query = f"{artist} {title}"
         url = f"{SPOTIFY_API}/search?q={requests.utils.quote(fallback_query)}&type=track&limit=1"
         resp = request_with_retry("GET", url, headers=headers)
@@ -151,17 +130,14 @@ def search_spotify_track(
     if items:
         track_uri = items[0]["uri"]
         track_name = f"{items[0]['artists'][0]['name']} - {items[0]['name']}"
-        print(f"🔍 Spotify Match gevonden: {track_name} ({track_uri})")
+        print(f"🔍 Spotify Match: {track_name} ({track_uri})")
         return track_uri
 
-    print(
-        f"⚠️ Geen Spotify match gevonden voor '{artist} - {title}' op de radio."
-    )
+    print(f"⚠️ Geen Spotify match voor '{artist} - {title}'")
     return None
 
 
 def find_existing_playlist(headers: dict) -> str | None:
-    """Zoekt bestaande playlist op naam."""
     url = f"{SPOTIFY_API}/me/playlists?limit=50"
     while url:
         resp = request_with_retry("GET", url, headers=headers)
@@ -170,6 +146,7 @@ def find_existing_playlist(headers: dict) -> str | None:
         data = resp.json()
         for item in data.get("items", []):
             if item.get("name") == PLAYLIST_NAME:
+                print(f"📌 Playlist '{PLAYLIST_NAME}' gevonden: {item['id']}")
                 return item["id"]
         url = data.get("next")
     return None
@@ -187,9 +164,6 @@ def save_playlist_id_to_github_secret(playlist_id: str) -> None:
     repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
 
     if not gh_token or not repo:
-        print(
-            f"👉 Bewaar SPOTIFY_PLAYLIST_ID_STUBRU handmatig als Secret: {playlist_id}"
-        )
         return
 
     headers = {
@@ -197,11 +171,7 @@ def save_playlist_id_to_github_secret(playlist_id: str) -> None:
         "Accept": "application/vnd.github+json",
     }
 
-    key_resp = requests.get(
-        f"{GITHUB_API}/repos/{repo}/actions/secrets/public-key",
-        headers=headers,
-        timeout=30,
-    )
+    key_resp = requests.get(f"{GITHUB_API}/repos/{repo}/actions/secrets/public-key", headers=headers, timeout=30)
     if key_resp.status_code != 200:
         return
 
@@ -216,11 +186,7 @@ def save_playlist_id_to_github_secret(playlist_id: str) -> None:
     )
 
 
-def is_track_currently_last(
-    headers: dict, playlist_id: str, track_uri: str
-) -> bool:
-    """Controleert uitsluitend of de track het LAATST toegevoegde nummer is.
-    Zo voorkomen we dat 2 opeenvolgende runs van hetzelfde nummer dubbels maken."""
+def is_track_currently_last(headers: dict, playlist_id: str, track_uri: str) -> bool:
     url = f"{SPOTIFY_API}/playlists/{playlist_id}/items?limit=50"
     resp = request_with_retry("GET", url, headers=headers)
     if resp.status_code != 200:
@@ -259,16 +225,14 @@ def main():
         return
 
     # 3. Target playlist bepalen
-    target_playlist_id = os.environ.get(
-        "SPOTIFY_PLAYLIST_ID_STUBRU", ""
-    ).strip()
+    target_playlist_id = os.environ.get("SPOTIFY_PLAYLIST_ID_STUBRU", "").strip()
 
     if not target_playlist_id:
         target_playlist_id = find_existing_playlist(headers)
 
-    # 4. Playlist aanmaken als deze nog niet bestaat (PUBLIEK)
+    # 4. Playlist aanmaken als deze nog niet bestaat
     if not target_playlist_id:
-        print("📌 Publieke playlist aanmaken...")
+        print(f"📌 Playlist '{PLAYLIST_NAME}' aanmaken...")
         create_res = request_with_retry(
             "POST",
             f"{SPOTIFY_API}/me/playlists",
@@ -280,9 +244,7 @@ def main():
             },
         )
         if create_res.status_code not in (200, 201):
-            print(
-                f"❌ Playlist aanmaken mislukt: {create_res.status_code} - {create_res.text}"
-            )
+            print(f"❌ Playlist aanmaken mislukt: {create_res.status_code} - {create_res.text}")
             sys.exit(1)
 
         target_playlist_id = create_res.json()["id"]
@@ -291,13 +253,11 @@ def main():
 
     # 5. Check of het nummer NIET exact hetzelfde is als het allerlaatste nummer
     if is_track_currently_last(headers, target_playlist_id, track_uri):
-        print(
-            "⏭️ Dit nummer is al als allerlaatste toegevoegd (radio speelt het nu nog). Overslaan."
-        )
+        print("⏭️ Dit nummer is al als allerlaatste toegevoegd. Overslaan.")
         return
 
     # 6. Nummer toevoegen
-    print(f"🎵 Nummer toevoegen aan publieke playlist...")
+    print(f"🎵 Nummer toevoegen aan '{PLAYLIST_NAME}'...")
     add_res = request_with_retry(
         "POST",
         f"{SPOTIFY_API}/playlists/{target_playlist_id}/items",
@@ -306,9 +266,7 @@ def main():
     )
 
     if add_res.status_code in (200, 201):
-        print(
-            f"🎉 '{artist} - {title}' succesvol toegevoegd aan je afspeellijst!"
-        )
+        print(f"🎉 '{artist} - {title}' succesvol toegevoegd!")
     else:
         print(f"❌ Fout bij toevoegen: {add_res.status_code} - {add_res.text}")
 
