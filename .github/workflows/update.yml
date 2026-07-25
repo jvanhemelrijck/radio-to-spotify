@@ -1,8 +1,8 @@
 name: Radio to Spotify Sync
 on:
   schedule:
-    # Draait elke 5 minuten
-    - cron: '*/5 * * * *'
+    # Draait elke 15 minuten
+    - cron: '*/15 * * * *'
   workflow_dispatch: # Hiermee kun je de actie ook handmatig starten via de GitHub knop
 
 permissions:
