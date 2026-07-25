@@ -1,8 +1,7 @@
 """
 StuBru -> Spotify Sync
 
-Haalt het huidige nummer van Studio Brussel op via de directe VRT Audio API,
-met een automatische fallback naar HTML-scraping op NuOpDeRadio.
+Haalt het huidige nummer van Studio Brussel op via de VRT MAX API of NuOpDeRadio.
 """
 
 import base64
@@ -16,8 +15,8 @@ from nacl import public
 SPOTIFY_API = "https://api.spotify.com/v1"
 GITHUB_API = "https://api.github.com"
 
-# Direct VRT NWS / Radio API endpoint voor actuele en recent gespeelde nummers
-VRT_NOW_API = "https://audio-program-api.vrt.be/v1/now-playing/stubru"
+# Officiële VRT MAX broadcast API
+VRT_STUBRU_NOW_API = "https://www.vrt.be/vrtnu-api/media/v2/broadcasts/now/stubru"
 
 PLAYLIST_NAME = "StuBru Zonder Praat"
 PLAYLIST_DESCRIPTION = "Automatisch bijgewerkte nummers van Studio Brussel."
@@ -76,55 +75,50 @@ def get_spotify_access_token() -> str:
 
 
 def get_current_stubru_track() -> tuple[str, str] | None:
-    """Haalt de actuele StuBru track op via VRT Audio API of NuOpDeRadio Scraping."""
+    """Haalt het actuele StuBru nummer op. Probeert VRT MAX en daarna NuOpDeRadio."""
     headers = {
-        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
         "Accept": "application/json, text/html, */*",
     }
 
-    # Poging 1: Officiële VRT Audio API
+    # Bron 1: VRT MAX Broadcast API
     try:
-        resp = requests.get(VRT_NOW_API, headers=headers, timeout=10)
-        if resp.status_code == 200 and resp.text.startswith("{"):
+        resp = requests.get(VRT_STUBRU_NOW_API, headers=headers, timeout=10)
+        if resp.status_code == 200:
             data = resp.json()
-            # Structuur van vrt audio api
-            artist = data.get("artist", "").strip()
-            title = data.get("title", "").strip()
+            current = data.get("current", {})
+            artist = current.get("artist", "").strip()
+            title = current.get("title", "").strip()
 
             if not artist or not title:
-                # Alternatieve JSON sleutels proberen
-                current = data.get("current", {})
-                artist = current.get("artist", "").strip()
-                title = current.get("title", "").strip()
+                song = current.get("song", {})
+                artist = song.get("artist", "").strip()
+                title = song.get("title", "").strip()
 
             if artist and title and "nieuws" not in title.lower() and "stubru" not in artist.lower():
-                print(f"📻 Nu op StuBru (VRT API): {artist} - {title}")
+                print(f"📻 Nu op StuBru (VRT MAX API): {artist} - {title}")
                 return artist, title
-        else:
-            print(f"⚠️ VRT Audio API gaf statuscode {resp.status_code}")
     except Exception as e:
-        print(f"⚠️ VRT Audio API fout: {e}")
+        print(f"⚠️ VRT MAX API niet beschikbaar: {e}")
 
-    # Poging 2: Fallback via NuOpDeRadio Scraping
+    # Bron 2: NuOpDeRadio (HTML Scraping)
     try:
         resp = requests.get("https://nuopderadio.be/radio/stubru", headers=headers, timeout=10)
         if resp.status_code == 200:
-            # HTML Regex match op artiest en titel
             matches = re.findall(r'class="song-artist">(.*?)</span>.*?class="song-title">(.*?)</span>', resp.text, re.DOTALL)
             if not matches:
-                # Alternatieve regex voor mobiele of gewijzigde layout
                 matches = re.findall(r'class="artist">(.*?)</div>.*?class="title">(.*?)</div>', resp.text, re.DOTALL)
 
             if matches:
                 artist = re.sub(r'<[^>]+>', '', matches[0][0]).strip()
                 title = re.sub(r'<[^>]+>', '', matches[0][1]).strip()
                 if artist and title and "nieuws" not in title.lower():
-                    print(f"📻 Nu op StuBru (NuOpDeRadio HTML): {artist} - {title}")
+                    print(f"📻 Nu op StuBru (NuOpDeRadio): {artist} - {title}")
                     return artist, title
     except Exception as e:
-        print(f"⚠️ Scraping Fallback fout: {e}")
+        print(f"⚠️ NuOpDeRadio niet beschikbaar: {e}")
 
-    print("ℹ️ Geen geldige muziek-track gevonden op dit moment.")
+    print("ℹ️ Geen afspeelbaar nummer gevonden (mogelijk nieuws, reclame of presentatie).")
     return None
 
 
@@ -138,7 +132,6 @@ def search_spotify_track(headers: dict, artist: str, title: str) -> str | None:
 
     items = resp.json().get("tracks", {}).get("items", [])
     if not items:
-        # Bredere zoekopdracht als specifieke query niks oplevert
         fallback_query = f"{artist} {title}"
         url = f"{SPOTIFY_API}/search?q={requests.utils.quote(fallback_query)}&type=track&limit=1"
         resp = request_with_retry("GET", url, headers=headers)
