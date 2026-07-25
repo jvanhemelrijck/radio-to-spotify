@@ -10,13 +10,14 @@ import sys
 import time
 import re
 import requests
+from bs4 import BeautifulSoup
 from nacl import public
 
 SPOTIFY_API = "https://api.spotify.com/v1"
 GITHUB_API = "https://api.github.com"
 
-# Officiële VRT MAX broadcast API
-VRT_STUBRU_NOW_API = "https://www.vrt.be/vrtnu-api/media/v2/broadcasts/now/stubru"
+# Officiële VRT MAX broadcast API (onofficieel/intern endpoint, kan zonder waarschuwing breken)
+VRT_STUBRU_NOW_API = "https://www.vrt.be/vrtmax-api/media/v2/broadcasts/now/stubru"
 
 PLAYLIST_NAME = "StuBru Zonder Praat"
 PLAYLIST_DESCRIPTION = "Automatisch bijgewerkte nummers van Studio Brussel."
@@ -81,10 +82,10 @@ def get_current_stubru_track() -> tuple[str, str] | None:
         "Accept": "application/json, text/html, */*",
     }
 
-    # Bron 1: VRT MAX Broadcast API
+    # Bron 1: VRT MAX Broadcast API (onofficieel, kan zonder waarschuwing breken)
     try:
         resp = requests.get(VRT_STUBRU_NOW_API, headers=headers, timeout=10)
-        if resp.status_code == 200:
+        if resp.status_code == 200 and "json" in resp.headers.get("Content-Type", ""):
             data = resp.json()
             current = data.get("current", {})
             artist = current.get("artist", "").strip()
@@ -101,20 +102,39 @@ def get_current_stubru_track() -> tuple[str, str] | None:
     except Exception as e:
         print(f"⚠️ VRT MAX API niet beschikbaar: {e}")
 
-    # Bron 2: NuOpDeRadio (HTML Scraping)
+    # Bron 2: NuOpDeRadio (HTML scraping, bevestigd werkende structuur)
     try:
-        resp = requests.get("https://nuopderadio.be/radio/stubru", headers=headers, timeout=10)
-        if resp.status_code == 200:
-            matches = re.findall(r'class="song-artist">(.*?)</span>.*?class="song-title">(.*?)</span>', resp.text, re.DOTALL)
-            if not matches:
-                matches = re.findall(r'class="artist">(.*?)</div>.*?class="title">(.*?)</div>', resp.text, re.DOTALL)
+        resp = requests.get("https://nuopderadio.be/stubru/", headers=headers, timeout=10)
+        resp.raise_for_status()
 
-            if matches:
-                artist = re.sub(r'<[^>]+>', '', matches[0][0]).strip()
-                title = re.sub(r'<[^>]+>', '', matches[0][1]).strip()
-                if artist and title and "nieuws" not in title.lower():
-                    print(f"📻 Nu op StuBru (NuOpDeRadio): {artist} - {title}")
-                    return artist, title
+        soup = BeautifulSoup(resp.text, "html.parser")
+        lines = [" ".join(x.strip().split()) for x in soup.get_text("\n").splitlines()]
+        lines = [x for x in lines if x]
+
+        time_pattern = re.compile(r"^\d{1,2}:\d{2}$")
+
+        for index, line in enumerate(lines):
+            if not time_pattern.match(line):
+                continue
+            if index + 3 >= len(lines):
+                continue
+
+            artist_line = lines[index + 1]
+            dash_line = lines[index + 2]
+            title_line = lines[index + 3]
+
+            if dash_line not in ("–", "-"):
+                continue
+
+            artist = artist_line.strip()
+            title = title_line.strip()
+
+            if artist and title and "nieuws" not in title.lower():
+                print(f"📻 Nu op StuBru (NuOpDeRadio): {artist} - {title}")
+                return artist, title
+
+            break  # eerste tijdsregel gevonden maar geen geldig nummer -> stoppen
+
     except Exception as e:
         print(f"⚠️ NuOpDeRadio niet beschikbaar: {e}")
 
@@ -127,15 +147,18 @@ def search_spotify_track(headers: dict, artist: str, title: str) -> str | None:
     url = f"{SPOTIFY_API}/search?q={requests.utils.quote(query)}&type=track&limit=1"
 
     resp = request_with_retry("GET", url, headers=headers)
-    if resp.status_code != 200:
-        return None
+    items = []
+    if resp.status_code == 200:
+        items = resp.json().get("tracks", {}).get("items", [])
 
-    items = resp.json().get("tracks", {}).get("items", [])
     if not items:
         fallback_query = f"{artist} {title}"
         url = f"{SPOTIFY_API}/search?q={requests.utils.quote(fallback_query)}&type=track&limit=1"
         resp = request_with_retry("GET", url, headers=headers)
-        items = resp.json().get("tracks", {}).get("items", [])
+        if resp.status_code == 200:
+            items = resp.json().get("tracks", {}).get("items", [])
+        else:
+            print(f"⚠️ Spotify zoekopdracht mislukt: {resp.status_code} - {resp.text}")
 
     if items:
         track_uri = items[0]["uri"]
