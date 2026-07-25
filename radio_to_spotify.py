@@ -1,10 +1,11 @@
 """
-StuBru -> Spotify Sync via NuOpDeRadio API
+StuBru -> Spotify Sync (Via Officiële VRT MAX API)
 
 Elke run:
-1. Haalt de meest recente track op van Studio Brussel via NuOpDeRadio.
-2. Zoekt het nummer op via Spotify Search.
-3. Voegt het toe aan de playlist "StuBru Zonder Praat" als het nog niet als laatste instaat.
+1. Haalt het live nummer op van Studio Brussel via het VRT MAX endpoint.
+2. Zoekt de track op via Spotify Search.
+3. Controleert of het nummer niet al als allerlaatste in de playlist staat.
+4. Voegt het toe aan "StuBru Zonder Praat".
 
 Dependencies:
     pip install pynacl requests
@@ -14,12 +15,15 @@ import base64
 import os
 import sys
 import time
+import re
 import requests
 from nacl import public
 
 SPOTIFY_API = "https://api.spotify.com/v1"
 GITHUB_API = "https://api.github.com"
-NUOPDERADIO_STUBRU_API = "https://nuopderadio.be/api/v1/channels/stubru/current"
+
+# Officieel VRT MAX broadcast endpoint
+VRT_STUBRU_NOW_API = "https://www.vrt.be/vrtnu-api/media/v2/broadcasts/now/stubru"
 
 PLAYLIST_NAME = "StuBru Zonder Praat"
 PLAYLIST_DESCRIPTION = "Automatisch bijgewerkte nummers van Studio Brussel."
@@ -78,37 +82,52 @@ def get_spotify_access_token() -> str:
 
 
 def get_current_stubru_track() -> tuple[str, str] | None:
-    """Haalt de actuele StuBru track op via NuOpDeRadio / VRT Broadcast API."""
-    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
-    
-    # Poging 1: NuOpDeRadio API
+    """Haalt de actuele StuBru track op via VRT MAX API / NuOpDeRadio Scraping."""
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "application/json, text/plain, */*",
+    }
+
+    # Poging 1: VRT MAX Broadcast API
     try:
-        resp = requests.get("https://nuopderadio.be/api/v1/channels/stubru/current", headers=headers, timeout=10)
+        resp = requests.get(VRT_STUBRU_NOW_API, headers=headers, timeout=10)
         if resp.status_code == 200:
             data = resp.json()
-            artist = data.get("artist", "").strip()
-            title = data.get("title", "").strip()
-            if artist and title and "nieuws" not in title.lower():
-                print(f"📻 Nu op StuBru (NuOpDeRadio): {artist} - {title}")
-                return artist, title
-    except Exception as e:
-        print(f"⚠️ NuOpDeRadio API niet bereikbaar: {e}")
+            # VRT MAX structuur uitlezen
+            current_item = data.get("current", {})
+            artist = current_item.get("artist", "").strip()
+            title = current_item.get("title", "").strip()
 
-    # Fallback: VRT Direct Broadcast Endpoint
+            if not artist or not title:
+                # Soms zit het onder 'song' of 'media'
+                song_data = current_item.get("song", {})
+                artist = song_data.get("artist", "").strip()
+                title = song_data.get("title", "").strip()
+
+            if artist and title and "nieuws" not in title.lower() and "radio" not in artist.lower():
+                print(f"📻 Nu op StuBru (VRT MAX API): {artist} - {title}")
+                return artist, title
+            else:
+                print(f"ℹ️ VRT MAX meldt geen actieve muziektrack: '{artist} - {title}'")
+    except Exception as e:
+        print(f"⚠️ VRT MAX API fout: {e}")
+
+    # Poging 2: Fallback via NuOpDeRadio HTML scraping
     try:
-        resp = requests.get("https://www.vrt.be/vrtnu-api/broadcasts/now?channel=stubru", headers=headers, timeout=10)
+        resp = requests.get("https://nuopderadio.be/radio/stubru", headers=headers, timeout=10)
         if resp.status_code == 200:
-            data = resp.json()
-            broadcast = data.get("current", {})
-            artist = broadcast.get("artist", "").strip()
-            title = broadcast.get("title", "").strip()
-            if artist and title and "nieuws" not in title.lower():
-                print(f"📻 Nu op StuBru (VRT Fallback): {artist} - {title}")
-                return artist, title
+            # Zoek eerste nummer uit HTML
+            matches = re.findall(r'class="song-artist">(.*?)</span>.*?class="song-title">(.*?)</span>', resp.text, re.DOTALL)
+            if matches:
+                artist = matches[0][0].strip()
+                title = matches[0][1].strip()
+                if artist and title and "nieuws" not in title.lower():
+                    print(f"📻 Nu op StuBru (NuOpDeRadio HTML): {artist} - {title}")
+                    return artist, title
     except Exception as e:
-        print(f"⚠️ VRT Fallback API fout: {e}")
+        print(f"⚠️ Scraping Fallback fout: {e}")
 
-    print("ℹ️ Geen geldige muziek-track gevonden op de radio momenteel.")
+    print("ℹ️ Geen geldige muziek-track gevonden op dit moment.")
     return None
 
 
@@ -211,7 +230,7 @@ def main():
         "Content-Type": "application/json",
     }
 
-    # 1. Live nummer opvragen van StuBru
+    # 1. Live nummer opvragen
     stubru_track = get_current_stubru_track()
     if not stubru_track:
         print("🛑 Geen nummer om te synchroniseren. Einde run.")
@@ -251,7 +270,7 @@ def main():
         print(f"✅ Publieke playlist aangemaakt (ID: {target_playlist_id})")
         save_playlist_id_to_github_secret(target_playlist_id)
 
-    # 5. Check of het nummer NIET exact hetzelfde is als het allerlaatste nummer
+    # 5. Duplicaatcheck op het allernieuwste nummer
     if is_track_currently_last(headers, target_playlist_id, track_uri):
         print("⏭️ Dit nummer is al als allerlaatste toegevoegd. Overslaan.")
         return
