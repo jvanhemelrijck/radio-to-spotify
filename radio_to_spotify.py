@@ -1,9 +1,9 @@
 """
 StuBru -> Spotify Sync
 
-Haalt recent gespeelde nummers van Studio Brussel op via NuOpDeRadio
-en houdt via state.json bij welke afspeelmomenten al verwerkt zijn,
-zodat er geen duplicaten ontstaan bij overlappende runs.
+Haalt recent gespeelde nummers van Studio Brussel op via NuOpDeRadio.
+Elk nummer wordt uniek toegevoegd (op artiest+titel) via state.json,
+zodat de playlist niet blijft groeien door herhalingen van dezelfde hits.
 """
 
 import base64
@@ -20,7 +20,7 @@ from nacl import public
 SPOTIFY_API = "https://api.spotify.com/v1"
 GITHUB_API = "https://api.github.com"
 STATE_FILE = "state.json"
-MAX_SEEN_ENTRIES = 1000
+MAX_SEEN_ENTRIES = 5000
 
 PLAYLIST_NAME = "StuBru Zonder Praat"
 PLAYLIST_DESCRIPTION = "Automatisch bijgewerkte nummers van Studio Brussel."
@@ -58,9 +58,20 @@ def load_state() -> dict:
     try:
         with open(STATE_FILE, "r", encoding="utf-8") as f:
             data = json.load(f)
-            if "seen" not in data:
-                data["seen"] = []
-            return data
+            raw_seen = data.get("seen", [])
+
+            # Migratie: oude sleutels waren "tijd|artiest|titel" (3 delen).
+            # Nieuwe sleutels zijn "artiest|titel" (2 delen). Zet oude om
+            # zodat reeds toegevoegde nummers niet opnieuw worden toegevoegd.
+            migrated = set()
+            for key in raw_seen:
+                parts = key.split("|")
+                if len(parts) >= 3:
+                    migrated.add(f"{parts[-2]}|{parts[-1]}")
+                else:
+                    migrated.add(key)
+
+            return {"seen": list(migrated)}
     except Exception as e:
         print(f"⚠️ state.json kon niet gelezen worden ({e}). Start met lege state.")
         return {"seen": []}
@@ -73,7 +84,8 @@ def save_state(state: dict) -> None:
 
 
 def make_play_key(track: dict) -> str:
-    return f"{track['time']}|{track['artist']}|{track['title']}".lower()
+    """Sleutel op artiest+titel: een nummer wordt maar één keer ooit toegevoegd."""
+    return f"{track['artist']}|{track['title']}".lower()
 
 
 def get_spotify_access_token() -> str:
@@ -283,10 +295,10 @@ def main():
     new_tracks = [t for t in recent_tracks if make_play_key(t) not in seen_set]
 
     if not new_tracks:
-        print("⏭️ Geen nieuwe nummers sinds vorige run.")
+        print("⏭️ Geen nieuwe (nog niet eerder toegevoegde) nummers sinds vorige run.")
         return
 
-    print(f"🎧 {len(new_tracks)} nieuw(e) nummer(s) gevonden sinds vorige run.")
+    print(f"🎧 {len(new_tracks)} nog niet eerder toegevoegd nummer(s) gevonden.")
 
     access_token = get_spotify_access_token()
     headers = {
@@ -303,12 +315,18 @@ def main():
         title = track["title"]
         play_time = track["time"]
 
+        key = make_play_key(track)
+        if key in seen_set:
+            # Kan gebeuren als hetzelfde nummer binnen dezelfde run
+            # meermaals in de recente lijst voorkwam.
+            continue
+
         track_uri = search_spotify_track(headers, artist, title)
 
         if track_uri:
             add_res = request_with_retry(
                 "POST",
-                f"{SPOTIFY_API}/playlists/{target_playlist_id}/items",
+                f"{SPOTIFY_API}/playlists/{target_playlist_id}/tracks",
                 headers=headers,
                 json_body={"uris": [track_uri]},
             )
@@ -318,9 +336,6 @@ def main():
             else:
                 print(f"❌ Fout bij toevoegen van '{artist} - {title}': {add_res.status_code} - {add_res.text}")
 
-        # Ongeacht of de Spotify-match lukte: markeer als verwerkt,
-        # zodat er niet blijvend op hetzelfde nummer herprobeerd wordt.
-        key = make_play_key(track)
         seen_list.append(key)
         seen_set.add(key)
 
