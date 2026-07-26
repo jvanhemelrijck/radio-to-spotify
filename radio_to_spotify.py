@@ -34,7 +34,7 @@ PLAYLIST_DESCRIPTION = "Automatisch bijgewerkte nummers van Studio Brussel."
 MAX_PLAYLIST_SIZE = 9500  # veilig onder Spotify's harde limiet van 10.000
 
 BRUSSELS_TZ = ZoneInfo("Europe/Brussels")
-SAFE_GAP = timedelta(minutes=45)       # dekking van de 'nu'-pagina, veilig ingeschat
+SAFE_GAP = timedelta(minutes=10)       # kleiner dan workflow-interval (15 min) om vertraging op te vangen
 ARCHIVE_STEP = timedelta(minutes=40)   # stapgrootte bij archief-backfill (met marge)
 MAX_LOOKBACK = timedelta(hours=24)     # veiligheidsgrens tegen te lange inhaalslag
 
