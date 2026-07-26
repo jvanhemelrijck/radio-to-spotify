@@ -27,6 +27,7 @@ from nacl import public
 SPOTIFY_API = "https://api.spotify.com/v1"
 GITHUB_API = "https://api.github.com"
 STATE_FILE = "state.json"
+DEBUG_FILE = "debug.json"
 MAX_SEEN_ENTRIES = 5000
 
 PLAYLIST_NAME = "StuBru Zonder Praat"
@@ -39,12 +40,41 @@ ARCHIVE_STEP = timedelta(minutes=40)   # stapgrootte bij archief-backfill (met m
 MAX_LOOKBACK = timedelta(hours=24)     # veiligheidsgrens tegen te lange inhaalslag
 
 
+# Debug logging
+debug_log = {
+    "timestamp": None,
+    "parsed_tracks": [],
+    "search_attempts": [],
+    "added_tracks": [],
+    "skipped_tracks": [],
+    "errors": [],
+}
+
+
 def env(name: str, required: bool = True) -> str:
     val = os.environ.get(name, "").strip()
     if required and not val:
         print(f"❌ Ontbrekende environment variable: {name}")
         sys.exit(1)
     return val
+
+
+def log_debug(event_type: str, data: dict) -> None:
+    """Log event voor debugging."""
+    debug_log[event_type].append({
+        "timestamp": datetime.now(BRUSSELS_TZ).isoformat(),
+        **data
+    })
+
+
+def save_debug_log() -> None:
+    """Bewaar debug log naar bestand."""
+    try:
+        debug_log["timestamp"] = datetime.now(BRUSSELS_TZ).isoformat()
+        with open(DEBUG_FILE, "w", encoding="utf-8") as f:
+            json.dump(debug_log, f, ensure_ascii=False, indent=2)
+    except Exception as e:
+        print(f"⚠️ Kon debug log niet opslaan: {e}")
 
 
 def request_with_retry(method, url, headers=None, data=None, json_body=None, max_retries=5):
@@ -179,11 +209,13 @@ def parse_track_lines(html_text: str) -> list[dict]:
                 title = title_line.strip()
 
                 if artist and title and "nieuws" not in title.lower():
-                    tracks.append({
+                    track = {
                         "time": play_time,
                         "artist": artist,
                         "title": title,
-                    })
+                    }
+                    tracks.append(track)
+                    log_debug("parsed_tracks", track)
 
                 index += 4
             else:
@@ -192,6 +224,7 @@ def parse_track_lines(html_text: str) -> list[dict]:
         tracks.reverse()  # oudste eerst
         return tracks
     except Exception as e:
+        log_debug("errors", {"stage": "parse_track_lines", "error": str(e)})
         print(f"⚠️ Fout bij parse_track_lines: {e}")
         return []
 
@@ -208,6 +241,7 @@ def fetch_recent_stubru_tracks() -> list[dict]:
         resp.raise_for_status()
         return parse_track_lines(resp.text)
     except Exception as e:
+        log_debug("errors", {"stage": "fetch_recent_stubru_tracks", "error": str(e)})
         print(f"⚠️ NuOpDeRadio (nu) niet beschikbaar: {e}")
         return []
 
@@ -238,6 +272,7 @@ def fetch_archive_tracks(query_dt: datetime) -> list[dict]:
         resp.raise_for_status()
         return parse_track_lines(resp.text)
     except Exception as e:
+        log_debug("errors", {"stage": "fetch_archive_tracks", "query_dt": query_dt.isoformat(), "error": str(e)})
         print(f"⚠️ Archief-opvraging mislukt voor {query_dt.strftime('%d/%m/%Y %H:%M')}: {e}")
         return []
 
@@ -272,32 +307,62 @@ def gather_tracks(last_run_local: datetime | None, now_local: datetime) -> list[
 
 def search_spotify_track(headers: dict, artist: str, title: str) -> str | None:
     try:
-        query = f"artist:{artist} track:{title}"
-        url = f"{SPOTIFY_API}/search?q={requests.utils.quote(query)}&type=track&limit=1"
-
+        # Primary search: strict artist + track query
+        query_primary = f"artist:{artist} track:{title}"
+        url = f"{SPOTIFY_API}/search?q={requests.utils.quote(query_primary)}&type=track&limit=5"
+        
         resp = request_with_retry("GET", url, headers=headers)
         items = []
         if resp and resp.status_code == 200:
             items = resp.json().get("tracks", {}).get("items", [])
 
-        if not items:
-            fallback_query = f"{artist} {title}"
-            url = f"{SPOTIFY_API}/search?q={requests.utils.quote(fallback_query)}&type=track&limit=1"
-            resp = request_with_retry("GET", url, headers=headers)
-            if resp and resp.status_code == 200:
-                items = resp.json().get("tracks", {}).get("items", [])
-            elif resp:
-                print(f"⚠️ Spotify zoekopdracht mislukt: {resp.status_code} - {resp.text}")
+        search_attempt = {
+            "artist": artist,
+            "title": title,
+            "query_primary": query_primary,
+            "primary_results": len(items),
+        }
+
+        # Als primary search resultaten heeft, gebruik best match
+        if items:
+            track_uri = items[0]["uri"]
+            track_name = f"{items[0]['artists'][0]['name']} - {items[0]['name']}"
+            search_attempt["result"] = "primary_match"
+            search_attempt["matched_track"] = track_name
+            search_attempt["uri"] = track_uri
+            log_debug("search_attempts", search_attempt)
+            print(f"🔍 Spotify Match (primary): {track_name} ({track_uri})")
+            return track_uri
+
+        # Fallback search: breder, alleen artist + title
+        query_fallback = f"{artist} {title}"
+        url = f"{SPOTIFY_API}/search?q={requests.utils.quote(query_fallback)}&type=track&limit=5"
+        resp = request_with_retry("GET", url, headers=headers)
+        items = []
+        if resp and resp.status_code == 200:
+            items = resp.json().get("tracks", {}).get("items", [])
+
+        search_attempt["query_fallback"] = query_fallback
+        search_attempt["fallback_results"] = len(items)
 
         if items:
             track_uri = items[0]["uri"]
             track_name = f"{items[0]['artists'][0]['name']} - {items[0]['name']}"
-            print(f"🔍 Spotify Match: {track_name} ({track_uri})")
+            search_attempt["result"] = "fallback_match"
+            search_attempt["matched_track"] = track_name
+            search_attempt["uri"] = track_uri
+            log_debug("search_attempts", search_attempt)
+            print(f"🔍 Spotify Match (fallback): {track_name} ({track_uri})")
             return track_uri
 
+        # Geen match gevonden
+        search_attempt["result"] = "no_match"
+        log_debug("search_attempts", search_attempt)
         print(f"⚠️ Geen Spotify match voor '{artist} - {title}'")
         return None
+
     except Exception as e:
+        log_debug("errors", {"stage": "search_spotify_track", "artist": artist, "title": title, "error": str(e)})
         print(f"⚠️ Fout bij search_spotify_track: {e}")
         return None
 
@@ -317,6 +382,7 @@ def find_existing_playlist(headers: dict) -> str | None:
             url = data.get("next")
         return None
     except Exception as e:
+        log_debug("errors", {"stage": "find_existing_playlist", "error": str(e)})
         print(f"⚠️ Fout bij find_existing_playlist: {e}")
         return None
 
@@ -355,6 +421,7 @@ def save_playlist_id_to_github_secret(playlist_id: str) -> None:
             timeout=30,
         )
     except Exception as e:
+        log_debug("errors", {"stage": "save_playlist_id_to_github_secret", "error": str(e)})
         print(f"⚠️ Kon playlist ID niet opslaan in GitHub secrets: {e}")
 
 
@@ -368,6 +435,7 @@ def get_playlist_track_total(headers: dict, playlist_id: str) -> int | None:
             return None
         return resp.json().get("total")
     except Exception as e:
+        log_debug("errors", {"stage": "get_playlist_track_total", "error": str(e)})
         print(f"⚠️ Fout bij get_playlist_track_total: {e}")
         return None
 
@@ -405,6 +473,7 @@ def get_oldest_track_uris(headers: dict, playlist_id: str, count: int) -> list[s
 
         return uris
     except Exception as e:
+        log_debug("errors", {"stage": "get_oldest_track_uris", "error": str(e)})
         print(f"⚠️ Fout bij get_oldest_track_uris: {e}")
         return []
 
@@ -442,6 +511,7 @@ def trim_playlist_if_needed(headers: dict, playlist_id: str, upcoming_additions:
             else:
                 print(f"🗑️ {len(batch)} oudste nummer(s) verwijderd.")
     except Exception as e:
+        log_debug("errors", {"stage": "trim_playlist_if_needed", "error": str(e)})
         print(f"⚠️ Fout bij trim_playlist_if_needed: {e}")
 
 
@@ -477,6 +547,7 @@ def ensure_target_playlist(headers: dict) -> str:
 
         return target_playlist_id
     except Exception as e:
+        log_debug("errors", {"stage": "ensure_target_playlist", "error": str(e)})
         print(f"❌ Fout bij ensure_target_playlist: {e}")
         sys.exit(1)
 
@@ -505,6 +576,7 @@ def main():
             print("🛑 Geen nummers gevonden. Einde run.")
             state["last_run_at"] = now_local.isoformat()
             save_state(state)
+            save_debug_log()
             return
 
         new_tracks = [t for t in all_tracks if make_play_key(t) not in seen_set]
@@ -513,6 +585,7 @@ def main():
             print("⏭️ Geen nieuwe (nog niet eerder toegevoegde) nummers gevonden.")
             state["last_run_at"] = now_local.isoformat()
             save_state(state)
+            save_debug_log()
             return
 
         print(f"🎧 {len(new_tracks)} nog niet eerder toegevoegd nummer(s) gevonden.")
@@ -552,8 +625,27 @@ def main():
                 if add_res and add_res.status_code in (200, 201):
                     print(f"🎉 [{play_time}] '{artist} - {title}' toegevoegd!")
                     added_count += 1
+                    log_debug("added_tracks", {
+                        "time": play_time,
+                        "artist": artist,
+                        "title": title,
+                        "uri": track_uri,
+                    })
                 else:
                     print(f"❌ Fout bij toevoegen van '{artist} - {title}': {add_res.status_code if add_res else 'N/A'} - {add_res.text if add_res else ''}")
+                    log_debug("errors", {
+                        "stage": "add_track_to_playlist",
+                        "artist": artist,
+                        "title": title,
+                        "status_code": add_res.status_code if add_res else None,
+                        "response": add_res.text if add_res else None,
+                    })
+            else:
+                log_debug("skipped_tracks", {
+                    "artist": artist,
+                    "title": title,
+                    "reason": "spotify_not_found",
+                })
 
             seen_list.append(key)
             seen_set.add(key)
@@ -561,17 +653,20 @@ def main():
         state["seen"] = seen_list[-MAX_SEEN_ENTRIES:]
         state["last_run_at"] = now_local.isoformat()
         save_state(state)
+        save_debug_log()
 
         print(f"\n✅ Klaar. {added_count} van {len(new_tracks)} nieuwe nummers toegevoegd.")
         sys.exit(0)
 
     except Exception as e:
         print(f"❌ Onverwachte fout in main: {e}")
+        log_debug("errors", {"stage": "main", "error": str(e)})
         # Toch state opslaan met huige tijd zodat we niet dubbel gat krijgen
         try:
             state = load_state()
             state["last_run_at"] = datetime.now(BRUSSELS_TZ).isoformat()
             save_state(state)
+            save_debug_log()
         except:
             pass
         sys.exit(1)
