@@ -58,6 +58,22 @@ jobs:
             fi
           fi
 
+      - name: Bewaar debug.json
+        if: always()  # Voer dit uit zelfs als het script faalt
+        run: |
+          if [ -f debug.json ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add debug.json
+            git commit -m "Debug log: $(date -u +'%Y-%m-%d %H:%M:%S UTC')" || echo "Geen debug changes"
+            
+            if ! git push; then
+              echo "⚠️ Push faalde, probeer opnieuw na pull..."
+              git pull --rebase origin main || git pull origin main
+              git push || echo "❌ Push faalde na retry"
+            fi
+          fi
+
       - name: Rapporteer status
         if: always()
         run: |
