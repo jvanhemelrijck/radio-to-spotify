@@ -1,7 +1,12 @@
 """
 StuBru -> Spotify Sync
 
-Haalt recent gespeelde nummers van Studio Brussel op via NuOpDeRadio.
+Haalt gespeelde nummers van Studio Brussel op via NuOpDeRadio.
+Bij een normale run (klein gat sinds vorige run) volstaat de 'nu'-pagina.
+Bij een groter gat (bv. als GitHub Actions vertraging had) wordt het
+archief van nuopderadio.be aangesproken om het volledige gat terug te
+vullen, zodat er geen nummers verloren gaan.
+
 Elk nummer wordt uniek toegevoegd (op artiest+titel) via state.json,
 zodat de playlist niet blijft groeien door herhalingen van dezelfde hits.
 """
@@ -12,6 +17,8 @@ import os
 import re
 import sys
 import time
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 
 import requests
 from bs4 import BeautifulSoup
@@ -24,6 +31,11 @@ MAX_SEEN_ENTRIES = 5000
 
 PLAYLIST_NAME = "StuBru Zonder Praat"
 PLAYLIST_DESCRIPTION = "Automatisch bijgewerkte nummers van Studio Brussel."
+
+BRUSSELS_TZ = ZoneInfo("Europe/Brussels")
+SAFE_GAP = timedelta(minutes=45)       # dekking van de 'nu'-pagina, veilig ingeschat
+ARCHIVE_STEP = timedelta(minutes=40)   # stapgrootte bij archief-backfill (met marge)
+MAX_LOOKBACK = timedelta(hours=24)     # veiligheidsgrens tegen te lange inhaalslag
 
 
 def env(name: str, required: bool = True) -> str:
@@ -54,15 +66,14 @@ def request_with_retry(method, url, headers=None, data=None, json_body=None, max
 
 def load_state() -> dict:
     if not os.path.exists(STATE_FILE):
-        return {"seen": []}
+        return {"seen": [], "last_run_at": None}
     try:
         with open(STATE_FILE, "r", encoding="utf-8") as f:
             data = json.load(f)
             raw_seen = data.get("seen", [])
 
             # Migratie: oude sleutels waren "tijd|artiest|titel" (3 delen).
-            # Nieuwe sleutels zijn "artiest|titel" (2 delen). Zet oude om
-            # zodat reeds toegevoegde nummers niet opnieuw worden toegevoegd.
+            # Nieuwe sleutels zijn "artiest|titel" (2 delen).
             migrated = set()
             for key in raw_seen:
                 parts = key.split("|")
@@ -71,10 +82,13 @@ def load_state() -> dict:
                 else:
                     migrated.add(key)
 
-            return {"seen": list(migrated)}
+            return {
+                "seen": list(migrated),
+                "last_run_at": data.get("last_run_at"),
+            }
     except Exception as e:
         print(f"⚠️ state.json kon niet gelezen worden ({e}). Start met lege state.")
-        return {"seen": []}
+        return {"seen": [], "last_run_at": None}
 
 
 def save_state(state: dict) -> None:
@@ -114,61 +128,122 @@ def get_spotify_access_token() -> str:
     return resp.json()["access_token"]
 
 
+def parse_track_lines(html_text: str) -> list[dict]:
+    """Parseert de tijd/artiest/titel-structuur die zowel de 'nu'- als archiefpagina's gebruiken."""
+    soup = BeautifulSoup(html_text, "html.parser")
+    lines = [" ".join(x.strip().split()) for x in soup.get_text("\n").splitlines()]
+    lines = [x for x in lines if x]
+
+    time_pattern = re.compile(r"^\d{1,2}:\d{2}$")
+    tracks = []
+
+    index = 0
+    while index < len(lines):
+        line = lines[index]
+
+        if not time_pattern.match(line):
+            index += 1
+            continue
+
+        if index + 3 >= len(lines):
+            break
+
+        play_time = line
+        artist_line = lines[index + 1]
+        dash_line = lines[index + 2]
+        title_line = lines[index + 3]
+
+        if dash_line in ("–", "-"):
+            artist = artist_line.strip()
+            title = title_line.strip()
+
+            if artist and title and "nieuws" not in title.lower():
+                tracks.append({
+                    "time": play_time,
+                    "artist": artist,
+                    "title": title,
+                })
+
+            index += 4
+        else:
+            index += 1
+
+    tracks.reverse()  # oudste eerst
+    return tracks
+
+
 def fetch_recent_stubru_tracks() -> list[dict]:
-    """Haalt de recent gespeelde nummers op van nuopderadio.be, oudste eerst."""
+    """Haalt de recent gespeelde nummers op van de 'nu'-pagina (~laatste 45-60 min)."""
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
         "Accept": "text/html",
     }
 
-    tracks = []
-
     try:
         resp = requests.get("https://nuopderadio.be/stubru/", headers=headers, timeout=10)
         resp.raise_for_status()
-
-        soup = BeautifulSoup(resp.text, "html.parser")
-        lines = [" ".join(x.strip().split()) for x in soup.get_text("\n").splitlines()]
-        lines = [x for x in lines if x]
-
-        time_pattern = re.compile(r"^\d{1,2}:\d{2}$")
-
-        index = 0
-        while index < len(lines):
-            line = lines[index]
-
-            if not time_pattern.match(line):
-                index += 1
-                continue
-
-            if index + 3 >= len(lines):
-                break
-
-            play_time = line
-            artist_line = lines[index + 1]
-            dash_line = lines[index + 2]
-            title_line = lines[index + 3]
-
-            if dash_line in ("–", "-"):
-                artist = artist_line.strip()
-                title = title_line.strip()
-
-                if artist and title and "nieuws" not in title.lower():
-                    tracks.append({
-                        "time": play_time,
-                        "artist": artist,
-                        "title": title,
-                    })
-
-                index += 4
-            else:
-                index += 1
-
+        return parse_track_lines(resp.text)
     except Exception as e:
-        print(f"⚠️ NuOpDeRadio niet beschikbaar: {e}")
+        print(f"⚠️ NuOpDeRadio (nu) niet beschikbaar: {e}")
+        return []
 
-    tracks.reverse()  # oudste eerst, zodat toevoegen in logische volgorde gebeurt
-    return tracks
+
+def fetch_archive_tracks(query_dt: datetime) -> list[dict]:
+    """Haalt nummers op uit het NuOpDeRadio-archief rond een specifiek tijdstip."""
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Accept": "text/html",
+    }
+
+    minute_bucket = (query_dt.minute // 10) * 10
+    params = {
+        "day": query_dt.day,
+        "month": query_dt.month,
+        "year": query_dt.year,
+        "hour": query_dt.hour,
+        "minute": minute_bucket,
+    }
+
+    try:
+        resp = requests.get(
+            "https://nuopderadio.be/stubru/archive",
+            headers=headers,
+            params=params,
+            timeout=10,
+        )
+        resp.raise_for_status()
+        return parse_track_lines(resp.text)
+    except Exception as e:
+        print(f"⚠️ Archief-opvraging mislukt voor {query_dt.strftime('%d/%m/%Y %H:%M')}: {e}")
+        return []
+
+
+def gather_tracks(last_run_local: datetime | None, now_local: datetime) -> list[dict]:
+    """Verzamelt alle nummers sinds de vorige succesvolle run."""
+    all_tracks = fetch_recent_stubru_tracks()
+
+    if last_run_local is None:
+        return all_tracks
+
+    gap = now_local - last_run_local
+    if gap <= SAFE_GAP:
+        return all_tracks
+
+    lookback = min(gap, MAX_LOOKBACK)
+    if gap > MAX_LOOKBACK:
+        print(f"⚠️ Gat van {gap} overschrijdt de veiligheidsgrens van {MAX_LOOKBACK}; backfill wordt beperkt.")
+
+    print(f"🕒 Gat van {gap} sinds vorige succesvolle run. Archief wordt aangesproken...")
+
+    query_dt = now_local - lookback
+    query_count = 0
+    while query_dt <= now_local:
+        all_tracks.extend(fetch_archive_tracks(query_dt))
+        query_dt += ARCHIVE_STEP
+        query_count += 1
+
+    print(f"📚 {query_count} archief-opvraging(en) uitgevoerd om het gat te overbruggen.")
+    return all_tracks
 
 
 def search_spotify_track(headers: dict, artist: str, title: str) -> str | None:
@@ -287,15 +362,30 @@ def main():
     seen_list = state.get("seen", [])
     seen_set = set(seen_list)
 
-    recent_tracks = fetch_recent_stubru_tracks()
-    if not recent_tracks:
+    now_local = datetime.now(BRUSSELS_TZ)
+
+    last_run_local = None
+    last_run_str = state.get("last_run_at")
+    if last_run_str:
+        try:
+            last_run_local = datetime.fromisoformat(last_run_str).astimezone(BRUSSELS_TZ)
+        except Exception:
+            print("⚠️ last_run_at kon niet gelezen worden; backfill wordt overgeslagen voor deze run.")
+
+    all_tracks = gather_tracks(last_run_local, now_local)
+
+    if not all_tracks:
         print("🛑 Geen nummers gevonden. Einde run.")
+        state["last_run_at"] = now_local.isoformat()
+        save_state(state)
         return
 
-    new_tracks = [t for t in recent_tracks if make_play_key(t) not in seen_set]
+    new_tracks = [t for t in all_tracks if make_play_key(t) not in seen_set]
 
     if not new_tracks:
-        print("⏭️ Geen nieuwe (nog niet eerder toegevoegde) nummers sinds vorige run.")
+        print("⏭️ Geen nieuwe (nog niet eerder toegevoegde) nummers gevonden.")
+        state["last_run_at"] = now_local.isoformat()
+        save_state(state)
         return
 
     print(f"🎧 {len(new_tracks)} nog niet eerder toegevoegd nummer(s) gevonden.")
@@ -317,8 +407,7 @@ def main():
 
         key = make_play_key(track)
         if key in seen_set:
-            # Kan gebeuren als hetzelfde nummer binnen dezelfde run
-            # meermaals in de recente lijst voorkwam.
+            # Kan gebeuren bij overlap tussen de 'nu'-pagina en archief-opvragingen.
             continue
 
         track_uri = search_spotify_track(headers, artist, title)
@@ -340,6 +429,7 @@ def main():
         seen_set.add(key)
 
     state["seen"] = seen_list[-MAX_SEEN_ENTRIES:]
+    state["last_run_at"] = now_local.isoformat()
     save_state(state)
 
     print(f"\nKlaar. {added_count} van {len(new_tracks)} nieuwe nummers toegevoegd.")
