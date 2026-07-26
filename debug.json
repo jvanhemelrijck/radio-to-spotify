@@ -1,0 +1,106 @@
+{
+  "timestamp": "2026-07-26T12:05:15.078194+02:00",
+  "parsed_tracks": [
+    {
+      "timestamp": "2026-07-26T12:05:14.176765+02:00",
+      "time": "12:03",
+      "artist": "Arctic Monkeys",
+      "title": "I Bet You Look Good On The Dancefloor"
+    },
+    {
+      "timestamp": "2026-07-26T12:05:14.176800+02:00",
+      "time": "11:56",
+      "artist": "Chuwi",
+      "title": "Tierra"
+    },
+    {
+      "timestamp": "2026-07-26T12:05:14.176805+02:00",
+      "time": "11:51",
+      "artist": "Roberto Roena",
+      "title": "Que Se Sepa"
+    },
+    {
+      "timestamp": "2026-07-26T12:05:14.176809+02:00",
+      "time": "11:48",
+      "artist": "Pachyman Feat. Winter",
+      "title": "All Night Long"
+    },
+    {
+      "timestamp": "2026-07-26T12:05:14.176813+02:00",
+      "time": "11:37",
+      "artist": "Daddy Yankee",
+      "title": "Gasolina"
+    },
+    {
+      "timestamp": "2026-07-26T12:05:14.176817+02:00",
+      "time": "11:02",
+      "artist": "Gabriel Rios",
+      "title": "El Raton"
+    },
+    {
+      "timestamp": "2026-07-26T12:05:14.176821+02:00",
+      "time": "10:56",
+      "artist": "Young Miko",
+      "title": "Lisa"
+    },
+    {
+      "timestamp": "2026-07-26T12:05:14.176825+02:00",
+      "time": "10:49",
+      "artist": "Joe Cuba Sextette",
+      "title": "Pataquibiriquambambaram"
+    },
+    {
+      "timestamp": "2026-07-26T12:05:14.176829+02:00",
+      "time": "10:37",
+      "artist": "Bad Bunny",
+      "title": "Baile Inolvidable"
+    },
+    {
+      "timestamp": "2026-07-26T12:05:14.176833+02:00",
+      "time": "09:54",
+      "artist": "Arsenal",
+      "title": "Saudade"
+    },
+    {
+      "timestamp": "2026-07-26T12:05:14.176837+02:00",
+      "time": "09:49",
+      "artist": "Oasis",
+      "title": "Rock 'n Roll Star"
+    },
+    {
+      "timestamp": "2026-07-26T12:05:14.176840+02:00",
+      "time": "09:45",
+      "artist": "The Kinks",
+      "title": "Lola"
+    },
+    {
+      "timestamp": "2026-07-26T12:05:14.176843+02:00",
+      "time": "09:41",
+      "artist": "Eminem",
+      "title": "My Name Is"
+    }
+  ],
+  "search_attempts": [
+    {
+      "timestamp": "2026-07-26T12:05:14.947926+02:00",
+      "artist": "Arctic Monkeys",
+      "title": "I Bet You Look Good On The Dancefloor",
+      "query_primary": "artist:Arctic Monkeys track:I Bet You Look Good On The Dancefloor",
+      "primary_results": 3,
+      "result": "primary_match",
+      "matched_track": "Arctic Monkeys - I Bet You Look Good On The Dancefloor",
+      "uri": "spotify:track:3DQVgcqaP3iSMbaKsd57l5"
+    }
+  ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-07-26T12:05:15.077632+02:00",
+      "time": "12:03",
+      "artist": "Arctic Monkeys",
+      "title": "I Bet You Look Good On The Dancefloor",
+      "uri": "spotify:track:3DQVgcqaP3iSMbaKsd57l5"
+    }
+  ],
+  "skipped_tracks": [],
+  "errors": []
+}
