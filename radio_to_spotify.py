@@ -31,6 +31,7 @@ MAX_SEEN_ENTRIES = 5000
 
 PLAYLIST_NAME = "StuBru Zonder Praat"
 PLAYLIST_DESCRIPTION = "Automatisch bijgewerkte nummers van Studio Brussel."
+MAX_PLAYLIST_SIZE = 9500  # veilig onder Spotify's harde limiet van 10.000
 
 BRUSSELS_TZ = ZoneInfo("Europe/Brussels")
 SAFE_GAP = timedelta(minutes=45)       # dekking van de 'nu'-pagina, veilig ingeschat
@@ -323,6 +324,82 @@ def save_playlist_id_to_github_secret(playlist_id: str) -> None:
     )
 
 
+def get_playlist_track_total(headers: dict, playlist_id: str) -> int | None:
+    """Haalt het totaal aantal nummers in de playlist op."""
+    url = f"{SPOTIFY_API}/playlists/{playlist_id}/items?fields=total&limit=1"
+    resp = request_with_retry("GET", url, headers=headers)
+    if resp.status_code != 200:
+        print(f"⚠️ Kon totaal aantal nummers niet ophalen: {resp.status_code} - {resp.text}")
+        return None
+    return resp.json().get("total")
+
+
+def get_oldest_track_uris(headers: dict, playlist_id: str, count: int) -> list[str]:
+    """Haalt de URI's op van de `count` oudste nummers (eerst toegevoegd = eerst in de lijst)."""
+    uris = []
+    offset = 0
+    page_size = 100
+
+    while len(uris) < count:
+        remaining = count - len(uris)
+        limit = min(page_size, remaining)
+        url = (
+            f"{SPOTIFY_API}/playlists/{playlist_id}/items"
+            f"?fields=items(item(uri))&limit={limit}&offset={offset}"
+        )
+        resp = request_with_retry("GET", url, headers=headers)
+        if resp.status_code != 200:
+            print(f"⚠️ Kon oudste nummers niet ophalen: {resp.status_code} - {resp.text}")
+            break
+
+        items = resp.json().get("items", [])
+        if not items:
+            break
+
+        for entry in items:
+            item = entry.get("item") or {}
+            uri = item.get("uri")
+            if uri:
+                uris.append(uri)
+
+        offset += limit
+
+    return uris
+
+
+def trim_playlist_if_needed(headers: dict, playlist_id: str, upcoming_additions: int) -> None:
+    """Verwijdert de oudste nummers als de playlist anders de limiet zou overschrijden."""
+    current_total = get_playlist_track_total(headers, playlist_id)
+    if current_total is None:
+        print("⚠️ Trim-check overgeslagen (kon playlist-grootte niet bepalen).")
+        return
+
+    projected_total = current_total + upcoming_additions
+    if projected_total <= MAX_PLAYLIST_SIZE:
+        return
+
+    surplus = projected_total - MAX_PLAYLIST_SIZE
+    print(f"🧹 Playlist zou de limiet overschrijden ({projected_total}/{MAX_PLAYLIST_SIZE}). {surplus} oudste nummer(s) verwijderen...")
+
+    uris_to_remove = get_oldest_track_uris(headers, playlist_id, surplus)
+    if not uris_to_remove:
+        print("⚠️ Geen nummers gevonden om te verwijderen; trim overgeslagen.")
+        return
+
+    for i in range(0, len(uris_to_remove), 100):
+        batch = uris_to_remove[i:i + 100]
+        del_res = request_with_retry(
+            "DELETE",
+            f"{SPOTIFY_API}/playlists/{playlist_id}/items",
+            headers=headers,
+            json_body={"items": [{"uri": u} for u in batch]},
+        )
+        if del_res.status_code not in (200, 201):
+            print(f"⚠️ Verwijderen van oudste nummers mislukt: {del_res.status_code} - {del_res.text}")
+        else:
+            print(f"🗑️ {len(batch)} oudste nummer(s) verwijderd.")
+
+
 def ensure_target_playlist(headers: dict) -> str:
     target_playlist_id = os.environ.get("SPOTIFY_PLAYLIST_ID_STUBRU", "").strip()
 
@@ -397,6 +474,9 @@ def main():
     }
 
     target_playlist_id = ensure_target_playlist(headers)
+
+    # Trim de playlist voordat we nummers toevoegen, indien nodig
+    trim_playlist_if_needed(headers, target_playlist_id, len(new_tracks))
 
     added_count = 0
 
