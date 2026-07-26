@@ -1,104 +1,458 @@
 {
-  "timestamp": "2026-07-26T12:05:15.078194+02:00",
+  "timestamp": "2026-07-26T12:54:57.282452+02:00",
   "parsed_tracks": [
     {
-      "timestamp": "2026-07-26T12:05:14.176765+02:00",
+      "timestamp": "2026-07-26T12:54:51.194753+02:00",
+      "time": "12:53",
+      "artist": "Rosalía Feat Yahritza Y Su Esencia",
+      "title": "La Perla"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.194769+02:00",
+      "time": "12:50",
+      "artist": "Supergrass",
+      "title": "Alright"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.194774+02:00",
+      "time": "12:46",
+      "artist": "The Police",
+      "title": "Every Breath You Take"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.194777+02:00",
+      "time": "12:44",
+      "artist": "Hugel & Ultra Naté",
+      "title": "Movin' To The Sun"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.194780+02:00",
+      "time": "12:40",
+      "artist": "Gorillaz",
+      "title": "On Melancholy Hill"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.194783+02:00",
+      "time": "12:37",
+      "artist": "Wet Leg",
+      "title": "Mangetout"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.194786+02:00",
+      "time": "12:33",
+      "artist": "Outkast & Sleepy Brown",
+      "title": "The Way You Move"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.194790+02:00",
+      "time": "12:30",
+      "artist": "Kids With Buns",
+      "title": "Bad Grades"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.194793+02:00",
+      "time": "12:25",
+      "artist": "Nicolas Jaar",
+      "title": "Mi Mujer"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.194796+02:00",
+      "time": "12:20",
+      "artist": "Coldplay",
+      "title": "Clocks"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.194799+02:00",
+      "time": "12:16",
+      "artist": "Robin S",
+      "title": "Show Me Love"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.194803+02:00",
+      "time": "12:13",
+      "artist": "Lenny Lenny",
+      "title": "She Only Loves You (in The Summertime)"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.194806+02:00",
+      "time": "12:09",
+      "artist": "Intergalactic Lovers",
+      "title": "Delay"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.194809+02:00",
+      "time": "12:06",
+      "artist": "Kitschkrieg Feat Blumengarten & Shirin David",
+      "title": "Gut Genug"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.194812+02:00",
       "time": "12:03",
       "artist": "Arctic Monkeys",
       "title": "I Bet You Look Good On The Dancefloor"
     },
     {
-      "timestamp": "2026-07-26T12:05:14.176800+02:00",
+      "timestamp": "2026-07-26T12:54:51.570686+02:00",
+      "time": "12:30",
+      "artist": "Kids With Buns",
+      "title": "Bad Grades"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.570700+02:00",
+      "time": "12:25",
+      "artist": "Nicolas Jaar",
+      "title": "Mi Mujer"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.570704+02:00",
+      "time": "12:20",
+      "artist": "Coldplay",
+      "title": "Clocks"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.570708+02:00",
+      "time": "12:16",
+      "artist": "Robin S",
+      "title": "Show Me Love"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.570711+02:00",
+      "time": "12:13",
+      "artist": "Lenny Lenny",
+      "title": "She Only Loves You (in The Summertime)"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.570714+02:00",
+      "time": "12:09",
+      "artist": "Intergalactic Lovers",
+      "title": "Delay"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.570717+02:00",
+      "time": "12:06",
+      "artist": "Kitschkrieg Feat Blumengarten & Shirin David",
+      "title": "Gut Genug"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.570719+02:00",
+      "time": "12:03",
+      "artist": "Arctic Monkeys",
+      "title": "I Bet You Look Good On The Dancefloor"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.570723+02:00",
       "time": "11:56",
       "artist": "Chuwi",
       "title": "Tierra"
     },
     {
-      "timestamp": "2026-07-26T12:05:14.176805+02:00",
+      "timestamp": "2026-07-26T12:54:51.570726+02:00",
       "time": "11:51",
       "artist": "Roberto Roena",
       "title": "Que Se Sepa"
     },
     {
-      "timestamp": "2026-07-26T12:05:14.176809+02:00",
+      "timestamp": "2026-07-26T12:54:51.570729+02:00",
       "time": "11:48",
       "artist": "Pachyman Feat. Winter",
       "title": "All Night Long"
     },
     {
-      "timestamp": "2026-07-26T12:05:14.176813+02:00",
+      "timestamp": "2026-07-26T12:54:51.570731+02:00",
       "time": "11:37",
       "artist": "Daddy Yankee",
       "title": "Gasolina"
     },
     {
-      "timestamp": "2026-07-26T12:05:14.176817+02:00",
+      "timestamp": "2026-07-26T12:54:51.570734+02:00",
       "time": "11:02",
       "artist": "Gabriel Rios",
       "title": "El Raton"
     },
     {
-      "timestamp": "2026-07-26T12:05:14.176821+02:00",
-      "time": "10:56",
-      "artist": "Young Miko",
-      "title": "Lisa"
+      "timestamp": "2026-07-26T12:54:51.885949+02:00",
+      "time": "12:53",
+      "artist": "Rosalía Feat Yahritza Y Su Esencia",
+      "title": "La Perla"
     },
     {
-      "timestamp": "2026-07-26T12:05:14.176825+02:00",
-      "time": "10:49",
-      "artist": "Joe Cuba Sextette",
-      "title": "Pataquibiriquambambaram"
+      "timestamp": "2026-07-26T12:54:51.885962+02:00",
+      "time": "12:50",
+      "artist": "Supergrass",
+      "title": "Alright"
     },
     {
-      "timestamp": "2026-07-26T12:05:14.176829+02:00",
-      "time": "10:37",
-      "artist": "Bad Bunny",
-      "title": "Baile Inolvidable"
+      "timestamp": "2026-07-26T12:54:51.885966+02:00",
+      "time": "12:46",
+      "artist": "The Police",
+      "title": "Every Breath You Take"
     },
     {
-      "timestamp": "2026-07-26T12:05:14.176833+02:00",
-      "time": "09:54",
-      "artist": "Arsenal",
-      "title": "Saudade"
+      "timestamp": "2026-07-26T12:54:51.885970+02:00",
+      "time": "12:44",
+      "artist": "Hugel & Ultra Naté",
+      "title": "Movin' To The Sun"
     },
     {
-      "timestamp": "2026-07-26T12:05:14.176837+02:00",
-      "time": "09:49",
-      "artist": "Oasis",
-      "title": "Rock 'n Roll Star"
+      "timestamp": "2026-07-26T12:54:51.885973+02:00",
+      "time": "12:40",
+      "artist": "Gorillaz",
+      "title": "On Melancholy Hill"
     },
     {
-      "timestamp": "2026-07-26T12:05:14.176840+02:00",
-      "time": "09:45",
-      "artist": "The Kinks",
-      "title": "Lola"
+      "timestamp": "2026-07-26T12:54:51.885976+02:00",
+      "time": "12:37",
+      "artist": "Wet Leg",
+      "title": "Mangetout"
     },
     {
-      "timestamp": "2026-07-26T12:05:14.176843+02:00",
-      "time": "09:41",
-      "artist": "Eminem",
-      "title": "My Name Is"
+      "timestamp": "2026-07-26T12:54:51.885980+02:00",
+      "time": "12:33",
+      "artist": "Outkast & Sleepy Brown",
+      "title": "The Way You Move"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.885982+02:00",
+      "time": "12:30",
+      "artist": "Kids With Buns",
+      "title": "Bad Grades"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.885985+02:00",
+      "time": "12:25",
+      "artist": "Nicolas Jaar",
+      "title": "Mi Mujer"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.885988+02:00",
+      "time": "12:20",
+      "artist": "Coldplay",
+      "title": "Clocks"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.885991+02:00",
+      "time": "12:16",
+      "artist": "Robin S",
+      "title": "Show Me Love"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.885994+02:00",
+      "time": "12:13",
+      "artist": "Lenny Lenny",
+      "title": "She Only Loves You (in The Summertime)"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.885997+02:00",
+      "time": "12:09",
+      "artist": "Intergalactic Lovers",
+      "title": "Delay"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.886000+02:00",
+      "time": "12:06",
+      "artist": "Kitschkrieg Feat Blumengarten & Shirin David",
+      "title": "Gut Genug"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:51.886002+02:00",
+      "time": "12:03",
+      "artist": "Arctic Monkeys",
+      "title": "I Bet You Look Good On The Dancefloor"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-07-26T12:05:14.947926+02:00",
-      "artist": "Arctic Monkeys",
-      "title": "I Bet You Look Good On The Dancefloor",
-      "query_primary": "artist:Arctic Monkeys track:I Bet You Look Good On The Dancefloor",
+      "timestamp": "2026-07-26T12:54:52.652293+02:00",
+      "artist": "Kitschkrieg Feat Blumengarten & Shirin David",
+      "title": "Gut Genug",
+      "query_primary": "artist:Kitschkrieg Feat Blumengarten & Shirin David track:Gut Genug",
+      "primary_results": 0,
+      "query_fallback": "Kitschkrieg Feat Blumengarten & Shirin David Gut Genug",
+      "fallback_results": 5,
+      "result": "fallback_match",
+      "matched_track": "KITSCHKRIEG - Gut Genug (mit Blumengarten & Shirin David)",
+      "uri": "spotify:track:7iNLydOMjLLb7BiwkdoPDU"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:53.027959+02:00",
+      "artist": "Intergalactic Lovers",
+      "title": "Delay",
+      "query_primary": "artist:Intergalactic Lovers track:Delay",
+      "primary_results": 2,
+      "result": "primary_match",
+      "matched_track": "Intergalactic Lovers - Delay",
+      "uri": "spotify:track:2X7Xvsg8Hp3qVieCP5gOBY"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:53.399907+02:00",
+      "artist": "Robin S",
+      "title": "Show Me Love",
+      "query_primary": "artist:Robin S track:Show Me Love",
+      "primary_results": 4,
+      "result": "primary_match",
+      "matched_track": "Robin S - Show Me Love",
+      "uri": "spotify:track:4t0UsYzmmmZRMTWn77jiGF"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:53.889644+02:00",
+      "artist": "Coldplay",
+      "title": "Clocks",
+      "query_primary": "artist:Coldplay track:Clocks",
+      "primary_results": 4,
+      "result": "primary_match",
+      "matched_track": "Rhythms Del Mundo - Clocks (feat. Coldplay)",
+      "uri": "spotify:track:6NZd7GZ6WiZ0Ww7H34utVs"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:54.301928+02:00",
+      "artist": "Nicolas Jaar",
+      "title": "Mi Mujer",
+      "query_primary": "artist:Nicolas Jaar track:Mi Mujer",
       "primary_results": 3,
       "result": "primary_match",
-      "matched_track": "Arctic Monkeys - I Bet You Look Good On The Dancefloor",
-      "uri": "spotify:track:3DQVgcqaP3iSMbaKsd57l5"
+      "matched_track": "Nicolas Jaar - Mi Mujer",
+      "uri": "spotify:track:5q8f6084XOOdlwWykyefD8"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:54.689289+02:00",
+      "artist": "Kids With Buns",
+      "title": "Bad Grades",
+      "query_primary": "artist:Kids With Buns track:Bad Grades",
+      "primary_results": 3,
+      "result": "primary_match",
+      "matched_track": "Kids With Buns - bad grades",
+      "uri": "spotify:track:67yQEeXMXyjhmexDr4PxF0"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:55.097127+02:00",
+      "artist": "Outkast & Sleepy Brown",
+      "title": "The Way You Move",
+      "query_primary": "artist:Outkast & Sleepy Brown track:The Way You Move",
+      "primary_results": 4,
+      "result": "primary_match",
+      "matched_track": "Outkast - The Way You Move (feat. Sleepy Brown)",
+      "uri": "spotify:track:5z7mYFfhw6N6f23VwrokJD"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:55.616461+02:00",
+      "artist": "Gorillaz",
+      "title": "On Melancholy Hill",
+      "query_primary": "artist:Gorillaz track:On Melancholy Hill",
+      "primary_results": 4,
+      "result": "primary_match",
+      "matched_track": "Gorillaz - On Melancholy Hill",
+      "uri": "spotify:track:4ercRiJZl8kBm8vfPaNjrl"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:56.116810+02:00",
+      "artist": "The Police",
+      "title": "Every Breath You Take",
+      "query_primary": "artist:The Police track:Every Breath You Take",
+      "primary_results": 3,
+      "result": "primary_match",
+      "matched_track": "The Police - Every Breath You Take",
+      "uri": "spotify:track:1JSTJqkT5qHq8MDJnJbRE1"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:56.485552+02:00",
+      "artist": "Supergrass",
+      "title": "Alright",
+      "query_primary": "artist:Supergrass track:Alright",
+      "primary_results": 4,
+      "result": "primary_match",
+      "matched_track": "Supergrass - Alright",
+      "uri": "spotify:track:5CQvKyzkWI7TnUu2oB9QZ0"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:57.166318+02:00",
+      "artist": "Rosalía Feat Yahritza Y Su Esencia",
+      "title": "La Perla",
+      "query_primary": "artist:Rosalía Feat Yahritza Y Su Esencia track:La Perla",
+      "primary_results": 0,
+      "query_fallback": "Rosalía Feat Yahritza Y Su Esencia La Perla",
+      "fallback_results": 5,
+      "result": "fallback_match",
+      "matched_track": "Yahritza Y Su Esencia - Frágil",
+      "uri": "spotify:track:4JdSXF2p71cr8uCY3UiJM0"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-26T12:05:15.077632+02:00",
-      "time": "12:03",
-      "artist": "Arctic Monkeys",
-      "title": "I Bet You Look Good On The Dancefloor",
-      "uri": "spotify:track:3DQVgcqaP3iSMbaKsd57l5"
+      "timestamp": "2026-07-26T12:54:52.784873+02:00",
+      "time": "12:06",
+      "artist": "Kitschkrieg Feat Blumengarten & Shirin David",
+      "title": "Gut Genug",
+      "uri": "spotify:track:7iNLydOMjLLb7BiwkdoPDU"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:53.162593+02:00",
+      "time": "12:09",
+      "artist": "Intergalactic Lovers",
+      "title": "Delay",
+      "uri": "spotify:track:2X7Xvsg8Hp3qVieCP5gOBY"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:53.548297+02:00",
+      "time": "12:16",
+      "artist": "Robin S",
+      "title": "Show Me Love",
+      "uri": "spotify:track:4t0UsYzmmmZRMTWn77jiGF"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:54.025071+02:00",
+      "time": "12:20",
+      "artist": "Coldplay",
+      "title": "Clocks",
+      "uri": "spotify:track:6NZd7GZ6WiZ0Ww7H34utVs"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:54.467808+02:00",
+      "time": "12:25",
+      "artist": "Nicolas Jaar",
+      "title": "Mi Mujer",
+      "uri": "spotify:track:5q8f6084XOOdlwWykyefD8"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:54.818472+02:00",
+      "time": "12:30",
+      "artist": "Kids With Buns",
+      "title": "Bad Grades",
+      "uri": "spotify:track:67yQEeXMXyjhmexDr4PxF0"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:55.317617+02:00",
+      "time": "12:33",
+      "artist": "Outkast & Sleepy Brown",
+      "title": "The Way You Move",
+      "uri": "spotify:track:5z7mYFfhw6N6f23VwrokJD"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:55.779367+02:00",
+      "time": "12:40",
+      "artist": "Gorillaz",
+      "title": "On Melancholy Hill",
+      "uri": "spotify:track:4ercRiJZl8kBm8vfPaNjrl"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:56.249102+02:00",
+      "time": "12:46",
+      "artist": "The Police",
+      "title": "Every Breath You Take",
+      "uri": "spotify:track:1JSTJqkT5qHq8MDJnJbRE1"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:56.618075+02:00",
+      "time": "12:50",
+      "artist": "Supergrass",
+      "title": "Alright",
+      "uri": "spotify:track:5CQvKyzkWI7TnUu2oB9QZ0"
+    },
+    {
+      "timestamp": "2026-07-26T12:54:57.281976+02:00",
+      "time": "12:53",
+      "artist": "Rosalía Feat Yahritza Y Su Esencia",
+      "title": "La Perla",
+      "uri": "spotify:track:4JdSXF2p71cr8uCY3UiJM0"
     }
   ],
   "skipped_tracks": [],
