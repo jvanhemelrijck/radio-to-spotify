@@ -50,18 +50,32 @@ def env(name: str, required: bool = True) -> str:
 def request_with_retry(method, url, headers=None, data=None, json_body=None, max_retries=5):
     resp = None
     for attempt in range(1, max_retries + 1):
-        resp = requests.request(method, url, headers=headers, data=data, json=json_body, timeout=30)
-        if resp.status_code == 429:
-            retry_after = int(resp.headers.get("Retry-After", 2))
-            print(f"⏳ Rate limited (429). Wacht {retry_after}s...")
-            time.sleep(retry_after)
-            continue
-        if resp.status_code >= 500:
+        try:
+            resp = requests.request(method, url, headers=headers, data=data, json=json_body, timeout=30)
+            if resp.status_code == 429:
+                retry_after = int(resp.headers.get("Retry-After", 2))
+                print(f"⏳ Rate limited (429). Wacht {retry_after}s...")
+                time.sleep(retry_after)
+                continue
+            if resp.status_code >= 500:
+                wait = 2 ** attempt
+                print(f"⚠️ Server fout {resp.status_code}. Retry over {wait}s...")
+                time.sleep(wait)
+                continue
+            return resp
+        except requests.exceptions.Timeout:
             wait = 2 ** attempt
-            print(f"⚠️ Server fout {resp.status_code}. Retry over {wait}s...")
+            print(f"⚠️ Timeout. Retry over {wait}s...")
             time.sleep(wait)
             continue
-        return resp
+        except requests.exceptions.ConnectionError as e:
+            wait = 2 ** attempt
+            print(f"⚠️ Verbindingsfout ({e}). Retry over {wait}s...")
+            time.sleep(wait)
+            continue
+    
+    if resp is None:
+        print(f"❌ Kon geen verbinding maken na {max_retries} pogingen")
     return resp
 
 
@@ -93,9 +107,13 @@ def load_state() -> dict:
 
 
 def save_state(state: dict) -> None:
-    with open(STATE_FILE, "w", encoding="utf-8") as f:
-        json.dump(state, f, ensure_ascii=False, indent=2)
-        f.write("\n")
+    try:
+        with open(STATE_FILE, "w", encoding="utf-8") as f:
+            json.dump(state, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+    except Exception as e:
+        print(f"❌ Kon state.json niet opslaan: {e}")
+        sys.exit(1)
 
 
 def make_play_key(track: dict) -> str:
@@ -122,8 +140,9 @@ def get_spotify_access_token() -> str:
         data=payload,
     )
 
-    if resp.status_code != 200:
-        print(f"❌ Kon geen access token ophalen: {resp.status_code} - {resp.text}")
+    if resp is None or resp.status_code != 200:
+        error_msg = resp.text if resp else "Geen response"
+        print(f"❌ Kon geen access token ophalen: {resp.status_code if resp else 'N/A'} - {error_msg}")
         sys.exit(1)
 
     return resp.json()["access_token"]
@@ -131,46 +150,50 @@ def get_spotify_access_token() -> str:
 
 def parse_track_lines(html_text: str) -> list[dict]:
     """Parseert de tijd/artiest/titel-structuur die zowel de 'nu'- als archiefpagina's gebruiken."""
-    soup = BeautifulSoup(html_text, "html.parser")
-    lines = [" ".join(x.strip().split()) for x in soup.get_text("\n").splitlines()]
-    lines = [x for x in lines if x]
+    try:
+        soup = BeautifulSoup(html_text, "html.parser")
+        lines = [" ".join(x.strip().split()) for x in soup.get_text("\n").splitlines()]
+        lines = [x for x in lines if x]
 
-    time_pattern = re.compile(r"^\d{1,2}:\d{2}$")
-    tracks = []
+        time_pattern = re.compile(r"^\d{1,2}:\d{2}$")
+        tracks = []
 
-    index = 0
-    while index < len(lines):
-        line = lines[index]
+        index = 0
+        while index < len(lines):
+            line = lines[index]
 
-        if not time_pattern.match(line):
-            index += 1
-            continue
+            if not time_pattern.match(line):
+                index += 1
+                continue
 
-        if index + 3 >= len(lines):
-            break
+            if index + 3 >= len(lines):
+                break
 
-        play_time = line
-        artist_line = lines[index + 1]
-        dash_line = lines[index + 2]
-        title_line = lines[index + 3]
+            play_time = line
+            artist_line = lines[index + 1]
+            dash_line = lines[index + 2]
+            title_line = lines[index + 3]
 
-        if dash_line in ("–", "-"):
-            artist = artist_line.strip()
-            title = title_line.strip()
+            if dash_line in ("–", "-"):
+                artist = artist_line.strip()
+                title = title_line.strip()
 
-            if artist and title and "nieuws" not in title.lower():
-                tracks.append({
-                    "time": play_time,
-                    "artist": artist,
-                    "title": title,
-                })
+                if artist and title and "nieuws" not in title.lower():
+                    tracks.append({
+                        "time": play_time,
+                        "artist": artist,
+                        "title": title,
+                    })
 
-            index += 4
-        else:
-            index += 1
+                index += 4
+            else:
+                index += 1
 
-    tracks.reverse()  # oudste eerst
-    return tracks
+        tracks.reverse()  # oudste eerst
+        return tracks
+    except Exception as e:
+        print(f"⚠️ Fout bij parse_track_lines: {e}")
+        return []
 
 
 def fetch_recent_stubru_tracks() -> list[dict]:
@@ -248,46 +271,54 @@ def gather_tracks(last_run_local: datetime | None, now_local: datetime) -> list[
 
 
 def search_spotify_track(headers: dict, artist: str, title: str) -> str | None:
-    query = f"artist:{artist} track:{title}"
-    url = f"{SPOTIFY_API}/search?q={requests.utils.quote(query)}&type=track&limit=1"
+    try:
+        query = f"artist:{artist} track:{title}"
+        url = f"{SPOTIFY_API}/search?q={requests.utils.quote(query)}&type=track&limit=1"
 
-    resp = request_with_retry("GET", url, headers=headers)
-    items = []
-    if resp.status_code == 200:
-        items = resp.json().get("tracks", {}).get("items", [])
-
-    if not items:
-        fallback_query = f"{artist} {title}"
-        url = f"{SPOTIFY_API}/search?q={requests.utils.quote(fallback_query)}&type=track&limit=1"
         resp = request_with_retry("GET", url, headers=headers)
-        if resp.status_code == 200:
+        items = []
+        if resp and resp.status_code == 200:
             items = resp.json().get("tracks", {}).get("items", [])
-        else:
-            print(f"⚠️ Spotify zoekopdracht mislukt: {resp.status_code} - {resp.text}")
 
-    if items:
-        track_uri = items[0]["uri"]
-        track_name = f"{items[0]['artists'][0]['name']} - {items[0]['name']}"
-        print(f"🔍 Spotify Match: {track_name} ({track_uri})")
-        return track_uri
+        if not items:
+            fallback_query = f"{artist} {title}"
+            url = f"{SPOTIFY_API}/search?q={requests.utils.quote(fallback_query)}&type=track&limit=1"
+            resp = request_with_retry("GET", url, headers=headers)
+            if resp and resp.status_code == 200:
+                items = resp.json().get("tracks", {}).get("items", [])
+            elif resp:
+                print(f"⚠️ Spotify zoekopdracht mislukt: {resp.status_code} - {resp.text}")
 
-    print(f"⚠️ Geen Spotify match voor '{artist} - {title}'")
-    return None
+        if items:
+            track_uri = items[0]["uri"]
+            track_name = f"{items[0]['artists'][0]['name']} - {items[0]['name']}"
+            print(f"🔍 Spotify Match: {track_name} ({track_uri})")
+            return track_uri
+
+        print(f"⚠️ Geen Spotify match voor '{artist} - {title}'")
+        return None
+    except Exception as e:
+        print(f"⚠️ Fout bij search_spotify_track: {e}")
+        return None
 
 
 def find_existing_playlist(headers: dict) -> str | None:
-    url = f"{SPOTIFY_API}/me/playlists?limit=50"
-    while url:
-        resp = request_with_retry("GET", url, headers=headers)
-        if resp.status_code != 200:
-            return None
-        data = resp.json()
-        for item in data.get("items", []):
-            if item.get("name") == PLAYLIST_NAME:
-                print(f"📌 Playlist '{PLAYLIST_NAME}' gevonden: {item['id']}")
-                return item["id"]
-        url = data.get("next")
-    return None
+    try:
+        url = f"{SPOTIFY_API}/me/playlists?limit=50"
+        while url:
+            resp = request_with_retry("GET", url, headers=headers)
+            if resp is None or resp.status_code != 200:
+                return None
+            data = resp.json()
+            for item in data.get("items", []):
+                if item.get("name") == PLAYLIST_NAME:
+                    print(f"📌 Playlist '{PLAYLIST_NAME}' gevonden: {item['id']}")
+                    return item["id"]
+            url = data.get("next")
+        return None
+    except Exception as e:
+        print(f"⚠️ Fout bij find_existing_playlist: {e}")
+        return None
 
 
 def encrypt_secret(repo_public_key_b64: str, secret_value: str) -> str:
@@ -298,221 +329,252 @@ def encrypt_secret(repo_public_key_b64: str, secret_value: str) -> str:
 
 
 def save_playlist_id_to_github_secret(playlist_id: str) -> None:
-    gh_token = env("GH_PAT", required=False)
-    repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
+    try:
+        gh_token = env("GH_PAT", required=False)
+        repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
 
-    if not gh_token or not repo:
-        return
+        if not gh_token or not repo:
+            return
 
-    headers = {
-        "Authorization": f"Bearer {gh_token}",
-        "Accept": "application/vnd.github+json",
-    }
+        headers = {
+            "Authorization": f"Bearer {gh_token}",
+            "Accept": "application/vnd.github+json",
+        }
 
-    key_resp = requests.get(f"{GITHUB_API}/repos/{repo}/actions/secrets/public-key", headers=headers, timeout=30)
-    if key_resp.status_code != 200:
-        return
+        key_resp = requests.get(f"{GITHUB_API}/repos/{repo}/actions/secrets/public-key", headers=headers, timeout=30)
+        if key_resp.status_code != 200:
+            return
 
-    key_data = key_resp.json()
-    encrypted_value = encrypt_secret(key_data["key"], playlist_id)
+        key_data = key_resp.json()
+        encrypted_value = encrypt_secret(key_data["key"], playlist_id)
 
-    requests.put(
-        f"{GITHUB_API}/repos/{repo}/actions/secrets/SPOTIFY_PLAYLIST_ID_STUBRU",
-        headers=headers,
-        json={"encrypted_value": encrypted_value, "key_id": key_data["key_id"]},
-        timeout=30,
-    )
+        requests.put(
+            f"{GITHUB_API}/repos/{repo}/actions/secrets/SPOTIFY_PLAYLIST_ID_STUBRU",
+            headers=headers,
+            json={"encrypted_value": encrypted_value, "key_id": key_data["key_id"]},
+            timeout=30,
+        )
+    except Exception as e:
+        print(f"⚠️ Kon playlist ID niet opslaan in GitHub secrets: {e}")
 
 
 def get_playlist_track_total(headers: dict, playlist_id: str) -> int | None:
     """Haalt het totaal aantal nummers in de playlist op."""
-    url = f"{SPOTIFY_API}/playlists/{playlist_id}/items?fields=total&limit=1"
-    resp = request_with_retry("GET", url, headers=headers)
-    if resp.status_code != 200:
-        print(f"⚠️ Kon totaal aantal nummers niet ophalen: {resp.status_code} - {resp.text}")
+    try:
+        url = f"{SPOTIFY_API}/playlists/{playlist_id}/items?fields=total&limit=1"
+        resp = request_with_retry("GET", url, headers=headers)
+        if resp is None or resp.status_code != 200:
+            print(f"⚠️ Kon totaal aantal nummers niet ophalen: {resp.status_code if resp else 'N/A'} - {resp.text if resp else ''}")
+            return None
+        return resp.json().get("total")
+    except Exception as e:
+        print(f"⚠️ Fout bij get_playlist_track_total: {e}")
         return None
-    return resp.json().get("total")
 
 
 def get_oldest_track_uris(headers: dict, playlist_id: str, count: int) -> list[str]:
     """Haalt de URI's op van de `count` oudste nummers (eerst toegevoegd = eerst in de lijst)."""
-    uris = []
-    offset = 0
-    page_size = 100
+    try:
+        uris = []
+        offset = 0
+        page_size = 100
 
-    while len(uris) < count:
-        remaining = count - len(uris)
-        limit = min(page_size, remaining)
-        url = (
-            f"{SPOTIFY_API}/playlists/{playlist_id}/items"
-            f"?fields=items(item(uri))&limit={limit}&offset={offset}"
-        )
-        resp = request_with_retry("GET", url, headers=headers)
-        if resp.status_code != 200:
-            print(f"⚠️ Kon oudste nummers niet ophalen: {resp.status_code} - {resp.text}")
-            break
+        while len(uris) < count:
+            remaining = count - len(uris)
+            limit = min(page_size, remaining)
+            url = (
+                f"{SPOTIFY_API}/playlists/{playlist_id}/items"
+                f"?fields=items(item(uri))&limit={limit}&offset={offset}"
+            )
+            resp = request_with_retry("GET", url, headers=headers)
+            if resp is None or resp.status_code != 200:
+                print(f"⚠️ Kon oudste nummers niet ophalen: {resp.status_code if resp else 'N/A'} - {resp.text if resp else ''}")
+                break
 
-        items = resp.json().get("items", [])
-        if not items:
-            break
+            items = resp.json().get("items", [])
+            if not items:
+                break
 
-        for entry in items:
-            item = entry.get("item") or {}
-            uri = item.get("uri")
-            if uri:
-                uris.append(uri)
+            for entry in items:
+                item = entry.get("item") or {}
+                uri = item.get("uri")
+                if uri:
+                    uris.append(uri)
 
-        offset += limit
+            offset += limit
 
-    return uris
+        return uris
+    except Exception as e:
+        print(f"⚠️ Fout bij get_oldest_track_uris: {e}")
+        return []
 
 
 def trim_playlist_if_needed(headers: dict, playlist_id: str, upcoming_additions: int) -> None:
     """Verwijdert de oudste nummers als de playlist anders de limiet zou overschrijden."""
-    current_total = get_playlist_track_total(headers, playlist_id)
-    if current_total is None:
-        print("⚠️ Trim-check overgeslagen (kon playlist-grootte niet bepalen).")
-        return
+    try:
+        current_total = get_playlist_track_total(headers, playlist_id)
+        if current_total is None:
+            print("⚠️ Trim-check overgeslagen (kon playlist-grootte niet bepalen).")
+            return
 
-    projected_total = current_total + upcoming_additions
-    if projected_total <= MAX_PLAYLIST_SIZE:
-        return
+        projected_total = current_total + upcoming_additions
+        if projected_total <= MAX_PLAYLIST_SIZE:
+            return
 
-    surplus = projected_total - MAX_PLAYLIST_SIZE
-    print(f"🧹 Playlist zou de limiet overschrijden ({projected_total}/{MAX_PLAYLIST_SIZE}). {surplus} oudste nummer(s) verwijderen...")
+        surplus = projected_total - MAX_PLAYLIST_SIZE
+        print(f"🧹 Playlist zou de limiet overschrijden ({projected_total}/{MAX_PLAYLIST_SIZE}). {surplus} oudste nummer(s) verwijderen...")
 
-    uris_to_remove = get_oldest_track_uris(headers, playlist_id, surplus)
-    if not uris_to_remove:
-        print("⚠️ Geen nummers gevonden om te verwijderen; trim overgeslagen.")
-        return
+        uris_to_remove = get_oldest_track_uris(headers, playlist_id, surplus)
+        if not uris_to_remove:
+            print("⚠️ Geen nummers gevonden om te verwijderen; trim overgeslagen.")
+            return
 
-    for i in range(0, len(uris_to_remove), 100):
-        batch = uris_to_remove[i:i + 100]
-        del_res = request_with_retry(
-            "DELETE",
-            f"{SPOTIFY_API}/playlists/{playlist_id}/items",
-            headers=headers,
-            json_body={"items": [{"uri": u} for u in batch]},
-        )
-        if del_res.status_code not in (200, 201):
-            print(f"⚠️ Verwijderen van oudste nummers mislukt: {del_res.status_code} - {del_res.text}")
-        else:
-            print(f"🗑️ {len(batch)} oudste nummer(s) verwijderd.")
+        for i in range(0, len(uris_to_remove), 100):
+            batch = uris_to_remove[i:i + 100]
+            del_res = request_with_retry(
+                "DELETE",
+                f"{SPOTIFY_API}/playlists/{playlist_id}/items",
+                headers=headers,
+                json_body={"items": [{"uri": u} for u in batch]},
+            )
+            if del_res is None or del_res.status_code not in (200, 201):
+                print(f"⚠️ Verwijderen van oudste nummers mislukt: {del_res.status_code if del_res else 'N/A'} - {del_res.text if del_res else ''}")
+            else:
+                print(f"🗑️ {len(batch)} oudste nummer(s) verwijderd.")
+    except Exception as e:
+        print(f"⚠️ Fout bij trim_playlist_if_needed: {e}")
 
 
 def ensure_target_playlist(headers: dict) -> str:
-    target_playlist_id = os.environ.get("SPOTIFY_PLAYLIST_ID_STUBRU", "").strip()
+    try:
+        target_playlist_id = os.environ.get("SPOTIFY_PLAYLIST_ID_STUBRU", "").strip()
 
-    if target_playlist_id:
+        if target_playlist_id:
+            return target_playlist_id
+
+        target_playlist_id = find_existing_playlist(headers)
+        if target_playlist_id:
+            return target_playlist_id
+
+        print(f"📌 Playlist '{PLAYLIST_NAME}' aanmaken...")
+        create_res = request_with_retry(
+            "POST",
+            f"{SPOTIFY_API}/me/playlists",
+            headers=headers,
+            json_body={
+                "name": PLAYLIST_NAME,
+                "public": True,
+                "description": PLAYLIST_DESCRIPTION,
+            },
+        )
+        if create_res is None or create_res.status_code not in (200, 201):
+            print(f"❌ Playlist aanmaken mislukt: {create_res.status_code if create_res else 'N/A'} - {create_res.text if create_res else ''}")
+            sys.exit(1)
+
+        target_playlist_id = create_res.json()["id"]
+        print(f"✅ Publieke playlist aangemaakt (ID: {target_playlist_id})")
+        save_playlist_id_to_github_secret(target_playlist_id)
+
         return target_playlist_id
-
-    target_playlist_id = find_existing_playlist(headers)
-    if target_playlist_id:
-        return target_playlist_id
-
-    print(f"📌 Playlist '{PLAYLIST_NAME}' aanmaken...")
-    create_res = request_with_retry(
-        "POST",
-        f"{SPOTIFY_API}/me/playlists",
-        headers=headers,
-        json_body={
-            "name": PLAYLIST_NAME,
-            "public": True,
-            "description": PLAYLIST_DESCRIPTION,
-        },
-    )
-    if create_res.status_code not in (200, 201):
-        print(f"❌ Playlist aanmaken mislukt: {create_res.status_code} - {create_res.text}")
+    except Exception as e:
+        print(f"❌ Fout bij ensure_target_playlist: {e}")
         sys.exit(1)
-
-    target_playlist_id = create_res.json()["id"]
-    print(f"✅ Publieke playlist aangemaakt (ID: {target_playlist_id})")
-    save_playlist_id_to_github_secret(target_playlist_id)
-
-    return target_playlist_id
 
 
 def main():
-    print("--- START RADIO TO SPOTIFY SYNC ---")
+    try:
+        print("--- START RADIO TO SPOTIFY SYNC ---")
 
-    state = load_state()
-    seen_list = state.get("seen", [])
-    seen_set = set(seen_list)
+        state = load_state()
+        seen_list = state.get("seen", [])
+        seen_set = set(seen_list)
 
-    now_local = datetime.now(BRUSSELS_TZ)
+        now_local = datetime.now(BRUSSELS_TZ)
 
-    last_run_local = None
-    last_run_str = state.get("last_run_at")
-    if last_run_str:
+        last_run_local = None
+        last_run_str = state.get("last_run_at")
+        if last_run_str:
+            try:
+                last_run_local = datetime.fromisoformat(last_run_str).astimezone(BRUSSELS_TZ)
+            except Exception:
+                print("⚠️ last_run_at kon niet gelezen worden; backfill wordt overgeslagen voor deze run.")
+
+        all_tracks = gather_tracks(last_run_local, now_local)
+
+        if not all_tracks:
+            print("🛑 Geen nummers gevonden. Einde run.")
+            state["last_run_at"] = now_local.isoformat()
+            save_state(state)
+            return
+
+        new_tracks = [t for t in all_tracks if make_play_key(t) not in seen_set]
+
+        if not new_tracks:
+            print("⏭️ Geen nieuwe (nog niet eerder toegevoegde) nummers gevonden.")
+            state["last_run_at"] = now_local.isoformat()
+            save_state(state)
+            return
+
+        print(f"🎧 {len(new_tracks)} nog niet eerder toegevoegd nummer(s) gevonden.")
+
+        access_token = get_spotify_access_token()
+        headers = {
+            "Authorization": f"Bearer {access_token}",
+            "Content-Type": "application/json",
+        }
+
+        target_playlist_id = ensure_target_playlist(headers)
+
+        # Trim de playlist voordat we nummers toevoegen, indien nodig
+        trim_playlist_if_needed(headers, target_playlist_id, len(new_tracks))
+
+        added_count = 0
+
+        for track in new_tracks:
+            artist = track["artist"]
+            title = track["title"]
+            play_time = track["time"]
+
+            key = make_play_key(track)
+            if key in seen_set:
+                # Kan gebeuren bij overlap tussen de 'nu'-pagina en archief-opvragingen.
+                continue
+
+            track_uri = search_spotify_track(headers, artist, title)
+
+            if track_uri:
+                add_res = request_with_retry(
+                    "POST",
+                    f"{SPOTIFY_API}/playlists/{target_playlist_id}/items",
+                    headers=headers,
+                    json_body={"uris": [track_uri]},
+                )
+                if add_res and add_res.status_code in (200, 201):
+                    print(f"🎉 [{play_time}] '{artist} - {title}' toegevoegd!")
+                    added_count += 1
+                else:
+                    print(f"❌ Fout bij toevoegen van '{artist} - {title}': {add_res.status_code if add_res else 'N/A'} - {add_res.text if add_res else ''}")
+
+            seen_list.append(key)
+            seen_set.add(key)
+
+        state["seen"] = seen_list[-MAX_SEEN_ENTRIES:]
+        state["last_run_at"] = now_local.isoformat()
+        save_state(state)
+
+        print(f"\n✅ Klaar. {added_count} van {len(new_tracks)} nieuwe nummers toegevoegd.")
+        sys.exit(0)
+
+    except Exception as e:
+        print(f"❌ Onverwachte fout in main: {e}")
+        # Toch state opslaan met huige tijd zodat we niet dubbel gat krijgen
         try:
-            last_run_local = datetime.fromisoformat(last_run_str).astimezone(BRUSSELS_TZ)
-        except Exception:
-            print("⚠️ last_run_at kon niet gelezen worden; backfill wordt overgeslagen voor deze run.")
-
-    all_tracks = gather_tracks(last_run_local, now_local)
-
-    if not all_tracks:
-        print("🛑 Geen nummers gevonden. Einde run.")
-        state["last_run_at"] = now_local.isoformat()
-        save_state(state)
-        return
-
-    new_tracks = [t for t in all_tracks if make_play_key(t) not in seen_set]
-
-    if not new_tracks:
-        print("⏭️ Geen nieuwe (nog niet eerder toegevoegde) nummers gevonden.")
-        state["last_run_at"] = now_local.isoformat()
-        save_state(state)
-        return
-
-    print(f"🎧 {len(new_tracks)} nog niet eerder toegevoegd nummer(s) gevonden.")
-
-    access_token = get_spotify_access_token()
-    headers = {
-        "Authorization": f"Bearer {access_token}",
-        "Content-Type": "application/json",
-    }
-
-    target_playlist_id = ensure_target_playlist(headers)
-
-    # Trim de playlist voordat we nummers toevoegen, indien nodig
-    trim_playlist_if_needed(headers, target_playlist_id, len(new_tracks))
-
-    added_count = 0
-
-    for track in new_tracks:
-        artist = track["artist"]
-        title = track["title"]
-        play_time = track["time"]
-
-        key = make_play_key(track)
-        if key in seen_set:
-            # Kan gebeuren bij overlap tussen de 'nu'-pagina en archief-opvragingen.
-            continue
-
-        track_uri = search_spotify_track(headers, artist, title)
-
-        if track_uri:
-            add_res = request_with_retry(
-                "POST",
-                f"{SPOTIFY_API}/playlists/{target_playlist_id}/items",
-                headers=headers,
-                json_body={"uris": [track_uri]},
-            )
-            if add_res.status_code in (200, 201):
-                print(f"🎉 [{play_time}] '{artist} - {title}' toegevoegd!")
-                added_count += 1
-            else:
-                print(f"❌ Fout bij toevoegen van '{artist} - {title}': {add_res.status_code} - {add_res.text}")
-
-        seen_list.append(key)
-        seen_set.add(key)
-
-    state["seen"] = seen_list[-MAX_SEEN_ENTRIES:]
-    state["last_run_at"] = now_local.isoformat()
-    save_state(state)
-
-    print(f"\nKlaar. {added_count} van {len(new_tracks)} nieuwe nummers toegevoegd.")
+            state = load_state()
+            state["last_run_at"] = datetime.now(BRUSSELS_TZ).isoformat()
+            save_state(state)
+        except:
+            pass
+        sys.exit(1)
 
 
 if __name__ == "__main__":
