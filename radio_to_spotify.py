@@ -415,7 +415,7 @@ def main():
         if track_uri:
             add_res = request_with_retry(
                 "POST",
-                f"{SPOTIFY_API}/playlists/{target_playlist_id}/tracks",
+                f"{SPOTIFY_API}/playlists/{target_playlist_id}/items",
                 headers=headers,
                 json_body={"uris": [track_uri]},
             )
