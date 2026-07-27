@@ -1,774 +1,607 @@
 {
-  "timestamp": "2026-07-27T21:55:42.745109+02:00",
+  "timestamp": "2026-07-27T23:13:05.649678+02:00",
   "parsed_tracks": [
     {
-      "timestamp": "2026-07-27T21:55:29.846082+02:00",
+      "timestamp": "2026-07-27T23:12:53.823262+02:00",
+      "time": "23:09",
+      "artist": "Foo Fighters",
+      "title": "These Days"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:53.823282+02:00",
+      "time": "23:06",
+      "artist": "Bazart Feat Sef & Faisal",
+      "title": "Ooit Komt Er Een Dag"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:53.823286+02:00",
+      "time": "23:03",
+      "artist": "Olivia Rodrigo",
+      "title": "Good 4 U"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:53.823288+02:00",
+      "time": "22:58",
+      "artist": "Jackson 5",
+      "title": "I Want You Back"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:53.823290+02:00",
+      "time": "22:54",
+      "artist": "Anyma & Joji",
+      "title": "Beautiful"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:53.823293+02:00",
+      "time": "22:51",
+      "artist": "Jungle",
+      "title": "Heavy California"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:53.823295+02:00",
+      "time": "22:49",
+      "artist": "Rosalía",
+      "title": "Aute Cuture"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:53.823298+02:00",
+      "time": "22:46",
+      "artist": "Fontaines D.c.",
+      "title": "Favourite"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:53.823301+02:00",
+      "time": "22:43",
+      "artist": "Mau P",
+      "title": "The Less I Know The Better"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:53.823303+02:00",
+      "time": "22:39",
+      "artist": "Poolside",
+      "title": "Do You Believe"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:53.823305+02:00",
+      "time": "22:36",
+      "artist": "The Rolling Stones",
+      "title": "Beast Of Burden"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:53.823308+02:00",
+      "time": "22:32",
+      "artist": "Maribou State",
+      "title": "Nervous Tics"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:53.823310+02:00",
+      "time": "22:28",
+      "artist": "Dean Turnley",
+      "title": "Actin' Tough"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:53.823312+02:00",
+      "time": "22:26",
+      "artist": "Sza",
+      "title": "Kill Bill"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:53.823314+02:00",
+      "time": "22:20",
+      "artist": "Eagles",
+      "title": "Hotel California"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:54.327702+02:00",
+      "time": "22:17",
+      "artist": "Beabadoobee",
+      "title": "10:36"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:54.327722+02:00",
+      "time": "22:13",
+      "artist": "Purple Disco Machine & Bosq Feat Kaleta",
+      "title": "Wake Up!"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:54.327726+02:00",
+      "time": "22:10",
+      "artist": "Vampire Weekend",
+      "title": "Oxford Comma"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:54.327729+02:00",
+      "time": "22:04",
+      "artist": "Balthazar",
+      "title": "Fever"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:54.327731+02:00",
+      "time": "21:56",
+      "artist": "Steve Miller Band",
+      "title": "The Joker"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:54.327734+02:00",
       "time": "21:53",
       "artist": "Romy",
       "title": "Love Who You Love (ki/ki Remix)"
     },
     {
-      "timestamp": "2026-07-27T21:55:29.846102+02:00",
+      "timestamp": "2026-07-27T23:12:54.327736+02:00",
       "time": "21:50",
       "artist": "Netsky Feat A. Chal",
       "title": "Tequila Limonada"
     },
     {
-      "timestamp": "2026-07-27T21:55:29.846107+02:00",
+      "timestamp": "2026-07-27T23:12:54.327738+02:00",
       "time": "21:46",
       "artist": "Bellaire",
       "title": "Sunshine Is Coming"
     },
     {
-      "timestamp": "2026-07-27T21:55:29.846111+02:00",
+      "timestamp": "2026-07-27T23:12:54.327740+02:00",
       "time": "21:44",
       "artist": "Wunderhorse",
       "title": "Midas"
     },
     {
-      "timestamp": "2026-07-27T21:55:29.846114+02:00",
+      "timestamp": "2026-07-27T23:12:54.327743+02:00",
       "time": "21:40",
       "artist": "Pawsa",
       "title": "Too Cool To Be Careless"
     },
     {
-      "timestamp": "2026-07-27T21:55:29.846117+02:00",
+      "timestamp": "2026-07-27T23:12:54.327745+02:00",
       "time": "21:37",
       "artist": "D.o.d",
       "title": "So Much In Love"
     },
     {
-      "timestamp": "2026-07-27T21:55:29.846120+02:00",
+      "timestamp": "2026-07-27T23:12:54.327749+02:00",
       "time": "21:32",
       "artist": "B-52's",
       "title": "Love Shack"
     },
     {
-      "timestamp": "2026-07-27T21:55:29.846124+02:00",
+      "timestamp": "2026-07-27T23:12:54.327751+02:00",
       "time": "21:29",
       "artist": "Jorja Smith",
       "title": "Little Things"
     },
     {
-      "timestamp": "2026-07-27T21:55:29.846128+02:00",
+      "timestamp": "2026-07-27T23:12:54.327753+02:00",
       "time": "21:24",
       "artist": "Matt Berninger",
       "title": "Martini Me Fatso"
     },
     {
-      "timestamp": "2026-07-27T21:55:29.846131+02:00",
-      "time": "21:22",
-      "artist": "Caroline Polachek",
-      "title": "Sunset"
+      "timestamp": "2026-07-27T23:12:54.710465+02:00",
+      "time": "22:54",
+      "artist": "Anyma & Joji",
+      "title": "Beautiful"
     },
     {
-      "timestamp": "2026-07-27T21:55:29.846134+02:00",
-      "time": "21:18",
-      "artist": "The Cure",
-      "title": "The Lovecats"
+      "timestamp": "2026-07-27T23:12:54.710486+02:00",
+      "time": "22:51",
+      "artist": "Jungle",
+      "title": "Heavy California"
     },
     {
-      "timestamp": "2026-07-27T21:55:29.846137+02:00",
-      "time": "21:15",
-      "artist": "Rolling Blackouts Coastal Fever",
-      "title": "Talking Straight"
+      "timestamp": "2026-07-27T23:12:54.710490+02:00",
+      "time": "22:49",
+      "artist": "Rosalía",
+      "title": "Aute Cuture"
     },
     {
-      "timestamp": "2026-07-27T21:55:29.846140+02:00",
-      "time": "21:11",
-      "artist": "Fred Again.. & Joy Anonymous",
-      "title": "Peace U Need"
+      "timestamp": "2026-07-27T23:12:54.710492+02:00",
+      "time": "22:46",
+      "artist": "Fontaines D.c.",
+      "title": "Favourite"
     },
     {
-      "timestamp": "2026-07-27T21:55:29.846143+02:00",
-      "time": "21:07",
-      "artist": "Jessie Ware",
-      "title": "Free Yourself"
+      "timestamp": "2026-07-27T23:12:54.710495+02:00",
+      "time": "22:43",
+      "artist": "Mau P",
+      "title": "The Less I Know The Better"
     },
     {
-      "timestamp": "2026-07-27T21:55:29.846146+02:00",
-      "time": "21:03",
-      "artist": "The Van Jets",
-      "title": "Broken Bones"
+      "timestamp": "2026-07-27T23:12:54.710498+02:00",
+      "time": "22:39",
+      "artist": "Poolside",
+      "title": "Do You Believe"
     },
     {
-      "timestamp": "2026-07-27T21:55:30.301727+02:00",
-      "time": "20:34",
-      "artist": "The Strokes",
-      "title": "Lonely In The Future"
+      "timestamp": "2026-07-27T23:12:54.710500+02:00",
+      "time": "22:36",
+      "artist": "The Rolling Stones",
+      "title": "Beast Of Burden"
     },
     {
-      "timestamp": "2026-07-27T21:55:30.301745+02:00",
-      "time": "20:30",
-      "artist": "Ajna & Abrahamblue",
-      "title": "You Make Me Fall In Love"
+      "timestamp": "2026-07-27T23:12:54.710504+02:00",
+      "time": "22:32",
+      "artist": "Maribou State",
+      "title": "Nervous Tics"
     },
     {
-      "timestamp": "2026-07-27T21:55:30.301751+02:00",
-      "time": "20:24",
-      "artist": "Madra Salach",
-      "title": "The Man Who Seeks Pleasure (live From Ailfionn Studios)"
+      "timestamp": "2026-07-27T23:12:54.710507+02:00",
+      "time": "22:28",
+      "artist": "Dean Turnley",
+      "title": "Actin' Tough"
     },
     {
-      "timestamp": "2026-07-27T21:55:30.301754+02:00",
-      "time": "20:20",
-      "artist": "Iskander Moon",
-      "title": "The City"
+      "timestamp": "2026-07-27T23:12:54.710509+02:00",
+      "time": "22:26",
+      "artist": "Sza",
+      "title": "Kill Bill"
     },
     {
-      "timestamp": "2026-07-27T21:55:30.301757+02:00",
-      "time": "20:17",
-      "artist": "Sick Of It All",
-      "title": "Step Down (live)"
+      "timestamp": "2026-07-27T23:12:54.710512+02:00",
+      "time": "22:20",
+      "artist": "Eagles",
+      "title": "Hotel California"
     },
     {
-      "timestamp": "2026-07-27T21:55:30.301760+02:00",
-      "time": "20:13",
-      "artist": "Missy Elliott Feat Eve",
-      "title": "4 My People (basement Jaxx Remix)"
+      "timestamp": "2026-07-27T23:12:54.710515+02:00",
+      "time": "22:17",
+      "artist": "Beabadoobee",
+      "title": "10:36"
     },
     {
-      "timestamp": "2026-07-27T21:55:30.301763+02:00",
-      "time": "20:09",
-      "artist": "Amelie Lens",
-      "title": "Our Frequency"
+      "timestamp": "2026-07-27T23:12:54.710518+02:00",
+      "time": "22:13",
+      "artist": "Purple Disco Machine & Bosq Feat Kaleta",
+      "title": "Wake Up!"
     },
     {
-      "timestamp": "2026-07-27T21:55:30.301766+02:00",
-      "time": "20:03",
-      "artist": "The Haunted Youth",
-      "title": "Forget Me"
+      "timestamp": "2026-07-27T23:12:54.710520+02:00",
+      "time": "22:10",
+      "artist": "Vampire Weekend",
+      "title": "Oxford Comma"
     },
     {
-      "timestamp": "2026-07-27T21:55:30.301769+02:00",
-      "time": "19:54",
-      "artist": "Tourist Lemc",
-      "title": "Horizon (live)"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.301772+02:00",
-      "time": "19:50",
-      "artist": "Genesis Owusu",
-      "title": "Human Again"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.301775+02:00",
-      "time": "19:46",
-      "artist": "Disclosure Feat Eko Roosevelt",
-      "title": "Tondo"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.301778+02:00",
-      "time": "19:39",
-      "artist": "Editors",
-      "title": "The Rush"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.301781+02:00",
-      "time": "19:34",
-      "artist": "Ao",
-      "title": "Talvez"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.301787+02:00",
-      "time": "19:30",
-      "artist": "Westside Cowboy",
-      "title": "Kick Stones (the Boys) (live)"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.598643+02:00",
-      "time": "21:22",
-      "artist": "Caroline Polachek",
-      "title": "Sunset"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.598662+02:00",
-      "time": "21:18",
-      "artist": "The Cure",
-      "title": "The Lovecats"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.598667+02:00",
-      "time": "21:15",
-      "artist": "Rolling Blackouts Coastal Fever",
-      "title": "Talking Straight"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.598670+02:00",
-      "time": "21:11",
-      "artist": "Fred Again.. & Joy Anonymous",
-      "title": "Peace U Need"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.598673+02:00",
-      "time": "21:07",
-      "artist": "Jessie Ware",
-      "title": "Free Yourself"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.598676+02:00",
-      "time": "21:03",
-      "artist": "The Van Jets",
-      "title": "Broken Bones"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.598681+02:00",
-      "time": "20:38",
-      "artist": "Diana Ross",
-      "title": "I'm Coming Out"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.598686+02:00",
-      "time": "20:34",
-      "artist": "The Strokes",
-      "title": "Lonely In The Future"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.598689+02:00",
-      "time": "20:30",
-      "artist": "Ajna & Abrahamblue",
-      "title": "You Make Me Fall In Love"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.598692+02:00",
-      "time": "20:24",
-      "artist": "Madra Salach",
-      "title": "The Man Who Seeks Pleasure (live From Ailfionn Studios)"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.598695+02:00",
-      "time": "20:20",
-      "artist": "Iskander Moon",
-      "title": "The City"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.598698+02:00",
-      "time": "20:17",
-      "artist": "Sick Of It All",
-      "title": "Step Down (live)"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.598701+02:00",
-      "time": "20:13",
-      "artist": "Missy Elliott Feat Eve",
-      "title": "4 My People (basement Jaxx Remix)"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908087+02:00",
-      "time": "21:46",
-      "artist": "Bellaire",
-      "title": "Sunshine Is Coming"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908105+02:00",
-      "time": "21:44",
-      "artist": "Wunderhorse",
-      "title": "Midas"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908109+02:00",
-      "time": "21:40",
-      "artist": "Pawsa",
-      "title": "Too Cool To Be Careless"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908112+02:00",
-      "time": "21:37",
-      "artist": "D.o.d",
-      "title": "So Much In Love"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908115+02:00",
-      "time": "21:32",
-      "artist": "B-52's",
-      "title": "Love Shack"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908118+02:00",
-      "time": "21:29",
-      "artist": "Jorja Smith",
-      "title": "Little Things"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908121+02:00",
-      "time": "21:24",
-      "artist": "Matt Berninger",
-      "title": "Martini Me Fatso"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908124+02:00",
-      "time": "21:22",
-      "artist": "Caroline Polachek",
-      "title": "Sunset"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908127+02:00",
-      "time": "21:18",
-      "artist": "The Cure",
-      "title": "The Lovecats"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908130+02:00",
-      "time": "21:15",
-      "artist": "Rolling Blackouts Coastal Fever",
-      "title": "Talking Straight"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908132+02:00",
-      "time": "21:11",
-      "artist": "Fred Again.. & Joy Anonymous",
-      "title": "Peace U Need"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908135+02:00",
-      "time": "21:07",
-      "artist": "Jessie Ware",
-      "title": "Free Yourself"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908138+02:00",
-      "time": "21:03",
-      "artist": "The Van Jets",
-      "title": "Broken Bones"
+      "timestamp": "2026-07-27T23:12:54.710523+02:00",
+      "time": "22:04",
+      "artist": "Balthazar",
+      "title": "Fever"
     }
   ],
   "duplicates_removed": [
     {
-      "timestamp": "2026-07-27T21:55:30.908897+02:00",
-      "artist": "Missy Elliott Feat Eve",
-      "title": "4 My People (basement Jaxx Remix)",
-      "time": "20:13"
+      "timestamp": "2026-07-27T23:12:54.711281+02:00",
+      "artist": "Balthazar",
+      "title": "Fever",
+      "time": "22:04"
     },
     {
-      "timestamp": "2026-07-27T21:55:30.908908+02:00",
-      "artist": "Sick Of It All",
-      "title": "Step Down (live)",
-      "time": "20:17"
+      "timestamp": "2026-07-27T23:12:54.711287+02:00",
+      "artist": "Vampire Weekend",
+      "title": "Oxford Comma",
+      "time": "22:10"
     },
     {
-      "timestamp": "2026-07-27T21:55:30.908913+02:00",
-      "artist": "Iskander Moon",
-      "title": "The City",
-      "time": "20:20"
+      "timestamp": "2026-07-27T23:12:54.711290+02:00",
+      "artist": "Purple Disco Machine & Bosq Feat Kaleta",
+      "title": "Wake Up!",
+      "time": "22:13"
     },
     {
-      "timestamp": "2026-07-27T21:55:30.908916+02:00",
-      "artist": "Madra Salach",
-      "title": "The Man Who Seeks Pleasure (live From Ailfionn Studios)",
-      "time": "20:24"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908918+02:00",
-      "artist": "Ajna & Abrahamblue",
-      "title": "You Make Me Fall In Love",
-      "time": "20:30"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908920+02:00",
-      "artist": "The Strokes",
-      "title": "Lonely In The Future",
-      "time": "20:34"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908925+02:00",
-      "artist": "The Van Jets",
-      "title": "Broken Bones",
-      "time": "21:03"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908928+02:00",
-      "artist": "Jessie Ware",
-      "title": "Free Yourself",
-      "time": "21:07"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908930+02:00",
-      "artist": "Fred Again.. & Joy Anonymous",
-      "title": "Peace U Need",
-      "time": "21:11"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908932+02:00",
-      "artist": "Rolling Blackouts Coastal Fever",
-      "title": "Talking Straight",
-      "time": "21:15"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908934+02:00",
-      "artist": "The Cure",
-      "title": "The Lovecats",
-      "time": "21:18"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:30.908937+02:00",
-      "artist": "Caroline Polachek",
-      "title": "Sunset",
-      "time": "21:22"
+      "timestamp": "2026-07-27T23:12:54.711291+02:00",
+      "artist": "Beabadoobee",
+      "title": "10:36",
+      "time": "22:17"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-07-27T21:55:31.702108+02:00",
-      "artist": "The Van Jets",
-      "title": "Broken Bones",
-      "query_primary": "artist:The Van Jets track:Broken Bones",
-      "primary_results": 1,
-      "result": "primary_match",
-      "matched_track": "The Van Jets - Broken Bones - Original",
-      "uri": "spotify:track:5xmh0y0DyxL5nrTahmIoka"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:32.246947+02:00",
-      "artist": "Jessie Ware",
-      "title": "Free Yourself",
-      "query_primary": "artist:Jessie Ware track:Free Yourself",
-      "primary_results": 3,
-      "result": "primary_match",
-      "matched_track": "Jessie Ware - Free Yourself",
-      "uri": "spotify:track:7axM6HbfUTu3dXEIWOYcH1"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:32.796024+02:00",
-      "artist": "Fred Again.. & Joy Anonymous",
-      "title": "Peace U Need",
-      "query_primary": "artist:Fred Again.. & Joy Anonymous track:Peace U Need",
-      "primary_results": 5,
-      "result": "primary_match",
-      "matched_track": "Fred again.. - peace u need",
-      "uri": "spotify:track:4A8tKYA7gwZzQ4jVwIv1sv"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:33.287614+02:00",
-      "artist": "Rolling Blackouts Coastal Fever",
-      "title": "Talking Straight",
-      "query_primary": "artist:Rolling Blackouts Coastal Fever track:Talking Straight",
-      "primary_results": 1,
-      "result": "primary_match",
-      "matched_track": "Rolling Blackouts Coastal Fever - Talking Straight",
-      "uri": "spotify:track:0pAe3wp6qI0q3BrpQo6nFa"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:33.820884+02:00",
-      "artist": "The Cure",
-      "title": "The Lovecats",
-      "query_primary": "artist:The Cure track:The Lovecats",
-      "primary_results": 3,
-      "result": "primary_match",
-      "matched_track": "The Cure - The Lovecats",
-      "uri": "spotify:track:6q2T5xXao6mTS6LLE88L84"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:34.464752+02:00",
-      "artist": "Caroline Polachek",
-      "title": "Sunset",
-      "query_primary": "artist:Caroline Polachek track:Sunset",
-      "primary_results": 3,
-      "result": "primary_match",
-      "matched_track": "Caroline Polachek - Sunset",
-      "uri": "spotify:track:203bhpOhWluOytYjvwQfl7"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:34.972110+02:00",
-      "artist": "Jorja Smith",
-      "title": "Little Things",
-      "query_primary": "artist:Jorja Smith track:Little Things",
+      "timestamp": "2026-07-27T23:12:55.523601+02:00",
+      "artist": "Eagles",
+      "title": "Hotel California",
+      "query_primary": "artist:Eagles track:Hotel California",
       "primary_results": 4,
       "result": "primary_match",
-      "matched_track": "Jorja Smith - Little Things",
-      "uri": "spotify:track:5l98YzTS2wpzuKJipFXVmR"
+      "matched_track": "Eagles - Hotel California - 2013 Remaster",
+      "uri": "spotify:track:40riOy7x9W7GXjyGp4pjAv"
     },
     {
-      "timestamp": "2026-07-27T21:55:35.566595+02:00",
-      "artist": "B-52's",
-      "title": "Love Shack",
-      "query_primary": "artist:B-52's track:Love Shack",
-      "primary_results": 5,
-      "result": "primary_match",
-      "matched_track": "The B-52's - Love Shack",
-      "uri": "spotify:track:4W4wYHtsrgDiivRASVOINL"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:36.139061+02:00",
-      "artist": "D.o.d",
-      "title": "So Much In Love",
-      "query_primary": "artist:D.o.d track:So Much In Love",
+      "timestamp": "2026-07-27T23:12:56.197674+02:00",
+      "artist": "Sza",
+      "title": "Kill Bill",
+      "query_primary": "artist:Sza track:Kill Bill",
       "primary_results": 4,
       "result": "primary_match",
-      "matched_track": "D.O.D - So Much In Love",
-      "uri": "spotify:track:7DnI3ktF2vcmzKuCCKseQL"
+      "matched_track": "SZA - Kill Bill",
+      "uri": "spotify:track:3OHfY25tqY28d16oZczHc8"
     },
     {
-      "timestamp": "2026-07-27T21:55:36.693100+02:00",
-      "artist": "Pawsa",
-      "title": "Too Cool To Be Careless",
-      "query_primary": "artist:Pawsa track:Too Cool To Be Careless",
-      "primary_results": 1,
-      "result": "primary_match",
-      "matched_track": "PAWSA - TOO COOL TO BE CARELESS",
-      "uri": "spotify:track:6KqM3xmPIDonsTjCSGrrr5"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:37.168153+02:00",
-      "artist": "Wunderhorse",
-      "title": "Midas",
-      "query_primary": "artist:Wunderhorse track:Midas",
+      "timestamp": "2026-07-27T23:12:56.837642+02:00",
+      "artist": "Maribou State",
+      "title": "Nervous Tics",
+      "query_primary": "artist:Maribou State track:Nervous Tics",
       "primary_results": 4,
       "result": "primary_match",
-      "matched_track": "Wunderhorse - Midas",
-      "uri": "spotify:track:2FhyTzw49NtYw29JEFvdu2"
+      "matched_track": "Maribou State - Nervous Tics",
+      "uri": "spotify:track:2oJ8Il24SIiDCJv39RYzPp"
     },
     {
-      "timestamp": "2026-07-27T21:55:37.714675+02:00",
-      "artist": "Bellaire",
-      "title": "Sunshine Is Coming",
-      "query_primary": "artist:Bellaire track:Sunshine Is Coming",
+      "timestamp": "2026-07-27T23:12:57.426077+02:00",
+      "artist": "The Rolling Stones",
+      "title": "Beast Of Burden",
+      "query_primary": "artist:The Rolling Stones track:Beast Of Burden",
       "primary_results": 5,
       "result": "primary_match",
-      "matched_track": "Bellaire - Sunshine Is Coming",
-      "uri": "spotify:track:4vW0tD7iei8EGVq98BjZ2T"
+      "matched_track": "The Rolling Stones - Beast Of Burden - Remastered 1994",
+      "uri": "spotify:track:77oU2rjC5XbjQfNe3bD6so"
     },
     {
-      "timestamp": "2026-07-27T21:55:38.441107+02:00",
-      "artist": "Netsky Feat A. Chal",
-      "title": "Tequila Limonada",
-      "query_primary": "artist:Netsky Feat A. Chal track:Tequila Limonada",
-      "primary_results": 0,
-      "query_fallback": "Netsky Feat A. Chal Tequila Limonada",
-      "fallback_results": 0,
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:38.771281+02:00",
-      "artist": "Romy",
-      "title": "Love Who You Love (ki/ki Remix)",
-      "query_primary": "artist:Romy track:Love Who You Love (ki/ki Remix)",
-      "primary_results": 1,
+      "timestamp": "2026-07-27T23:12:57.916789+02:00",
+      "artist": "Poolside",
+      "title": "Do You Believe",
+      "query_primary": "artist:Poolside track:Do You Believe",
+      "primary_results": 5,
       "result": "primary_match",
-      "matched_track": "Romy - Love Who You Love - KI/KI Remix - Radio Edit",
-      "uri": "spotify:track:4eupIj45yiQy6W7g65Qhzx"
+      "matched_track": "Poolside - Do You Believe",
+      "uri": "spotify:track:7nRoG2oWTZzUDTUyuYOWMY"
     },
     {
-      "timestamp": "2026-07-27T21:55:39.359272+02:00",
-      "artist": "Amelie Lens",
-      "title": "Our Frequency",
-      "query_primary": "artist:Amelie Lens track:Our Frequency",
-      "primary_results": 1,
-      "result": "primary_match",
-      "matched_track": "Amelie Lens - our frequency",
-      "uri": "spotify:track:7MHGgkKi7SQYDHX0bavrxM"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:40.043391+02:00",
-      "artist": "Missy Elliott Feat Eve",
-      "title": "4 My People (basement Jaxx Remix)",
-      "query_primary": "artist:Missy Elliott Feat Eve track:4 My People (basement Jaxx Remix)",
-      "primary_results": 0,
-      "query_fallback": "Missy Elliott Feat Eve 4 My People (basement Jaxx Remix)",
-      "fallback_results": 1,
-      "result": "fallback_match",
-      "matched_track": "Missy Elliott - 4 My People - Basement Jaxx Remix; Radio Edit",
-      "uri": "spotify:track:2dnJIgDxsUUZLO8KoyFe0X"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:40.519152+02:00",
-      "artist": "Sick Of It All",
-      "title": "Step Down (live)",
-      "query_primary": "artist:Sick Of It All track:Step Down (live)",
-      "primary_results": 1,
-      "result": "primary_match",
-      "matched_track": "Sick Of It All - Step Down",
-      "uri": "spotify:track:5LVVoYz9ys15b3z6p7lEaL"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:41.000685+02:00",
-      "artist": "Iskander Moon",
-      "title": "The City",
-      "query_primary": "artist:Iskander Moon track:The City",
-      "primary_results": 3,
-      "result": "primary_match",
-      "matched_track": "Iskander Moon - The City",
-      "uri": "spotify:track:1l3h3VMG7JTXJkketTj3cJ"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:41.506400+02:00",
-      "artist": "Madra Salach",
-      "title": "The Man Who Seeks Pleasure (live From Ailfionn Studios)",
-      "query_primary": "artist:Madra Salach track:The Man Who Seeks Pleasure (live From Ailfionn Studios)",
-      "primary_results": 1,
-      "result": "primary_match",
-      "matched_track": "Madra Salach - The Man Who Seeks Pleasure - Live from Ailfionn Studios",
-      "uri": "spotify:track:32msSh7ipShC5euqD5Yc9O"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:41.977081+02:00",
-      "artist": "Ajna & Abrahamblue",
-      "title": "You Make Me Fall In Love",
-      "query_primary": "artist:Ajna & Abrahamblue track:You Make Me Fall In Love",
+      "timestamp": "2026-07-27T23:12:58.625518+02:00",
+      "artist": "Mau P",
+      "title": "The Less I Know The Better",
+      "query_primary": "artist:Mau P track:The Less I Know The Better",
       "primary_results": 2,
       "result": "primary_match",
-      "matched_track": "Ajna - You Make Me Fall In Love",
-      "uri": "spotify:track:1AWJX2rUZ66BYv5m3vN9CG"
+      "matched_track": "Mau P - The Less I Know The Better",
+      "uri": "spotify:track:7lDGg8CFySbkKUrjgzcLlY"
     },
     {
-      "timestamp": "2026-07-27T21:55:42.541679+02:00",
-      "artist": "Diana Ross",
-      "title": "I'm Coming Out",
-      "query_primary": "artist:Diana Ross track:I'm Coming Out",
-      "primary_results": 5,
+      "timestamp": "2026-07-27T23:12:59.148249+02:00",
+      "artist": "Fontaines D.c.",
+      "title": "Favourite",
+      "query_primary": "artist:Fontaines D.c. track:Favourite",
+      "primary_results": 4,
       "result": "primary_match",
-      "matched_track": "Diana Ross - I'm Coming Out",
-      "uri": "spotify:track:3SnGymj6ijE2iuUfWxLo1q"
+      "matched_track": "Fontaines D.C. - Favourite",
+      "uri": "spotify:track:7oG9qhZ0UaQEoUGJJVXh1U"
+    },
+    {
+      "timestamp": "2026-07-27T23:12:59.738870+02:00",
+      "artist": "Rosalía",
+      "title": "Aute Cuture",
+      "query_primary": "artist:Rosalía track:Aute Cuture",
+      "primary_results": 1,
+      "result": "primary_match",
+      "matched_track": "ROSALÍA - Aute Cuture",
+      "uri": "spotify:track:7dQFpbs34ufIEU745DVclf"
+    },
+    {
+      "timestamp": "2026-07-27T23:13:00.307205+02:00",
+      "artist": "Jungle",
+      "title": "Heavy California",
+      "query_primary": "artist:Jungle track:Heavy California",
+      "primary_results": 3,
+      "result": "primary_match",
+      "matched_track": "Jungle - Heavy, California",
+      "uri": "spotify:track:34wcz4mpAActEc6gtqX3wz"
+    },
+    {
+      "timestamp": "2026-07-27T23:13:00.903380+02:00",
+      "artist": "Anyma & Joji",
+      "title": "Beautiful",
+      "query_primary": "artist:Anyma & Joji track:Beautiful",
+      "primary_results": 2,
+      "result": "primary_match",
+      "matched_track": "Anyma - Beautiful (with Joji)",
+      "uri": "spotify:track:1vH3BkNnHqOpWA4jsmDEH2"
+    },
+    {
+      "timestamp": "2026-07-27T23:13:01.486024+02:00",
+      "artist": "Jackson 5",
+      "title": "I Want You Back",
+      "query_primary": "artist:Jackson 5 track:I Want You Back",
+      "primary_results": 4,
+      "result": "primary_match",
+      "matched_track": "The Jackson 5 - I Want You Back",
+      "uri": "spotify:track:5LxvwujISqiB8vpRYv887S"
+    },
+    {
+      "timestamp": "2026-07-27T23:13:02.048049+02:00",
+      "artist": "Olivia Rodrigo",
+      "title": "Good 4 U",
+      "query_primary": "artist:Olivia Rodrigo track:Good 4 U",
+      "primary_results": 4,
+      "result": "primary_match",
+      "matched_track": "Olivia Rodrigo - good 4 u",
+      "uri": "spotify:track:4ZtFanR9U6ndgddUvNcjcG"
+    },
+    {
+      "timestamp": "2026-07-27T23:13:02.554255+02:00",
+      "artist": "Foo Fighters",
+      "title": "These Days",
+      "query_primary": "artist:Foo Fighters track:These Days",
+      "primary_results": 3,
+      "result": "primary_match",
+      "matched_track": "Foo Fighters - These Days",
+      "uri": "spotify:track:2kN05N1AQQplsgFweFAqYb"
+    },
+    {
+      "timestamp": "2026-07-27T23:13:03.039721+02:00",
+      "artist": "Steve Miller Band",
+      "title": "The Joker",
+      "query_primary": "artist:Steve Miller Band track:The Joker",
+      "primary_results": 4,
+      "result": "primary_match",
+      "matched_track": "Steve Miller Band - The Joker",
+      "uri": "spotify:track:1bp2IO61zbQrbWNmKKxg3f"
+    },
+    {
+      "timestamp": "2026-07-27T23:13:03.493654+02:00",
+      "artist": "Balthazar",
+      "title": "Fever",
+      "query_primary": "artist:Balthazar track:Fever",
+      "primary_results": 2,
+      "result": "primary_match",
+      "matched_track": "Balthazar - Fever",
+      "uri": "spotify:track:4dbc47eDkRtaddUuS3CInF"
+    },
+    {
+      "timestamp": "2026-07-27T23:13:04.170622+02:00",
+      "artist": "Vampire Weekend",
+      "title": "Oxford Comma",
+      "query_primary": "artist:Vampire Weekend track:Oxford Comma",
+      "primary_results": 1,
+      "result": "primary_match",
+      "matched_track": "Vampire Weekend - Oxford Comma",
+      "uri": "spotify:track:1CZw0Lymzi2Lvy1XZ6rXh5"
+    },
+    {
+      "timestamp": "2026-07-27T23:13:04.738579+02:00",
+      "artist": "Purple Disco Machine & Bosq Feat Kaleta",
+      "title": "Wake Up!",
+      "query_primary": "artist:Purple Disco Machine & Bosq Feat Kaleta track:Wake Up!",
+      "primary_results": 2,
+      "result": "primary_match",
+      "matched_track": "Purple Disco Machine - Wake Up! (feat. Kaleta)",
+      "uri": "spotify:track:7sMYJtxTHZKCDr48rAoA4J"
+    },
+    {
+      "timestamp": "2026-07-27T23:13:05.296014+02:00",
+      "artist": "Beabadoobee",
+      "title": "10:36",
+      "query_primary": "artist:Beabadoobee track:10:36",
+      "primary_results": 3,
+      "result": "primary_match",
+      "matched_track": "beabadoobee - 10:36",
+      "uri": "spotify:track:0P4OHmZ7t092na79ElH7F5"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-27T21:55:31.935364+02:00",
-      "time": "21:03",
-      "artist": "The Van Jets",
-      "title": "Broken Bones",
-      "uri": "spotify:track:5xmh0y0DyxL5nrTahmIoka"
+      "timestamp": "2026-07-27T23:12:55.753448+02:00",
+      "time": "22:20",
+      "artist": "Eagles",
+      "title": "Hotel California",
+      "uri": "spotify:track:40riOy7x9W7GXjyGp4pjAv"
     },
     {
-      "timestamp": "2026-07-27T21:55:32.435097+02:00",
-      "time": "21:07",
-      "artist": "Jessie Ware",
-      "title": "Free Yourself",
-      "uri": "spotify:track:7axM6HbfUTu3dXEIWOYcH1"
+      "timestamp": "2026-07-27T23:12:56.464869+02:00",
+      "time": "22:26",
+      "artist": "Sza",
+      "title": "Kill Bill",
+      "uri": "spotify:track:3OHfY25tqY28d16oZczHc8"
     },
     {
-      "timestamp": "2026-07-27T21:55:32.989351+02:00",
-      "time": "21:11",
-      "artist": "Fred Again.. & Joy Anonymous",
-      "title": "Peace U Need",
-      "uri": "spotify:track:4A8tKYA7gwZzQ4jVwIv1sv"
+      "timestamp": "2026-07-27T23:12:57.025107+02:00",
+      "time": "22:32",
+      "artist": "Maribou State",
+      "title": "Nervous Tics",
+      "uri": "spotify:track:2oJ8Il24SIiDCJv39RYzPp"
     },
     {
-      "timestamp": "2026-07-27T21:55:33.467200+02:00",
-      "time": "21:15",
-      "artist": "Rolling Blackouts Coastal Fever",
-      "title": "Talking Straight",
-      "uri": "spotify:track:0pAe3wp6qI0q3BrpQo6nFa"
+      "timestamp": "2026-07-27T23:12:57.614732+02:00",
+      "time": "22:36",
+      "artist": "The Rolling Stones",
+      "title": "Beast Of Burden",
+      "uri": "spotify:track:77oU2rjC5XbjQfNe3bD6so"
     },
     {
-      "timestamp": "2026-07-27T21:55:34.025508+02:00",
-      "time": "21:18",
-      "artist": "The Cure",
-      "title": "The Lovecats",
-      "uri": "spotify:track:6q2T5xXao6mTS6LLE88L84"
+      "timestamp": "2026-07-27T23:12:58.157510+02:00",
+      "time": "22:39",
+      "artist": "Poolside",
+      "title": "Do You Believe",
+      "uri": "spotify:track:7nRoG2oWTZzUDTUyuYOWMY"
     },
     {
-      "timestamp": "2026-07-27T21:55:34.685843+02:00",
-      "time": "21:22",
-      "artist": "Caroline Polachek",
-      "title": "Sunset",
-      "uri": "spotify:track:203bhpOhWluOytYjvwQfl7"
+      "timestamp": "2026-07-27T23:12:58.814291+02:00",
+      "time": "22:43",
+      "artist": "Mau P",
+      "title": "The Less I Know The Better",
+      "uri": "spotify:track:7lDGg8CFySbkKUrjgzcLlY"
     },
     {
-      "timestamp": "2026-07-27T21:55:35.170302+02:00",
-      "time": "21:29",
-      "artist": "Jorja Smith",
-      "title": "Little Things",
-      "uri": "spotify:track:5l98YzTS2wpzuKJipFXVmR"
+      "timestamp": "2026-07-27T23:12:59.339183+02:00",
+      "time": "22:46",
+      "artist": "Fontaines D.c.",
+      "title": "Favourite",
+      "uri": "spotify:track:7oG9qhZ0UaQEoUGJJVXh1U"
     },
     {
-      "timestamp": "2026-07-27T21:55:35.784406+02:00",
-      "time": "21:32",
-      "artist": "B-52's",
-      "title": "Love Shack",
-      "uri": "spotify:track:4W4wYHtsrgDiivRASVOINL"
+      "timestamp": "2026-07-27T23:12:59.979723+02:00",
+      "time": "22:49",
+      "artist": "Rosalía",
+      "title": "Aute Cuture",
+      "uri": "spotify:track:7dQFpbs34ufIEU745DVclf"
     },
     {
-      "timestamp": "2026-07-27T21:55:36.339559+02:00",
-      "time": "21:37",
-      "artist": "D.o.d",
-      "title": "So Much In Love",
-      "uri": "spotify:track:7DnI3ktF2vcmzKuCCKseQL"
+      "timestamp": "2026-07-27T23:13:00.509252+02:00",
+      "time": "22:51",
+      "artist": "Jungle",
+      "title": "Heavy California",
+      "uri": "spotify:track:34wcz4mpAActEc6gtqX3wz"
     },
     {
-      "timestamp": "2026-07-27T21:55:36.881211+02:00",
-      "time": "21:40",
-      "artist": "Pawsa",
-      "title": "Too Cool To Be Careless",
-      "uri": "spotify:track:6KqM3xmPIDonsTjCSGrrr5"
+      "timestamp": "2026-07-27T23:13:01.136013+02:00",
+      "time": "22:54",
+      "artist": "Anyma & Joji",
+      "title": "Beautiful",
+      "uri": "spotify:track:1vH3BkNnHqOpWA4jsmDEH2"
     },
     {
-      "timestamp": "2026-07-27T21:55:37.353334+02:00",
-      "time": "21:44",
-      "artist": "Wunderhorse",
-      "title": "Midas",
-      "uri": "spotify:track:2FhyTzw49NtYw29JEFvdu2"
+      "timestamp": "2026-07-27T23:13:01.716380+02:00",
+      "time": "22:58",
+      "artist": "Jackson 5",
+      "title": "I Want You Back",
+      "uri": "spotify:track:5LxvwujISqiB8vpRYv887S"
     },
     {
-      "timestamp": "2026-07-27T21:55:37.908507+02:00",
-      "time": "21:46",
-      "artist": "Bellaire",
-      "title": "Sunshine Is Coming",
-      "uri": "spotify:track:4vW0tD7iei8EGVq98BjZ2T"
+      "timestamp": "2026-07-27T23:13:02.242783+02:00",
+      "time": "23:03",
+      "artist": "Olivia Rodrigo",
+      "title": "Good 4 U",
+      "uri": "spotify:track:4ZtFanR9U6ndgddUvNcjcG"
     },
     {
-      "timestamp": "2026-07-27T21:55:38.962514+02:00",
-      "time": "21:53",
-      "artist": "Romy",
-      "title": "Love Who You Love (ki/ki Remix)",
-      "uri": "spotify:track:4eupIj45yiQy6W7g65Qhzx"
+      "timestamp": "2026-07-27T23:13:02.759665+02:00",
+      "time": "23:09",
+      "artist": "Foo Fighters",
+      "title": "These Days",
+      "uri": "spotify:track:2kN05N1AQQplsgFweFAqYb"
     },
     {
-      "timestamp": "2026-07-27T21:55:39.549439+02:00",
-      "time": "20:09",
-      "artist": "Amelie Lens",
-      "title": "Our Frequency",
-      "uri": "spotify:track:7MHGgkKi7SQYDHX0bavrxM"
+      "timestamp": "2026-07-27T23:13:03.250382+02:00",
+      "time": "21:56",
+      "artist": "Steve Miller Band",
+      "title": "The Joker",
+      "uri": "spotify:track:1bp2IO61zbQrbWNmKKxg3f"
     },
     {
-      "timestamp": "2026-07-27T21:55:40.238282+02:00",
-      "time": "20:13",
-      "artist": "Missy Elliott Feat Eve",
-      "title": "4 My People (basement Jaxx Remix)",
-      "uri": "spotify:track:2dnJIgDxsUUZLO8KoyFe0X"
+      "timestamp": "2026-07-27T23:13:03.792980+02:00",
+      "time": "22:04",
+      "artist": "Balthazar",
+      "title": "Fever",
+      "uri": "spotify:track:4dbc47eDkRtaddUuS3CInF"
     },
     {
-      "timestamp": "2026-07-27T21:55:40.711663+02:00",
-      "time": "20:17",
-      "artist": "Sick Of It All",
-      "title": "Step Down (live)",
-      "uri": "spotify:track:5LVVoYz9ys15b3z6p7lEaL"
+      "timestamp": "2026-07-27T23:13:04.406236+02:00",
+      "time": "22:10",
+      "artist": "Vampire Weekend",
+      "title": "Oxford Comma",
+      "uri": "spotify:track:1CZw0Lymzi2Lvy1XZ6rXh5"
     },
     {
-      "timestamp": "2026-07-27T21:55:41.207339+02:00",
-      "time": "20:20",
-      "artist": "Iskander Moon",
-      "title": "The City",
-      "uri": "spotify:track:1l3h3VMG7JTXJkketTj3cJ"
+      "timestamp": "2026-07-27T23:13:04.976152+02:00",
+      "time": "22:13",
+      "artist": "Purple Disco Machine & Bosq Feat Kaleta",
+      "title": "Wake Up!",
+      "uri": "spotify:track:7sMYJtxTHZKCDr48rAoA4J"
     },
     {
-      "timestamp": "2026-07-27T21:55:41.689074+02:00",
-      "time": "20:24",
-      "artist": "Madra Salach",
-      "title": "The Man Who Seeks Pleasure (live From Ailfionn Studios)",
-      "uri": "spotify:track:32msSh7ipShC5euqD5Yc9O"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:42.236618+02:00",
-      "time": "20:30",
-      "artist": "Ajna & Abrahamblue",
-      "title": "You Make Me Fall In Love",
-      "uri": "spotify:track:1AWJX2rUZ66BYv5m3vN9CG"
-    },
-    {
-      "timestamp": "2026-07-27T21:55:42.744458+02:00",
-      "time": "20:38",
-      "artist": "Diana Ross",
-      "title": "I'm Coming Out",
-      "uri": "spotify:track:3SnGymj6ijE2iuUfWxLo1q"
+      "timestamp": "2026-07-27T23:13:05.649045+02:00",
+      "time": "22:17",
+      "artist": "Beabadoobee",
+      "title": "10:36",
+      "uri": "spotify:track:0P4OHmZ7t092na79ElH7F5"
     }
   ],
-  "skipped_tracks": [
-    {
-      "timestamp": "2026-07-27T21:55:38.441810+02:00",
-      "artist": "Netsky Feat A. Chal",
-      "title": "Tequila Limonada",
-      "reason": "spotify_not_found"
-    }
-  ],
+  "skipped_tracks": [],
   "errors": []
 }
