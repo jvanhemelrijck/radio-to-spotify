@@ -44,6 +44,7 @@ MAX_LOOKBACK = timedelta(hours=24)     # veiligheidsgrens tegen te lange inhaals
 debug_log = {
     "timestamp": None,
     "parsed_tracks": [],
+    "duplicates_removed": [],
     "search_attempts": [],
     "added_tracks": [],
     "skipped_tracks": [],
@@ -278,7 +279,7 @@ def fetch_archive_tracks(query_dt: datetime) -> list[dict]:
 
 
 def gather_tracks(last_run_local: datetime | None, now_local: datetime) -> list[dict]:
-    """Verzamelt alle nummers sinds de vorige succesvolle run."""
+    """Verzamelt alle nummers sinds de vorige succesvolle run, met deduplicatie."""
     all_tracks = fetch_recent_stubru_tracks()
 
     if last_run_local is None:
@@ -296,12 +297,40 @@ def gather_tracks(last_run_local: datetime | None, now_local: datetime) -> list[
 
     query_dt = now_local - lookback
     query_count = 0
+    archive_tracks_raw = []
+    
     while query_dt <= now_local:
-        all_tracks.extend(fetch_archive_tracks(query_dt))
+        batch = fetch_archive_tracks(query_dt)
+        archive_tracks_raw.extend(batch)
         query_dt += ARCHIVE_STEP
         query_count += 1
 
-    print(f"📚 {query_count} archief-opvraging(en) uitgevoerd om het gat te overbruggen.")
+    # Deduplicatie: overlappende archief-windows kunnen dezelfde nummers bevatten
+    seen_in_archive = {}
+    archive_tracks_dedup = []
+    
+    for track in archive_tracks_raw:
+        # Key op (artist, title, time) om exakte duplicaten te herkennen
+        key = f"{track['artist']}|{track['title']}|{track['time']}".lower()
+        
+        if key not in seen_in_archive:
+            seen_in_archive[key] = True
+            archive_tracks_dedup.append(track)
+        else:
+            # Dit is een duplicate door overlappende windows
+            log_debug("duplicates_removed", {
+                "artist": track['artist'],
+                "title": track['title'],
+                "time": track['time'],
+            })
+
+    duplicate_count = len(archive_tracks_raw) - len(archive_tracks_dedup)
+    if duplicate_count > 0:
+        print(f"🔄 {duplicate_count} archief-duplicaten (overlappende windows) gefilterd.")
+
+    all_tracks.extend(archive_tracks_dedup)
+    print(f"📚 {query_count} archief-opvraging(en) uitgevoerd. {len(archive_tracks_dedup)} unieke tracks verzameld.")
+    
     return all_tracks
 
 
@@ -588,7 +617,11 @@ def main():
             save_debug_log()
             return
 
-        print(f"🎧 {len(new_tracks)} nog niet eerder toegevoegd nummer(s) gevonden.")
+        # ✅ DUIDELIJKE TUSSENSTAP MET STATISTIEKEN
+        total_unique = len(all_tracks)
+        already_seen = len(all_tracks) - len(new_tracks)
+        print(f"🎧 {total_unique} unieke nummers verzameld.")
+        print(f"   📊 {len(new_tracks)} NIEUW | {already_seen} al eerder gezien")
 
         access_token = get_spotify_access_token()
         headers = {
