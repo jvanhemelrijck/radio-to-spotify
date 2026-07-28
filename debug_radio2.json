@@ -1,0 +1,221 @@
+{
+  "timestamp": "2026-07-28T10:17:28.062357+02:00",
+  "parsed_tracks": [],
+  "duplicates_removed": [],
+  "search_attempts": [
+    {
+      "timestamp": "2026-07-28T10:17:21.656419+02:00",
+      "artist": "Doe Maar",
+      "title": "Pa",
+      "result": "primary_match",
+      "uri": "spotify:track:0JlkKwteTqKO9UwbM8q7v7"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:22.022558+02:00",
+      "artist": "Madonna",
+      "title": "Hung Up",
+      "result": "primary_match",
+      "uri": "spotify:track:3850dYVgOFIXJh5U4BFEWH"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:22.392513+02:00",
+      "artist": "Michael Sembello",
+      "title": "Maniac",
+      "result": "primary_match",
+      "uri": "spotify:track:0QKfiqpEU4h9ycPSzIFwYe"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:22.763502+02:00",
+      "artist": "Maksim & Babet",
+      "title": "Hoe Dan Ook",
+      "result": "primary_match",
+      "uri": "spotify:track:2zaoK6oYu2bJOOuSQyJeD8"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:23.585790+02:00",
+      "artist": "Celien, Barbara Dex, Leez & Natalia",
+      "title": "Een Vriend (live Op Vlaanderen Feest 2026)",
+      "result": "fallback_match",
+      "uri": "spotify:track:3d5zlTt0VgfP34OqEzH27p"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:23.971452+02:00",
+      "artist": "George Ezra",
+      "title": "Shotgun",
+      "result": "primary_match",
+      "uri": "spotify:track:4ofwffwvvnbSkrMSCKQDaC"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:24.336149+02:00",
+      "artist": "Fine Young Cannibals",
+      "title": "Good Thing",
+      "result": "primary_match",
+      "uri": "spotify:track:6lRkdG1HurVS72F9GoBeWJ"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:24.656803+02:00",
+      "artist": "Mathias Mesmans",
+      "title": "Eb & Vloed",
+      "result": "primary_match",
+      "uri": "spotify:track:1fyleQWvAqwr7TOvcEYS48"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:25.135310+02:00",
+      "artist": "Otis Redding",
+      "title": "The Dock Of The Bay",
+      "result": "primary_match",
+      "uri": "spotify:track:3zBhihYUHBmGd2bcQIobrF"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:25.522883+02:00",
+      "artist": "Blondie",
+      "title": "Maria",
+      "result": "primary_match",
+      "uri": "spotify:track:43117dpRPkEXz7euANdYDV"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:26.050258+02:00",
+      "artist": "Loreen",
+      "title": "Tattoo",
+      "result": "primary_match",
+      "uri": "spotify:track:2HJBsWX5LQK8Y95JzPJ4zp"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:26.565077+02:00",
+      "artist": "Gwen Stefani",
+      "title": "What You Waiting For",
+      "result": "primary_match",
+      "uri": "spotify:track:0ny5zITdmyNwyTPVzRGscU"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:26.974102+02:00",
+      "artist": "Bruno Mars",
+      "title": "Marry You",
+      "result": "primary_match",
+      "uri": "spotify:track:3WGH5P3BzYDxJBRSQDmK8J"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:27.491754+02:00",
+      "artist": "Niels Destadsbader",
+      "title": "Vuur En Vlam",
+      "result": "primary_match",
+      "uri": "spotify:track:0gwK7orYIiM3y20M7zrNq5"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:27.914272+02:00",
+      "artist": "Eagle-eye Cherry",
+      "title": "Save Tonight",
+      "result": "primary_match",
+      "uri": "spotify:track:0smyCrJiibi2uwCiq5R1vj"
+    }
+  ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-07-28T10:17:21.778305+02:00",
+      "time": "09:11",
+      "artist": "Doe Maar",
+      "title": "Pa",
+      "uri": "spotify:track:0JlkKwteTqKO9UwbM8q7v7"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:22.159576+02:00",
+      "time": "09:14",
+      "artist": "Madonna",
+      "title": "Hung Up",
+      "uri": "spotify:track:3850dYVgOFIXJh5U4BFEWH"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:22.537562+02:00",
+      "time": "09:17",
+      "artist": "Michael Sembello",
+      "title": "Maniac",
+      "uri": "spotify:track:0QKfiqpEU4h9ycPSzIFwYe"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:23.049638+02:00",
+      "time": "09:23",
+      "artist": "Maksim & Babet",
+      "title": "Hoe Dan Ook",
+      "uri": "spotify:track:2zaoK6oYu2bJOOuSQyJeD8"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:23.700659+02:00",
+      "time": "09:25",
+      "artist": "Celien, Barbara Dex, Leez & Natalia",
+      "title": "Een Vriend (live Op Vlaanderen Feest 2026)",
+      "uri": "spotify:track:3d5zlTt0VgfP34OqEzH27p"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:24.111781+02:00",
+      "time": "09:33",
+      "artist": "George Ezra",
+      "title": "Shotgun",
+      "uri": "spotify:track:4ofwffwvvnbSkrMSCKQDaC"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:24.456960+02:00",
+      "time": "09:36",
+      "artist": "Fine Young Cannibals",
+      "title": "Good Thing",
+      "uri": "spotify:track:6lRkdG1HurVS72F9GoBeWJ"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:24.774965+02:00",
+      "time": "09:40",
+      "artist": "Mathias Mesmans",
+      "title": "Eb & Vloed",
+      "uri": "spotify:track:1fyleQWvAqwr7TOvcEYS48"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:25.269001+02:00",
+      "time": "09:44",
+      "artist": "Otis Redding",
+      "title": "The Dock Of The Bay",
+      "uri": "spotify:track:3zBhihYUHBmGd2bcQIobrF"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:25.645647+02:00",
+      "time": "09:47",
+      "artist": "Blondie",
+      "title": "Maria",
+      "uri": "spotify:track:43117dpRPkEXz7euANdYDV"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:26.240306+02:00",
+      "time": "09:51",
+      "artist": "Loreen",
+      "title": "Tattoo",
+      "uri": "spotify:track:2HJBsWX5LQK8Y95JzPJ4zp"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:26.705427+02:00",
+      "time": "09:55",
+      "artist": "Gwen Stefani",
+      "title": "What You Waiting For",
+      "uri": "spotify:track:0ny5zITdmyNwyTPVzRGscU"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:27.176293+02:00",
+      "time": "10:03",
+      "artist": "Bruno Mars",
+      "title": "Marry You",
+      "uri": "spotify:track:3WGH5P3BzYDxJBRSQDmK8J"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:27.660945+02:00",
+      "time": "10:08",
+      "artist": "Niels Destadsbader",
+      "title": "Vuur En Vlam",
+      "uri": "spotify:track:0gwK7orYIiM3y20M7zrNq5"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:28.061948+02:00",
+      "time": "10:14",
+      "artist": "Eagle-eye Cherry",
+      "title": "Save Tonight",
+      "uri": "spotify:track:0smyCrJiibi2uwCiq5R1vj"
+    }
+  ],
+  "skipped_tracks": [],
+  "errors": []
+}

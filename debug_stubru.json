@@ -1,0 +1,221 @@
+{
+  "timestamp": "2026-07-28T10:17:13.606050+02:00",
+  "parsed_tracks": [],
+  "duplicates_removed": [],
+  "search_attempts": [
+    {
+      "timestamp": "2026-07-28T10:17:06.757291+02:00",
+      "artist": "Froukje & S10",
+      "title": "Hart In Brand",
+      "result": "primary_match",
+      "uri": "spotify:track:30k0WUGuf3QCotkXbxnrOx"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:07.217022+02:00",
+      "artist": "Ghost",
+      "title": "Rats",
+      "result": "primary_match",
+      "uri": "spotify:track:1WjcX541kITk0ACPf5K6Bp"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:07.897920+02:00",
+      "artist": "Anotr Feat 54 Ultra",
+      "title": "Talk To You",
+      "result": "fallback_match",
+      "uri": "spotify:track:0kl6Ozan3fuUdCl6TlB15v"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:08.352265+02:00",
+      "artist": "Bazart",
+      "title": "Goud",
+      "result": "primary_match",
+      "uri": "spotify:track:7mrKDTg9hyGJYwNWPczjQT"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:08.775093+02:00",
+      "artist": "Goose",
+      "title": "Synrise (live)",
+      "result": "primary_match",
+      "uri": "spotify:track:5A1CSzxoGY8kApyYv4l7A1"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:09.419632+02:00",
+      "artist": "Prospa & Cloonee",
+      "title": "Free Your Mind",
+      "result": "primary_match",
+      "uri": "spotify:track:0eaO2gaO8hVph2GIO7TEa6"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:09.788081+02:00",
+      "artist": "Nightmares On Wax",
+      "title": "You Wish",
+      "result": "primary_match",
+      "uri": "spotify:track:6G6M4fl2I0eqEQnzyTwR8m"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:10.285344+02:00",
+      "artist": "Dua Lipa",
+      "title": "Break My Heart",
+      "result": "primary_match",
+      "uri": "spotify:track:6oCGHGu19poEz8iF3ZXHrj"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:10.828861+02:00",
+      "artist": "The Killers",
+      "title": "Run For Cover",
+      "result": "primary_match",
+      "uri": "spotify:track:5NAiPIEzxAexFE3ucV18Q8"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:11.304683+02:00",
+      "artist": "Fred Again..",
+      "title": "Billie (loving Arms)",
+      "result": "primary_match",
+      "uri": "spotify:track:1vW12BfxjOQKYElBm9ttW9"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:11.777265+02:00",
+      "artist": "David Bowie & Queen",
+      "title": "Under Pressure",
+      "result": "primary_match",
+      "uri": "spotify:track:2nrG5UtAcqXbYttu7MXP1p"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:12.171068+02:00",
+      "artist": "Matt Berninger",
+      "title": "Martini Me Fatso",
+      "result": "primary_match",
+      "uri": "spotify:track:1Q8UYqRhY8rrQU2kZsaYM3"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:12.610914+02:00",
+      "artist": "Prince",
+      "title": "Sexy M.f.",
+      "result": "primary_match",
+      "uri": "spotify:track:3DqvBu9MpNNz4UToUXDJ4u"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:12.965860+02:00",
+      "artist": "Olivia Rodrigo & Robert Smith",
+      "title": "What's Wrong With Me",
+      "result": "primary_match",
+      "uri": "spotify:track:1W7023CuJrWPbD4q2Sipoh"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:13.452196+02:00",
+      "artist": "Pharrell Williams & Gwen Stefani",
+      "title": "Can I Have It Like That",
+      "result": "primary_match",
+      "uri": "spotify:track:73Ijn0pKw1YJVP4OO4jUl7"
+    }
+  ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-07-28T10:17:06.909039+02:00",
+      "time": "09:10",
+      "artist": "Froukje & S10",
+      "title": "Hart In Brand",
+      "uri": "spotify:track:30k0WUGuf3QCotkXbxnrOx"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:07.364170+02:00",
+      "time": "09:13",
+      "artist": "Ghost",
+      "title": "Rats",
+      "uri": "spotify:track:1WjcX541kITk0ACPf5K6Bp"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:08.064695+02:00",
+      "time": "09:17",
+      "artist": "Anotr Feat 54 Ultra",
+      "title": "Talk To You",
+      "uri": "spotify:track:0kl6Ozan3fuUdCl6TlB15v"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:08.518002+02:00",
+      "time": "09:20",
+      "artist": "Bazart",
+      "title": "Goud",
+      "uri": "spotify:track:7mrKDTg9hyGJYwNWPczjQT"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:09.078264+02:00",
+      "time": "09:25",
+      "artist": "Goose",
+      "title": "Synrise (live)",
+      "uri": "spotify:track:5A1CSzxoGY8kApyYv4l7A1"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:09.569772+02:00",
+      "time": "09:33",
+      "artist": "Prospa & Cloonee",
+      "title": "Free Your Mind",
+      "uri": "spotify:track:0eaO2gaO8hVph2GIO7TEa6"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:09.979620+02:00",
+      "time": "09:36",
+      "artist": "Nightmares On Wax",
+      "title": "You Wish",
+      "uri": "spotify:track:6G6M4fl2I0eqEQnzyTwR8m"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:10.433398+02:00",
+      "time": "09:40",
+      "artist": "Dua Lipa",
+      "title": "Break My Heart",
+      "uri": "spotify:track:6oCGHGu19poEz8iF3ZXHrj"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:10.963449+02:00",
+      "time": "09:43",
+      "artist": "The Killers",
+      "title": "Run For Cover",
+      "uri": "spotify:track:5NAiPIEzxAexFE3ucV18Q8"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:11.528194+02:00",
+      "time": "09:47",
+      "artist": "Fred Again..",
+      "title": "Billie (loving Arms)",
+      "uri": "spotify:track:1vW12BfxjOQKYElBm9ttW9"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:11.930541+02:00",
+      "time": "09:51",
+      "artist": "David Bowie & Queen",
+      "title": "Under Pressure",
+      "uri": "spotify:track:2nrG5UtAcqXbYttu7MXP1p"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:12.327109+02:00",
+      "time": "09:54",
+      "artist": "Matt Berninger",
+      "title": "Martini Me Fatso",
+      "uri": "spotify:track:1Q8UYqRhY8rrQU2kZsaYM3"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:12.751958+02:00",
+      "time": "10:03",
+      "artist": "Prince",
+      "title": "Sexy M.f.",
+      "uri": "spotify:track:3DqvBu9MpNNz4UToUXDJ4u"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:13.118759+02:00",
+      "time": "10:09",
+      "artist": "Olivia Rodrigo & Robert Smith",
+      "title": "What's Wrong With Me",
+      "uri": "spotify:track:1W7023CuJrWPbD4q2Sipoh"
+    },
+    {
+      "timestamp": "2026-07-28T10:17:13.605720+02:00",
+      "time": "10:13",
+      "artist": "Pharrell Williams & Gwen Stefani",
+      "title": "Can I Have It Like That",
+      "uri": "spotify:track:73Ijn0pKw1YJVP4OO4jUl7"
+    }
+  ],
+  "skipped_tracks": [],
+  "errors": []
+}
