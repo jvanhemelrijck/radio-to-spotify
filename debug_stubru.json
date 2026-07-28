@@ -1,603 +1,485 @@
 {
-  "timestamp": "2026-07-28T17:02:32.498107+02:00",
+  "timestamp": "2026-07-28T18:52:24.835219+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-07-28T17:02:11.786413+02:00",
-      "artist": "Sean Paul",
-      "title": "Get Busy",
-      "time": "14:34"
+      "timestamp": "2026-07-28T18:52:08.900939+02:00",
+      "artist": "Nothing But Thieves",
+      "title": "Evolution",
+      "time": "17:10"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786430+02:00",
-      "artist": "The Black Keys",
-      "title": "Lonely Boy",
-      "time": "14:37"
+      "timestamp": "2026-07-28T18:52:08.900961+02:00",
+      "artist": "Bazart",
+      "title": "Nacht In Amsterdam",
+      "time": "17:14"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786434+02:00",
-      "artist": "Zerb & Sofiya Nzau",
-      "title": "Mwaki",
-      "time": "14:41"
+      "timestamp": "2026-07-28T18:52:08.900965+02:00",
+      "artist": "A$ap Rocky",
+      "title": "Sundress",
+      "time": "17:17"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786438+02:00",
-      "artist": "Waste",
-      "title": "Dog House",
-      "time": "14:46"
+      "timestamp": "2026-07-28T18:52:08.900968+02:00",
+      "artist": "Roger Sanchez",
+      "title": "Another Chance",
+      "time": "17:20"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786608+02:00",
-      "artist": "Yungblud",
-      "title": "Lowlife",
-      "time": "15:11"
+      "timestamp": "2026-07-28T18:52:08.900970+02:00",
+      "artist": "Sylvie Kreusch",
+      "title": "Walk Walk",
+      "time": "17:25"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786612+02:00",
-      "artist": "Purple Disco Machine",
-      "title": "In My Arms",
-      "time": "15:15"
+      "timestamp": "2026-07-28T18:52:08.900973+02:00",
+      "artist": "Black Box Revelation",
+      "title": "Stronger",
+      "time": "17:32"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786614+02:00",
-      "artist": "Triggerfinger",
-      "title": "All This Dancin' Around",
-      "time": "15:18"
+      "timestamp": "2026-07-28T18:52:08.901142+02:00",
+      "artist": "Chrystal",
+      "title": "The Days (notion Remix)",
+      "time": "17:46"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786618+02:00",
-      "artist": "Bloc Party",
-      "title": "Banquet",
-      "time": "15:21"
+      "timestamp": "2026-07-28T18:52:08.901146+02:00",
+      "artist": "Locnville",
+      "title": "Sun In My Pocket",
+      "time": "17:50"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786620+02:00",
-      "artist": "De Jeugd Van Tegenwoordig",
-      "title": "Get Spanish",
-      "time": "15:26"
+      "timestamp": "2026-07-28T18:52:08.901150+02:00",
+      "artist": "Mano Negra",
+      "title": "Mala Vida",
+      "time": "17:55"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786623+02:00",
-      "artist": "J.bernardt",
-      "title": "Four In The Morning",
-      "time": "15:33"
+      "timestamp": "2026-07-28T18:52:08.901152+02:00",
+      "artist": "Reinier Zonneveld & Gordo",
+      "title": "Loco Loco",
+      "time": "18:03"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786628+02:00",
-      "artist": "Keane",
-      "title": "Somewhere Only We Know",
-      "time": "15:50"
+      "timestamp": "2026-07-28T18:52:08.901155+02:00",
+      "artist": "Smashing Pumpkins",
+      "title": "Bullet With Butterfly Wings",
+      "time": "18:07"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786631+02:00",
-      "artist": "The Last Dinner Party",
-      "title": "Knocking At The Sky",
-      "time": "15:53"
+      "timestamp": "2026-07-28T18:52:08.901157+02:00",
+      "artist": "Fka Twigs",
+      "title": "Perfect Stranger",
+      "time": "18:12"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786633+02:00",
-      "artist": "Meduza",
-      "title": "Piece Of Your Heart",
-      "time": "16:03"
+      "timestamp": "2026-07-28T18:52:08.901246+02:00",
+      "artist": "Chrystal",
+      "title": "The Days (notion Remix)",
+      "time": "17:46"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786635+02:00",
-      "artist": "Editors",
-      "title": "The Rush",
-      "time": "16:07"
+      "timestamp": "2026-07-28T18:52:08.901250+02:00",
+      "artist": "Locnville",
+      "title": "Sun In My Pocket",
+      "time": "17:50"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786638+02:00",
-      "artist": "Nelly Furtado Feat Timbaland",
-      "title": "Promiscuous",
-      "time": "16:13"
+      "timestamp": "2026-07-28T18:52:08.901252+02:00",
+      "artist": "Mano Negra",
+      "title": "Mala Vida",
+      "time": "17:55"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786684+02:00",
-      "artist": "Meduza",
-      "title": "Piece Of Your Heart",
-      "time": "16:03"
+      "timestamp": "2026-07-28T18:52:08.901255+02:00",
+      "artist": "Reinier Zonneveld & Gordo",
+      "title": "Loco Loco",
+      "time": "18:03"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786687+02:00",
-      "artist": "Editors",
-      "title": "The Rush",
-      "time": "16:07"
+      "timestamp": "2026-07-28T18:52:08.901257+02:00",
+      "artist": "Smashing Pumpkins",
+      "title": "Bullet With Butterfly Wings",
+      "time": "18:07"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786690+02:00",
-      "artist": "Nelly Furtado Feat Timbaland",
-      "title": "Promiscuous",
-      "time": "16:13"
+      "timestamp": "2026-07-28T18:52:08.901259+02:00",
+      "artist": "Fka Twigs",
+      "title": "Perfect Stranger",
+      "time": "18:12"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786692+02:00",
-      "artist": "The Beaches",
-      "title": "Edge Of The Earth",
-      "time": "16:17"
+      "timestamp": "2026-07-28T18:52:08.901262+02:00",
+      "artist": "Oscar And The Wolf",
+      "title": "Losing My Religion (club Edit)",
+      "time": "18:15"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786694+02:00",
-      "artist": "Machine Gun Kelly",
-      "title": "Bloody Valentine",
-      "time": "16:20"
+      "timestamp": "2026-07-28T18:52:08.901265+02:00",
+      "artist": "Alice Mae",
+      "title": "In A Flash",
+      "time": "18:20"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786696+02:00",
-      "artist": "Charli Xcx",
-      "title": "Camera",
-      "time": "16:24"
+      "timestamp": "2026-07-28T18:52:08.901267+02:00",
+      "artist": "Lenny Kravitz",
+      "title": "I'll Be Waiting (live)",
+      "time": "18:23"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786699+02:00",
-      "artist": "Arctic Monkeys",
-      "title": "I Bet You Look Good On The Dancefloor (live)",
-      "time": "16:29"
+      "timestamp": "2026-07-28T18:52:08.901269+02:00",
+      "artist": "Marlon Hoffstadt",
+      "title": "Party People",
+      "time": "18:34"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786701+02:00",
-      "artist": "Gener8ion & Yung Lean",
-      "title": "Storm Ii",
-      "time": "16:32"
+      "timestamp": "2026-07-28T18:52:08.901271+02:00",
+      "artist": "Stone",
+      "title": "Monkey See Monkey Do",
+      "time": "18:37"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786703+02:00",
-      "artist": "Tove Lo Feat Stromae",
-      "title": "Des Fleurs",
-      "time": "16:35"
+      "timestamp": "2026-07-28T18:52:08.901273+02:00",
+      "artist": "Uwase",
+      "title": "Pedestal",
+      "time": "18:40"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786705+02:00",
-      "artist": "Dua Lipa & Elton John",
-      "title": "Cold Heart (pnau Remix)",
-      "time": "16:39"
+      "timestamp": "2026-07-28T18:52:08.901276+02:00",
+      "artist": "Patoranking",
+      "title": "Shake That",
+      "time": "18:44"
     },
     {
-      "timestamp": "2026-07-28T17:02:11.786708+02:00",
-      "artist": "The Strokes",
-      "title": "Lonely In The Future",
-      "time": "16:43"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:11.786710+02:00",
-      "artist": "The Prodigy",
-      "title": "No Good (start The Dance)",
-      "time": "16:46"
+      "timestamp": "2026-07-28T18:52:08.901278+02:00",
+      "artist": "Mumford & Sons",
+      "title": "I Will Wait",
+      "time": "18:47"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-07-28T17:02:12.417963+02:00",
-      "artist": "Meduza",
-      "title": "Piece Of Your Heart",
+      "timestamp": "2026-07-28T18:52:09.669253+02:00",
+      "artist": "Chrystal",
+      "title": "The Days (notion Remix)",
       "result": "primary_match",
-      "uri": "spotify:track:1DFD5Fotzgn6yYXkYsKiGs"
+      "uri": "spotify:track:2FAZskT9yRjp2Oow9szJD8"
     },
     {
-      "timestamp": "2026-07-28T17:02:13.017377+02:00",
-      "artist": "Editors",
-      "title": "The Rush",
+      "timestamp": "2026-07-28T18:52:10.397091+02:00",
+      "artist": "Locnville",
+      "title": "Sun In My Pocket",
       "result": "primary_match",
-      "uri": "spotify:track:1uhdYhrlIn7zA22ukBeNNH"
+      "uri": "spotify:track:2IJMgWMmZsG5PysfAueYG8"
     },
     {
-      "timestamp": "2026-07-28T17:02:13.879326+02:00",
-      "artist": "Nelly Furtado Feat Timbaland",
-      "title": "Promiscuous",
+      "timestamp": "2026-07-28T18:52:11.078299+02:00",
+      "artist": "Mano Negra",
+      "title": "Mala Vida",
+      "result": "primary_match",
+      "uri": "spotify:track:0UY0JLj9kxOlgF6FHogCmX"
+    },
+    {
+      "timestamp": "2026-07-28T18:52:11.637787+02:00",
+      "artist": "Reinier Zonneveld & Gordo",
+      "title": "Loco Loco",
+      "result": "primary_match",
+      "uri": "spotify:track:1mZnxNzp17JrPyzDzkoiiC"
+    },
+    {
+      "timestamp": "2026-07-28T18:52:12.252080+02:00",
+      "artist": "Smashing Pumpkins",
+      "title": "Bullet With Butterfly Wings",
+      "result": "primary_match",
+      "uri": "spotify:track:6GtX0jaNL8IjVQfrDBx81z"
+    },
+    {
+      "timestamp": "2026-07-28T18:52:12.922724+02:00",
+      "artist": "Fka Twigs",
+      "title": "Perfect Stranger",
+      "result": "primary_match",
+      "uri": "spotify:track:2VeCDMFJMPg6S4P2EKRnyX"
+    },
+    {
+      "timestamp": "2026-07-28T18:52:13.431887+02:00",
+      "artist": "Oscar And The Wolf",
+      "title": "Losing My Religion (club Edit)",
+      "result": "primary_match",
+      "uri": "spotify:track:4dpI5ZCEC7HUyUqgVMMBVW"
+    },
+    {
+      "timestamp": "2026-07-28T18:52:14.005584+02:00",
+      "artist": "Alice Mae",
+      "title": "In A Flash",
+      "result": "primary_match",
+      "uri": "spotify:track:51kapjbXvJpcw2QD46f9m6"
+    },
+    {
+      "timestamp": "2026-07-28T18:52:14.961239+02:00",
+      "artist": "Lenny Kravitz",
+      "title": "I'll Be Waiting (live)",
       "result": "fallback_match",
-      "uri": "spotify:track:2gam98EZKrF9XuOkU13ApN"
+      "uri": "spotify:track:0o4Z9Am4OOwRVHml4RyqZW"
     },
     {
-      "timestamp": "2026-07-28T17:02:14.517906+02:00",
-      "artist": "The Beaches",
-      "title": "Edge Of The Earth",
+      "timestamp": "2026-07-28T18:52:15.563378+02:00",
+      "artist": "Marlon Hoffstadt",
+      "title": "Party People",
       "result": "primary_match",
-      "uri": "spotify:track:4Zy6m1QjUivLl8Zt7E8uxr"
+      "uri": "spotify:track:4Rbj7CS2UJq6ehpZgiY7Kw"
     },
     {
-      "timestamp": "2026-07-28T17:02:15.136121+02:00",
-      "artist": "Machine Gun Kelly",
-      "title": "Bloody Valentine",
+      "timestamp": "2026-07-28T18:52:16.118452+02:00",
+      "artist": "Stone",
+      "title": "Monkey See Monkey Do",
       "result": "primary_match",
-      "uri": "spotify:track:6mADjHs6FXdroPzEGW6KVJ"
+      "uri": "spotify:track:0PXAnNLJ4mh7BN8Q0Gd0CO"
     },
     {
-      "timestamp": "2026-07-28T17:02:15.794004+02:00",
-      "artist": "Arctic Monkeys",
-      "title": "I Bet You Look Good On The Dancefloor (live)",
+      "timestamp": "2026-07-28T18:52:16.799278+02:00",
+      "artist": "Uwase",
+      "title": "Pedestal",
       "result": "primary_match",
-      "uri": "spotify:track:3DQVgcqaP3iSMbaKsd57l5"
+      "uri": "spotify:track:3m6Ps8gCYiePO9dIe2QeX3"
     },
     {
-      "timestamp": "2026-07-28T17:02:16.462671+02:00",
-      "artist": "Gener8ion & Yung Lean",
-      "title": "Storm Ii",
+      "timestamp": "2026-07-28T18:52:17.483141+02:00",
+      "artist": "Patoranking",
+      "title": "Shake That",
       "result": "primary_match",
-      "uri": "spotify:track:0FZd4IaxB12sUTKSUUGwWq"
+      "uri": "spotify:track:2HNqGqMFyUjyjGyi6K58xm"
     },
     {
-      "timestamp": "2026-07-28T17:02:17.327488+02:00",
+      "timestamp": "2026-07-28T18:52:18.291143+02:00",
+      "artist": "Mumford & Sons",
+      "title": "I Will Wait",
+      "result": "primary_match",
+      "uri": "spotify:track:7g4DqXfKdAJN9CWkAwdDqp"
+    },
+    {
+      "timestamp": "2026-07-28T18:52:19.105962+02:00",
       "artist": "Tove Lo Feat Stromae",
       "title": "Des Fleurs",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-07-28T17:02:17.789161+02:00",
-      "artist": "Dua Lipa & Elton John",
-      "title": "Cold Heart (pnau Remix)",
-      "result": "primary_match",
-      "uri": "spotify:track:6zSpb8dQRaw0M1dK8PBwQz"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:18.388458+02:00",
-      "artist": "The Prodigy",
-      "title": "No Good (start The Dance)",
-      "result": "primary_match",
-      "uri": "spotify:track:2Jb5Qyy37fdGOTJ6iPYq1y"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:19.084022+02:00",
-      "artist": "Omc",
-      "title": "How Bizarre",
-      "result": "primary_match",
-      "uri": "spotify:track:46q5BtHso0ECuTKeq70ZhW"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:19.675636+02:00",
-      "artist": "Intergalactic Lovers",
-      "title": "Delay",
-      "result": "primary_match",
-      "uri": "spotify:track:2X7Xvsg8Hp3qVieCP5gOBY"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:20.349178+02:00",
-      "artist": "Wet Leg",
-      "title": "Mangetout",
-      "result": "primary_match",
-      "uri": "spotify:track:5UW4tA4j23YL6kDfRw3rWT"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:20.891789+02:00",
-      "artist": "Caribou",
-      "title": "Home",
-      "result": "primary_match",
-      "uri": "spotify:track:5k2LuHfNTJ2mCTj9tPtSaI"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:21.575063+02:00",
-      "artist": "Sean Paul",
-      "title": "Get Busy",
-      "result": "primary_match",
-      "uri": "spotify:track:6bK9BH9Ts8Gj5JFvnQkzak"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:22.117931+02:00",
-      "artist": "The Black Keys",
-      "title": "Lonely Boy",
-      "result": "primary_match",
-      "uri": "spotify:track:5G1sTBGbZT5o4PNRc75RKI"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:22.757689+02:00",
-      "artist": "Zerb & Sofiya Nzau",
-      "title": "Mwaki",
-      "result": "primary_match",
-      "uri": "spotify:track:5KTZgG84bKFGm53lhLtTqc"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:23.316108+02:00",
-      "artist": "Waste",
-      "title": "Dog House",
-      "result": "primary_match",
-      "uri": "spotify:track:0RQMtA0uUT9NkMOmfnhzrZ"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:24.346380+02:00",
-      "artist": "The Subs Feat Yves Paquet",
-      "title": "Ufo",
+      "timestamp": "2026-07-28T18:52:19.691710+02:00",
+      "artist": "The Chemical Brothers Feat Q-tip",
+      "title": "Go",
       "result": "fallback_match",
-      "uri": "spotify:track:75YnQPZ06wwdNKDWWNkv7K"
+      "uri": "spotify:track:2cNjgoSh1TBHFQIhfzRJUE"
     },
     {
-      "timestamp": "2026-07-28T17:02:25.025661+02:00",
-      "artist": "Mark Ronson Feat Lykke Li",
-      "title": "Late Night Feelings",
+      "timestamp": "2026-07-28T18:52:20.269786+02:00",
+      "artist": "Bazart",
+      "title": "Nacht In Amsterdam",
       "result": "primary_match",
-      "uri": "spotify:track:7aQeWViSfRWSEwtJD86Eq0"
+      "uri": "spotify:track:3kn1y1b74hJQOH485w8IPs"
     },
     {
-      "timestamp": "2026-07-28T17:02:25.917524+02:00",
-      "artist": "Yungblud",
-      "title": "Lowlife",
+      "timestamp": "2026-07-28T18:52:21.137404+02:00",
+      "artist": "A$ap Rocky",
+      "title": "Sundress",
       "result": "primary_match",
-      "uri": "spotify:track:2kDApipZtTzjwGfKujcg2z"
+      "uri": "spotify:track:2aPTvyE09vUCRwVvj0I8WK"
     },
     {
-      "timestamp": "2026-07-28T17:02:26.463972+02:00",
-      "artist": "Purple Disco Machine",
-      "title": "In My Arms",
+      "timestamp": "2026-07-28T18:52:22.023534+02:00",
+      "artist": "Roger Sanchez",
+      "title": "Another Chance",
       "result": "primary_match",
-      "uri": "spotify:track:1qv57tJ4VWlwBHJtkIEhVp"
+      "uri": "spotify:track:0EoGXXi91KSqAIY7SSgizW"
     },
     {
-      "timestamp": "2026-07-28T17:02:27.074028+02:00",
-      "artist": "Triggerfinger",
-      "title": "All This Dancin' Around",
+      "timestamp": "2026-07-28T18:52:22.631911+02:00",
+      "artist": "Sylvie Kreusch",
+      "title": "Walk Walk",
       "result": "primary_match",
-      "uri": "spotify:track:7Kn8659rKmkkRQKgyIwJUo"
+      "uri": "spotify:track:1DBkUFoOcyd9wWGHB9ENv2"
     },
     {
-      "timestamp": "2026-07-28T17:02:27.661265+02:00",
-      "artist": "Bloc Party",
-      "title": "Banquet",
+      "timestamp": "2026-07-28T18:52:23.284816+02:00",
+      "artist": "Black Box Revelation",
+      "title": "Stronger",
       "result": "primary_match",
-      "uri": "spotify:track:4juzduULFJiZVIcrC1tkxE"
+      "uri": "spotify:track:4tkMwxliBXRusiNjwHFpd1"
     },
     {
-      "timestamp": "2026-07-28T17:02:28.220908+02:00",
-      "artist": "De Jeugd Van Tegenwoordig",
-      "title": "Get Spanish",
+      "timestamp": "2026-07-28T18:52:23.977839+02:00",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Californication",
       "result": "primary_match",
-      "uri": "spotify:track:7yHDSgozeHWY4uqDy65nKl"
+      "uri": "spotify:track:4dVOwk7LQ74A4xOLwGXCy6"
     },
     {
-      "timestamp": "2026-07-28T17:02:28.810536+02:00",
-      "artist": "J.bernardt",
-      "title": "Four In The Morning",
+      "timestamp": "2026-07-28T18:52:24.594023+02:00",
+      "artist": "The Vaccines",
+      "title": "Wetsuit",
       "result": "primary_match",
-      "uri": "spotify:track:1LuXRYcbHFPTAmla2hrbQX"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:29.495526+02:00",
-      "artist": "Ac/dc",
-      "title": "Thunderstruck",
-      "result": "primary_match",
-      "uri": "spotify:track:57bgtoPSgt236HzfBOd8kj"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:30.014088+02:00",
-      "artist": "The Haunted Youth",
-      "title": "Into You",
-      "result": "primary_match",
-      "uri": "spotify:track:6mIE4SuwCMmWfUPEkeonEE"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:30.636133+02:00",
-      "artist": "Dijon",
-      "title": "Yamaha",
-      "result": "primary_match",
-      "uri": "spotify:track:6qR5YGunNSASaabs4kJB9V"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:31.420433+02:00",
-      "artist": "Keane",
-      "title": "Somewhere Only We Know",
-      "result": "primary_match",
-      "uri": "spotify:track:1SKPmfSYaPsETbRHaiA18G"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:32.040699+02:00",
-      "artist": "The Last Dinner Party",
-      "title": "Knocking At The Sky",
-      "result": "primary_match",
-      "uri": "spotify:track:16naEqXaSBJunVZvqLhsHq"
+      "uri": "spotify:track:2sqtkSLyuo3hdpnp0gyVCq"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-28T17:02:12.708653+02:00",
-      "time": "16:03",
-      "artist": "Meduza",
-      "title": "Piece Of Your Heart",
-      "uri": "spotify:track:1DFD5Fotzgn6yYXkYsKiGs"
+      "timestamp": "2026-07-28T18:52:09.908627+02:00",
+      "time": "17:46",
+      "artist": "Chrystal",
+      "title": "The Days (notion Remix)",
+      "uri": "spotify:track:2FAZskT9yRjp2Oow9szJD8"
     },
     {
-      "timestamp": "2026-07-28T17:02:13.269751+02:00",
-      "time": "16:07",
-      "artist": "Editors",
-      "title": "The Rush",
-      "uri": "spotify:track:1uhdYhrlIn7zA22ukBeNNH"
+      "timestamp": "2026-07-28T18:52:10.597587+02:00",
+      "time": "17:50",
+      "artist": "Locnville",
+      "title": "Sun In My Pocket",
+      "uri": "spotify:track:2IJMgWMmZsG5PysfAueYG8"
     },
     {
-      "timestamp": "2026-07-28T17:02:14.112999+02:00",
-      "time": "16:13",
-      "artist": "Nelly Furtado Feat Timbaland",
-      "title": "Promiscuous",
-      "uri": "spotify:track:2gam98EZKrF9XuOkU13ApN"
+      "timestamp": "2026-07-28T18:52:11.311676+02:00",
+      "time": "17:55",
+      "artist": "Mano Negra",
+      "title": "Mala Vida",
+      "uri": "spotify:track:0UY0JLj9kxOlgF6FHogCmX"
     },
     {
-      "timestamp": "2026-07-28T17:02:14.755197+02:00",
-      "time": "16:17",
-      "artist": "The Beaches",
-      "title": "Edge Of The Earth",
-      "uri": "spotify:track:4Zy6m1QjUivLl8Zt7E8uxr"
+      "timestamp": "2026-07-28T18:52:11.911561+02:00",
+      "time": "18:03",
+      "artist": "Reinier Zonneveld & Gordo",
+      "title": "Loco Loco",
+      "uri": "spotify:track:1mZnxNzp17JrPyzDzkoiiC"
     },
     {
-      "timestamp": "2026-07-28T17:02:15.501052+02:00",
-      "time": "16:20",
-      "artist": "Machine Gun Kelly",
-      "title": "Bloody Valentine",
-      "uri": "spotify:track:6mADjHs6FXdroPzEGW6KVJ"
+      "timestamp": "2026-07-28T18:52:12.546578+02:00",
+      "time": "18:07",
+      "artist": "Smashing Pumpkins",
+      "title": "Bullet With Butterfly Wings",
+      "uri": "spotify:track:6GtX0jaNL8IjVQfrDBx81z"
     },
     {
-      "timestamp": "2026-07-28T17:02:16.026040+02:00",
-      "time": "16:29",
-      "artist": "Arctic Monkeys",
-      "title": "I Bet You Look Good On The Dancefloor (live)",
-      "uri": "spotify:track:3DQVgcqaP3iSMbaKsd57l5"
+      "timestamp": "2026-07-28T18:52:13.152925+02:00",
+      "time": "18:12",
+      "artist": "Fka Twigs",
+      "title": "Perfect Stranger",
+      "uri": "spotify:track:2VeCDMFJMPg6S4P2EKRnyX"
     },
     {
-      "timestamp": "2026-07-28T17:02:16.744038+02:00",
-      "time": "16:32",
-      "artist": "Gener8ion & Yung Lean",
-      "title": "Storm Ii",
-      "uri": "spotify:track:0FZd4IaxB12sUTKSUUGwWq"
+      "timestamp": "2026-07-28T18:52:13.673840+02:00",
+      "time": "18:15",
+      "artist": "Oscar And The Wolf",
+      "title": "Losing My Religion (club Edit)",
+      "uri": "spotify:track:4dpI5ZCEC7HUyUqgVMMBVW"
     },
     {
-      "timestamp": "2026-07-28T17:02:18.019583+02:00",
-      "time": "16:39",
-      "artist": "Dua Lipa & Elton John",
-      "title": "Cold Heart (pnau Remix)",
-      "uri": "spotify:track:6zSpb8dQRaw0M1dK8PBwQz"
+      "timestamp": "2026-07-28T18:52:14.270705+02:00",
+      "time": "18:20",
+      "artist": "Alice Mae",
+      "title": "In A Flash",
+      "uri": "spotify:track:51kapjbXvJpcw2QD46f9m6"
     },
     {
-      "timestamp": "2026-07-28T17:02:18.748370+02:00",
-      "time": "16:46",
-      "artist": "The Prodigy",
-      "title": "No Good (start The Dance)",
-      "uri": "spotify:track:2Jb5Qyy37fdGOTJ6iPYq1y"
+      "timestamp": "2026-07-28T18:52:15.269666+02:00",
+      "time": "18:23",
+      "artist": "Lenny Kravitz",
+      "title": "I'll Be Waiting (live)",
+      "uri": "spotify:track:0o4Z9Am4OOwRVHml4RyqZW"
     },
     {
-      "timestamp": "2026-07-28T17:02:19.369362+02:00",
-      "time": "16:51",
-      "artist": "Omc",
-      "title": "How Bizarre",
-      "uri": "spotify:track:46q5BtHso0ECuTKeq70ZhW"
+      "timestamp": "2026-07-28T18:52:15.772274+02:00",
+      "time": "18:34",
+      "artist": "Marlon Hoffstadt",
+      "title": "Party People",
+      "uri": "spotify:track:4Rbj7CS2UJq6ehpZgiY7Kw"
     },
     {
-      "timestamp": "2026-07-28T17:02:19.878723+02:00",
-      "time": "16:55",
-      "artist": "Intergalactic Lovers",
-      "title": "Delay",
-      "uri": "spotify:track:2X7Xvsg8Hp3qVieCP5gOBY"
+      "timestamp": "2026-07-28T18:52:16.370302+02:00",
+      "time": "18:37",
+      "artist": "Stone",
+      "title": "Monkey See Monkey Do",
+      "uri": "spotify:track:0PXAnNLJ4mh7BN8Q0Gd0CO"
     },
     {
-      "timestamp": "2026-07-28T17:02:20.580984+02:00",
-      "time": "14:28",
-      "artist": "Wet Leg",
-      "title": "Mangetout",
-      "uri": "spotify:track:5UW4tA4j23YL6kDfRw3rWT"
+      "timestamp": "2026-07-28T18:52:17.069047+02:00",
+      "time": "18:40",
+      "artist": "Uwase",
+      "title": "Pedestal",
+      "uri": "spotify:track:3m6Ps8gCYiePO9dIe2QeX3"
     },
     {
-      "timestamp": "2026-07-28T17:02:21.221435+02:00",
-      "time": "14:32",
-      "artist": "Caribou",
-      "title": "Home",
-      "uri": "spotify:track:5k2LuHfNTJ2mCTj9tPtSaI"
+      "timestamp": "2026-07-28T18:52:17.713964+02:00",
+      "time": "18:44",
+      "artist": "Patoranking",
+      "title": "Shake That",
+      "uri": "spotify:track:2HNqGqMFyUjyjGyi6K58xm"
     },
     {
-      "timestamp": "2026-07-28T17:02:21.812285+02:00",
-      "time": "14:34",
-      "artist": "Sean Paul",
-      "title": "Get Busy",
-      "uri": "spotify:track:6bK9BH9Ts8Gj5JFvnQkzak"
+      "timestamp": "2026-07-28T18:52:18.545852+02:00",
+      "time": "18:47",
+      "artist": "Mumford & Sons",
+      "title": "I Will Wait",
+      "uri": "spotify:track:7g4DqXfKdAJN9CWkAwdDqp"
     },
     {
-      "timestamp": "2026-07-28T17:02:22.368719+02:00",
-      "time": "14:37",
-      "artist": "The Black Keys",
-      "title": "Lonely Boy",
-      "uri": "spotify:track:5G1sTBGbZT5o4PNRc75RKI"
+      "timestamp": "2026-07-28T18:52:19.974244+02:00",
+      "time": "17:03",
+      "artist": "The Chemical Brothers Feat Q-tip",
+      "title": "Go",
+      "uri": "spotify:track:2cNjgoSh1TBHFQIhfzRJUE"
     },
     {
-      "timestamp": "2026-07-28T17:02:22.999521+02:00",
-      "time": "14:41",
-      "artist": "Zerb & Sofiya Nzau",
-      "title": "Mwaki",
-      "uri": "spotify:track:5KTZgG84bKFGm53lhLtTqc"
+      "timestamp": "2026-07-28T18:52:20.657651+02:00",
+      "time": "17:14",
+      "artist": "Bazart",
+      "title": "Nacht In Amsterdam",
+      "uri": "spotify:track:3kn1y1b74hJQOH485w8IPs"
     },
     {
-      "timestamp": "2026-07-28T17:02:23.552770+02:00",
-      "time": "14:46",
-      "artist": "Waste",
-      "title": "Dog House",
-      "uri": "spotify:track:0RQMtA0uUT9NkMOmfnhzrZ"
+      "timestamp": "2026-07-28T18:52:21.540902+02:00",
+      "time": "17:17",
+      "artist": "A$ap Rocky",
+      "title": "Sundress",
+      "uri": "spotify:track:2aPTvyE09vUCRwVvj0I8WK"
     },
     {
-      "timestamp": "2026-07-28T17:02:24.670640+02:00",
-      "time": "14:55",
-      "artist": "The Subs Feat Yves Paquet",
-      "title": "Ufo",
-      "uri": "spotify:track:75YnQPZ06wwdNKDWWNkv7K"
+      "timestamp": "2026-07-28T18:52:22.285332+02:00",
+      "time": "17:20",
+      "artist": "Roger Sanchez",
+      "title": "Another Chance",
+      "uri": "spotify:track:0EoGXXi91KSqAIY7SSgizW"
     },
     {
-      "timestamp": "2026-07-28T17:02:25.591835+02:00",
-      "time": "15:03",
-      "artist": "Mark Ronson Feat Lykke Li",
-      "title": "Late Night Feelings",
-      "uri": "spotify:track:7aQeWViSfRWSEwtJD86Eq0"
+      "timestamp": "2026-07-28T18:52:22.935109+02:00",
+      "time": "17:25",
+      "artist": "Sylvie Kreusch",
+      "title": "Walk Walk",
+      "uri": "spotify:track:1DBkUFoOcyd9wWGHB9ENv2"
     },
     {
-      "timestamp": "2026-07-28T17:02:26.196574+02:00",
-      "time": "15:11",
-      "artist": "Yungblud",
-      "title": "Lowlife",
-      "uri": "spotify:track:2kDApipZtTzjwGfKujcg2z"
+      "timestamp": "2026-07-28T18:52:23.545522+02:00",
+      "time": "17:32",
+      "artist": "Black Box Revelation",
+      "title": "Stronger",
+      "uri": "spotify:track:4tkMwxliBXRusiNjwHFpd1"
     },
     {
-      "timestamp": "2026-07-28T17:02:26.699502+02:00",
-      "time": "15:15",
-      "artist": "Purple Disco Machine",
-      "title": "In My Arms",
-      "uri": "spotify:track:1qv57tJ4VWlwBHJtkIEhVp"
+      "timestamp": "2026-07-28T18:52:24.232612+02:00",
+      "time": "17:35",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Californication",
+      "uri": "spotify:track:4dVOwk7LQ74A4xOLwGXCy6"
     },
     {
-      "timestamp": "2026-07-28T17:02:27.304840+02:00",
-      "time": "15:18",
-      "artist": "Triggerfinger",
-      "title": "All This Dancin' Around",
-      "uri": "spotify:track:7Kn8659rKmkkRQKgyIwJUo"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:27.909088+02:00",
-      "time": "15:21",
-      "artist": "Bloc Party",
-      "title": "Banquet",
-      "uri": "spotify:track:4juzduULFJiZVIcrC1tkxE"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:28.478680+02:00",
-      "time": "15:26",
-      "artist": "De Jeugd Van Tegenwoordig",
-      "title": "Get Spanish",
-      "uri": "spotify:track:7yHDSgozeHWY4uqDy65nKl"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:29.087363+02:00",
-      "time": "15:33",
-      "artist": "J.bernardt",
-      "title": "Four In The Morning",
-      "uri": "spotify:track:1LuXRYcbHFPTAmla2hrbQX"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:29.730344+02:00",
-      "time": "15:36",
-      "artist": "Ac/dc",
-      "title": "Thunderstruck",
-      "uri": "spotify:track:57bgtoPSgt236HzfBOd8kj"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:30.265098+02:00",
-      "time": "15:41",
-      "artist": "The Haunted Youth",
-      "title": "Into You",
-      "uri": "spotify:track:6mIE4SuwCMmWfUPEkeonEE"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:30.931445+02:00",
-      "time": "15:45",
-      "artist": "Dijon",
-      "title": "Yamaha",
-      "uri": "spotify:track:6qR5YGunNSASaabs4kJB9V"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:31.727708+02:00",
-      "time": "15:50",
-      "artist": "Keane",
-      "title": "Somewhere Only We Know",
-      "uri": "spotify:track:1SKPmfSYaPsETbRHaiA18G"
-    },
-    {
-      "timestamp": "2026-07-28T17:02:32.497756+02:00",
-      "time": "15:53",
-      "artist": "The Last Dinner Party",
-      "title": "Knocking At The Sky",
-      "uri": "spotify:track:16naEqXaSBJunVZvqLhsHq"
+      "timestamp": "2026-07-28T18:52:24.834747+02:00",
+      "time": "17:42",
+      "artist": "The Vaccines",
+      "title": "Wetsuit",
+      "uri": "spotify:track:2sqtkSLyuo3hdpnp0gyVCq"
     }
   ],
   "skipped_tracks": [
     {
-      "timestamp": "2026-07-28T17:02:17.328142+02:00",
+      "timestamp": "2026-07-28T18:52:19.106768+02:00",
       "artist": "Tove Lo Feat Stromae",
       "title": "Des Fleurs",
       "reason": "spotify_not_found"
