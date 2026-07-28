@@ -1,65 +1,121 @@
 {
-  "timestamp": "2026-07-28T11:03:12.860099+02:00",
+  "timestamp": "2026-07-28T11:33:40.526545+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-28T11:03:10.647641+02:00",
-      "artist": "Albert Hammond",
-      "title": "The Free Electric Band",
+      "timestamp": "2026-07-28T11:33:37.123941+02:00",
+      "artist": "Camille",
+      "title": "Le Festin",
       "result": "primary_match",
-      "uri": "spotify:track:2bbIswC2E2MMSSjcHFD17G"
+      "uri": "spotify:track:02JIdsrod3BYucThfUFDUX"
     },
     {
-      "timestamp": "2026-07-28T11:03:11.229377+02:00",
-      "artist": "Bots",
-      "title": "Snotneus",
+      "timestamp": "2026-07-28T11:33:37.636399+02:00",
+      "artist": "Eminem",
+      "title": "Lose Yourself",
       "result": "primary_match",
-      "uri": "spotify:track:3oWURdLIcaqz15ne0n0hXN"
+      "uri": "spotify:track:5Z01UMMf7V1o0MzF86s6WJ"
     },
     {
-      "timestamp": "2026-07-28T11:03:12.159868+02:00",
-      "artist": "Toon Hermans",
-      "title": "24 Rozen",
-      "result": "fallback_match",
-      "uri": "spotify:track:5eTqVDZLdvn6agzJXJLoDz"
+      "timestamp": "2026-07-28T11:33:38.234342+02:00",
+      "artist": "Fixkes",
+      "title": "Dardennen",
+      "result": "primary_match",
+      "uri": "spotify:track:2QulO5nLLcKNyz2CGPx5qd"
     },
     {
-      "timestamp": "2026-07-28T11:03:12.686146+02:00",
-      "artist": "Rusted Root",
-      "title": "Send Me On My Way",
+      "timestamp": "2026-07-28T11:33:38.675847+02:00",
+      "artist": "Queen",
+      "title": "The Show Must Go On",
       "result": "primary_match",
-      "uri": "spotify:track:6hs3SDnbO3f6VQuPO4KBEb"
+      "uri": "spotify:track:4GHk8YtewHGbk6HsVJ0mcT"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:39.034864+02:00",
+      "artist": "Camille",
+      "title": "Le Festin",
+      "result": "primary_match",
+      "uri": "spotify:track:02JIdsrod3BYucThfUFDUX"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:39.385254+02:00",
+      "artist": "Eminem",
+      "title": "Lose Yourself",
+      "result": "primary_match",
+      "uri": "spotify:track:5Z01UMMf7V1o0MzF86s6WJ"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:39.705357+02:00",
+      "artist": "Fixkes",
+      "title": "Dardennen",
+      "result": "primary_match",
+      "uri": "spotify:track:2QulO5nLLcKNyz2CGPx5qd"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:40.228641+02:00",
+      "artist": "Queen",
+      "title": "The Show Must Go On",
+      "result": "primary_match",
+      "uri": "spotify:track:4GHk8YtewHGbk6HsVJ0mcT"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-28T11:03:10.873145+02:00",
-      "time": "10:25",
-      "artist": "Albert Hammond",
-      "title": "The Free Electric Band",
-      "uri": "spotify:track:2bbIswC2E2MMSSjcHFD17G"
+      "timestamp": "2026-07-28T11:33:37.397234+02:00",
+      "time": "11:02",
+      "artist": "Camille",
+      "title": "Le Festin",
+      "uri": "spotify:track:02JIdsrod3BYucThfUFDUX"
     },
     {
-      "timestamp": "2026-07-28T11:03:11.465638+02:00",
-      "time": "10:31",
-      "artist": "Bots",
-      "title": "Snotneus",
-      "uri": "spotify:track:3oWURdLIcaqz15ne0n0hXN"
+      "timestamp": "2026-07-28T11:33:37.782689+02:00",
+      "time": "11:11",
+      "artist": "Eminem",
+      "title": "Lose Yourself",
+      "uri": "spotify:track:5Z01UMMf7V1o0MzF86s6WJ"
     },
     {
-      "timestamp": "2026-07-28T11:03:12.418394+02:00",
-      "time": "10:43",
-      "artist": "Toon Hermans",
-      "title": "24 Rozen",
-      "uri": "spotify:track:5eTqVDZLdvn6agzJXJLoDz"
+      "timestamp": "2026-07-28T11:33:38.429851+02:00",
+      "time": "11:21",
+      "artist": "Fixkes",
+      "title": "Dardennen",
+      "uri": "spotify:track:2QulO5nLLcKNyz2CGPx5qd"
     },
     {
-      "timestamp": "2026-07-28T11:03:12.859726+02:00",
-      "time": "10:56",
-      "artist": "Rusted Root",
-      "title": "Send Me On My Way",
-      "uri": "spotify:track:6hs3SDnbO3f6VQuPO4KBEb"
+      "timestamp": "2026-07-28T11:33:38.833989+02:00",
+      "time": "11:31",
+      "artist": "Queen",
+      "title": "The Show Must Go On",
+      "uri": "spotify:track:4GHk8YtewHGbk6HsVJ0mcT"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:39.177163+02:00",
+      "time": "11:02",
+      "artist": "Camille",
+      "title": "Le Festin",
+      "uri": "spotify:track:02JIdsrod3BYucThfUFDUX"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:39.505853+02:00",
+      "time": "11:11",
+      "artist": "Eminem",
+      "title": "Lose Yourself",
+      "uri": "spotify:track:5Z01UMMf7V1o0MzF86s6WJ"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:39.984244+02:00",
+      "time": "11:21",
+      "artist": "Fixkes",
+      "title": "Dardennen",
+      "uri": "spotify:track:2QulO5nLLcKNyz2CGPx5qd"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:40.526187+02:00",
+      "time": "11:31",
+      "artist": "Queen",
+      "title": "The Show Must Go On",
+      "uri": "spotify:track:4GHk8YtewHGbk6HsVJ0mcT"
     }
   ],
   "skipped_tracks": [],

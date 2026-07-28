@@ -1,121 +1,233 @@
 {
-  "timestamp": "2026-07-28T11:03:18.263125+02:00",
+  "timestamp": "2026-07-28T11:33:49.174810+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-28T11:03:14.330492+02:00",
-      "artist": "Lissa Lewis",
-      "title": "Zon, Zee, Strand",
+      "timestamp": "2026-07-28T11:33:41.769157+02:00",
+      "artist": "Seal",
+      "title": "Crazy",
       "result": "primary_match",
-      "uri": "spotify:track:6DFVcmKMRA4paQwrlZiaVN"
+      "uri": "spotify:track:6Vz7vzOpCwKeSQlfViibuY"
     },
     {
-      "timestamp": "2026-07-28T11:03:14.828149+02:00",
-      "artist": "Los Del Rio",
-      "title": "Macarena",
+      "timestamp": "2026-07-28T11:33:42.323107+02:00",
+      "artist": "Berre",
+      "title": "Yesterday, Today, Tomorrow",
       "result": "primary_match",
-      "uri": "spotify:track:6mhw2fEPH4fMF0wolNm96e"
+      "uri": "spotify:track:2rz6LNSkIKcG1ulv67HNZZ"
     },
     {
-      "timestamp": "2026-07-28T11:03:15.367319+02:00",
-      "artist": "Sienna Spiro",
-      "title": "Die On This Hill",
+      "timestamp": "2026-07-28T11:33:42.777273+02:00",
+      "artist": "Will Tura",
+      "title": "De Noorderwind",
       "result": "primary_match",
-      "uri": "spotify:track:2gYTC8DsplN3RNdpdBcCOQ"
+      "uri": "spotify:track:6mFwUUdJUq7XPwDQktwkXM"
     },
     {
-      "timestamp": "2026-07-28T11:03:15.883636+02:00",
-      "artist": "Eric Carmen",
-      "title": "Hungry Eyes",
+      "timestamp": "2026-07-28T11:33:43.195687+02:00",
+      "artist": "João Neto & Frederico",
+      "title": "Lê Lê Lê",
       "result": "primary_match",
-      "uri": "spotify:track:31H6au3jhblhr6MMJiXnCq"
+      "uri": "spotify:track:16TxxjFCOJOM9Y5c045IsA"
     },
     {
-      "timestamp": "2026-07-28T11:03:16.561862+02:00",
-      "artist": "Leopold 3",
-      "title": "Vergeet-mij-nietje",
+      "timestamp": "2026-07-28T11:33:43.740804+02:00",
+      "artist": "Roxy Music",
+      "title": "More Than This",
       "result": "primary_match",
-      "uri": "spotify:track:77P6kcS1OdTcesRxViN8Gf"
+      "uri": "spotify:track:6N7gPTru90HYLRUIVDQ185"
     },
     {
-      "timestamp": "2026-07-28T11:03:17.047978+02:00",
-      "artist": "Harry Styles",
-      "title": "American Girls",
+      "timestamp": "2026-07-28T11:33:44.154511+02:00",
+      "artist": "Lauren Spencer-smith",
+      "title": "Fingers Crossed",
       "result": "primary_match",
-      "uri": "spotify:track:7gtG45ieyQzKtNKobfLd49"
+      "uri": "spotify:track:4wH7ZoqgETaACS9BlUkvuY"
     },
     {
-      "timestamp": "2026-07-28T11:03:17.575631+02:00",
-      "artist": "Teddy Swims",
-      "title": "Guilty",
+      "timestamp": "2026-07-28T11:33:44.754928+02:00",
+      "artist": "Clouseau",
+      "title": "Dat Ze De Mooiste Is",
       "result": "primary_match",
-      "uri": "spotify:track:1xAqlP0wv3XCSoEICoa3kf"
+      "uri": "spotify:track:59thhwWuQA2K3B5jLfLJUY"
     },
     {
-      "timestamp": "2026-07-28T11:03:18.082668+02:00",
-      "artist": "Boyzone",
-      "title": "Picture Of You",
+      "timestamp": "2026-07-28T11:33:45.160769+02:00",
+      "artist": "The Three Degrees",
+      "title": "Dirty Ol' Man",
       "result": "primary_match",
-      "uri": "spotify:track:2AlVWg58iy4Cx6KqD0XYu2"
+      "uri": "spotify:track:2svNxzjcNhy1U9JhaxAaQa"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:45.567374+02:00",
+      "artist": "Seal",
+      "title": "Crazy",
+      "result": "primary_match",
+      "uri": "spotify:track:6Vz7vzOpCwKeSQlfViibuY"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:45.911247+02:00",
+      "artist": "Berre",
+      "title": "Yesterday, Today, Tomorrow",
+      "result": "primary_match",
+      "uri": "spotify:track:2rz6LNSkIKcG1ulv67HNZZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:46.352697+02:00",
+      "artist": "Will Tura",
+      "title": "De Noorderwind",
+      "result": "primary_match",
+      "uri": "spotify:track:6mFwUUdJUq7XPwDQktwkXM"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:46.948815+02:00",
+      "artist": "João Neto & Frederico",
+      "title": "Lê Lê Lê",
+      "result": "primary_match",
+      "uri": "spotify:track:16TxxjFCOJOM9Y5c045IsA"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:47.627615+02:00",
+      "artist": "Roxy Music",
+      "title": "More Than This",
+      "result": "primary_match",
+      "uri": "spotify:track:6N7gPTru90HYLRUIVDQ185"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:48.075612+02:00",
+      "artist": "Lauren Spencer-smith",
+      "title": "Fingers Crossed",
+      "result": "primary_match",
+      "uri": "spotify:track:4wH7ZoqgETaACS9BlUkvuY"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:48.529999+02:00",
+      "artist": "Clouseau",
+      "title": "Dat Ze De Mooiste Is",
+      "result": "primary_match",
+      "uri": "spotify:track:59thhwWuQA2K3B5jLfLJUY"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:49.036208+02:00",
+      "artist": "The Three Degrees",
+      "title": "Dirty Ol' Man",
+      "result": "primary_match",
+      "uri": "spotify:track:2svNxzjcNhy1U9JhaxAaQa"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-28T11:03:14.503067+02:00",
-      "time": "10:25",
-      "artist": "Lissa Lewis",
-      "title": "Zon, Zee, Strand",
-      "uri": "spotify:track:6DFVcmKMRA4paQwrlZiaVN"
+      "timestamp": "2026-07-28T11:33:42.067459+02:00",
+      "time": "11:02",
+      "artist": "Seal",
+      "title": "Crazy",
+      "uri": "spotify:track:6Vz7vzOpCwKeSQlfViibuY"
     },
     {
-      "timestamp": "2026-07-28T11:03:15.100644+02:00",
-      "time": "10:32",
-      "artist": "Los Del Rio",
-      "title": "Macarena",
-      "uri": "spotify:track:6mhw2fEPH4fMF0wolNm96e"
+      "timestamp": "2026-07-28T11:33:42.538386+02:00",
+      "time": "11:07",
+      "artist": "Berre",
+      "title": "Yesterday, Today, Tomorrow",
+      "uri": "spotify:track:2rz6LNSkIKcG1ulv67HNZZ"
     },
     {
-      "timestamp": "2026-07-28T11:03:15.606121+02:00",
-      "time": "10:36",
-      "artist": "Sienna Spiro",
-      "title": "Die On This Hill",
-      "uri": "spotify:track:2gYTC8DsplN3RNdpdBcCOQ"
+      "timestamp": "2026-07-28T11:33:42.981528+02:00",
+      "time": "11:12",
+      "artist": "Will Tura",
+      "title": "De Noorderwind",
+      "uri": "spotify:track:6mFwUUdJUq7XPwDQktwkXM"
     },
     {
-      "timestamp": "2026-07-28T11:03:16.231013+02:00",
-      "time": "10:41",
-      "artist": "Eric Carmen",
-      "title": "Hungry Eyes",
-      "uri": "spotify:track:31H6au3jhblhr6MMJiXnCq"
+      "timestamp": "2026-07-28T11:33:43.427043+02:00",
+      "time": "11:15",
+      "artist": "João Neto & Frederico",
+      "title": "Lê Lê Lê",
+      "uri": "spotify:track:16TxxjFCOJOM9Y5c045IsA"
     },
     {
-      "timestamp": "2026-07-28T11:03:16.748713+02:00",
-      "time": "10:45",
-      "artist": "Leopold 3",
-      "title": "Vergeet-mij-nietje",
-      "uri": "spotify:track:77P6kcS1OdTcesRxViN8Gf"
+      "timestamp": "2026-07-28T11:33:43.869333+02:00",
+      "time": "11:18",
+      "artist": "Roxy Music",
+      "title": "More Than This",
+      "uri": "spotify:track:6N7gPTru90HYLRUIVDQ185"
     },
     {
-      "timestamp": "2026-07-28T11:03:17.230469+02:00",
-      "time": "10:49",
-      "artist": "Harry Styles",
-      "title": "American Girls",
-      "uri": "spotify:track:7gtG45ieyQzKtNKobfLd49"
+      "timestamp": "2026-07-28T11:33:44.398624+02:00",
+      "time": "11:25",
+      "artist": "Lauren Spencer-smith",
+      "title": "Fingers Crossed",
+      "uri": "spotify:track:4wH7ZoqgETaACS9BlUkvuY"
     },
     {
-      "timestamp": "2026-07-28T11:03:17.790692+02:00",
-      "time": "10:52",
-      "artist": "Teddy Swims",
-      "title": "Guilty",
-      "uri": "spotify:track:1xAqlP0wv3XCSoEICoa3kf"
+      "timestamp": "2026-07-28T11:33:44.884813+02:00",
+      "time": "11:28",
+      "artist": "Clouseau",
+      "title": "Dat Ze De Mooiste Is",
+      "uri": "spotify:track:59thhwWuQA2K3B5jLfLJUY"
     },
     {
-      "timestamp": "2026-07-28T11:03:18.262721+02:00",
-      "time": "10:55",
-      "artist": "Boyzone",
-      "title": "Picture Of You",
-      "uri": "spotify:track:2AlVWg58iy4Cx6KqD0XYu2"
+      "timestamp": "2026-07-28T11:33:45.308995+02:00",
+      "time": "11:32",
+      "artist": "The Three Degrees",
+      "title": "Dirty Ol' Man",
+      "uri": "spotify:track:2svNxzjcNhy1U9JhaxAaQa"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:45.726298+02:00",
+      "time": "11:02",
+      "artist": "Seal",
+      "title": "Crazy",
+      "uri": "spotify:track:6Vz7vzOpCwKeSQlfViibuY"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:46.136704+02:00",
+      "time": "11:07",
+      "artist": "Berre",
+      "title": "Yesterday, Today, Tomorrow",
+      "uri": "spotify:track:2rz6LNSkIKcG1ulv67HNZZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:46.531216+02:00",
+      "time": "11:12",
+      "artist": "Will Tura",
+      "title": "De Noorderwind",
+      "uri": "spotify:track:6mFwUUdJUq7XPwDQktwkXM"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:47.298782+02:00",
+      "time": "11:15",
+      "artist": "João Neto & Frederico",
+      "title": "Lê Lê Lê",
+      "uri": "spotify:track:16TxxjFCOJOM9Y5c045IsA"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:47.840723+02:00",
+      "time": "11:18",
+      "artist": "Roxy Music",
+      "title": "More Than This",
+      "uri": "spotify:track:6N7gPTru90HYLRUIVDQ185"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:48.310826+02:00",
+      "time": "11:25",
+      "artist": "Lauren Spencer-smith",
+      "title": "Fingers Crossed",
+      "uri": "spotify:track:4wH7ZoqgETaACS9BlUkvuY"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:48.777236+02:00",
+      "time": "11:28",
+      "artist": "Clouseau",
+      "title": "Dat Ze De Mooiste Is",
+      "uri": "spotify:track:59thhwWuQA2K3B5jLfLJUY"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:49.174319+02:00",
+      "time": "11:32",
+      "artist": "The Three Degrees",
+      "title": "Dirty Ol' Man",
+      "uri": "spotify:track:2svNxzjcNhy1U9JhaxAaQa"
     }
   ],
   "skipped_tracks": [],

@@ -1,90 +1,9 @@
 {
-  "timestamp": "2026-07-28T11:03:48.596726+02:00",
+  "timestamp": "2026-07-28T11:34:04.592789+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
-  "search_attempts": [
-    {
-      "timestamp": "2026-07-28T11:03:45.906410+02:00",
-      "artist": "HomeRecentKijkLuisterAbonneerMenuNieuwsbriefZoekenMeld nieuwsMeldenMenuMeld nieuwsNieuwsbriefNieuwsCultuurIceLees BRUZZ",
-      "title": "magazineMagazine: abonnementNieuwsbrievenVideoPodcastsRadioschemaTv-schemaEenvoudig NederlandsNieuws uit jouw gemeenteNieuws uit andere regio'sPartners van BRUZZWerken bij BRUZZAdverteren bij BRUZZVeelgestelde vragenDownload de BRUZZ-appIets gezien in de stad?Meld het aan onze redactieOver BRUZZContactDisclaimerCookiebeleidPrivacybeleidToegankelijkheidsverklaringRSSVolg ons op:Site by wieniRecentIets gezien in de stad?Meld het aan onze redactieNieuwsCultuurIceLees BRUZZ-magazineMagazine: abonnementNieuwsbrievenVideoPodcastsRadioschemaTv-schemaEenvoudig NederlandsNieuws uit jouw gemeenteNieuws uit andere regio'sPartners van BRUZZWerken bij BRUZZAdverteren bij BRUZZVeelgestelde vragenDownload de BRUZZ-appVolg ons op:Over BRUZZContactDisclaimerCookiebeleidPrivacybeleidToegankelijkheidsverklaringRSSWijzig cookievoorkeurenSite by wieni",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-07-28T11:03:46.459148+02:00",
-      "artist": "Lees BRUZZ",
-      "title": "magazine",
-      "result": "fallback_match",
-      "uri": "spotify:track:50rMVi3LtjLkA49nZurGM9"
-    },
-    {
-      "timestamp": "2026-07-28T11:03:47.261695+02:00",
-      "artist": "Tv",
-      "title": "schema",
-      "result": "fallback_match",
-      "uri": "spotify:track:3Q53qE9h8gx8LpII9hqi8v"
-    },
-    {
-      "timestamp": "2026-07-28T11:03:48.037363+02:00",
-      "artist": "Download de BRUZZ",
-      "title": "app",
-      "result": "fallback_match",
-      "uri": "spotify:track:0slpexnKjkdiyszbhnRdZR"
-    },
-    {
-      "timestamp": "2026-07-28T11:03:48.396852+02:00",
-      "artist": "Iets gezien in de stad?Meld het aan onze redactieNieuwsCultuurIceLees BRUZZ",
-      "title": "magazineMagazine: abonnementNieuwsbrievenVideoPodcastsRadioschemaTv-schemaEenvoudig NederlandsNieuws uit jouw gemeenteNieuws uit andere regio'sPartners van BRUZZWerken bij BRUZZAdverteren bij BRUZZVeelgestelde vragenDownload de BRUZZ-appVolg ons op:",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-07-28T11:03:48.595453+02:00",
-      "artist": "NieuwsCultuurIceLees BRUZZ",
-      "title": "magazineMagazine: abonnementNieuwsbrievenVideoPodcastsRadioschemaTv-schemaEenvoudig NederlandsNieuws uit jouw gemeenteNieuws uit andere regio'sPartners van BRUZZWerken bij BRUZZAdverteren bij BRUZZVeelgestelde vragenDownload de BRUZZ-appVolg ons op:",
-      "result": "no_match"
-    }
-  ],
-  "added_tracks": [
-    {
-      "timestamp": "2026-07-28T11:03:46.625644+02:00",
-      "time": "11:03",
-      "artist": "Lees BRUZZ",
-      "title": "magazine",
-      "uri": "spotify:track:50rMVi3LtjLkA49nZurGM9"
-    },
-    {
-      "timestamp": "2026-07-28T11:03:47.459294+02:00",
-      "time": "11:03",
-      "artist": "Tv",
-      "title": "schema",
-      "uri": "spotify:track:3Q53qE9h8gx8LpII9hqi8v"
-    },
-    {
-      "timestamp": "2026-07-28T11:03:48.210916+02:00",
-      "time": "11:03",
-      "artist": "Download de BRUZZ",
-      "title": "app",
-      "uri": "spotify:track:0slpexnKjkdiyszbhnRdZR"
-    }
-  ],
-  "skipped_tracks": [
-    {
-      "timestamp": "2026-07-28T11:03:45.907000+02:00",
-      "artist": "HomeRecentKijkLuisterAbonneerMenuNieuwsbriefZoekenMeld nieuwsMeldenMenuMeld nieuwsNieuwsbriefNieuwsCultuurIceLees BRUZZ",
-      "title": "magazineMagazine: abonnementNieuwsbrievenVideoPodcastsRadioschemaTv-schemaEenvoudig NederlandsNieuws uit jouw gemeenteNieuws uit andere regio'sPartners van BRUZZWerken bij BRUZZAdverteren bij BRUZZVeelgestelde vragenDownload de BRUZZ-appIets gezien in de stad?Meld het aan onze redactieOver BRUZZContactDisclaimerCookiebeleidPrivacybeleidToegankelijkheidsverklaringRSSVolg ons op:Site by wieniRecentIets gezien in de stad?Meld het aan onze redactieNieuwsCultuurIceLees BRUZZ-magazineMagazine: abonnementNieuwsbrievenVideoPodcastsRadioschemaTv-schemaEenvoudig NederlandsNieuws uit jouw gemeenteNieuws uit andere regio'sPartners van BRUZZWerken bij BRUZZAdverteren bij BRUZZVeelgestelde vragenDownload de BRUZZ-appVolg ons op:Over BRUZZContactDisclaimerCookiebeleidPrivacybeleidToegankelijkheidsverklaringRSSWijzig cookievoorkeurenSite by wieni",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-28T11:03:48.397576+02:00",
-      "artist": "Iets gezien in de stad?Meld het aan onze redactieNieuwsCultuurIceLees BRUZZ",
-      "title": "magazineMagazine: abonnementNieuwsbrievenVideoPodcastsRadioschemaTv-schemaEenvoudig NederlandsNieuws uit jouw gemeenteNieuws uit andere regio'sPartners van BRUZZWerken bij BRUZZAdverteren bij BRUZZVeelgestelde vragenDownload de BRUZZ-appVolg ons op:",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-28T11:03:48.596195+02:00",
-      "artist": "NieuwsCultuurIceLees BRUZZ",
-      "title": "magazineMagazine: abonnementNieuwsbrievenVideoPodcastsRadioschemaTv-schemaEenvoudig NederlandsNieuws uit jouw gemeenteNieuws uit andere regio'sPartners van BRUZZWerken bij BRUZZAdverteren bij BRUZZVeelgestelde vragenDownload de BRUZZ-appVolg ons op:",
-      "reason": "spotify_not_found"
-    }
-  ],
+  "search_attempts": [],
+  "added_tracks": [],
+  "skipped_tracks": [],
   "errors": []
 }

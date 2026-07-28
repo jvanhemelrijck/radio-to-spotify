@@ -1,107 +1,233 @@
 {
-  "timestamp": "2026-07-28T11:03:08.778792+02:00",
+  "timestamp": "2026-07-28T11:33:35.463371+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-28T11:03:05.147504+02:00",
-      "artist": "Slayyyter",
-      "title": "Dance...",
+      "timestamp": "2026-07-28T11:33:27.632910+02:00",
+      "artist": "Christine And The Queens",
+      "title": "Christine",
       "result": "primary_match",
-      "uri": "spotify:track:5rfOARz6QO73wPATyMtQQZ"
+      "uri": "spotify:track:6tNDVXXaYWsBd3Mqhfelvl"
     },
     {
-      "timestamp": "2026-07-28T11:03:05.668100+02:00",
-      "artist": "Diana Ross",
-      "title": "Upside Down",
+      "timestamp": "2026-07-28T11:33:28.083589+02:00",
+      "artist": "Bleech 9:3",
+      "title": "Ceiling",
       "result": "primary_match",
-      "uri": "spotify:track:3pbtBomO4Zt5gGiqsYeiBH"
+      "uri": "spotify:track:60QJjKyBIKWUMapwet3wOg"
     },
     {
-      "timestamp": "2026-07-28T11:03:06.271426+02:00",
-      "artist": "Magnus",
-      "title": "Summer's Here",
+      "timestamp": "2026-07-28T11:33:28.459266+02:00",
+      "artist": "Alice Mae",
+      "title": "Some Girls",
       "result": "primary_match",
-      "uri": "spotify:track:2kTRzrl2zO2ghx1EBRT9lP"
+      "uri": "spotify:track:60A89nvhQlFnmfoQ692FLY"
     },
     {
-      "timestamp": "2026-07-28T11:03:06.789753+02:00",
-      "artist": "Adam Port Feat Keinemusik, Stryv & Malachiii",
-      "title": "Move",
+      "timestamp": "2026-07-28T11:33:28.850562+02:00",
+      "artist": "Gabriel Rios",
+      "title": "Broad Daylight",
       "result": "primary_match",
-      "uri": "spotify:track:0scd3nh27AYTNXo0KHRmsG"
+      "uri": "spotify:track:5S8QeiTS2ehiXtzNDV2yR8"
     },
     {
-      "timestamp": "2026-07-28T11:03:07.572761+02:00",
-      "artist": "Kurt Vile",
-      "title": "Waking On A Pretty Day",
-      "result": "fallback_match",
-      "uri": "spotify:track:4cCoZML1dPIQxNjOwDmJGf"
+      "timestamp": "2026-07-28T11:33:29.394698+02:00",
+      "artist": "Daft Punk",
+      "title": "Around The World",
+      "result": "primary_match",
+      "uri": "spotify:track:1pKYYY0dkg23sQQXi0Q5zN"
     },
     {
-      "timestamp": "2026-07-28T11:03:08.078218+02:00",
-      "artist": "The Xx",
-      "title": "On Hold",
+      "timestamp": "2026-07-28T11:33:30.182682+02:00",
+      "artist": "Kaiser Chiefs",
+      "title": "Ruby",
       "result": "primary_match",
-      "uri": "spotify:track:5w3CRkbTWXfbYepIdFpGUN"
+      "uri": "spotify:track:2sgBTNHz9ckmqj3rx3ez4M"
     },
     {
-      "timestamp": "2026-07-28T11:03:08.561474+02:00",
-      "artist": "Charli Xcx",
-      "title": "Camera",
+      "timestamp": "2026-07-28T11:33:30.832204+02:00",
+      "artist": "Kids With Buns",
+      "title": "Car Crash",
       "result": "primary_match",
-      "uri": "spotify:track:1C95XJLGL9xyMlsES1uVDQ"
+      "uri": "spotify:track:3pZIEAyWZGj5vXa5wCFpoZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:31.238270+02:00",
+      "artist": "Frank Ocean",
+      "title": "Lost",
+      "result": "primary_match",
+      "uri": "spotify:track:3GZD6HmiNUhxXYf8Gch723"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:31.778677+02:00",
+      "artist": "Christine And The Queens",
+      "title": "Christine",
+      "result": "primary_match",
+      "uri": "spotify:track:6tNDVXXaYWsBd3Mqhfelvl"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:32.250520+02:00",
+      "artist": "Bleech 9:3",
+      "title": "Ceiling",
+      "result": "primary_match",
+      "uri": "spotify:track:60QJjKyBIKWUMapwet3wOg"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:32.650780+02:00",
+      "artist": "Alice Mae",
+      "title": "Some Girls",
+      "result": "primary_match",
+      "uri": "spotify:track:60A89nvhQlFnmfoQ692FLY"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:33.033934+02:00",
+      "artist": "Gabriel Rios",
+      "title": "Broad Daylight",
+      "result": "primary_match",
+      "uri": "spotify:track:5S8QeiTS2ehiXtzNDV2yR8"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:33.437760+02:00",
+      "artist": "Daft Punk",
+      "title": "Around The World",
+      "result": "primary_match",
+      "uri": "spotify:track:1pKYYY0dkg23sQQXi0Q5zN"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:33.954555+02:00",
+      "artist": "Kaiser Chiefs",
+      "title": "Ruby",
+      "result": "primary_match",
+      "uri": "spotify:track:2sgBTNHz9ckmqj3rx3ez4M"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:34.648917+02:00",
+      "artist": "Kids With Buns",
+      "title": "Car Crash",
+      "result": "primary_match",
+      "uri": "spotify:track:3pZIEAyWZGj5vXa5wCFpoZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:35.141244+02:00",
+      "artist": "Frank Ocean",
+      "title": "Lost",
+      "result": "primary_match",
+      "uri": "spotify:track:3GZD6HmiNUhxXYf8Gch723"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-28T11:03:05.361190+02:00",
-      "time": "10:26",
-      "artist": "Slayyyter",
-      "title": "Dance...",
-      "uri": "spotify:track:5rfOARz6QO73wPATyMtQQZ"
+      "timestamp": "2026-07-28T11:33:27.854117+02:00",
+      "time": "11:03",
+      "artist": "Christine And The Queens",
+      "title": "Christine",
+      "uri": "spotify:track:6tNDVXXaYWsBd3Mqhfelvl"
     },
     {
-      "timestamp": "2026-07-28T11:03:05.903358+02:00",
-      "time": "10:30",
-      "artist": "Diana Ross",
-      "title": "Upside Down",
-      "uri": "spotify:track:3pbtBomO4Zt5gGiqsYeiBH"
+      "timestamp": "2026-07-28T11:33:28.254689+02:00",
+      "time": "11:08",
+      "artist": "Bleech 9:3",
+      "title": "Ceiling",
+      "uri": "spotify:track:60QJjKyBIKWUMapwet3wOg"
     },
     {
-      "timestamp": "2026-07-28T11:03:06.533921+02:00",
-      "time": "10:36",
-      "artist": "Magnus",
-      "title": "Summer's Here",
-      "uri": "spotify:track:2kTRzrl2zO2ghx1EBRT9lP"
+      "timestamp": "2026-07-28T11:33:28.616251+02:00",
+      "time": "11:11",
+      "artist": "Alice Mae",
+      "title": "Some Girls",
+      "uri": "spotify:track:60A89nvhQlFnmfoQ692FLY"
     },
     {
-      "timestamp": "2026-07-28T11:03:07.003508+02:00",
-      "time": "10:40",
-      "artist": "Adam Port Feat Keinemusik, Stryv & Malachiii",
-      "title": "Move",
-      "uri": "spotify:track:0scd3nh27AYTNXo0KHRmsG"
+      "timestamp": "2026-07-28T11:33:29.038476+02:00",
+      "time": "11:13",
+      "artist": "Gabriel Rios",
+      "title": "Broad Daylight",
+      "uri": "spotify:track:5S8QeiTS2ehiXtzNDV2yR8"
     },
     {
-      "timestamp": "2026-07-28T11:03:07.799203+02:00",
-      "time": "10:43",
-      "artist": "Kurt Vile",
-      "title": "Waking On A Pretty Day",
-      "uri": "spotify:track:4cCoZML1dPIQxNjOwDmJGf"
+      "timestamp": "2026-07-28T11:33:29.760906+02:00",
+      "time": "11:17",
+      "artist": "Daft Punk",
+      "title": "Around The World",
+      "uri": "spotify:track:1pKYYY0dkg23sQQXi0Q5zN"
     },
     {
-      "timestamp": "2026-07-28T11:03:08.279308+02:00",
-      "time": "10:52",
-      "artist": "The Xx",
-      "title": "On Hold",
-      "uri": "spotify:track:5w3CRkbTWXfbYepIdFpGUN"
+      "timestamp": "2026-07-28T11:33:30.483408+02:00",
+      "time": "11:21",
+      "artist": "Kaiser Chiefs",
+      "title": "Ruby",
+      "uri": "spotify:track:2sgBTNHz9ckmqj3rx3ez4M"
     },
     {
-      "timestamp": "2026-07-28T11:03:08.778216+02:00",
-      "time": "10:56",
-      "artist": "Charli Xcx",
-      "title": "Camera",
-      "uri": "spotify:track:1C95XJLGL9xyMlsES1uVDQ"
+      "timestamp": "2026-07-28T11:33:30.993749+02:00",
+      "time": "11:28",
+      "artist": "Kids With Buns",
+      "title": "Car Crash",
+      "uri": "spotify:track:3pZIEAyWZGj5vXa5wCFpoZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:31.460049+02:00",
+      "time": "11:32",
+      "artist": "Frank Ocean",
+      "title": "Lost",
+      "uri": "spotify:track:3GZD6HmiNUhxXYf8Gch723"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:32.007067+02:00",
+      "time": "11:03",
+      "artist": "Christine And The Queens",
+      "title": "Christine",
+      "uri": "spotify:track:6tNDVXXaYWsBd3Mqhfelvl"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:32.452167+02:00",
+      "time": "11:08",
+      "artist": "Bleech 9:3",
+      "title": "Ceiling",
+      "uri": "spotify:track:60QJjKyBIKWUMapwet3wOg"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:32.823851+02:00",
+      "time": "11:11",
+      "artist": "Alice Mae",
+      "title": "Some Girls",
+      "uri": "spotify:track:60A89nvhQlFnmfoQ692FLY"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:33.230977+02:00",
+      "time": "11:13",
+      "artist": "Gabriel Rios",
+      "title": "Broad Daylight",
+      "uri": "spotify:track:5S8QeiTS2ehiXtzNDV2yR8"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:33.655617+02:00",
+      "time": "11:17",
+      "artist": "Daft Punk",
+      "title": "Around The World",
+      "uri": "spotify:track:1pKYYY0dkg23sQQXi0Q5zN"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:34.176339+02:00",
+      "time": "11:21",
+      "artist": "Kaiser Chiefs",
+      "title": "Ruby",
+      "uri": "spotify:track:2sgBTNHz9ckmqj3rx3ez4M"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:34.939628+02:00",
+      "time": "11:28",
+      "artist": "Kids With Buns",
+      "title": "Car Crash",
+      "uri": "spotify:track:3pZIEAyWZGj5vXa5wCFpoZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:35.462705+02:00",
+      "time": "11:32",
+      "artist": "Frank Ocean",
+      "title": "Lost",
+      "uri": "spotify:track:3GZD6HmiNUhxXYf8Gch723"
     }
   ],
   "skipped_tracks": [],

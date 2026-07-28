@@ -1,149 +1,261 @@
 {
-  "timestamp": "2026-07-28T11:03:24.700543+02:00",
+  "timestamp": "2026-07-28T11:33:58.875735+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-28T11:03:19.711219+02:00",
-      "artist": "Myles Smith",
-      "title": "Nice To Meet You",
+      "timestamp": "2026-07-28T11:33:50.822527+02:00",
+      "artist": "Gracie Abrams",
+      "title": "That's So True",
       "result": "primary_match",
-      "uri": "spotify:track:726SEjbF3ToEbYbn43gnxl"
+      "uri": "spotify:track:7ne4VBA60CxGM75vw0EYad"
     },
     {
-      "timestamp": "2026-07-28T11:03:20.215401+02:00",
-      "artist": "Milow",
-      "title": "You And Me (in My Pocket)",
+      "timestamp": "2026-07-28T11:33:51.244726+02:00",
+      "artist": "Cameron Whitcomb",
+      "title": "Kingdom Of Fear",
       "result": "primary_match",
-      "uri": "spotify:track:1aHRZ1RIqGFbuqDaiC5s6N"
+      "uri": "spotify:track:5NIrBJ64wXc8eZB317cmqZ"
     },
     {
-      "timestamp": "2026-07-28T11:03:20.711426+02:00",
-      "artist": "Nina Black Feat. Laud",
-      "title": "I Don't Know",
+      "timestamp": "2026-07-28T11:33:51.699642+02:00",
+      "artist": "Shawn Mendes & Camila Cabello",
+      "title": "Señorita",
       "result": "primary_match",
-      "uri": "spotify:track:1qwREk6DrT6AV25E2B7Xx5"
+      "uri": "spotify:track:0TK2YIli7K1leLovkQiNik"
     },
     {
-      "timestamp": "2026-07-28T11:03:21.243383+02:00",
-      "artist": "Katy Perry",
-      "title": "The One That Got Away",
+      "timestamp": "2026-07-28T11:33:52.163235+02:00",
+      "artist": "Berre",
+      "title": "Yesterday, Today, Tomorrow",
       "result": "primary_match",
-      "uri": "spotify:track:4uQY80TKE1u4ZQZQKHzVEi"
+      "uri": "spotify:track:2rz6LNSkIKcG1ulv67HNZZ"
     },
     {
-      "timestamp": "2026-07-28T11:03:22.106076+02:00",
-      "artist": "Shakira X Burna Boy",
-      "title": "Dai Dai",
-      "result": "fallback_match",
-      "uri": "spotify:track:0kosUz0jePvjiz4ctmR6wL"
+      "timestamp": "2026-07-28T11:33:52.655405+02:00",
+      "artist": "Camille",
+      "title": "Geen Tranen Meer Over",
+      "result": "primary_match",
+      "uri": "spotify:track:1SBBqkpgv93ITwS6tf7DGm"
     },
     {
-      "timestamp": "2026-07-28T11:03:22.637790+02:00",
-      "artist": "Mr. Belt & Wezol",
-      "title": "It's Not Right (but It's Ok)",
+      "timestamp": "2026-07-28T11:33:53.046750+02:00",
+      "artist": "David Guetta Feat. Kelly Rowland",
+      "title": "When Love Takes Over",
       "result": "primary_match",
-      "uri": "spotify:track:5OFVzqSeFxGpvDGyHvVeLj"
+      "uri": "spotify:track:0GWGZA5mxo9nHuSyrj70uo"
     },
     {
-      "timestamp": "2026-07-28T11:03:23.085800+02:00",
-      "artist": "Mika",
-      "title": "Relax, Take It Easy",
+      "timestamp": "2026-07-28T11:33:53.505086+02:00",
+      "artist": "Alex Warren",
+      "title": "Fever Dream",
       "result": "primary_match",
-      "uri": "spotify:track:0KM2y796j63t5RHhvRUxld"
+      "uri": "spotify:track:7ogpGbKc4Io6NCU6ydxXwZ"
     },
     {
-      "timestamp": "2026-07-28T11:03:23.569067+02:00",
-      "artist": "Max & Andy Grammer",
-      "title": "The Thing I Love",
+      "timestamp": "2026-07-28T11:33:54.191900+02:00",
+      "artist": "Lady Gaga",
+      "title": "Abracadabra",
       "result": "primary_match",
-      "uri": "spotify:track:4wsT99Vv3afkArA5SSHDsu"
+      "uri": "spotify:track:2LHNTC9QZxsL3nWpt8iaSR"
     },
     {
-      "timestamp": "2026-07-28T11:03:24.041625+02:00",
-      "artist": "Clean Bandit Feat. Jess Glynne",
-      "title": "Rather Be",
+      "timestamp": "2026-07-28T11:33:54.946272+02:00",
+      "artist": "Justin Timberlake",
+      "title": "Mirrors",
       "result": "primary_match",
-      "uri": "spotify:track:61dCUoMCg28qEBzrW6htYM"
+      "uri": "spotify:track:4rHZZAmHpZrA3iH5zx8frV"
     },
     {
-      "timestamp": "2026-07-28T11:03:24.492284+02:00",
-      "artist": "Henri Pfr",
-      "title": "Sola",
+      "timestamp": "2026-07-28T11:33:55.371227+02:00",
+      "artist": "Tomas Grey",
+      "title": "Rumors",
       "result": "primary_match",
-      "uri": "spotify:track:3WZl6OduOSkZdoeawfkqA8"
+      "uri": "spotify:track:4AHW7Q2TGKwfndbbQvjXmF"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:55.820479+02:00",
+      "artist": "Gracie Abrams",
+      "title": "That's So True",
+      "result": "primary_match",
+      "uri": "spotify:track:7ne4VBA60CxGM75vw0EYad"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:56.209070+02:00",
+      "artist": "Cameron Whitcomb",
+      "title": "Kingdom Of Fear",
+      "result": "primary_match",
+      "uri": "spotify:track:5NIrBJ64wXc8eZB317cmqZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:56.692345+02:00",
+      "artist": "Shawn Mendes & Camila Cabello",
+      "title": "Señorita",
+      "result": "primary_match",
+      "uri": "spotify:track:0TK2YIli7K1leLovkQiNik"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:57.040406+02:00",
+      "artist": "Berre",
+      "title": "Yesterday, Today, Tomorrow",
+      "result": "primary_match",
+      "uri": "spotify:track:2rz6LNSkIKcG1ulv67HNZZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:57.412912+02:00",
+      "artist": "Camille",
+      "title": "Geen Tranen Meer Over",
+      "result": "primary_match",
+      "uri": "spotify:track:1SBBqkpgv93ITwS6tf7DGm"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:57.801285+02:00",
+      "artist": "David Guetta Feat. Kelly Rowland",
+      "title": "When Love Takes Over",
+      "result": "primary_match",
+      "uri": "spotify:track:0GWGZA5mxo9nHuSyrj70uo"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:58.205351+02:00",
+      "artist": "Alex Warren",
+      "title": "Fever Dream",
+      "result": "primary_match",
+      "uri": "spotify:track:7ogpGbKc4Io6NCU6ydxXwZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:58.569142+02:00",
+      "artist": "Lady Gaga",
+      "title": "Abracadabra",
+      "result": "primary_match",
+      "uri": "spotify:track:2LHNTC9QZxsL3nWpt8iaSR"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-28T11:03:19.898157+02:00",
-      "time": "10:25",
-      "artist": "Myles Smith",
-      "title": "Nice To Meet You",
-      "uri": "spotify:track:726SEjbF3ToEbYbn43gnxl"
+      "timestamp": "2026-07-28T11:33:50.956662+02:00",
+      "time": "11:03",
+      "artist": "Gracie Abrams",
+      "title": "That's So True",
+      "uri": "spotify:track:7ne4VBA60CxGM75vw0EYad"
     },
     {
-      "timestamp": "2026-07-28T11:03:20.418782+02:00",
-      "time": "10:28",
-      "artist": "Milow",
-      "title": "You And Me (in My Pocket)",
-      "uri": "spotify:track:1aHRZ1RIqGFbuqDaiC5s6N"
+      "timestamp": "2026-07-28T11:33:51.373905+02:00",
+      "time": "11:06",
+      "artist": "Cameron Whitcomb",
+      "title": "Kingdom Of Fear",
+      "uri": "spotify:track:5NIrBJ64wXc8eZB317cmqZ"
     },
     {
-      "timestamp": "2026-07-28T11:03:20.923900+02:00",
-      "time": "10:32",
-      "artist": "Nina Black Feat. Laud",
-      "title": "I Don't Know",
-      "uri": "spotify:track:1qwREk6DrT6AV25E2B7Xx5"
+      "timestamp": "2026-07-28T11:33:51.912847+02:00",
+      "time": "11:08",
+      "artist": "Shawn Mendes & Camila Cabello",
+      "title": "Señorita",
+      "uri": "spotify:track:0TK2YIli7K1leLovkQiNik"
     },
     {
-      "timestamp": "2026-07-28T11:03:21.459121+02:00",
-      "time": "10:35",
-      "artist": "Katy Perry",
-      "title": "The One That Got Away",
-      "uri": "spotify:track:4uQY80TKE1u4ZQZQKHzVEi"
+      "timestamp": "2026-07-28T11:33:52.393042+02:00",
+      "time": "11:11",
+      "artist": "Berre",
+      "title": "Yesterday, Today, Tomorrow",
+      "uri": "spotify:track:2rz6LNSkIKcG1ulv67HNZZ"
     },
     {
-      "timestamp": "2026-07-28T11:03:22.325075+02:00",
-      "time": "10:40",
-      "artist": "Shakira X Burna Boy",
-      "title": "Dai Dai",
-      "uri": "spotify:track:0kosUz0jePvjiz4ctmR6wL"
+      "timestamp": "2026-07-28T11:33:52.788271+02:00",
+      "time": "11:15",
+      "artist": "Camille",
+      "title": "Geen Tranen Meer Over",
+      "uri": "spotify:track:1SBBqkpgv93ITwS6tf7DGm"
     },
     {
-      "timestamp": "2026-07-28T11:03:22.810507+02:00",
-      "time": "10:43",
-      "artist": "Mr. Belt & Wezol",
-      "title": "It's Not Right (but It's Ok)",
-      "uri": "spotify:track:5OFVzqSeFxGpvDGyHvVeLj"
+      "timestamp": "2026-07-28T11:33:53.171849+02:00",
+      "time": "11:18",
+      "artist": "David Guetta Feat. Kelly Rowland",
+      "title": "When Love Takes Over",
+      "uri": "spotify:track:0GWGZA5mxo9nHuSyrj70uo"
     },
     {
-      "timestamp": "2026-07-28T11:03:23.276217+02:00",
-      "time": "10:46",
-      "artist": "Mika",
-      "title": "Relax, Take It Easy",
-      "uri": "spotify:track:0KM2y796j63t5RHhvRUxld"
+      "timestamp": "2026-07-28T11:33:53.762693+02:00",
+      "time": "11:21",
+      "artist": "Alex Warren",
+      "title": "Fever Dream",
+      "uri": "spotify:track:7ogpGbKc4Io6NCU6ydxXwZ"
     },
     {
-      "timestamp": "2026-07-28T11:03:23.757129+02:00",
-      "time": "10:50",
-      "artist": "Max & Andy Grammer",
-      "title": "The Thing I Love",
-      "uri": "spotify:track:4wsT99Vv3afkArA5SSHDsu"
+      "timestamp": "2026-07-28T11:33:54.527006+02:00",
+      "time": "11:24",
+      "artist": "Lady Gaga",
+      "title": "Abracadabra",
+      "uri": "spotify:track:2LHNTC9QZxsL3nWpt8iaSR"
     },
     {
-      "timestamp": "2026-07-28T11:03:24.238638+02:00",
-      "time": "10:53",
-      "artist": "Clean Bandit Feat. Jess Glynne",
-      "title": "Rather Be",
-      "uri": "spotify:track:61dCUoMCg28qEBzrW6htYM"
+      "timestamp": "2026-07-28T11:33:55.084454+02:00",
+      "time": "11:27",
+      "artist": "Justin Timberlake",
+      "title": "Mirrors",
+      "uri": "spotify:track:4rHZZAmHpZrA3iH5zx8frV"
     },
     {
-      "timestamp": "2026-07-28T11:03:24.700145+02:00",
-      "time": "10:56",
-      "artist": "Henri Pfr",
-      "title": "Sola",
-      "uri": "spotify:track:3WZl6OduOSkZdoeawfkqA8"
+      "timestamp": "2026-07-28T11:33:55.550924+02:00",
+      "time": "11:32",
+      "artist": "Tomas Grey",
+      "title": "Rumors",
+      "uri": "spotify:track:4AHW7Q2TGKwfndbbQvjXmF"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:56.021404+02:00",
+      "time": "11:03",
+      "artist": "Gracie Abrams",
+      "title": "That's So True",
+      "uri": "spotify:track:7ne4VBA60CxGM75vw0EYad"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:56.336560+02:00",
+      "time": "11:06",
+      "artist": "Cameron Whitcomb",
+      "title": "Kingdom Of Fear",
+      "uri": "spotify:track:5NIrBJ64wXc8eZB317cmqZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:56.828874+02:00",
+      "time": "11:08",
+      "artist": "Shawn Mendes & Camila Cabello",
+      "title": "Señorita",
+      "uri": "spotify:track:0TK2YIli7K1leLovkQiNik"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:57.170012+02:00",
+      "time": "11:11",
+      "artist": "Berre",
+      "title": "Yesterday, Today, Tomorrow",
+      "uri": "spotify:track:2rz6LNSkIKcG1ulv67HNZZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:57.563348+02:00",
+      "time": "11:15",
+      "artist": "Camille",
+      "title": "Geen Tranen Meer Over",
+      "uri": "spotify:track:1SBBqkpgv93ITwS6tf7DGm"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:57.964748+02:00",
+      "time": "11:18",
+      "artist": "David Guetta Feat. Kelly Rowland",
+      "title": "When Love Takes Over",
+      "uri": "spotify:track:0GWGZA5mxo9nHuSyrj70uo"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:58.363060+02:00",
+      "time": "11:21",
+      "artist": "Alex Warren",
+      "title": "Fever Dream",
+      "uri": "spotify:track:7ogpGbKc4Io6NCU6ydxXwZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:33:58.875251+02:00",
+      "time": "11:24",
+      "artist": "Lady Gaga",
+      "title": "Abracadabra",
+      "uri": "spotify:track:2LHNTC9QZxsL3nWpt8iaSR"
     }
   ],
   "skipped_tracks": [],
