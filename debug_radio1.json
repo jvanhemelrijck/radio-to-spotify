@@ -1,121 +1,208 @@
 {
-  "timestamp": "2026-07-28T11:33:40.526545+02:00",
+  "timestamp": "2026-07-28T12:20:35.421372+02:00",
   "parsed_tracks": [],
-  "duplicates_removed": [],
+  "duplicates_removed": [
+    {
+      "timestamp": "2026-07-28T12:20:33.299695+02:00",
+      "artist": "Chef",
+      "title": "Chocolate Salty Balls",
+      "time": "10:03"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299741+02:00",
+      "artist": "Pete Rodriguez",
+      "title": "I Like It Like That",
+      "time": "10:16"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299748+02:00",
+      "artist": "Albert Hammond",
+      "title": "The Free Electric Band",
+      "time": "10:25"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299753+02:00",
+      "artist": "Bots",
+      "title": "Snotneus",
+      "time": "10:31"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299757+02:00",
+      "artist": "Toon Hermans",
+      "title": "24 Rozen",
+      "time": "10:43"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299763+02:00",
+      "artist": "Rusted Root",
+      "title": "Send Me On My Way",
+      "time": "10:56"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299767+02:00",
+      "artist": "Camille",
+      "title": "Le Festin",
+      "time": "11:02"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299769+02:00",
+      "artist": "Eminem",
+      "title": "Lose Yourself",
+      "time": "11:11"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299772+02:00",
+      "artist": "Fixkes",
+      "title": "Dardennen",
+      "time": "11:21"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299774+02:00",
+      "artist": "Queen",
+      "title": "The Show Must Go On",
+      "time": "11:31"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299776+02:00",
+      "artist": "Stef Bos",
+      "title": "Het Leven Moet Een Wals Zijn",
+      "time": "11:39"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299778+02:00",
+      "artist": "Elbow",
+      "title": "Lippy Kids (live At Werchter 2011)",
+      "time": "11:46"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299781+02:00",
+      "artist": "Absynthe Minded",
+      "title": "Papillon",
+      "time": "11:53"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299799+02:00",
+      "artist": "Chef",
+      "title": "Chocolate Salty Balls",
+      "time": "10:03"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299802+02:00",
+      "artist": "Pete Rodriguez",
+      "title": "I Like It Like That",
+      "time": "10:16"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299804+02:00",
+      "artist": "Albert Hammond",
+      "title": "The Free Electric Band",
+      "time": "10:25"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299806+02:00",
+      "artist": "Bots",
+      "title": "Snotneus",
+      "time": "10:31"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299809+02:00",
+      "artist": "Toon Hermans",
+      "title": "24 Rozen",
+      "time": "10:43"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299811+02:00",
+      "artist": "Rusted Root",
+      "title": "Send Me On My Way",
+      "time": "10:56"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299813+02:00",
+      "artist": "Camille",
+      "title": "Le Festin",
+      "time": "11:02"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299815+02:00",
+      "artist": "Eminem",
+      "title": "Lose Yourself",
+      "time": "11:11"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299817+02:00",
+      "artist": "Fixkes",
+      "title": "Dardennen",
+      "time": "11:21"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299819+02:00",
+      "artist": "Queen",
+      "title": "The Show Must Go On",
+      "time": "11:31"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299821+02:00",
+      "artist": "Stef Bos",
+      "title": "Het Leven Moet Een Wals Zijn",
+      "time": "11:39"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299823+02:00",
+      "artist": "Elbow",
+      "title": "Lippy Kids (live At Werchter 2011)",
+      "time": "11:46"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:33.299825+02:00",
+      "artist": "Absynthe Minded",
+      "title": "Papillon",
+      "time": "11:53"
+    }
+  ],
   "search_attempts": [
     {
-      "timestamp": "2026-07-28T11:33:37.123941+02:00",
-      "artist": "Camille",
-      "title": "Le Festin",
+      "timestamp": "2026-07-28T12:20:34.012830+02:00",
+      "artist": "Stef Bos",
+      "title": "Het Leven Moet Een Wals Zijn",
       "result": "primary_match",
-      "uri": "spotify:track:02JIdsrod3BYucThfUFDUX"
+      "uri": "spotify:track:4xZSbPsHDgqkIuYnnlsIT1"
     },
     {
-      "timestamp": "2026-07-28T11:33:37.636399+02:00",
-      "artist": "Eminem",
-      "title": "Lose Yourself",
+      "timestamp": "2026-07-28T12:20:34.500503+02:00",
+      "artist": "Elbow",
+      "title": "Lippy Kids (live At Werchter 2011)",
       "result": "primary_match",
-      "uri": "spotify:track:5Z01UMMf7V1o0MzF86s6WJ"
+      "uri": "spotify:track:47ddMlCETAAZAHo8cxt9XD"
     },
     {
-      "timestamp": "2026-07-28T11:33:38.234342+02:00",
-      "artist": "Fixkes",
-      "title": "Dardennen",
+      "timestamp": "2026-07-28T12:20:35.177559+02:00",
+      "artist": "Absynthe Minded",
+      "title": "Papillon",
       "result": "primary_match",
-      "uri": "spotify:track:2QulO5nLLcKNyz2CGPx5qd"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:38.675847+02:00",
-      "artist": "Queen",
-      "title": "The Show Must Go On",
-      "result": "primary_match",
-      "uri": "spotify:track:4GHk8YtewHGbk6HsVJ0mcT"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:39.034864+02:00",
-      "artist": "Camille",
-      "title": "Le Festin",
-      "result": "primary_match",
-      "uri": "spotify:track:02JIdsrod3BYucThfUFDUX"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:39.385254+02:00",
-      "artist": "Eminem",
-      "title": "Lose Yourself",
-      "result": "primary_match",
-      "uri": "spotify:track:5Z01UMMf7V1o0MzF86s6WJ"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:39.705357+02:00",
-      "artist": "Fixkes",
-      "title": "Dardennen",
-      "result": "primary_match",
-      "uri": "spotify:track:2QulO5nLLcKNyz2CGPx5qd"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:40.228641+02:00",
-      "artist": "Queen",
-      "title": "The Show Must Go On",
-      "result": "primary_match",
-      "uri": "spotify:track:4GHk8YtewHGbk6HsVJ0mcT"
+      "uri": "spotify:track:0fKzy9SjCJ1prFG3YFeGqj"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-28T11:33:37.397234+02:00",
-      "time": "11:02",
-      "artist": "Camille",
-      "title": "Le Festin",
-      "uri": "spotify:track:02JIdsrod3BYucThfUFDUX"
+      "timestamp": "2026-07-28T12:20:34.181444+02:00",
+      "time": "11:39",
+      "artist": "Stef Bos",
+      "title": "Het Leven Moet Een Wals Zijn",
+      "uri": "spotify:track:4xZSbPsHDgqkIuYnnlsIT1"
     },
     {
-      "timestamp": "2026-07-28T11:33:37.782689+02:00",
-      "time": "11:11",
-      "artist": "Eminem",
-      "title": "Lose Yourself",
-      "uri": "spotify:track:5Z01UMMf7V1o0MzF86s6WJ"
+      "timestamp": "2026-07-28T12:20:34.897983+02:00",
+      "time": "11:46",
+      "artist": "Elbow",
+      "title": "Lippy Kids (live At Werchter 2011)",
+      "uri": "spotify:track:47ddMlCETAAZAHo8cxt9XD"
     },
     {
-      "timestamp": "2026-07-28T11:33:38.429851+02:00",
-      "time": "11:21",
-      "artist": "Fixkes",
-      "title": "Dardennen",
-      "uri": "spotify:track:2QulO5nLLcKNyz2CGPx5qd"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:38.833989+02:00",
-      "time": "11:31",
-      "artist": "Queen",
-      "title": "The Show Must Go On",
-      "uri": "spotify:track:4GHk8YtewHGbk6HsVJ0mcT"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:39.177163+02:00",
-      "time": "11:02",
-      "artist": "Camille",
-      "title": "Le Festin",
-      "uri": "spotify:track:02JIdsrod3BYucThfUFDUX"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:39.505853+02:00",
-      "time": "11:11",
-      "artist": "Eminem",
-      "title": "Lose Yourself",
-      "uri": "spotify:track:5Z01UMMf7V1o0MzF86s6WJ"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:39.984244+02:00",
-      "time": "11:21",
-      "artist": "Fixkes",
-      "title": "Dardennen",
-      "uri": "spotify:track:2QulO5nLLcKNyz2CGPx5qd"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:40.526187+02:00",
-      "time": "11:31",
-      "artist": "Queen",
-      "title": "The Show Must Go On",
-      "uri": "spotify:track:4GHk8YtewHGbk6HsVJ0mcT"
+      "timestamp": "2026-07-28T12:20:35.421009+02:00",
+      "time": "11:53",
+      "artist": "Absynthe Minded",
+      "title": "Papillon",
+      "uri": "spotify:track:0fKzy9SjCJ1prFG3YFeGqj"
     }
   ],
   "skipped_tracks": [],

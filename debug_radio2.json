@@ -1,233 +1,296 @@
 {
-  "timestamp": "2026-07-28T11:33:49.174810+02:00",
+  "timestamp": "2026-07-28T12:20:41.325374+02:00",
   "parsed_tracks": [],
-  "duplicates_removed": [],
+  "duplicates_removed": [
+    {
+      "timestamp": "2026-07-28T12:20:36.283371+02:00",
+      "artist": "Berre",
+      "title": "Yesterday, Today, Tomorrow",
+      "time": "11:07"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283385+02:00",
+      "artist": "Will Tura",
+      "title": "De Noorderwind",
+      "time": "11:12"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283389+02:00",
+      "artist": "João Neto & Frederico",
+      "title": "Lê Lê Lê",
+      "time": "11:15"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283391+02:00",
+      "artist": "Roxy Music",
+      "title": "More Than This",
+      "time": "11:18"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283394+02:00",
+      "artist": "Lauren Spencer-smith",
+      "title": "Fingers Crossed",
+      "time": "11:25"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283396+02:00",
+      "artist": "Clouseau",
+      "title": "Dat Ze De Mooiste Is",
+      "time": "11:28"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283398+02:00",
+      "artist": "The Three Degrees",
+      "title": "Dirty Ol' Man",
+      "time": "11:32"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283400+02:00",
+      "artist": "U2",
+      "title": "City Of Blinding Lights",
+      "time": "11:38"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283402+02:00",
+      "artist": "Lene Marlin",
+      "title": "Sitting Down Here",
+      "time": "11:42"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283405+02:00",
+      "artist": "Aaron Blommaert & Zoë Livay",
+      "title": "Tranen Van Goud",
+      "time": "11:50"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283407+02:00",
+      "artist": "Billy Joel",
+      "title": "Don't Ask Me Why",
+      "time": "11:52"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283410+02:00",
+      "artist": "Jonas Blue Feat. William Singe",
+      "title": "Mama",
+      "time": "11:55"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283412+02:00",
+      "artist": "Rick James",
+      "title": "Super Freak",
+      "time": "12:06"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283414+02:00",
+      "artist": "Sam Gooris",
+      "title": "Rak!!",
+      "time": "12:10"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283433+02:00",
+      "artist": "Berre",
+      "title": "Yesterday, Today, Tomorrow",
+      "time": "11:07"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283436+02:00",
+      "artist": "Will Tura",
+      "title": "De Noorderwind",
+      "time": "11:12"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283439+02:00",
+      "artist": "João Neto & Frederico",
+      "title": "Lê Lê Lê",
+      "time": "11:15"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283441+02:00",
+      "artist": "Roxy Music",
+      "title": "More Than This",
+      "time": "11:18"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283443+02:00",
+      "artist": "Lauren Spencer-smith",
+      "title": "Fingers Crossed",
+      "time": "11:25"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283445+02:00",
+      "artist": "Clouseau",
+      "title": "Dat Ze De Mooiste Is",
+      "time": "11:28"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283447+02:00",
+      "artist": "The Three Degrees",
+      "title": "Dirty Ol' Man",
+      "time": "11:32"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283449+02:00",
+      "artist": "U2",
+      "title": "City Of Blinding Lights",
+      "time": "11:38"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283451+02:00",
+      "artist": "Lene Marlin",
+      "title": "Sitting Down Here",
+      "time": "11:42"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283454+02:00",
+      "artist": "Aaron Blommaert & Zoë Livay",
+      "title": "Tranen Van Goud",
+      "time": "11:50"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283456+02:00",
+      "artist": "Billy Joel",
+      "title": "Don't Ask Me Why",
+      "time": "11:52"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283458+02:00",
+      "artist": "Jonas Blue Feat. William Singe",
+      "title": "Mama",
+      "time": "11:55"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283460+02:00",
+      "artist": "Rick James",
+      "title": "Super Freak",
+      "time": "12:06"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283462+02:00",
+      "artist": "Sam Gooris",
+      "title": "Rak!!",
+      "time": "12:10"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:36.283464+02:00",
+      "artist": "Pink",
+      "title": "What About Us",
+      "time": "12:15"
+    }
+  ],
   "search_attempts": [
     {
-      "timestamp": "2026-07-28T11:33:41.769157+02:00",
-      "artist": "Seal",
-      "title": "Crazy",
+      "timestamp": "2026-07-28T12:20:37.190410+02:00",
+      "artist": "U2",
+      "title": "City Of Blinding Lights",
       "result": "primary_match",
-      "uri": "spotify:track:6Vz7vzOpCwKeSQlfViibuY"
+      "uri": "spotify:track:2R3wzFFjNYc1z3PSoO8FNV"
     },
     {
-      "timestamp": "2026-07-28T11:33:42.323107+02:00",
-      "artist": "Berre",
-      "title": "Yesterday, Today, Tomorrow",
+      "timestamp": "2026-07-28T12:20:37.739249+02:00",
+      "artist": "Lene Marlin",
+      "title": "Sitting Down Here",
       "result": "primary_match",
-      "uri": "spotify:track:2rz6LNSkIKcG1ulv67HNZZ"
+      "uri": "spotify:track:0hoXfhEx8tdTXjWFJEtroJ"
     },
     {
-      "timestamp": "2026-07-28T11:33:42.777273+02:00",
-      "artist": "Will Tura",
-      "title": "De Noorderwind",
+      "timestamp": "2026-07-28T12:20:38.213806+02:00",
+      "artist": "Aaron Blommaert & Zoë Livay",
+      "title": "Tranen Van Goud",
       "result": "primary_match",
-      "uri": "spotify:track:6mFwUUdJUq7XPwDQktwkXM"
+      "uri": "spotify:track:0Ekq35nZ7eaVURu300F09s"
     },
     {
-      "timestamp": "2026-07-28T11:33:43.195687+02:00",
-      "artist": "João Neto & Frederico",
-      "title": "Lê Lê Lê",
+      "timestamp": "2026-07-28T12:20:38.883751+02:00",
+      "artist": "Billy Joel",
+      "title": "Don't Ask Me Why",
       "result": "primary_match",
-      "uri": "spotify:track:16TxxjFCOJOM9Y5c045IsA"
+      "uri": "spotify:track:6g4vHtdGqD5eEgpf7nKISk"
     },
     {
-      "timestamp": "2026-07-28T11:33:43.740804+02:00",
-      "artist": "Roxy Music",
-      "title": "More Than This",
+      "timestamp": "2026-07-28T12:20:39.411921+02:00",
+      "artist": "Jonas Blue Feat. William Singe",
+      "title": "Mama",
       "result": "primary_match",
-      "uri": "spotify:track:6N7gPTru90HYLRUIVDQ185"
+      "uri": "spotify:track:47OVNnZJzIkrsEiZ4n187p"
     },
     {
-      "timestamp": "2026-07-28T11:33:44.154511+02:00",
-      "artist": "Lauren Spencer-smith",
-      "title": "Fingers Crossed",
+      "timestamp": "2026-07-28T12:20:39.927278+02:00",
+      "artist": "Rick James",
+      "title": "Super Freak",
       "result": "primary_match",
-      "uri": "spotify:track:4wH7ZoqgETaACS9BlUkvuY"
+      "uri": "spotify:track:2dCmGcEOQrMQhMMS8Vj7Ca"
     },
     {
-      "timestamp": "2026-07-28T11:33:44.754928+02:00",
-      "artist": "Clouseau",
-      "title": "Dat Ze De Mooiste Is",
+      "timestamp": "2026-07-28T12:20:40.553236+02:00",
+      "artist": "Sam Gooris",
+      "title": "Rak!!",
       "result": "primary_match",
-      "uri": "spotify:track:59thhwWuQA2K3B5jLfLJUY"
+      "uri": "spotify:track:5yS0FqCYezfcds628jc1AE"
     },
     {
-      "timestamp": "2026-07-28T11:33:45.160769+02:00",
-      "artist": "The Three Degrees",
-      "title": "Dirty Ol' Man",
+      "timestamp": "2026-07-28T12:20:41.097643+02:00",
+      "artist": "Pink",
+      "title": "What About Us",
       "result": "primary_match",
-      "uri": "spotify:track:2svNxzjcNhy1U9JhaxAaQa"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:45.567374+02:00",
-      "artist": "Seal",
-      "title": "Crazy",
-      "result": "primary_match",
-      "uri": "spotify:track:6Vz7vzOpCwKeSQlfViibuY"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:45.911247+02:00",
-      "artist": "Berre",
-      "title": "Yesterday, Today, Tomorrow",
-      "result": "primary_match",
-      "uri": "spotify:track:2rz6LNSkIKcG1ulv67HNZZ"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:46.352697+02:00",
-      "artist": "Will Tura",
-      "title": "De Noorderwind",
-      "result": "primary_match",
-      "uri": "spotify:track:6mFwUUdJUq7XPwDQktwkXM"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:46.948815+02:00",
-      "artist": "João Neto & Frederico",
-      "title": "Lê Lê Lê",
-      "result": "primary_match",
-      "uri": "spotify:track:16TxxjFCOJOM9Y5c045IsA"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:47.627615+02:00",
-      "artist": "Roxy Music",
-      "title": "More Than This",
-      "result": "primary_match",
-      "uri": "spotify:track:6N7gPTru90HYLRUIVDQ185"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:48.075612+02:00",
-      "artist": "Lauren Spencer-smith",
-      "title": "Fingers Crossed",
-      "result": "primary_match",
-      "uri": "spotify:track:4wH7ZoqgETaACS9BlUkvuY"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:48.529999+02:00",
-      "artist": "Clouseau",
-      "title": "Dat Ze De Mooiste Is",
-      "result": "primary_match",
-      "uri": "spotify:track:59thhwWuQA2K3B5jLfLJUY"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:49.036208+02:00",
-      "artist": "The Three Degrees",
-      "title": "Dirty Ol' Man",
-      "result": "primary_match",
-      "uri": "spotify:track:2svNxzjcNhy1U9JhaxAaQa"
+      "uri": "spotify:track:0Qh38w01QRXK6KHIv0e3hb"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-28T11:33:42.067459+02:00",
-      "time": "11:02",
-      "artist": "Seal",
-      "title": "Crazy",
-      "uri": "spotify:track:6Vz7vzOpCwKeSQlfViibuY"
+      "timestamp": "2026-07-28T12:20:37.439845+02:00",
+      "time": "11:38",
+      "artist": "U2",
+      "title": "City Of Blinding Lights",
+      "uri": "spotify:track:2R3wzFFjNYc1z3PSoO8FNV"
     },
     {
-      "timestamp": "2026-07-28T11:33:42.538386+02:00",
-      "time": "11:07",
-      "artist": "Berre",
-      "title": "Yesterday, Today, Tomorrow",
-      "uri": "spotify:track:2rz6LNSkIKcG1ulv67HNZZ"
+      "timestamp": "2026-07-28T12:20:37.908964+02:00",
+      "time": "11:42",
+      "artist": "Lene Marlin",
+      "title": "Sitting Down Here",
+      "uri": "spotify:track:0hoXfhEx8tdTXjWFJEtroJ"
     },
     {
-      "timestamp": "2026-07-28T11:33:42.981528+02:00",
-      "time": "11:12",
-      "artist": "Will Tura",
-      "title": "De Noorderwind",
-      "uri": "spotify:track:6mFwUUdJUq7XPwDQktwkXM"
+      "timestamp": "2026-07-28T12:20:38.427918+02:00",
+      "time": "11:50",
+      "artist": "Aaron Blommaert & Zoë Livay",
+      "title": "Tranen Van Goud",
+      "uri": "spotify:track:0Ekq35nZ7eaVURu300F09s"
     },
     {
-      "timestamp": "2026-07-28T11:33:43.427043+02:00",
-      "time": "11:15",
-      "artist": "João Neto & Frederico",
-      "title": "Lê Lê Lê",
-      "uri": "spotify:track:16TxxjFCOJOM9Y5c045IsA"
+      "timestamp": "2026-07-28T12:20:39.123630+02:00",
+      "time": "11:52",
+      "artist": "Billy Joel",
+      "title": "Don't Ask Me Why",
+      "uri": "spotify:track:6g4vHtdGqD5eEgpf7nKISk"
     },
     {
-      "timestamp": "2026-07-28T11:33:43.869333+02:00",
-      "time": "11:18",
-      "artist": "Roxy Music",
-      "title": "More Than This",
-      "uri": "spotify:track:6N7gPTru90HYLRUIVDQ185"
+      "timestamp": "2026-07-28T12:20:39.632234+02:00",
+      "time": "11:55",
+      "artist": "Jonas Blue Feat. William Singe",
+      "title": "Mama",
+      "uri": "spotify:track:47OVNnZJzIkrsEiZ4n187p"
     },
     {
-      "timestamp": "2026-07-28T11:33:44.398624+02:00",
-      "time": "11:25",
-      "artist": "Lauren Spencer-smith",
-      "title": "Fingers Crossed",
-      "uri": "spotify:track:4wH7ZoqgETaACS9BlUkvuY"
+      "timestamp": "2026-07-28T12:20:40.161830+02:00",
+      "time": "12:06",
+      "artist": "Rick James",
+      "title": "Super Freak",
+      "uri": "spotify:track:2dCmGcEOQrMQhMMS8Vj7Ca"
     },
     {
-      "timestamp": "2026-07-28T11:33:44.884813+02:00",
-      "time": "11:28",
-      "artist": "Clouseau",
-      "title": "Dat Ze De Mooiste Is",
-      "uri": "spotify:track:59thhwWuQA2K3B5jLfLJUY"
+      "timestamp": "2026-07-28T12:20:40.765784+02:00",
+      "time": "12:10",
+      "artist": "Sam Gooris",
+      "title": "Rak!!",
+      "uri": "spotify:track:5yS0FqCYezfcds628jc1AE"
     },
     {
-      "timestamp": "2026-07-28T11:33:45.308995+02:00",
-      "time": "11:32",
-      "artist": "The Three Degrees",
-      "title": "Dirty Ol' Man",
-      "uri": "spotify:track:2svNxzjcNhy1U9JhaxAaQa"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:45.726298+02:00",
-      "time": "11:02",
-      "artist": "Seal",
-      "title": "Crazy",
-      "uri": "spotify:track:6Vz7vzOpCwKeSQlfViibuY"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:46.136704+02:00",
-      "time": "11:07",
-      "artist": "Berre",
-      "title": "Yesterday, Today, Tomorrow",
-      "uri": "spotify:track:2rz6LNSkIKcG1ulv67HNZZ"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:46.531216+02:00",
-      "time": "11:12",
-      "artist": "Will Tura",
-      "title": "De Noorderwind",
-      "uri": "spotify:track:6mFwUUdJUq7XPwDQktwkXM"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:47.298782+02:00",
-      "time": "11:15",
-      "artist": "João Neto & Frederico",
-      "title": "Lê Lê Lê",
-      "uri": "spotify:track:16TxxjFCOJOM9Y5c045IsA"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:47.840723+02:00",
-      "time": "11:18",
-      "artist": "Roxy Music",
-      "title": "More Than This",
-      "uri": "spotify:track:6N7gPTru90HYLRUIVDQ185"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:48.310826+02:00",
-      "time": "11:25",
-      "artist": "Lauren Spencer-smith",
-      "title": "Fingers Crossed",
-      "uri": "spotify:track:4wH7ZoqgETaACS9BlUkvuY"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:48.777236+02:00",
-      "time": "11:28",
-      "artist": "Clouseau",
-      "title": "Dat Ze De Mooiste Is",
-      "uri": "spotify:track:59thhwWuQA2K3B5jLfLJUY"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:49.174319+02:00",
-      "time": "11:32",
-      "artist": "The Three Degrees",
-      "title": "Dirty Ol' Man",
-      "uri": "spotify:track:2svNxzjcNhy1U9JhaxAaQa"
+      "timestamp": "2026-07-28T12:20:41.324993+02:00",
+      "time": "12:15",
+      "artist": "Pink",
+      "title": "What About Us",
+      "uri": "spotify:track:0Qh38w01QRXK6KHIv0e3hb"
     }
   ],
   "skipped_tracks": [],

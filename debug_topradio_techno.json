@@ -1,0 +1,400 @@
+{
+  "timestamp": "2026-07-28T12:22:17.828670+02:00",
+  "parsed_tracks": [],
+  "duplicates_removed": [],
+  "search_attempts": [
+    {
+      "timestamp": "2026-07-28T12:22:00.903448+02:00",
+      "artist": "DJSM",
+      "title": "Mirage",
+      "result": "primary_match",
+      "uri": "spotify:track:3McrQoWYs6qGmuWEAVnRSJ"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:01.629789+02:00",
+      "artist": "Wehbba",
+      "title": "Eclipse (Edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:337FquH65u5cJodpFIlXGw"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:02.245560+02:00",
+      "artist": "Monika Kruse",
+      "title": "Flashback 98 (edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:02.487001+02:00",
+      "artist": "Portex",
+      "title": "Feel the Adrenaline",
+      "result": "primary_match",
+      "uri": "spotify:track:2g7Gvehd0sONBMDMdcy4rU"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:03.145543+02:00",
+      "artist": "Beico & Beico & Mt93",
+      "title": "Let There Be Dark (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:4vxw2mZztHne7TYwWp9OYH"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:03.919018+02:00",
+      "artist": "CJ Bolland & The Advent",
+      "title": "Camargue 2019 (Enrico Sangiuliano Remix) (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:1T3cZR53E4yjWj3ajLUnp7"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:04.469339+02:00",
+      "artist": "KX CHR",
+      "title": "Do You Wanna Dance",
+      "result": "primary_match",
+      "uri": "spotify:track:1zwS4CGOFobHqCrBx7eZHD"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:05.127584+02:00",
+      "artist": "Layton Giordani",
+      "title": "Hyper World (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:3H7hptQFtL7iXciB4x4tK4"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:05.545534+02:00",
+      "artist": "Cherrymoon Trax",
+      "title": "The House Of House (Thomas Schumacher Remix) (Edit)",
+      "result": "primary_match",
+      "uri": "spotify:track:1UN3DFFvyqOcKgyNmPguO0"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:06.015896+02:00",
+      "artist": "Amelie Lens",
+      "title": "You and Me",
+      "result": "primary_match",
+      "uri": "spotify:track:1kPpH3kiyqYbe0dngvauGT"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:06.776188+02:00",
+      "artist": "Enrico Sangiuliano",
+      "title": "Moon Rocks (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:3rO5wK2lERmTfcyMesnKzP"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:07.294895+02:00",
+      "artist": "Charlotte de Witte",
+      "title": "The Heads That Know (feat. Comma Dee) (edit)",
+      "result": "primary_match",
+      "uri": "spotify:track:3XGFglovox9bVFGGxrbN2P"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:08.187896+02:00",
+      "artist": "VanNood & Dew & Ashes",
+      "title": "Arrival (edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:08.478058+02:00",
+      "artist": "Reinier Zonneveld",
+      "title": "Eating Concrete",
+      "result": "primary_match",
+      "uri": "spotify:track:48jCzxsRfT2J9TKPFG0yA5"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:09.045644+02:00",
+      "artist": "LUCRE",
+      "title": "Infinite Attraction",
+      "result": "primary_match",
+      "uri": "spotify:track:1M9mLvhpRsonEmpJTwIW0L"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:09.598362+02:00",
+      "artist": "R3PEAT",
+      "title": "Mystery of Life",
+      "result": "primary_match",
+      "uri": "spotify:track:4ff2c8HURoTzU0Vcj76IaS"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:10.321272+02:00",
+      "artist": "Spektre",
+      "title": "Carnival of Souls (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:0hu8jHiCsQgCRdwy17r6jQ"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:10.839120+02:00",
+      "artist": "Electric Universe & Faders",
+      "title": "Calling for Peace",
+      "result": "primary_match",
+      "uri": "spotify:track:4buW4ERMvr8u1QTG2k9Jl5"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:11.361901+02:00",
+      "artist": "Hinborq",
+      "title": "Take Me to Nirvana",
+      "result": "primary_match",
+      "uri": "spotify:track:5uod1mfGxtO5XZBfPXr28K"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:12.161787+02:00",
+      "artist": "dubspeeka",
+      "title": "Mod 3 (Hardspace Mix) (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:3m5v1XHf8K1QPL6vwPJxcT"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:12.832669+02:00",
+      "artist": "Space 92",
+      "title": "Offbeat",
+      "result": "primary_match",
+      "uri": "spotify:track:4rGkLTgvTSnxAPy2wv3YRW"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:13.729400+02:00",
+      "artist": "Rdlf",
+      "title": "Venom (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:3zumKbS5jdmPSupwsxY7gP"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:14.457994+02:00",
+      "artist": "Sam Paganini",
+      "title": "Rave (Edit)",
+      "result": "primary_match",
+      "uri": "spotify:track:4y7tggSDJwQ33HRuzpyH9L"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:15.195948+02:00",
+      "artist": "Lilly Palmer",
+      "title": "Listen To Me (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:3mqdYatoEy6zgEC68Cp5rw"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:15.662663+02:00",
+      "artist": "METODI",
+      "title": "Flow With Me",
+      "result": "primary_match",
+      "uri": "spotify:track:6X46ChKJJ1806YyCKcU1vq"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:16.137145+02:00",
+      "artist": "ZHU",
+      "title": "Faded (Blacklizt Version) [HNTR Remix]",
+      "result": "primary_match",
+      "uri": "spotify:track:3NWERP0Tt6CTnBp86jFRxB"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:16.890883+02:00",
+      "artist": "Kai Tracid & Tom Wax & A*S*Y*S",
+      "title": "Freedom of Expression (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:027549yWqZS7y50vkB787P"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:17.660695+02:00",
+      "artist": "Alex Stein",
+      "title": "Bonfire (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:0sulthXu3mLezkNzmySMF9"
+    }
+  ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-07-28T12:22:01.080904+02:00",
+      "time": "08:22",
+      "artist": "DJSM",
+      "title": "Mirage",
+      "uri": "spotify:track:3McrQoWYs6qGmuWEAVnRSJ"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:01.797251+02:00",
+      "time": "08:25",
+      "artist": "Wehbba",
+      "title": "Eclipse (Edit)",
+      "uri": "spotify:track:337FquH65u5cJodpFIlXGw"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:02.663976+02:00",
+      "time": "08:32",
+      "artist": "Portex",
+      "title": "Feel the Adrenaline",
+      "uri": "spotify:track:2g7Gvehd0sONBMDMdcy4rU"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:03.338926+02:00",
+      "time": "08:38",
+      "artist": "Beico & Beico & Mt93",
+      "title": "Let There Be Dark (edit)",
+      "uri": "spotify:track:4vxw2mZztHne7TYwWp9OYH"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:04.190177+02:00",
+      "time": "08:42",
+      "artist": "CJ Bolland & The Advent",
+      "title": "Camargue 2019 (Enrico Sangiuliano Remix) (edit)",
+      "uri": "spotify:track:1T3cZR53E4yjWj3ajLUnp7"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:04.631013+02:00",
+      "time": "08:47",
+      "artist": "KX CHR",
+      "title": "Do You Wanna Dance",
+      "uri": "spotify:track:1zwS4CGOFobHqCrBx7eZHD"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:05.308235+02:00",
+      "time": "08:52",
+      "artist": "Layton Giordani",
+      "title": "Hyper World (edit)",
+      "uri": "spotify:track:3H7hptQFtL7iXciB4x4tK4"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:05.726791+02:00",
+      "time": "08:56",
+      "artist": "Cherrymoon Trax",
+      "title": "The House Of House (Thomas Schumacher Remix) (Edit)",
+      "uri": "spotify:track:1UN3DFFvyqOcKgyNmPguO0"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:06.191548+02:00",
+      "time": "09:00",
+      "artist": "Amelie Lens",
+      "title": "You and Me",
+      "uri": "spotify:track:1kPpH3kiyqYbe0dngvauGT"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:07.001408+02:00",
+      "time": "09:03",
+      "artist": "Enrico Sangiuliano",
+      "title": "Moon Rocks (edit)",
+      "uri": "spotify:track:3rO5wK2lERmTfcyMesnKzP"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:07.533693+02:00",
+      "time": "09:07",
+      "artist": "Charlotte de Witte",
+      "title": "The Heads That Know (feat. Comma Dee) (edit)",
+      "uri": "spotify:track:3XGFglovox9bVFGGxrbN2P"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:08.703562+02:00",
+      "time": "09:15",
+      "artist": "Reinier Zonneveld",
+      "title": "Eating Concrete",
+      "uri": "spotify:track:48jCzxsRfT2J9TKPFG0yA5"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:09.298272+02:00",
+      "time": "09:19",
+      "artist": "LUCRE",
+      "title": "Infinite Attraction",
+      "uri": "spotify:track:1M9mLvhpRsonEmpJTwIW0L"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:09.761326+02:00",
+      "time": "09:24",
+      "artist": "R3PEAT",
+      "title": "Mystery of Life",
+      "uri": "spotify:track:4ff2c8HURoTzU0Vcj76IaS"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:10.536878+02:00",
+      "time": "09:28",
+      "artist": "Spektre",
+      "title": "Carnival of Souls (edit)",
+      "uri": "spotify:track:0hu8jHiCsQgCRdwy17r6jQ"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:11.031497+02:00",
+      "time": "09:32",
+      "artist": "Electric Universe & Faders",
+      "title": "Calling for Peace",
+      "uri": "spotify:track:4buW4ERMvr8u1QTG2k9Jl5"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:11.609976+02:00",
+      "time": "09:41",
+      "artist": "Hinborq",
+      "title": "Take Me to Nirvana",
+      "uri": "spotify:track:5uod1mfGxtO5XZBfPXr28K"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:12.511894+02:00",
+      "time": "09:45",
+      "artist": "dubspeeka",
+      "title": "Mod 3 (Hardspace Mix) (edit)",
+      "uri": "spotify:track:3m5v1XHf8K1QPL6vwPJxcT"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:13.060806+02:00",
+      "time": "09:49",
+      "artist": "Space 92",
+      "title": "Offbeat",
+      "uri": "spotify:track:4rGkLTgvTSnxAPy2wv3YRW"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:13.935791+02:00",
+      "time": "09:52",
+      "artist": "Rdlf",
+      "title": "Venom (edit)",
+      "uri": "spotify:track:3zumKbS5jdmPSupwsxY7gP"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:14.619274+02:00",
+      "time": "09:56",
+      "artist": "Sam Paganini",
+      "title": "Rave (Edit)",
+      "uri": "spotify:track:4y7tggSDJwQ33HRuzpyH9L"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:15.368092+02:00",
+      "time": "10:00",
+      "artist": "Lilly Palmer",
+      "title": "Listen To Me (edit)",
+      "uri": "spotify:track:3mqdYatoEy6zgEC68Cp5rw"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:15.902411+02:00",
+      "time": "10:04",
+      "artist": "METODI",
+      "title": "Flow With Me",
+      "uri": "spotify:track:6X46ChKJJ1806YyCKcU1vq"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:16.350431+02:00",
+      "time": "10:09",
+      "artist": "ZHU",
+      "title": "Faded (Blacklizt Version) [HNTR Remix]",
+      "uri": "spotify:track:3NWERP0Tt6CTnBp86jFRxB"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:17.085396+02:00",
+      "time": "10:12",
+      "artist": "Kai Tracid & Tom Wax & A*S*Y*S",
+      "title": "Freedom of Expression (edit)",
+      "uri": "spotify:track:027549yWqZS7y50vkB787P"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:17.828426+02:00",
+      "time": "10:17",
+      "artist": "Alex Stein",
+      "title": "Bonfire (edit)",
+      "uri": "spotify:track:0sulthXu3mLezkNzmySMF9"
+    }
+  ],
+  "skipped_tracks": [
+    {
+      "timestamp": "2026-07-28T12:22:02.246082+02:00",
+      "artist": "Monika Kruse",
+      "title": "Flashback 98 (edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-28T12:22:08.188506+02:00",
+      "artist": "VanNood & Dew & Ashes",
+      "title": "Arrival (edit)",
+      "reason": "spotify_not_found"
+    }
+  ],
+  "errors": []
+}

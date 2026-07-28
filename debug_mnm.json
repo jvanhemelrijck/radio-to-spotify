@@ -1,261 +1,328 @@
 {
-  "timestamp": "2026-07-28T11:33:58.875735+02:00",
+  "timestamp": "2026-07-28T12:20:49.012399+02:00",
   "parsed_tracks": [],
-  "duplicates_removed": [],
-  "search_attempts": [
+  "duplicates_removed": [
     {
-      "timestamp": "2026-07-28T11:33:50.822527+02:00",
-      "artist": "Gracie Abrams",
-      "title": "That's So True",
-      "result": "primary_match",
-      "uri": "spotify:track:7ne4VBA60CxGM75vw0EYad"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:51.244726+02:00",
-      "artist": "Cameron Whitcomb",
-      "title": "Kingdom Of Fear",
-      "result": "primary_match",
-      "uri": "spotify:track:5NIrBJ64wXc8eZB317cmqZ"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:51.699642+02:00",
-      "artist": "Shawn Mendes & Camila Cabello",
-      "title": "Señorita",
-      "result": "primary_match",
-      "uri": "spotify:track:0TK2YIli7K1leLovkQiNik"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:52.163235+02:00",
-      "artist": "Berre",
-      "title": "Yesterday, Today, Tomorrow",
-      "result": "primary_match",
-      "uri": "spotify:track:2rz6LNSkIKcG1ulv67HNZZ"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:52.655405+02:00",
-      "artist": "Camille",
-      "title": "Geen Tranen Meer Over",
-      "result": "primary_match",
-      "uri": "spotify:track:1SBBqkpgv93ITwS6tf7DGm"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:53.046750+02:00",
-      "artist": "David Guetta Feat. Kelly Rowland",
-      "title": "When Love Takes Over",
-      "result": "primary_match",
-      "uri": "spotify:track:0GWGZA5mxo9nHuSyrj70uo"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:53.505086+02:00",
-      "artist": "Alex Warren",
-      "title": "Fever Dream",
-      "result": "primary_match",
-      "uri": "spotify:track:7ogpGbKc4Io6NCU6ydxXwZ"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:54.191900+02:00",
+      "timestamp": "2026-07-28T12:20:42.296099+02:00",
       "artist": "Lady Gaga",
       "title": "Abracadabra",
-      "result": "primary_match",
-      "uri": "spotify:track:2LHNTC9QZxsL3nWpt8iaSR"
+      "time": "11:24"
     },
     {
-      "timestamp": "2026-07-28T11:33:54.946272+02:00",
+      "timestamp": "2026-07-28T12:20:42.296111+02:00",
       "artist": "Justin Timberlake",
       "title": "Mirrors",
-      "result": "primary_match",
-      "uri": "spotify:track:4rHZZAmHpZrA3iH5zx8frV"
+      "time": "11:27"
     },
     {
-      "timestamp": "2026-07-28T11:33:55.371227+02:00",
+      "timestamp": "2026-07-28T12:20:42.296115+02:00",
       "artist": "Tomas Grey",
       "title": "Rumors",
-      "result": "primary_match",
-      "uri": "spotify:track:4AHW7Q2TGKwfndbbQvjXmF"
+      "time": "11:32"
     },
     {
-      "timestamp": "2026-07-28T11:33:55.820479+02:00",
-      "artist": "Gracie Abrams",
-      "title": "That's So True",
-      "result": "primary_match",
-      "uri": "spotify:track:7ne4VBA60CxGM75vw0EYad"
+      "timestamp": "2026-07-28T12:20:42.296118+02:00",
+      "artist": "Jessy Matador",
+      "title": "Allez Ola Ole",
+      "time": "11:35"
     },
     {
-      "timestamp": "2026-07-28T11:33:56.209070+02:00",
-      "artist": "Cameron Whitcomb",
-      "title": "Kingdom Of Fear",
-      "result": "primary_match",
-      "uri": "spotify:track:5NIrBJ64wXc8eZB317cmqZ"
+      "timestamp": "2026-07-28T12:20:42.296120+02:00",
+      "artist": "Taylor Swift",
+      "title": "I Knew It, I Knew You",
+      "time": "11:38"
     },
     {
-      "timestamp": "2026-07-28T11:33:56.692345+02:00",
-      "artist": "Shawn Mendes & Camila Cabello",
-      "title": "Señorita",
-      "result": "primary_match",
-      "uri": "spotify:track:0TK2YIli7K1leLovkQiNik"
+      "timestamp": "2026-07-28T12:20:42.296122+02:00",
+      "artist": "Damiano David",
+      "title": "Born With A Broken Heart",
+      "time": "11:41"
     },
     {
-      "timestamp": "2026-07-28T11:33:57.040406+02:00",
-      "artist": "Berre",
-      "title": "Yesterday, Today, Tomorrow",
-      "result": "primary_match",
-      "uri": "spotify:track:2rz6LNSkIKcG1ulv67HNZZ"
+      "timestamp": "2026-07-28T12:20:42.296124+02:00",
+      "artist": "Rihanna",
+      "title": "S.o.s.",
+      "time": "11:45"
     },
     {
-      "timestamp": "2026-07-28T11:33:57.412912+02:00",
-      "artist": "Camille",
-      "title": "Geen Tranen Meer Over",
-      "result": "primary_match",
-      "uri": "spotify:track:1SBBqkpgv93ITwS6tf7DGm"
+      "timestamp": "2026-07-28T12:20:42.296127+02:00",
+      "artist": "Freya Skye",
+      "title": "Silent Treatment",
+      "time": "11:49"
     },
     {
-      "timestamp": "2026-07-28T11:33:57.801285+02:00",
-      "artist": "David Guetta Feat. Kelly Rowland",
-      "title": "When Love Takes Over",
-      "result": "primary_match",
-      "uri": "spotify:track:0GWGZA5mxo9nHuSyrj70uo"
+      "timestamp": "2026-07-28T12:20:42.296129+02:00",
+      "artist": "Sam Sparro",
+      "title": "Happiness (the Magician Remix).",
+      "time": "11:52"
     },
     {
-      "timestamp": "2026-07-28T11:33:58.205351+02:00",
-      "artist": "Alex Warren",
-      "title": "Fever Dream",
-      "result": "primary_match",
-      "uri": "spotify:track:7ogpGbKc4Io6NCU6ydxXwZ"
+      "timestamp": "2026-07-28T12:20:42.296132+02:00",
+      "artist": "Jelly Roll",
+      "title": "I'm Good",
+      "time": "11:55"
     },
     {
-      "timestamp": "2026-07-28T11:33:58.569142+02:00",
+      "timestamp": "2026-07-28T12:20:42.296331+02:00",
       "artist": "Lady Gaga",
       "title": "Abracadabra",
+      "time": "11:24"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:42.296334+02:00",
+      "artist": "Justin Timberlake",
+      "title": "Mirrors",
+      "time": "11:27"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:42.296337+02:00",
+      "artist": "Tomas Grey",
+      "title": "Rumors",
+      "time": "11:32"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:42.296339+02:00",
+      "artist": "Jessy Matador",
+      "title": "Allez Ola Ole",
+      "time": "11:35"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:42.296341+02:00",
+      "artist": "Taylor Swift",
+      "title": "I Knew It, I Knew You",
+      "time": "11:38"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:42.296343+02:00",
+      "artist": "Damiano David",
+      "title": "Born With A Broken Heart",
+      "time": "11:41"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:42.296345+02:00",
+      "artist": "Rihanna",
+      "title": "S.o.s.",
+      "time": "11:45"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:42.296348+02:00",
+      "artist": "Freya Skye",
+      "title": "Silent Treatment",
+      "time": "11:49"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:42.296350+02:00",
+      "artist": "Sam Sparro",
+      "title": "Happiness (the Magician Remix).",
+      "time": "11:52"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:42.296352+02:00",
+      "artist": "Jelly Roll",
+      "title": "I'm Good",
+      "time": "11:55"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:42.296356+02:00",
+      "artist": "Bebe Rexha & Faithless",
+      "title": "New Religion",
+      "time": "12:03"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:42.296358+02:00",
+      "artist": "Dua Lipa",
+      "title": "Training Season",
+      "time": "12:05"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:42.296362+02:00",
+      "artist": "Katseye",
+      "title": "Animal",
+      "time": "12:10"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:42.296367+02:00",
+      "artist": "Usher Feat. Pitbull",
+      "title": "Dj Got Us Fallin' In Love",
+      "time": "12:13"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:42.296369+02:00",
+      "artist": "Maksim",
+      "title": "Als Ik Voor Jou Kon Kiezen",
+      "time": "12:17"
+    }
+  ],
+  "search_attempts": [
+    {
+      "timestamp": "2026-07-28T12:20:43.076491+02:00",
+      "artist": "Jessy Matador",
+      "title": "Allez Ola Ole",
       "result": "primary_match",
-      "uri": "spotify:track:2LHNTC9QZxsL3nWpt8iaSR"
+      "uri": "spotify:track:1xSl7uE9De7aLDEGXahCJB"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:43.589424+02:00",
+      "artist": "Taylor Swift",
+      "title": "I Knew It, I Knew You",
+      "result": "primary_match",
+      "uri": "spotify:track:5uPaqMMt59KGrdKIitDRqa"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:44.014061+02:00",
+      "artist": "Damiano David",
+      "title": "Born With A Broken Heart",
+      "result": "primary_match",
+      "uri": "spotify:track:7B9zspndqbrSXXUwVNeTCe"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:44.552528+02:00",
+      "artist": "Rihanna",
+      "title": "S.o.s.",
+      "result": "primary_match",
+      "uri": "spotify:track:30cSNer6TV8x2utjULVeQ5"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:45.030591+02:00",
+      "artist": "Freya Skye",
+      "title": "Silent Treatment",
+      "result": "primary_match",
+      "uri": "spotify:track:6roRnD4IGhs5z8GSMGh4Yt"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:45.519975+02:00",
+      "artist": "Sam Sparro",
+      "title": "Happiness (the Magician Remix).",
+      "result": "primary_match",
+      "uri": "spotify:track:5bgR2f3sCS135kzxjIlDD3"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:46.229398+02:00",
+      "artist": "Jelly Roll",
+      "title": "I'm Good",
+      "result": "primary_match",
+      "uri": "spotify:track:4Rse4e9moG5PKR61F7ah28"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:46.685668+02:00",
+      "artist": "Bebe Rexha & Faithless",
+      "title": "New Religion",
+      "result": "primary_match",
+      "uri": "spotify:track:2Lb9ww5vZAnveWnrFQfAKR"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:47.300774+02:00",
+      "artist": "Dua Lipa",
+      "title": "Training Season",
+      "result": "primary_match",
+      "uri": "spotify:track:3ZsT4nnGLnn6soaGe79P7s"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:47.745221+02:00",
+      "artist": "Katseye",
+      "title": "Animal",
+      "result": "primary_match",
+      "uri": "spotify:track:3ouNEk0tv5TTi8VWMe1xbX"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:48.347475+02:00",
+      "artist": "Usher Feat. Pitbull",
+      "title": "Dj Got Us Fallin' In Love",
+      "result": "primary_match",
+      "uri": "spotify:track:4356Typ82hUiFAynbLYbPn"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:48.845641+02:00",
+      "artist": "Maksim",
+      "title": "Als Ik Voor Jou Kon Kiezen",
+      "result": "primary_match",
+      "uri": "spotify:track:0XdjvyQF5h1MPQjsQ5YKw0"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-28T11:33:50.956662+02:00",
-      "time": "11:03",
-      "artist": "Gracie Abrams",
-      "title": "That's So True",
-      "uri": "spotify:track:7ne4VBA60CxGM75vw0EYad"
+      "timestamp": "2026-07-28T12:20:43.274554+02:00",
+      "time": "11:35",
+      "artist": "Jessy Matador",
+      "title": "Allez Ola Ole",
+      "uri": "spotify:track:1xSl7uE9De7aLDEGXahCJB"
     },
     {
-      "timestamp": "2026-07-28T11:33:51.373905+02:00",
-      "time": "11:06",
-      "artist": "Cameron Whitcomb",
-      "title": "Kingdom Of Fear",
-      "uri": "spotify:track:5NIrBJ64wXc8eZB317cmqZ"
+      "timestamp": "2026-07-28T12:20:43.761169+02:00",
+      "time": "11:38",
+      "artist": "Taylor Swift",
+      "title": "I Knew It, I Knew You",
+      "uri": "spotify:track:5uPaqMMt59KGrdKIitDRqa"
     },
     {
-      "timestamp": "2026-07-28T11:33:51.912847+02:00",
-      "time": "11:08",
-      "artist": "Shawn Mendes & Camila Cabello",
-      "title": "Señorita",
-      "uri": "spotify:track:0TK2YIli7K1leLovkQiNik"
+      "timestamp": "2026-07-28T12:20:44.187079+02:00",
+      "time": "11:41",
+      "artist": "Damiano David",
+      "title": "Born With A Broken Heart",
+      "uri": "spotify:track:7B9zspndqbrSXXUwVNeTCe"
     },
     {
-      "timestamp": "2026-07-28T11:33:52.393042+02:00",
-      "time": "11:11",
-      "artist": "Berre",
-      "title": "Yesterday, Today, Tomorrow",
-      "uri": "spotify:track:2rz6LNSkIKcG1ulv67HNZZ"
+      "timestamp": "2026-07-28T12:20:44.730605+02:00",
+      "time": "11:45",
+      "artist": "Rihanna",
+      "title": "S.o.s.",
+      "uri": "spotify:track:30cSNer6TV8x2utjULVeQ5"
     },
     {
-      "timestamp": "2026-07-28T11:33:52.788271+02:00",
-      "time": "11:15",
-      "artist": "Camille",
-      "title": "Geen Tranen Meer Over",
-      "uri": "spotify:track:1SBBqkpgv93ITwS6tf7DGm"
+      "timestamp": "2026-07-28T12:20:45.234215+02:00",
+      "time": "11:49",
+      "artist": "Freya Skye",
+      "title": "Silent Treatment",
+      "uri": "spotify:track:6roRnD4IGhs5z8GSMGh4Yt"
     },
     {
-      "timestamp": "2026-07-28T11:33:53.171849+02:00",
-      "time": "11:18",
-      "artist": "David Guetta Feat. Kelly Rowland",
-      "title": "When Love Takes Over",
-      "uri": "spotify:track:0GWGZA5mxo9nHuSyrj70uo"
+      "timestamp": "2026-07-28T12:20:45.694233+02:00",
+      "time": "11:52",
+      "artist": "Sam Sparro",
+      "title": "Happiness (the Magician Remix).",
+      "uri": "spotify:track:5bgR2f3sCS135kzxjIlDD3"
     },
     {
-      "timestamp": "2026-07-28T11:33:53.762693+02:00",
-      "time": "11:21",
-      "artist": "Alex Warren",
-      "title": "Fever Dream",
-      "uri": "spotify:track:7ogpGbKc4Io6NCU6ydxXwZ"
+      "timestamp": "2026-07-28T12:20:46.407164+02:00",
+      "time": "11:55",
+      "artist": "Jelly Roll",
+      "title": "I'm Good",
+      "uri": "spotify:track:4Rse4e9moG5PKR61F7ah28"
     },
     {
-      "timestamp": "2026-07-28T11:33:54.527006+02:00",
-      "time": "11:24",
-      "artist": "Lady Gaga",
-      "title": "Abracadabra",
-      "uri": "spotify:track:2LHNTC9QZxsL3nWpt8iaSR"
+      "timestamp": "2026-07-28T12:20:46.880949+02:00",
+      "time": "12:03",
+      "artist": "Bebe Rexha & Faithless",
+      "title": "New Religion",
+      "uri": "spotify:track:2Lb9ww5vZAnveWnrFQfAKR"
     },
     {
-      "timestamp": "2026-07-28T11:33:55.084454+02:00",
-      "time": "11:27",
-      "artist": "Justin Timberlake",
-      "title": "Mirrors",
-      "uri": "spotify:track:4rHZZAmHpZrA3iH5zx8frV"
+      "timestamp": "2026-07-28T12:20:47.491809+02:00",
+      "time": "12:05",
+      "artist": "Dua Lipa",
+      "title": "Training Season",
+      "uri": "spotify:track:3ZsT4nnGLnn6soaGe79P7s"
     },
     {
-      "timestamp": "2026-07-28T11:33:55.550924+02:00",
-      "time": "11:32",
-      "artist": "Tomas Grey",
-      "title": "Rumors",
-      "uri": "spotify:track:4AHW7Q2TGKwfndbbQvjXmF"
+      "timestamp": "2026-07-28T12:20:48.031614+02:00",
+      "time": "12:10",
+      "artist": "Katseye",
+      "title": "Animal",
+      "uri": "spotify:track:3ouNEk0tv5TTi8VWMe1xbX"
     },
     {
-      "timestamp": "2026-07-28T11:33:56.021404+02:00",
-      "time": "11:03",
-      "artist": "Gracie Abrams",
-      "title": "That's So True",
-      "uri": "spotify:track:7ne4VBA60CxGM75vw0EYad"
+      "timestamp": "2026-07-28T12:20:48.564083+02:00",
+      "time": "12:13",
+      "artist": "Usher Feat. Pitbull",
+      "title": "Dj Got Us Fallin' In Love",
+      "uri": "spotify:track:4356Typ82hUiFAynbLYbPn"
     },
     {
-      "timestamp": "2026-07-28T11:33:56.336560+02:00",
-      "time": "11:06",
-      "artist": "Cameron Whitcomb",
-      "title": "Kingdom Of Fear",
-      "uri": "spotify:track:5NIrBJ64wXc8eZB317cmqZ"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:56.828874+02:00",
-      "time": "11:08",
-      "artist": "Shawn Mendes & Camila Cabello",
-      "title": "Señorita",
-      "uri": "spotify:track:0TK2YIli7K1leLovkQiNik"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:57.170012+02:00",
-      "time": "11:11",
-      "artist": "Berre",
-      "title": "Yesterday, Today, Tomorrow",
-      "uri": "spotify:track:2rz6LNSkIKcG1ulv67HNZZ"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:57.563348+02:00",
-      "time": "11:15",
-      "artist": "Camille",
-      "title": "Geen Tranen Meer Over",
-      "uri": "spotify:track:1SBBqkpgv93ITwS6tf7DGm"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:57.964748+02:00",
-      "time": "11:18",
-      "artist": "David Guetta Feat. Kelly Rowland",
-      "title": "When Love Takes Over",
-      "uri": "spotify:track:0GWGZA5mxo9nHuSyrj70uo"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:58.363060+02:00",
-      "time": "11:21",
-      "artist": "Alex Warren",
-      "title": "Fever Dream",
-      "uri": "spotify:track:7ogpGbKc4Io6NCU6ydxXwZ"
-    },
-    {
-      "timestamp": "2026-07-28T11:33:58.875251+02:00",
-      "time": "11:24",
-      "artist": "Lady Gaga",
-      "title": "Abracadabra",
-      "uri": "spotify:track:2LHNTC9QZxsL3nWpt8iaSR"
+      "timestamp": "2026-07-28T12:20:49.011972+02:00",
+      "time": "12:17",
+      "artist": "Maksim",
+      "title": "Als Ik Voor Jou Kon Kiezen",
+      "uri": "spotify:track:0XdjvyQF5h1MPQjsQ5YKw0"
     }
   ],
   "skipped_tracks": [],

@@ -1,0 +1,536 @@
+{
+  "timestamp": "2026-07-28T12:21:17.854010+02:00",
+  "parsed_tracks": [],
+  "duplicates_removed": [
+    {
+      "timestamp": "2026-07-28T12:20:57.677850+02:00",
+      "artist": "TOPheadlines",
+      "title": "de hoofdpunten van het nieuws",
+      "time": "10:00"
+    }
+  ],
+  "search_attempts": [
+    {
+      "timestamp": "2026-07-28T12:20:58.677378+02:00",
+      "artist": "Dean Turnley",
+      "title": "Actin' Tough",
+      "result": "primary_match",
+      "uri": "spotify:track:507j66jaEEUU11uFSTOHFM"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:59.152818+02:00",
+      "artist": "Sonny Fodera & Chrystal",
+      "title": "My Loving",
+      "result": "primary_match",
+      "uri": "spotify:track:49sL5BeNMirG6Fy4mBd8Fg"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:59.692497+02:00",
+      "artist": "Cloonee & Groove Theory",
+      "title": "One Question",
+      "result": "primary_match",
+      "uri": "spotify:track:7JvaT4FTTF0aYyacmfbHRY"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:00.167415+02:00",
+      "artist": "Blue Boy",
+      "title": "Remember Me (David Penn Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:2kojMQf4p5RlrzF9FRMjDi"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:00.670653+02:00",
+      "artist": "James Hype & Kim Petras",
+      "title": "Drums",
+      "result": "primary_match",
+      "uri": "spotify:track:4AFlChQQJbB1MOCgOiiyYc"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:01.072233+02:00",
+      "artist": "Samm",
+      "title": "Body Language",
+      "result": "primary_match",
+      "uri": "spotify:track:31yljlcH1pEm4Dz85D1KGC"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:01.665435+02:00",
+      "artist": "Daft Punk",
+      "title": "Da Funk",
+      "result": "primary_match",
+      "uri": "spotify:track:0MyY4WcN7DIfbSmp5yej5z"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:02.160039+02:00",
+      "artist": "Gordo & Reinier Zonneveld",
+      "title": "Loco Loco",
+      "result": "primary_match",
+      "uri": "spotify:track:1mZnxNzp17JrPyzDzkoiiC"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:02.658390+02:00",
+      "artist": "Tomas Grey",
+      "title": "Heaven",
+      "result": "primary_match",
+      "uri": "spotify:track:2NPOfAcuPVBilgRETr0qJq"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:03.097857+02:00",
+      "artist": "Empire Of The Sun & Michael Calfan & Axwell",
+      "title": "Walking On A Dream (Resurrection)",
+      "result": "primary_match",
+      "uri": "spotify:track:2RtqJsB923RiOCwK4hdHyn"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:03.597443+02:00",
+      "artist": "Justice & Simian",
+      "title": "We Are Your Friends",
+      "result": "primary_match",
+      "uri": "spotify:track:5f5RzlEgheGXEsYAvmYil8"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:04.095631+02:00",
+      "artist": "Chris Stussy & Tom Did It",
+      "title": "Wide Awake",
+      "result": "primary_match",
+      "uri": "spotify:track:0ScBO3EflBAKRC1WjOyJT1"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:04.829869+02:00",
+      "artist": "TOPheadlines",
+      "title": "de hoofdpunten van het nieuws",
+      "result": "fallback_match",
+      "uri": "spotify:track:1uRZaZAXSFARonBjKVOdeq"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:05.236337+02:00",
+      "artist": "HUGEL & Imael Angel & Ultra Naté",
+      "title": "Movin' To The Sun",
+      "result": "primary_match",
+      "uri": "spotify:track:4vTsKN15Kqo3Geo9r7FhAN"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:05.746177+02:00",
+      "artist": "Marco V",
+      "title": "Simulated (Bas Amro Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:2EWnEY46grQZZ9lzbi5Cq7"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:06.223282+02:00",
+      "artist": "The Subs & Roméo Elvis",
+      "title": "Another Chance",
+      "result": "primary_match",
+      "uri": "spotify:track:5F056VLCX502CUyruNAvrx"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:06.749822+02:00",
+      "artist": "Supermode",
+      "title": "Tell Me Why",
+      "result": "primary_match",
+      "uri": "spotify:track:4yhGkvdYU5bi4950r80FRo"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:07.251883+02:00",
+      "artist": "Anera",
+      "title": "Hide",
+      "result": "primary_match",
+      "uri": "spotify:track:27MyKjVrIEAcA7Kj8aWF7w"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:07.979641+02:00",
+      "artist": "Midnight Star",
+      "title": "Midas Touch (Adriatique Edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:2FbnXpfXrDi3IrqpqzcjkF"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:08.464086+02:00",
+      "artist": "Dom Dolla & Tiga",
+      "title": "Don't Worry Baby",
+      "result": "primary_match",
+      "uri": "spotify:track:0uFffwji3muqn5MEe7hiYw"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:08.908333+02:00",
+      "artist": "Alok & A$AP Rocky",
+      "title": "HIGHJACK (right back)",
+      "result": "primary_match",
+      "uri": "spotify:track:1Eqdkt6DfGNWElHpeujHGJ"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:09.772792+02:00",
+      "artist": "Sander van Doorn & Elke",
+      "title": "Unite",
+      "result": "fallback_match",
+      "uri": "spotify:track:0W3LwoVkRZEcyBxzZ2cs90"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:10.292532+02:00",
+      "artist": "FISHER",
+      "title": "Rain",
+      "result": "primary_match",
+      "uri": "spotify:track:1xtDflWAisSMU7k6QHG71U"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:10.782266+02:00",
+      "artist": "Max Dean & Luke Dean",
+      "title": "Gets Like That",
+      "result": "primary_match",
+      "uri": "spotify:track:1aBVDx9VjyLEk8rz8pezru"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:11.592099+02:00",
+      "artist": "TOP2 - WMYM VOL 04 ID 03 - TAG",
+      "title": "AD INSERT",
+      "result": "fallback_match",
+      "uri": "spotify:track:7vcl1bP5wFAC94UY0J2kU3"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:12.084661+02:00",
+      "artist": "Silva Bumpa",
+      "title": "On 2nite",
+      "result": "primary_match",
+      "uri": "spotify:track:2BoSbGSp2OaDBOx5NFHkrr"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:12.500229+02:00",
+      "artist": "Lucas & Steve & Tocadisco",
+      "title": "Morumbi",
+      "result": "primary_match",
+      "uri": "spotify:track:3Ffgz1prGwJuIeNiEvKO5h"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:12.923938+02:00",
+      "artist": "Paul Kalkbrenner",
+      "title": "Sky And Sand",
+      "result": "primary_match",
+      "uri": "spotify:track:3ZSqMer9RLSglvi18bWXYV"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:13.493544+02:00",
+      "artist": "Armin Van Buuren & Silver Panda",
+      "title": "Here In My Arms (Enjoy The Silence)",
+      "result": "primary_match",
+      "uri": "spotify:track:1rwOLMfAwW4M6sehYf7Lop"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:13.961463+02:00",
+      "artist": "Jamback",
+      "title": "Positive",
+      "result": "primary_match",
+      "uri": "spotify:track:0cZN3g7rtfNE6vsmX0k8OF"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:14.472633+02:00",
+      "artist": "Larse",
+      "title": "So Long",
+      "result": "primary_match",
+      "uri": "spotify:track:5QPBk8UaFjZTJQpOM93N3s"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:14.956046+02:00",
+      "artist": "Ben Evers & najeh",
+      "title": "Chica",
+      "result": "primary_match",
+      "uri": "spotify:track:4iUauxwhmi9baLkC1zYrI1"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:15.449950+02:00",
+      "artist": "Rafael",
+      "title": "Gotta Be Cool",
+      "result": "primary_match",
+      "uri": "spotify:track:0BYTKcBcRU9w9S8QqbTIUR"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:15.930356+02:00",
+      "artist": "Cloonee & Prospa",
+      "title": "Good Girl",
+      "result": "primary_match",
+      "uri": "spotify:track:263Ecah3YA4hVZHxR2Ex9p"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:16.402283+02:00",
+      "artist": "Regard",
+      "title": "Ride It",
+      "result": "primary_match",
+      "uri": "spotify:track:2tnVG71enUj33Ic2nFN6kZ"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:16.909035+02:00",
+      "artist": "AVE",
+      "title": "Meet Me In The Dark",
+      "result": "primary_match",
+      "uri": "spotify:track:4qDBXgjpBItXeXoCLdEuS6"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:17.685099+02:00",
+      "artist": "Migrants (The)",
+      "title": "I Thought That (Boris Dlugosch Remix)",
+      "result": "fallback_match",
+      "uri": "spotify:track:46iNQR6QiHrmk2DtX2dKkA"
+    }
+  ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-07-28T12:20:58.834751+02:00",
+      "time": "08:22",
+      "artist": "Dean Turnley",
+      "title": "Actin' Tough",
+      "uri": "spotify:track:507j66jaEEUU11uFSTOHFM"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:59.348840+02:00",
+      "time": "08:24",
+      "artist": "Sonny Fodera & Chrystal",
+      "title": "My Loving",
+      "uri": "spotify:track:49sL5BeNMirG6Fy4mBd8Fg"
+    },
+    {
+      "timestamp": "2026-07-28T12:20:59.889878+02:00",
+      "time": "08:28",
+      "artist": "Cloonee & Groove Theory",
+      "title": "One Question",
+      "uri": "spotify:track:7JvaT4FTTF0aYyacmfbHRY"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:00.364340+02:00",
+      "time": "08:31",
+      "artist": "Blue Boy",
+      "title": "Remember Me (David Penn Remix)",
+      "uri": "spotify:track:2kojMQf4p5RlrzF9FRMjDi"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:00.846616+02:00",
+      "time": "08:34",
+      "artist": "James Hype & Kim Petras",
+      "title": "Drums",
+      "uri": "spotify:track:4AFlChQQJbB1MOCgOiiyYc"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:01.380814+02:00",
+      "time": "08:38",
+      "artist": "Samm",
+      "title": "Body Language",
+      "uri": "spotify:track:31yljlcH1pEm4Dz85D1KGC"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:01.902088+02:00",
+      "time": "08:41",
+      "artist": "Daft Punk",
+      "title": "Da Funk",
+      "uri": "spotify:track:0MyY4WcN7DIfbSmp5yej5z"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:02.357582+02:00",
+      "time": "08:45",
+      "artist": "Gordo & Reinier Zonneveld",
+      "title": "Loco Loco",
+      "uri": "spotify:track:1mZnxNzp17JrPyzDzkoiiC"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:02.822001+02:00",
+      "time": "08:47",
+      "artist": "Tomas Grey",
+      "title": "Heaven",
+      "uri": "spotify:track:2NPOfAcuPVBilgRETr0qJq"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:03.271448+02:00",
+      "time": "08:49",
+      "artist": "Empire Of The Sun & Michael Calfan & Axwell",
+      "title": "Walking On A Dream (Resurrection)",
+      "uri": "spotify:track:2RtqJsB923RiOCwK4hdHyn"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:03.784220+02:00",
+      "time": "08:52",
+      "artist": "Justice & Simian",
+      "title": "We Are Your Friends",
+      "uri": "spotify:track:5f5RzlEgheGXEsYAvmYil8"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:04.354146+02:00",
+      "time": "08:55",
+      "artist": "Chris Stussy & Tom Did It",
+      "title": "Wide Awake",
+      "uri": "spotify:track:0ScBO3EflBAKRC1WjOyJT1"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:04.990940+02:00",
+      "time": "08:59",
+      "artist": "TOPheadlines",
+      "title": "de hoofdpunten van het nieuws",
+      "uri": "spotify:track:1uRZaZAXSFARonBjKVOdeq"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:05.436989+02:00",
+      "time": "09:01",
+      "artist": "HUGEL & Imael Angel & Ultra Naté",
+      "title": "Movin' To The Sun",
+      "uri": "spotify:track:4vTsKN15Kqo3Geo9r7FhAN"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:05.963450+02:00",
+      "time": "09:03",
+      "artist": "Marco V",
+      "title": "Simulated (Bas Amro Remix)",
+      "uri": "spotify:track:2EWnEY46grQZZ9lzbi5Cq7"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:06.434106+02:00",
+      "time": "09:08",
+      "artist": "The Subs & Roméo Elvis",
+      "title": "Another Chance",
+      "uri": "spotify:track:5F056VLCX502CUyruNAvrx"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:06.992845+02:00",
+      "time": "09:11",
+      "artist": "Supermode",
+      "title": "Tell Me Why",
+      "uri": "spotify:track:4yhGkvdYU5bi4950r80FRo"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:07.420880+02:00",
+      "time": "09:14",
+      "artist": "Anera",
+      "title": "Hide",
+      "uri": "spotify:track:27MyKjVrIEAcA7Kj8aWF7w"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:08.173831+02:00",
+      "time": "09:16",
+      "artist": "Midnight Star",
+      "title": "Midas Touch (Adriatique Edit)",
+      "uri": "spotify:track:2FbnXpfXrDi3IrqpqzcjkF"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:08.647801+02:00",
+      "time": "09:21",
+      "artist": "Dom Dolla & Tiga",
+      "title": "Don't Worry Baby",
+      "uri": "spotify:track:0uFffwji3muqn5MEe7hiYw"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:09.132115+02:00",
+      "time": "09:24",
+      "artist": "Alok & A$AP Rocky",
+      "title": "HIGHJACK (right back)",
+      "uri": "spotify:track:1Eqdkt6DfGNWElHpeujHGJ"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:09.946952+02:00",
+      "time": "09:28",
+      "artist": "Sander van Doorn & Elke",
+      "title": "Unite",
+      "uri": "spotify:track:0W3LwoVkRZEcyBxzZ2cs90"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:10.507272+02:00",
+      "time": "09:30",
+      "artist": "FISHER",
+      "title": "Rain",
+      "uri": "spotify:track:1xtDflWAisSMU7k6QHG71U"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:10.969334+02:00",
+      "time": "09:34",
+      "artist": "Max Dean & Luke Dean",
+      "title": "Gets Like That",
+      "uri": "spotify:track:1aBVDx9VjyLEk8rz8pezru"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:11.784388+02:00",
+      "time": "09:39",
+      "artist": "TOP2 - WMYM VOL 04 ID 03 - TAG",
+      "title": "AD INSERT",
+      "uri": "spotify:track:7vcl1bP5wFAC94UY0J2kU3"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:12.261649+02:00",
+      "time": "09:39",
+      "artist": "Silva Bumpa",
+      "title": "On 2nite",
+      "uri": "spotify:track:2BoSbGSp2OaDBOx5NFHkrr"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:12.673649+02:00",
+      "time": "09:42",
+      "artist": "Lucas & Steve & Tocadisco",
+      "title": "Morumbi",
+      "uri": "spotify:track:3Ffgz1prGwJuIeNiEvKO5h"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:13.146664+02:00",
+      "time": "09:45",
+      "artist": "Paul Kalkbrenner",
+      "title": "Sky And Sand",
+      "uri": "spotify:track:3ZSqMer9RLSglvi18bWXYV"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:13.667983+02:00",
+      "time": "09:48",
+      "artist": "Armin Van Buuren & Silver Panda",
+      "title": "Here In My Arms (Enjoy The Silence)",
+      "uri": "spotify:track:1rwOLMfAwW4M6sehYf7Lop"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:14.174801+02:00",
+      "time": "09:51",
+      "artist": "Jamback",
+      "title": "Positive",
+      "uri": "spotify:track:0cZN3g7rtfNE6vsmX0k8OF"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:14.639937+02:00",
+      "time": "09:54",
+      "artist": "Larse",
+      "title": "So Long",
+      "uri": "spotify:track:5QPBk8UaFjZTJQpOM93N3s"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:15.180860+02:00",
+      "time": "10:03",
+      "artist": "Ben Evers & najeh",
+      "title": "Chica",
+      "uri": "spotify:track:4iUauxwhmi9baLkC1zYrI1"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:15.609489+02:00",
+      "time": "10:06",
+      "artist": "Rafael",
+      "title": "Gotta Be Cool",
+      "uri": "spotify:track:0BYTKcBcRU9w9S8QqbTIUR"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:16.108591+02:00",
+      "time": "10:10",
+      "artist": "Cloonee & Prospa",
+      "title": "Good Girl",
+      "uri": "spotify:track:263Ecah3YA4hVZHxR2Ex9p"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:16.563844+02:00",
+      "time": "10:13",
+      "artist": "Regard",
+      "title": "Ride It",
+      "uri": "spotify:track:2tnVG71enUj33Ic2nFN6kZ"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:17.106671+02:00",
+      "time": "10:15",
+      "artist": "AVE",
+      "title": "Meet Me In The Dark",
+      "uri": "spotify:track:4qDBXgjpBItXeXoCLdEuS6"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:17.853595+02:00",
+      "time": "10:18",
+      "artist": "Migrants (The)",
+      "title": "I Thought That (Boris Dlugosch Remix)",
+      "uri": "spotify:track:46iNQR6QiHrmk2DtX2dKkA"
+    }
+  ],
+  "skipped_tracks": [],
+  "errors": []
+}

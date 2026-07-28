@@ -1,0 +1,529 @@
+{
+  "timestamp": "2026-07-28T12:21:39.752315+02:00",
+  "parsed_tracks": [],
+  "duplicates_removed": [],
+  "search_attempts": [
+    {
+      "timestamp": "2026-07-28T12:21:19.922927+02:00",
+      "artist": "oskar med k & Khalid",
+      "title": "Nobody (Make Me Feel)",
+      "result": "primary_match",
+      "uri": "spotify:track:72qknjLxZXE6iE6h27sIHY"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:20.412340+02:00",
+      "artist": "Jubel & NEIMY",
+      "title": "Dancing In The Moonlight",
+      "result": "primary_match",
+      "uri": "spotify:track:4GSDkZt7GcmzBWmsMcpaVO"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:20.913408+02:00",
+      "artist": "Trinix & Mariana Froes",
+      "title": "Vaitimbora",
+      "result": "primary_match",
+      "uri": "spotify:track:0QAUgW2vTmlUWhbiNeSkWm"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:21.403061+02:00",
+      "artist": "ROCKERS HI-FI",
+      "title": "Push Push (M.A.N.D.Y.'s Pusher Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:4szDFTgsT1USC5oOL6YAnu"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:21.877560+02:00",
+      "artist": "Felipe Allenn",
+      "title": "Wait For You",
+      "result": "primary_match",
+      "uri": "spotify:track:3IERUtYxhaQQ1776PWiHNr"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:22.338619+02:00",
+      "artist": "Francesco Rossi",
+      "title": "Paper Aeroplane",
+      "result": "primary_match",
+      "uri": "spotify:track:6V1lyqRWJKUDmi43I3j6Ca"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:22.843639+02:00",
+      "artist": "Rory Hope & Mecdoux & Chill Covers",
+      "title": "Lose Control",
+      "result": "primary_match",
+      "uri": "spotify:track:430XJGZksdlWMtveEMl7oK"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:23.364577+02:00",
+      "artist": "Whirlpool Productions",
+      "title": "From Disco To Disco",
+      "result": "primary_match",
+      "uri": "spotify:track:4AmULZtflj3SktU5MPB6EK"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:23.830573+02:00",
+      "artist": "Les Bisous",
+      "title": "Same Man",
+      "result": "primary_match",
+      "uri": "spotify:track:0Ngu848mKGIzKjgDfVHvnb"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:24.343375+02:00",
+      "artist": "Armin van Buuren & Teddy Swims",
+      "title": "Easy To Love",
+      "result": "primary_match",
+      "uri": "spotify:track:0BLxPjFEOG8G1q8AKLuz3V"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:24.825804+02:00",
+      "artist": "Soluna",
+      "title": "Can't Help But Worry",
+      "result": "primary_match",
+      "uri": "spotify:track:126ybtMM3PXIo6rnwCSe6i"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:25.366390+02:00",
+      "artist": "Kenn Colt",
+      "title": "Sun Goes Down",
+      "result": "primary_match",
+      "uri": "spotify:track:7mBgBeeuweHnacfcVR2dpv"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:25.960808+02:00",
+      "artist": "Jonas Blue & Malive",
+      "title": "Edge of Desire",
+      "result": "primary_match",
+      "uri": "spotify:track:4A56h4B9xUuMMXoKuj18HT"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:26.599701+02:00",
+      "artist": "Robin Schulz",
+      "title": "Sugar",
+      "result": "primary_match",
+      "uri": "spotify:track:5tf1VVWniHgryyumXyJM7w"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:27.078490+02:00",
+      "artist": "WizTheMc & bees & honey",
+      "title": "At the Party",
+      "result": "primary_match",
+      "uri": "spotify:track:0M8nfWI3cAkYcXNTB0mrCN"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:27.624501+02:00",
+      "artist": "Sam Feldt",
+      "title": "Show Me Love (EDX Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:3JJ682WF6L9AhMlw449TPV"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:28.289969+02:00",
+      "artist": "Zerb & Ape Drums & Jeremih",
+      "title": "In Love Today",
+      "result": "primary_match",
+      "uri": "spotify:track:3JhpsFR2yZhprzqXuzwGqj"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:29.082852+02:00",
+      "artist": "Gregor Salto & Chappell",
+      "title": "I'm Your Friend",
+      "result": "fallback_match",
+      "uri": "spotify:track:7LAMy3GBBIHkT3K2ZTb3Mt"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:29.506865+02:00",
+      "artist": "Kollektiv Turmstrasse",
+      "title": "Sorry I Am Late",
+      "result": "primary_match",
+      "uri": "spotify:track:4HubaPJdFWVTWzgHCeeW2f"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:29.999558+02:00",
+      "artist": "ODEN & FATZO & POPPY BASKCOMB",
+      "title": "Tell Me What You Want",
+      "result": "primary_match",
+      "uri": "spotify:track:7pPMx57fvpINMYGE0eZFhp"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:30.796176+02:00",
+      "artist": "Balearic Sound Collective",
+      "title": "People from Ibiza",
+      "result": "fallback_match",
+      "uri": "spotify:track:0e8iICki3phhErKkjDeEIi"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:31.571990+02:00",
+      "artist": "ANOTR",
+      "title": "Hold On, Let Go (feat. Wayne Snow & 3DDY)",
+      "result": "fallback_match",
+      "uri": "spotify:track:4FZmGMBoXtyWhBAnrnYCqq"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:32.044891+02:00",
+      "artist": "Mike Posner & Seeb",
+      "title": "I Took A Pill In Ibiza",
+      "result": "primary_match",
+      "uri": "spotify:track:0vbtURX4qv1l7besfwmnD8"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:32.851954+02:00",
+      "artist": "John Summit",
+      "title": "Chica 305 (with Feid)",
+      "result": "fallback_match",
+      "uri": "spotify:track:2MrNfZBXqgVgf1crWhjuhE"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:33.389642+02:00",
+      "artist": "Massive Attack",
+      "title": "Unfinished Sympathy",
+      "result": "primary_match",
+      "uri": "spotify:track:0j5FJJOmmnXPd0XajFWkMF"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:33.896129+02:00",
+      "artist": "DE SOFFER & Yann Muller",
+      "title": "Do You Want It Right Now",
+      "result": "primary_match",
+      "uri": "spotify:track:43Q4Evn5AcIkxYZFkLr1pb"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:34.419034+02:00",
+      "artist": "Lovebirds & Stee Downes",
+      "title": "Want You In My Soul",
+      "result": "primary_match",
+      "uri": "spotify:track:125ABiFu87TxipoWAMK8LR"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:34.855011+02:00",
+      "artist": "HUGEL & Ultra Naté",
+      "title": "Free (You Got To Live)",
+      "result": "primary_match",
+      "uri": "spotify:track:7igzyhUbcM75ETumhe4nzO"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:35.349958+02:00",
+      "artist": "ZHU",
+      "title": "Faded",
+      "result": "primary_match",
+      "uri": "spotify:track:0zL9dieoCcjBWV01y73Cj1"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:35.897548+02:00",
+      "artist": "Sofiya Nzau & Madism & Robert Miles",
+      "title": "Hutia",
+      "result": "primary_match",
+      "uri": "spotify:track:0NzAiE3uzd1FFJ9WwFpTzu"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:36.380089+02:00",
+      "artist": "Klingande",
+      "title": "Jubel",
+      "result": "primary_match",
+      "uri": "spotify:track:6W2dOL25tQPJdnwao0SlUp"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:36.930090+02:00",
+      "artist": "Kygo & Conrad Sewell",
+      "title": "Firestone",
+      "result": "primary_match",
+      "uri": "spotify:track:1I8tHoNBFTuoJAlh4hfVVE"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:37.482919+02:00",
+      "artist": "Adam Ten",
+      "title": "I Never Knew",
+      "result": "primary_match",
+      "uri": "spotify:track:54vF34GSMXYZfjPXMsHYWf"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:37.991007+02:00",
+      "artist": "Lifelike",
+      "title": "Discopolis",
+      "result": "primary_match",
+      "uri": "spotify:track:6aIaJSkAKic4wH6U0WzKLY"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:38.455998+02:00",
+      "artist": "Topic & Fireboy DML & Nico Santos",
+      "title": "Body",
+      "result": "primary_match",
+      "uri": "spotify:track:3hH3ypxqE0JwYq4mfyYmlD"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:38.915875+02:00",
+      "artist": "Purple Disco Machine",
+      "title": "Devil In Me",
+      "result": "primary_match",
+      "uri": "spotify:track:41rOnZXVg3cLacziEBgkpW"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:39.446530+02:00",
+      "artist": "Blaze",
+      "title": "Most Precious Love",
+      "result": "primary_match",
+      "uri": "spotify:track:60iN0k5OlV5fZ30L6sXRKg"
+    }
+  ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-07-28T12:21:20.148983+02:00",
+      "time": "08:21",
+      "artist": "oskar med k & Khalid",
+      "title": "Nobody (Make Me Feel)",
+      "uri": "spotify:track:72qknjLxZXE6iE6h27sIHY"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:20.620699+02:00",
+      "time": "08:23",
+      "artist": "Jubel & NEIMY",
+      "title": "Dancing In The Moonlight",
+      "uri": "spotify:track:4GSDkZt7GcmzBWmsMcpaVO"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:21.104634+02:00",
+      "time": "08:26",
+      "artist": "Trinix & Mariana Froes",
+      "title": "Vaitimbora",
+      "uri": "spotify:track:0QAUgW2vTmlUWhbiNeSkWm"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:21.609846+02:00",
+      "time": "08:28",
+      "artist": "ROCKERS HI-FI",
+      "title": "Push Push (M.A.N.D.Y.'s Pusher Remix)",
+      "uri": "spotify:track:4szDFTgsT1USC5oOL6YAnu"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:22.047966+02:00",
+      "time": "08:32",
+      "artist": "Felipe Allenn",
+      "title": "Wait For You",
+      "uri": "spotify:track:3IERUtYxhaQQ1776PWiHNr"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:22.561643+02:00",
+      "time": "08:35",
+      "artist": "Francesco Rossi",
+      "title": "Paper Aeroplane",
+      "uri": "spotify:track:6V1lyqRWJKUDmi43I3j6Ca"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:23.073782+02:00",
+      "time": "08:38",
+      "artist": "Rory Hope & Mecdoux & Chill Covers",
+      "title": "Lose Control",
+      "uri": "spotify:track:430XJGZksdlWMtveEMl7oK"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:23.539271+02:00",
+      "time": "08:41",
+      "artist": "Whirlpool Productions",
+      "title": "From Disco To Disco",
+      "uri": "spotify:track:4AmULZtflj3SktU5MPB6EK"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:24.036428+02:00",
+      "time": "08:47",
+      "artist": "Les Bisous",
+      "title": "Same Man",
+      "uri": "spotify:track:0Ngu848mKGIzKjgDfVHvnb"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:24.530018+02:00",
+      "time": "08:50",
+      "artist": "Armin van Buuren & Teddy Swims",
+      "title": "Easy To Love",
+      "uri": "spotify:track:0BLxPjFEOG8G1q8AKLuz3V"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:25.095307+02:00",
+      "time": "08:53",
+      "artist": "Soluna",
+      "title": "Can't Help But Worry",
+      "uri": "spotify:track:126ybtMM3PXIo6rnwCSe6i"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:25.576754+02:00",
+      "time": "08:54",
+      "artist": "Kenn Colt",
+      "title": "Sun Goes Down",
+      "uri": "spotify:track:7mBgBeeuweHnacfcVR2dpv"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:26.253273+02:00",
+      "time": "08:57",
+      "artist": "Jonas Blue & Malive",
+      "title": "Edge of Desire",
+      "uri": "spotify:track:4A56h4B9xUuMMXoKuj18HT"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:26.839248+02:00",
+      "time": "09:00",
+      "artist": "Robin Schulz",
+      "title": "Sugar",
+      "uri": "spotify:track:5tf1VVWniHgryyumXyJM7w"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:27.305785+02:00",
+      "time": "09:03",
+      "artist": "WizTheMc & bees & honey",
+      "title": "At the Party",
+      "uri": "spotify:track:0M8nfWI3cAkYcXNTB0mrCN"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:27.984310+02:00",
+      "time": "09:06",
+      "artist": "Sam Feldt",
+      "title": "Show Me Love (EDX Remix)",
+      "uri": "spotify:track:3JJ682WF6L9AhMlw449TPV"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:28.475264+02:00",
+      "time": "09:09",
+      "artist": "Zerb & Ape Drums & Jeremih",
+      "title": "In Love Today",
+      "uri": "spotify:track:3JhpsFR2yZhprzqXuzwGqj"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:29.263517+02:00",
+      "time": "09:12",
+      "artist": "Gregor Salto & Chappell",
+      "title": "I'm Your Friend",
+      "uri": "spotify:track:7LAMy3GBBIHkT3K2ZTb3Mt"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:29.681009+02:00",
+      "time": "09:15",
+      "artist": "Kollektiv Turmstrasse",
+      "title": "Sorry I Am Late",
+      "uri": "spotify:track:4HubaPJdFWVTWzgHCeeW2f"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:30.182255+02:00",
+      "time": "09:19",
+      "artist": "ODEN & FATZO & POPPY BASKCOMB",
+      "title": "Tell Me What You Want",
+      "uri": "spotify:track:7pPMx57fvpINMYGE0eZFhp"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:30.999130+02:00",
+      "time": "09:22",
+      "artist": "Balearic Sound Collective",
+      "title": "People from Ibiza",
+      "uri": "spotify:track:0e8iICki3phhErKkjDeEIi"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:31.755970+02:00",
+      "time": "09:25",
+      "artist": "ANOTR",
+      "title": "Hold On, Let Go (feat. Wayne Snow & 3DDY)",
+      "uri": "spotify:track:4FZmGMBoXtyWhBAnrnYCqq"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:32.218543+02:00",
+      "time": "09:29",
+      "artist": "Mike Posner & Seeb",
+      "title": "I Took A Pill In Ibiza",
+      "uri": "spotify:track:0vbtURX4qv1l7besfwmnD8"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:33.029863+02:00",
+      "time": "09:32",
+      "artist": "John Summit",
+      "title": "Chica 305 (with Feid)",
+      "uri": "spotify:track:2MrNfZBXqgVgf1crWhjuhE"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:33.645451+02:00",
+      "time": "09:36",
+      "artist": "Massive Attack",
+      "title": "Unfinished Sympathy",
+      "uri": "spotify:track:0j5FJJOmmnXPd0XajFWkMF"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:34.104490+02:00",
+      "time": "09:41",
+      "artist": "DE SOFFER & Yann Muller",
+      "title": "Do You Want It Right Now",
+      "uri": "spotify:track:43Q4Evn5AcIkxYZFkLr1pb"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:34.620167+02:00",
+      "time": "09:44",
+      "artist": "Lovebirds & Stee Downes",
+      "title": "Want You In My Soul",
+      "uri": "spotify:track:125ABiFu87TxipoWAMK8LR"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:35.091633+02:00",
+      "time": "09:47",
+      "artist": "HUGEL & Ultra Naté",
+      "title": "Free (You Got To Live)",
+      "uri": "spotify:track:7igzyhUbcM75ETumhe4nzO"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:35.561882+02:00",
+      "time": "09:50",
+      "artist": "ZHU",
+      "title": "Faded",
+      "uri": "spotify:track:0zL9dieoCcjBWV01y73Cj1"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:36.079217+02:00",
+      "time": "09:53",
+      "artist": "Sofiya Nzau & Madism & Robert Miles",
+      "title": "Hutia",
+      "uri": "spotify:track:0NzAiE3uzd1FFJ9WwFpTzu"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:36.593623+02:00",
+      "time": "09:56",
+      "artist": "Klingande",
+      "title": "Jubel",
+      "uri": "spotify:track:6W2dOL25tQPJdnwao0SlUp"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:37.150547+02:00",
+      "time": "10:00",
+      "artist": "Kygo & Conrad Sewell",
+      "title": "Firestone",
+      "uri": "spotify:track:1I8tHoNBFTuoJAlh4hfVVE"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:37.687650+02:00",
+      "time": "10:03",
+      "artist": "Adam Ten",
+      "title": "I Never Knew",
+      "uri": "spotify:track:54vF34GSMXYZfjPXMsHYWf"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:38.161045+02:00",
+      "time": "10:07",
+      "artist": "Lifelike",
+      "title": "Discopolis",
+      "uri": "spotify:track:6aIaJSkAKic4wH6U0WzKLY"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:38.673065+02:00",
+      "time": "10:11",
+      "artist": "Topic & Fireboy DML & Nico Santos",
+      "title": "Body",
+      "uri": "spotify:track:3hH3ypxqE0JwYq4mfyYmlD"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:39.142565+02:00",
+      "time": "10:14",
+      "artist": "Purple Disco Machine",
+      "title": "Devil In Me",
+      "uri": "spotify:track:41rOnZXVg3cLacziEBgkpW"
+    },
+    {
+      "timestamp": "2026-07-28T12:21:39.751962+02:00",
+      "time": "10:17",
+      "artist": "Blaze",
+      "title": "Most Precious Love",
+      "uri": "spotify:track:60iN0k5OlV5fZ30L6sXRKg"
+    }
+  ],
+  "skipped_tracks": [],
+  "errors": []
+}
