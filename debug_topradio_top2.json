@@ -1,86 +1,464 @@
 {
-  "timestamp": "2026-07-28T12:40:29.540129+02:00",
+  "timestamp": "2026-07-28T14:28:18.890799+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-07-28T12:40:26.070333+02:00",
+      "timestamp": "2026-07-28T14:28:01.429886+02:00",
       "artist": "TOPheadlines",
       "title": "de hoofdpunten van het nieuws",
-      "time": "10:00"
+      "time": "12:01"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-07-28T12:40:26.959667+02:00",
-      "artist": "Jamie Jones & Camden Cox",
-      "title": "State Of Mind",
+      "timestamp": "2026-07-28T14:28:02.268084+02:00",
+      "artist": "Mau P",
+      "title": "neck",
       "result": "primary_match",
-      "uri": "spotify:track:1myIzdJMe0NLZPW07ICp9s"
+      "uri": "spotify:track:6KrrcOQiX7NQ4h038wKTUy"
     },
     {
-      "timestamp": "2026-07-28T12:40:27.771928+02:00",
-      "artist": "AVAION & BUNT.",
-      "title": "ifidiewouldyoucry",
+      "timestamp": "2026-07-28T14:28:02.781037+02:00",
+      "artist": "Systematic Parts",
+      "title": "Violin De La Nuit",
+      "result": "primary_match",
+      "uri": "spotify:track:3dbrrdYB4eq7urCv6ATMmI"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:03.293814+02:00",
+      "artist": "PAWSA & Nate Dogg",
+      "title": "PICK UP THE PHONE",
+      "result": "primary_match",
+      "uri": "spotify:track:6o0gJtOgimGamRBTS80H5g"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:03.830118+02:00",
+      "artist": "Deadmau5 & Kaskade",
+      "title": "I Remember",
+      "result": "primary_match",
+      "uri": "spotify:track:5miifYL53idUsDxGKjICtb"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:04.268239+02:00",
+      "artist": "HUGEL & SOLTO",
+      "title": "Jamaican (Bam Bam)",
+      "result": "primary_match",
+      "uri": "spotify:track:7e4zDInS6tA2jwzphvs2Ay"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:04.742699+02:00",
+      "artist": "ANOTR & Emily Warren",
+      "title": "Silver Lines",
+      "result": "primary_match",
+      "uri": "spotify:track:2qpkcHxt9Kc5RLf4f7HokU"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:05.240885+02:00",
+      "artist": "D.O.D & Hayley May",
+      "title": "Closure",
+      "result": "primary_match",
+      "uri": "spotify:track:6aynKW70w06W8LyZaKpdAX"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:05.755599+02:00",
+      "artist": "Cassian & AR-CO",
+      "title": "Come To Life",
+      "result": "primary_match",
+      "uri": "spotify:track:0CBRDrO5BuFxmfIjOSYUaW"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:06.573695+02:00",
+      "artist": "Abel Ramos & DJ Ghost & Albert Neve",
+      "title": "MAXXIMIZING",
       "result": "fallback_match",
-      "uri": "spotify:track:7r0yL0EKUT02hG1SCIzWHC"
+      "uri": "spotify:track:52q9LweadsDdp55BCQcn41"
     },
     {
-      "timestamp": "2026-07-28T12:40:28.314254+02:00",
-      "artist": "Tiesto & Goldcher & Irina Rimes",
-      "title": "Dudada",
+      "timestamp": "2026-07-28T14:28:07.039272+02:00",
+      "artist": "Axwell",
+      "title": "Whatever Turns You On",
       "result": "primary_match",
-      "uri": "spotify:track:1GENOPUqhM4POXH65ZnqZm"
+      "uri": "spotify:track:7cvWEBFsf7JvEQf7RzATSk"
     },
     {
-      "timestamp": "2026-07-28T12:40:28.817987+02:00",
-      "artist": "Josh Baker & Poppy Baskcomb",
-      "title": "My Place",
-      "result": "primary_match",
-      "uri": "spotify:track:06PtUjF9NsdCYLaYag104S"
+      "timestamp": "2026-07-28T14:28:07.789161+02:00",
+      "artist": "TOP2 - WMYM VOL 01 ID 08 - TAG",
+      "title": "AD INSERT",
+      "result": "fallback_match",
+      "uri": "spotify:track:7vcl1bP5wFAC94UY0J2kU3"
     },
     {
-      "timestamp": "2026-07-28T12:40:29.352441+02:00",
-      "artist": "Gorgon City & Katy Menditta",
-      "title": "Imagination",
+      "timestamp": "2026-07-28T14:28:08.289133+02:00",
+      "artist": "Solee",
+      "title": "Impressed",
       "result": "primary_match",
-      "uri": "spotify:track:3ZrWmt3DGH75hItHp6uWLz"
+      "uri": "spotify:track:6RRvf988wJG1NRtUefuPqo"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:08.774126+02:00",
+      "artist": "Oliver Heldens & Kryder",
+      "title": "AEIOU",
+      "result": "primary_match",
+      "uri": "spotify:track:5fRbxcgYwcRahoBVDIqYfJ"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:09.244450+02:00",
+      "artist": "Calvin Harris",
+      "title": "How Deep Is Your Love",
+      "result": "primary_match",
+      "uri": "spotify:track:22mek4IiqubGD9ctzxc69s"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:09.780838+02:00",
+      "artist": "Kolter",
+      "title": "Hey Everybody (Back In The Dance)",
+      "result": "primary_match",
+      "uri": "spotify:track:25PFZE1QqJieWRIJOCk755"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:10.415798+02:00",
+      "artist": "Maite Dedecker",
+      "title": "Allein Allein",
+      "result": "primary_match",
+      "uri": "spotify:track:1sk6Iai78R9FHDZKbskoBi"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:10.897300+02:00",
+      "artist": "Duke Dumont & A*M*E",
+      "title": "Need U (100%)",
+      "result": "primary_match",
+      "uri": "spotify:track:1I0mRrowc6HCoED6hoAB2q"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:11.429741+02:00",
+      "artist": "X-Press 2 & David Byrne",
+      "title": "Lazy",
+      "result": "primary_match",
+      "uri": "spotify:track:1aHHLS0UHnRHGVlEvZrWB9"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:11.984334+02:00",
+      "artist": "ANOTR & 54 Ultra",
+      "title": "Talk To You",
+      "result": "primary_match",
+      "uri": "spotify:track:5zEcbencrcP0p5Z8508vWz"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:12.555923+02:00",
+      "artist": "James Hype",
+      "title": "Seratonin",
+      "result": "primary_match",
+      "uri": "spotify:track:0SZKacJ8DMFQjmdUfSJX2C"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:13.013343+02:00",
+      "artist": "Maesic & Marshall Jefferson",
+      "title": "Life Is Simple",
+      "result": "primary_match",
+      "uri": "spotify:track:0qyJHVhJ1bAXOxEhPa9vtB"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:13.431028+02:00",
+      "artist": "Offaiah",
+      "title": "Trouble",
+      "result": "primary_match",
+      "uri": "spotify:track:2NhbIB3d3ACn11bpr2ysuO"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:13.928903+02:00",
+      "artist": "Kölsch",
+      "title": "Picasso",
+      "result": "primary_match",
+      "uri": "spotify:track:6TDPOUm5o55JHiS3hkfkcN"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:14.847789+02:00",
+      "artist": "John Dahlback",
+      "title": "Everywhere (D.O.N.S. radio mix)",
+      "result": "fallback_match",
+      "uri": "spotify:track:1whfkZnis7PSRg6nR6XGJd"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:15.300920+02:00",
+      "artist": "Prospa & Cloonee",
+      "title": "Free Your Mind",
+      "result": "primary_match",
+      "uri": "spotify:track:6TWbY1dq8eYtFiMiGdBlOa"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:15.792368+02:00",
+      "artist": "Lost Frequencies & Bomfunk MC's",
+      "title": "Freestyler (Rock The Microphone)",
+      "result": "primary_match",
+      "uri": "spotify:track:5Axl2Rjg3wOC3JHju1Gess"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:16.274687+02:00",
+      "artist": "Rui Da Silva & Cassandra",
+      "title": "Touch Me",
+      "result": "primary_match",
+      "uri": "spotify:track:6j8nh1kHwezw8pkC2eU87F"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:16.732655+02:00",
+      "artist": "Franky Rizardo",
+      "title": "Shinjuku",
+      "result": "primary_match",
+      "uri": "spotify:track:0niU8VMrQzSNhrmsiLlmeS"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:17.185553+02:00",
+      "artist": "Justé & Jaxstyle & Jon",
+      "title": "Turn The Lights Off",
+      "result": "primary_match",
+      "uri": "spotify:track:5TV7JnCTbwPD6yIVVFJrLb"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:17.666316+02:00",
+      "artist": "Danny Tenaglia & Celeda",
+      "title": "Music Is The Answer (Dancin' & Prancin')",
+      "result": "primary_match",
+      "uri": "spotify:track:0scnE7Y7YLjKyEfCmDXvSZ"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:18.125827+02:00",
+      "artist": "FISHER & Florence Arman",
+      "title": "What A Life",
+      "result": "primary_match",
+      "uri": "spotify:track:5zX4JjkoT2pgvlWPnjgVNQ"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:18.667772+02:00",
+      "artist": "Jonas Blue",
+      "title": "Girl",
+      "result": "primary_match",
+      "uri": "spotify:track:6ASmcWqTjvZROxoj97zzdo"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-28T12:40:27.205549+02:00",
-      "time": "10:25",
-      "artist": "Jamie Jones & Camden Cox",
-      "title": "State Of Mind",
-      "uri": "spotify:track:1myIzdJMe0NLZPW07ICp9s"
+      "timestamp": "2026-07-28T14:28:02.442205+02:00",
+      "time": "10:41",
+      "artist": "Mau P",
+      "title": "neck",
+      "uri": "spotify:track:6KrrcOQiX7NQ4h038wKTUy"
     },
     {
-      "timestamp": "2026-07-28T12:40:27.975314+02:00",
-      "time": "10:28",
-      "artist": "AVAION & BUNT.",
-      "title": "ifidiewouldyoucry",
-      "uri": "spotify:track:7r0yL0EKUT02hG1SCIzWHC"
+      "timestamp": "2026-07-28T14:28:02.979218+02:00",
+      "time": "10:45",
+      "artist": "Systematic Parts",
+      "title": "Violin De La Nuit",
+      "uri": "spotify:track:3dbrrdYB4eq7urCv6ATMmI"
     },
     {
-      "timestamp": "2026-07-28T12:40:28.513395+02:00",
-      "time": "10:31",
-      "artist": "Tiesto & Goldcher & Irina Rimes",
-      "title": "Dudada",
-      "uri": "spotify:track:1GENOPUqhM4POXH65ZnqZm"
+      "timestamp": "2026-07-28T14:28:03.482843+02:00",
+      "time": "10:49",
+      "artist": "PAWSA & Nate Dogg",
+      "title": "PICK UP THE PHONE",
+      "uri": "spotify:track:6o0gJtOgimGamRBTS80H5g"
     },
     {
-      "timestamp": "2026-07-28T12:40:29.012925+02:00",
-      "time": "10:34",
-      "artist": "Josh Baker & Poppy Baskcomb",
-      "title": "My Place",
-      "uri": "spotify:track:06PtUjF9NsdCYLaYag104S"
+      "timestamp": "2026-07-28T14:28:04.013045+02:00",
+      "time": "10:53",
+      "artist": "Deadmau5 & Kaskade",
+      "title": "I Remember",
+      "uri": "spotify:track:5miifYL53idUsDxGKjICtb"
     },
     {
-      "timestamp": "2026-07-28T12:40:29.539821+02:00",
-      "time": "10:36",
-      "artist": "Gorgon City & Katy Menditta",
-      "title": "Imagination",
-      "uri": "spotify:track:3ZrWmt3DGH75hItHp6uWLz"
+      "timestamp": "2026-07-28T14:28:04.473453+02:00",
+      "time": "10:57",
+      "artist": "HUGEL & SOLTO",
+      "title": "Jamaican (Bam Bam)",
+      "uri": "spotify:track:7e4zDInS6tA2jwzphvs2Ay"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:04.960701+02:00",
+      "time": "11:02",
+      "artist": "ANOTR & Emily Warren",
+      "title": "Silver Lines",
+      "uri": "spotify:track:2qpkcHxt9Kc5RLf4f7HokU"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:05.452364+02:00",
+      "time": "11:06",
+      "artist": "D.O.D & Hayley May",
+      "title": "Closure",
+      "uri": "spotify:track:6aynKW70w06W8LyZaKpdAX"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:05.950351+02:00",
+      "time": "11:08",
+      "artist": "Cassian & AR-CO",
+      "title": "Come To Life",
+      "uri": "spotify:track:0CBRDrO5BuFxmfIjOSYUaW"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:06.758372+02:00",
+      "time": "11:11",
+      "artist": "Abel Ramos & DJ Ghost & Albert Neve",
+      "title": "MAXXIMIZING",
+      "uri": "spotify:track:52q9LweadsDdp55BCQcn41"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:07.268072+02:00",
+      "time": "11:14",
+      "artist": "Axwell",
+      "title": "Whatever Turns You On",
+      "uri": "spotify:track:7cvWEBFsf7JvEQf7RzATSk"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:07.979084+02:00",
+      "time": "11:18",
+      "artist": "TOP2 - WMYM VOL 01 ID 08 - TAG",
+      "title": "AD INSERT",
+      "uri": "spotify:track:7vcl1bP5wFAC94UY0J2kU3"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:08.475059+02:00",
+      "time": "11:18",
+      "artist": "Solee",
+      "title": "Impressed",
+      "uri": "spotify:track:6RRvf988wJG1NRtUefuPqo"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:08.964325+02:00",
+      "time": "11:21",
+      "artist": "Oliver Heldens & Kryder",
+      "title": "AEIOU",
+      "uri": "spotify:track:5fRbxcgYwcRahoBVDIqYfJ"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:09.487515+02:00",
+      "time": "11:23",
+      "artist": "Calvin Harris",
+      "title": "How Deep Is Your Love",
+      "uri": "spotify:track:22mek4IiqubGD9ctzxc69s"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:09.966278+02:00",
+      "time": "11:27",
+      "artist": "Kolter",
+      "title": "Hey Everybody (Back In The Dance)",
+      "uri": "spotify:track:25PFZE1QqJieWRIJOCk755"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:10.603798+02:00",
+      "time": "11:30",
+      "artist": "Maite Dedecker",
+      "title": "Allein Allein",
+      "uri": "spotify:track:1sk6Iai78R9FHDZKbskoBi"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:11.122592+02:00",
+      "time": "11:33",
+      "artist": "Duke Dumont & A*M*E",
+      "title": "Need U (100%)",
+      "uri": "spotify:track:1I0mRrowc6HCoED6hoAB2q"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:11.715761+02:00",
+      "time": "11:40",
+      "artist": "X-Press 2 & David Byrne",
+      "title": "Lazy",
+      "uri": "spotify:track:1aHHLS0UHnRHGVlEvZrWB9"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:12.268351+02:00",
+      "time": "11:44",
+      "artist": "ANOTR & 54 Ultra",
+      "title": "Talk To You",
+      "uri": "spotify:track:5zEcbencrcP0p5Z8508vWz"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:12.752441+02:00",
+      "time": "11:47",
+      "artist": "James Hype",
+      "title": "Seratonin",
+      "uri": "spotify:track:0SZKacJ8DMFQjmdUfSJX2C"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:13.182649+02:00",
+      "time": "11:49",
+      "artist": "Maesic & Marshall Jefferson",
+      "title": "Life Is Simple",
+      "uri": "spotify:track:0qyJHVhJ1bAXOxEhPa9vtB"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:13.634437+02:00",
+      "time": "11:52",
+      "artist": "Offaiah",
+      "title": "Trouble",
+      "uri": "spotify:track:2NhbIB3d3ACn11bpr2ysuO"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:14.312144+02:00",
+      "time": "11:55",
+      "artist": "Kölsch",
+      "title": "Picasso",
+      "uri": "spotify:track:6TDPOUm5o55JHiS3hkfkcN"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:15.035410+02:00",
+      "time": "11:58",
+      "artist": "John Dahlback",
+      "title": "Everywhere (D.O.N.S. radio mix)",
+      "uri": "spotify:track:1whfkZnis7PSRg6nR6XGJd"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:15.543510+02:00",
+      "time": "12:03",
+      "artist": "Prospa & Cloonee",
+      "title": "Free Your Mind",
+      "uri": "spotify:track:6TWbY1dq8eYtFiMiGdBlOa"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:15.982502+02:00",
+      "time": "12:07",
+      "artist": "Lost Frequencies & Bomfunk MC's",
+      "title": "Freestyler (Rock The Microphone)",
+      "uri": "spotify:track:5Axl2Rjg3wOC3JHju1Gess"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:16.471454+02:00",
+      "time": "12:10",
+      "artist": "Rui Da Silva & Cassandra",
+      "title": "Touch Me",
+      "uri": "spotify:track:6j8nh1kHwezw8pkC2eU87F"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:16.932595+02:00",
+      "time": "12:13",
+      "artist": "Franky Rizardo",
+      "title": "Shinjuku",
+      "uri": "spotify:track:0niU8VMrQzSNhrmsiLlmeS"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:17.395308+02:00",
+      "time": "12:16",
+      "artist": "Justé & Jaxstyle & Jon",
+      "title": "Turn The Lights Off",
+      "uri": "spotify:track:5TV7JnCTbwPD6yIVVFJrLb"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:17.849867+02:00",
+      "time": "12:19",
+      "artist": "Danny Tenaglia & Celeda",
+      "title": "Music Is The Answer (Dancin' & Prancin')",
+      "uri": "spotify:track:0scnE7Y7YLjKyEfCmDXvSZ"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:18.299080+02:00",
+      "time": "12:22",
+      "artist": "FISHER & Florence Arman",
+      "title": "What A Life",
+      "uri": "spotify:track:5zX4JjkoT2pgvlWPnjgVNQ"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:18.890405+02:00",
+      "time": "12:25",
+      "artist": "Jonas Blue",
+      "title": "Girl",
+      "uri": "spotify:track:6ASmcWqTjvZROxoj97zzdo"
     }
   ],
   "skipped_tracks": [],

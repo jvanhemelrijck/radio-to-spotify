@@ -1,107 +1,429 @@
 {
-  "timestamp": "2026-07-28T12:40:34.848645+02:00",
+  "timestamp": "2026-07-28T14:28:36.335100+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-28T12:40:31.428021+02:00",
-      "artist": "Lenji & Thierry von der Warth",
-      "title": "Color (Sun Goes Down)",
+      "timestamp": "2026-07-28T14:28:20.686583+02:00",
+      "artist": "Miguel Campbell",
+      "title": "Something Special",
       "result": "primary_match",
-      "uri": "spotify:track:717aa8CvM7xQTBpBM7eYD5"
+      "uri": "spotify:track:5ff8yitJ1x7D4tOaIlyklz"
     },
     {
-      "timestamp": "2026-07-28T12:40:31.938061+02:00",
-      "artist": "Faul & Wad Ad & Pnau",
-      "title": "Changes",
+      "timestamp": "2026-07-28T14:28:21.186778+02:00",
+      "artist": "Reznik & Jesse Boykins III & Keinemusik",
+      "title": "Cloudy Eyes (Dance Tonight)",
       "result": "primary_match",
-      "uri": "spotify:track:2SdMEke7JCBEo8t60iyw2r"
+      "uri": "spotify:track:1NkhNXHEv33NZgMF4W4SeB"
     },
     {
-      "timestamp": "2026-07-28T12:40:32.445097+02:00",
-      "artist": "Lavern & Lilly Ahlberg",
-      "title": "Where Did You Go",
+      "timestamp": "2026-07-28T14:28:21.802212+02:00",
+      "artist": "Didier Sinclair",
+      "title": "Lovely Flight (Edit)",
       "result": "primary_match",
-      "uri": "spotify:track:2uSzybi2WiQq53sV4YP0L5"
+      "uri": "spotify:track:0f6XE1EAjFIvdUXoI97zk6"
     },
     {
-      "timestamp": "2026-07-28T12:40:32.973471+02:00",
-      "artist": "Bob Sinclar & Steve Edwards",
-      "title": "World Hold On (FISHER Rework)",
+      "timestamp": "2026-07-28T14:28:22.449974+02:00",
+      "artist": "JAMES CARTER & MALOU",
+      "title": "Electric Feel",
       "result": "primary_match",
-      "uri": "spotify:track:6kTwzV93qpcovlRPmBOXmn"
+      "uri": "spotify:track:7d6bWTHr7EZgygynnxAKCA"
     },
     {
-      "timestamp": "2026-07-28T12:40:33.586070+02:00",
-      "artist": "Spiller",
-      "title": "Groovejet (If This Ain't Love) (not without friends Remix)",
+      "timestamp": "2026-07-28T14:28:23.020736+02:00",
+      "artist": "Bakermat",
+      "title": "Baianá",
       "result": "primary_match",
-      "uri": "spotify:track:6yb14tUTLWfBStXgcQJbPV"
+      "uri": "spotify:track:74p1Dr6LeP3UpD7N7btbK9"
     },
     {
-      "timestamp": "2026-07-28T12:40:34.096547+02:00",
-      "artist": "Disciples",
-      "title": "On My Mind",
+      "timestamp": "2026-07-28T14:28:23.567652+02:00",
+      "artist": "Matt Sassari & HUGEL & Sonique",
+      "title": "It Feels So Good",
       "result": "primary_match",
-      "uri": "spotify:track:5Xc74Dn1ZKH6H8XaVGOHXG"
+      "uri": "spotify:track:7xFy1kfgGWJWTpx1vSHBLi"
     },
     {
-      "timestamp": "2026-07-28T12:40:34.664566+02:00",
-      "artist": "Bibiane Z &  RAMOS & Krimsonn",
-      "title": "Ride Or Die",
+      "timestamp": "2026-07-28T14:28:24.262422+02:00",
+      "artist": "Prospa & Kosmo Kintcafe",
+      "title": "Love Songs",
+      "result": "fallback_match",
+      "uri": "spotify:track:4HWRkWfheHfjI13Pj06naH"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:24.751840+02:00",
+      "artist": "Ferreck Dawn & Robosonic",
+      "title": "In My Arms (Vocal Mix)",
       "result": "primary_match",
-      "uri": "spotify:track:6rT3uK3WdyLedyuaFrmTpL"
+      "uri": "spotify:track:7gG6wHMnbs4bpvunn4YnXq"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:25.193698+02:00",
+      "artist": "Disclosure",
+      "title": "You & Me (Rivo Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:0xoYZ45fgTfyQYREZPN7Sa"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:25.709490+02:00",
+      "artist": "Cari Lekebusch",
+      "title": "Shaded (Compuphonic & Kolombo Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:1gS3stWV8DuCj1fm2uQjow"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:26.262379+02:00",
+      "artist": "Mr. Probz & Robin Schulz",
+      "title": "Waves",
+      "result": "primary_match",
+      "uri": "spotify:track:1HFfMOxCAT4GAwaPfCdmUs"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:26.788666+02:00",
+      "artist": "Ginton & Alta Gracia",
+      "title": "With You (Tonight)",
+      "result": "primary_match",
+      "uri": "spotify:track:4asw6zOFWBeYkCr3vSknf1"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:27.299768+02:00",
+      "artist": "Oliver $ & Jimi Jules",
+      "title": "Pushing On (Edit)",
+      "result": "primary_match",
+      "uri": "spotify:track:2xO5HHSZq0LwWRNqtDKhFo"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:27.787075+02:00",
+      "artist": "Mau P",
+      "title": "The Less I Know The Better",
+      "result": "primary_match",
+      "uri": "spotify:track:7lDGg8CFySbkKUrjgzcLlY"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:28.332244+02:00",
+      "artist": "Funkstar De Luxe",
+      "title": "Sun Is Shining",
+      "result": "primary_match",
+      "uri": "spotify:track:1Fka6XCbSxs4ElXQOe28xf"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:28.782425+02:00",
+      "artist": "Silva Bumpa & Riordan",
+      "title": "Lifting",
+      "result": "primary_match",
+      "uri": "spotify:track:5FYqQZJG2PRl2WqttIseZ1"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:29.389987+02:00",
+      "artist": "Klangkarussel",
+      "title": "Sonnentanz",
+      "result": "primary_match",
+      "uri": "spotify:track:6Qi0Wls2EaolwPMPMxfe5f"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:29.887583+02:00",
+      "artist": "AZVRE & Chris Crone & MVNA",
+      "title": "On My Own",
+      "result": "primary_match",
+      "uri": "spotify:track:3A4VmshtXfYrPGTpTM25ZR"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:30.369661+02:00",
+      "artist": "Parra For Cuva & Anna Naklab",
+      "title": "Wicked Games",
+      "result": "primary_match",
+      "uri": "spotify:track:18m3qPfrUd1MS5qukDJu0d"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:30.922224+02:00",
+      "artist": "Shouse",
+      "title": "Sunrise",
+      "result": "primary_match",
+      "uri": "spotify:track:7xANRiY9KEPylLrpAz2HpC"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:31.476965+02:00",
+      "artist": "Joe Smooth",
+      "title": "Promised Land",
+      "result": "primary_match",
+      "uri": "spotify:track:796T2ROxTNibXRjVhjSzCa"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:31.969242+02:00",
+      "artist": "Sonny Noto",
+      "title": "Wish I Didn't Miss You",
+      "result": "primary_match",
+      "uri": "spotify:track:4v97GYG6llDkMHeMg4ORTB"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:32.504194+02:00",
+      "artist": "Moloko",
+      "title": "Sing It Back (Boris Musical Mix) [Edit]",
+      "result": "primary_match",
+      "uri": "spotify:track:4O0LwyuV3U18Hg5AxILDlI"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:33.018601+02:00",
+      "artist": "Lost Frequencies & Nathan Nicholson",
+      "title": "So Much Beauty (Around Us)",
+      "result": "primary_match",
+      "uri": "spotify:track:1QNK97rGcsv0EuG7b6Bdey"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:33.493607+02:00",
+      "artist": "Peggy Gou",
+      "title": "(It Goes Like) Nanana",
+      "result": "primary_match",
+      "uri": "spotify:track:5Hijdt7rmbj9fUJdXEs6Nz"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:34.005996+02:00",
+      "artist": "Chiara Meloni",
+      "title": "Dance",
+      "result": "primary_match",
+      "uri": "spotify:track:5lMqOMFyLJGraGkyQMKLPb"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:34.519426+02:00",
+      "artist": "Kungs & Cookin' On 3 Burners",
+      "title": "This Girl",
+      "result": "primary_match",
+      "uri": "spotify:track:1A8j067qyiNwQnZT0bzUpZ"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:35.015379+02:00",
+      "artist": "Bob Marley & The Wailers & LP Giobbi",
+      "title": "Could You Be Loved",
+      "result": "primary_match",
+      "uri": "spotify:track:6IAu19Ylpuu6PRhU0x4wff"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:35.548888+02:00",
+      "artist": "Francis Mercier & Faul & Wad & African Children's Choir",
+      "title": "Sauti",
+      "result": "primary_match",
+      "uri": "spotify:track:3wlEt7tgbcyowpdlcnCwfz"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:36.149208+02:00",
+      "artist": "NINA SIMONE",
+      "title": "Sinnerman (Felix Da Housecat's Heavenly House Mix)",
+      "result": "primary_match",
+      "uri": "spotify:track:3s5lo6lqa39kM9A5AFsVpR"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-28T12:40:31.641577+02:00",
-      "time": "10:21",
-      "artist": "Lenji & Thierry von der Warth",
-      "title": "Color (Sun Goes Down)",
-      "uri": "spotify:track:717aa8CvM7xQTBpBM7eYD5"
+      "timestamp": "2026-07-28T14:28:20.908404+02:00",
+      "time": "10:41",
+      "artist": "Miguel Campbell",
+      "title": "Something Special",
+      "uri": "spotify:track:5ff8yitJ1x7D4tOaIlyklz"
     },
     {
-      "timestamp": "2026-07-28T12:40:32.167391+02:00",
-      "time": "10:23",
-      "artist": "Faul & Wad Ad & Pnau",
-      "title": "Changes",
-      "uri": "spotify:track:2SdMEke7JCBEo8t60iyw2r"
+      "timestamp": "2026-07-28T14:28:21.481269+02:00",
+      "time": "10:45",
+      "artist": "Reznik & Jesse Boykins III & Keinemusik",
+      "title": "Cloudy Eyes (Dance Tonight)",
+      "uri": "spotify:track:1NkhNXHEv33NZgMF4W4SeB"
     },
     {
-      "timestamp": "2026-07-28T12:40:32.686998+02:00",
-      "time": "10:27",
-      "artist": "Lavern & Lilly Ahlberg",
-      "title": "Where Did You Go",
-      "uri": "spotify:track:2uSzybi2WiQq53sV4YP0L5"
+      "timestamp": "2026-07-28T14:28:22.076162+02:00",
+      "time": "10:50",
+      "artist": "Didier Sinclair",
+      "title": "Lovely Flight (Edit)",
+      "uri": "spotify:track:0f6XE1EAjFIvdUXoI97zk6"
     },
     {
-      "timestamp": "2026-07-28T12:40:33.184322+02:00",
-      "time": "10:29",
-      "artist": "Bob Sinclar & Steve Edwards",
-      "title": "World Hold On (FISHER Rework)",
-      "uri": "spotify:track:6kTwzV93qpcovlRPmBOXmn"
+      "timestamp": "2026-07-28T14:28:22.709332+02:00",
+      "time": "10:54",
+      "artist": "JAMES CARTER & MALOU",
+      "title": "Electric Feel",
+      "uri": "spotify:track:7d6bWTHr7EZgygynnxAKCA"
     },
     {
-      "timestamp": "2026-07-28T12:40:33.776888+02:00",
-      "time": "10:32",
-      "artist": "Spiller",
-      "title": "Groovejet (If This Ain't Love) (not without friends Remix)",
-      "uri": "spotify:track:6yb14tUTLWfBStXgcQJbPV"
+      "timestamp": "2026-07-28T14:28:23.266839+02:00",
+      "time": "10:57",
+      "artist": "Bakermat",
+      "title": "Baianá",
+      "uri": "spotify:track:74p1Dr6LeP3UpD7N7btbK9"
     },
     {
-      "timestamp": "2026-07-28T12:40:34.310272+02:00",
-      "time": "10:35",
-      "artist": "Disciples",
-      "title": "On My Mind",
-      "uri": "spotify:track:5Xc74Dn1ZKH6H8XaVGOHXG"
+      "timestamp": "2026-07-28T14:28:23.743661+02:00",
+      "time": "11:00",
+      "artist": "Matt Sassari & HUGEL & Sonique",
+      "title": "It Feels So Good",
+      "uri": "spotify:track:7xFy1kfgGWJWTpx1vSHBLi"
     },
     {
-      "timestamp": "2026-07-28T12:40:34.848212+02:00",
-      "time": "10:38",
-      "artist": "Bibiane Z &  RAMOS & Krimsonn",
-      "title": "Ride Or Die",
-      "uri": "spotify:track:6rT3uK3WdyLedyuaFrmTpL"
+      "timestamp": "2026-07-28T14:28:24.470127+02:00",
+      "time": "11:02",
+      "artist": "Prospa & Kosmo Kintcafe",
+      "title": "Love Songs",
+      "uri": "spotify:track:4HWRkWfheHfjI13Pj06naH"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:24.928869+02:00",
+      "time": "11:07",
+      "artist": "Ferreck Dawn & Robosonic",
+      "title": "In My Arms (Vocal Mix)",
+      "uri": "spotify:track:7gG6wHMnbs4bpvunn4YnXq"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:25.436329+02:00",
+      "time": "11:09",
+      "artist": "Disclosure",
+      "title": "You & Me (Rivo Remix)",
+      "uri": "spotify:track:0xoYZ45fgTfyQYREZPN7Sa"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:25.949046+02:00",
+      "time": "11:13",
+      "artist": "Cari Lekebusch",
+      "title": "Shaded (Compuphonic & Kolombo Remix)",
+      "uri": "spotify:track:1gS3stWV8DuCj1fm2uQjow"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:26.469670+02:00",
+      "time": "11:19",
+      "artist": "Mr. Probz & Robin Schulz",
+      "title": "Waves",
+      "uri": "spotify:track:1HFfMOxCAT4GAwaPfCdmUs"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:27.004041+02:00",
+      "time": "11:22",
+      "artist": "Ginton & Alta Gracia",
+      "title": "With You (Tonight)",
+      "uri": "spotify:track:4asw6zOFWBeYkCr3vSknf1"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:27.487363+02:00",
+      "time": "11:26",
+      "artist": "Oliver $ & Jimi Jules",
+      "title": "Pushing On (Edit)",
+      "uri": "spotify:track:2xO5HHSZq0LwWRNqtDKhFo"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:27.990227+02:00",
+      "time": "11:29",
+      "artist": "Mau P",
+      "title": "The Less I Know The Better",
+      "uri": "spotify:track:7lDGg8CFySbkKUrjgzcLlY"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:28.515391+02:00",
+      "time": "11:32",
+      "artist": "Funkstar De Luxe",
+      "title": "Sun Is Shining",
+      "uri": "spotify:track:1Fka6XCbSxs4ElXQOe28xf"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:29.039083+02:00",
+      "time": "11:36",
+      "artist": "Silva Bumpa & Riordan",
+      "title": "Lifting",
+      "uri": "spotify:track:5FYqQZJG2PRl2WqttIseZ1"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:29.571998+02:00",
+      "time": "11:39",
+      "artist": "Klangkarussel",
+      "title": "Sonnentanz",
+      "uri": "spotify:track:6Qi0Wls2EaolwPMPMxfe5f"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:30.063875+02:00",
+      "time": "11:43",
+      "artist": "AZVRE & Chris Crone & MVNA",
+      "title": "On My Own",
+      "uri": "spotify:track:3A4VmshtXfYrPGTpTM25ZR"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:30.601375+02:00",
+      "time": "11:46",
+      "artist": "Parra For Cuva & Anna Naklab",
+      "title": "Wicked Games",
+      "uri": "spotify:track:18m3qPfrUd1MS5qukDJu0d"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:31.126273+02:00",
+      "time": "11:49",
+      "artist": "Shouse",
+      "title": "Sunrise",
+      "uri": "spotify:track:7xANRiY9KEPylLrpAz2HpC"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:31.650097+02:00",
+      "time": "11:54",
+      "artist": "Joe Smooth",
+      "title": "Promised Land",
+      "uri": "spotify:track:796T2ROxTNibXRjVhjSzCa"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:32.174976+02:00",
+      "time": "11:58",
+      "artist": "Sonny Noto",
+      "title": "Wish I Didn't Miss You",
+      "uri": "spotify:track:4v97GYG6llDkMHeMg4ORTB"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:32.714457+02:00",
+      "time": "12:01",
+      "artist": "Moloko",
+      "title": "Sing It Back (Boris Musical Mix) [Edit]",
+      "uri": "spotify:track:4O0LwyuV3U18Hg5AxILDlI"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:33.209755+02:00",
+      "time": "12:06",
+      "artist": "Lost Frequencies & Nathan Nicholson",
+      "title": "So Much Beauty (Around Us)",
+      "uri": "spotify:track:1QNK97rGcsv0EuG7b6Bdey"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:33.732224+02:00",
+      "time": "12:09",
+      "artist": "Peggy Gou",
+      "title": "(It Goes Like) Nanana",
+      "uri": "spotify:track:5Hijdt7rmbj9fUJdXEs6Nz"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:34.220764+02:00",
+      "time": "12:12",
+      "artist": "Chiara Meloni",
+      "title": "Dance",
+      "uri": "spotify:track:5lMqOMFyLJGraGkyQMKLPb"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:34.728948+02:00",
+      "time": "12:15",
+      "artist": "Kungs & Cookin' On 3 Burners",
+      "title": "This Girl",
+      "uri": "spotify:track:1A8j067qyiNwQnZT0bzUpZ"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:35.227988+02:00",
+      "time": "12:18",
+      "artist": "Bob Marley & The Wailers & LP Giobbi",
+      "title": "Could You Be Loved",
+      "uri": "spotify:track:6IAu19Ylpuu6PRhU0x4wff"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:35.792302+02:00",
+      "time": "12:23",
+      "artist": "Francis Mercier & Faul & Wad & African Children's Choir",
+      "title": "Sauti",
+      "uri": "spotify:track:3wlEt7tgbcyowpdlcnCwfz"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:36.334584+02:00",
+      "time": "12:27",
+      "artist": "NINA SIMONE",
+      "title": "Sinnerman (Felix Da Housecat's Heavenly House Mix)",
+      "uri": "spotify:track:3s5lo6lqa39kM9A5AFsVpR"
     }
   ],
   "skipped_tracks": [],

@@ -1,88 +1,496 @@
 {
-  "timestamp": "2026-07-28T12:40:11.405768+02:00",
+  "timestamp": "2026-07-28T14:27:10.775021+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-07-28T12:40:11.405498+02:00",
-      "artist": "Chef",
-      "title": "Chocolate Salty Balls",
-      "time": "10:03"
+      "timestamp": "2026-07-28T14:26:56.003697+02:00",
+      "artist": "Maria Callas (sopraan) Philharmonia Orchestra O.l.v. Tullio Serafin",
+      "title": "Andrea Chenier: La Mamma Morta",
+      "time": "12:47"
     },
     {
-      "timestamp": "2026-07-28T12:40:11.405512+02:00",
-      "artist": "Pete Rodriguez",
-      "title": "I Like It Like That",
-      "time": "10:16"
+      "timestamp": "2026-07-28T14:26:56.003731+02:00",
+      "artist": "Patti Smith",
+      "title": "People Have The Power",
+      "time": "13:06"
     },
     {
-      "timestamp": "2026-07-28T12:40:11.405516+02:00",
-      "artist": "Albert Hammond",
-      "title": "The Free Electric Band",
-      "time": "10:25"
+      "timestamp": "2026-07-28T14:26:56.003735+02:00",
+      "artist": "Arcade Fire",
+      "title": "No Cars Go",
+      "time": "13:11"
     },
     {
-      "timestamp": "2026-07-28T12:40:11.405519+02:00",
-      "artist": "Bots",
-      "title": "Snotneus",
-      "time": "10:31"
+      "timestamp": "2026-07-28T14:26:56.003737+02:00",
+      "artist": "Nectar Woode",
+      "title": "Roses In The Dark",
+      "time": "13:15"
     },
     {
-      "timestamp": "2026-07-28T12:40:11.405521+02:00",
-      "artist": "Toon Hermans",
-      "title": "24 Rozen",
-      "time": "10:43"
+      "timestamp": "2026-07-28T14:26:56.003740+02:00",
+      "artist": "Billie Eilish",
+      "title": "What Was I Made For?",
+      "time": "13:18"
     },
     {
-      "timestamp": "2026-07-28T12:40:11.405523+02:00",
-      "artist": "Rusted Root",
-      "title": "Send Me On My Way",
-      "time": "10:56"
+      "timestamp": "2026-07-28T14:26:56.003745+02:00",
+      "artist": "France Gall",
+      "title": "Cézanne Peint",
+      "time": "13:22"
     },
     {
-      "timestamp": "2026-07-28T12:40:11.405525+02:00",
-      "artist": "Camille",
-      "title": "Le Festin",
-      "time": "11:02"
+      "timestamp": "2026-07-28T14:26:56.003748+02:00",
+      "artist": "Camille Yembe",
+      "title": "Rien À Fêter",
+      "time": "13:26"
     },
     {
-      "timestamp": "2026-07-28T12:40:11.405528+02:00",
-      "artist": "Eminem",
-      "title": "Lose Yourself",
-      "time": "11:11"
+      "timestamp": "2026-07-28T14:26:56.003944+02:00",
+      "artist": "Klaas",
+      "title": "Zeven Tuinen",
+      "time": "13:32"
     },
     {
-      "timestamp": "2026-07-28T12:40:11.405530+02:00",
-      "artist": "Fixkes",
-      "title": "Dardennen",
-      "time": "11:21"
+      "timestamp": "2026-07-28T14:26:56.003948+02:00",
+      "artist": "Leonard Cohen",
+      "title": "So Long, Marianne",
+      "time": "13:35"
     },
     {
-      "timestamp": "2026-07-28T12:40:11.405533+02:00",
-      "artist": "Queen",
-      "title": "The Show Must Go On",
-      "time": "11:31"
+      "timestamp": "2026-07-28T14:26:56.003950+02:00",
+      "artist": "The Klf",
+      "title": "Justified And Ancient",
+      "time": "13:41"
     },
     {
-      "timestamp": "2026-07-28T12:40:11.405535+02:00",
-      "artist": "Stef Bos",
-      "title": "Het Leven Moet Een Wals Zijn",
-      "time": "11:39"
+      "timestamp": "2026-07-28T14:26:56.003952+02:00",
+      "artist": "Frans Kalf",
+      "title": "Nou En",
+      "time": "13:44"
     },
     {
-      "timestamp": "2026-07-28T12:40:11.405537+02:00",
-      "artist": "Elbow",
-      "title": "Lippy Kids (live At Werchter 2011)",
-      "time": "11:46"
+      "timestamp": "2026-07-28T14:26:56.003954+02:00",
+      "artist": "John Trudell",
+      "title": "Rockin' The Res",
+      "time": "13:47"
     },
     {
-      "timestamp": "2026-07-28T12:40:11.405539+02:00",
-      "artist": "Absynthe Minded",
-      "title": "Papillon",
-      "time": "11:53"
+      "timestamp": "2026-07-28T14:26:56.004000+02:00",
+      "artist": "Klaas",
+      "title": "Zeven Tuinen",
+      "time": "13:32"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:56.004003+02:00",
+      "artist": "Leonard Cohen",
+      "title": "So Long, Marianne",
+      "time": "13:35"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:56.004005+02:00",
+      "artist": "The Klf",
+      "title": "Justified And Ancient",
+      "time": "13:41"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:56.004007+02:00",
+      "artist": "Frans Kalf",
+      "title": "Nou En",
+      "time": "13:44"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:56.004009+02:00",
+      "artist": "John Trudell",
+      "title": "Rockin' The Res",
+      "time": "13:47"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:56.004011+02:00",
+      "artist": "Eurythmics",
+      "title": "Love Is A Stranger",
+      "time": "13:51"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:56.004013+02:00",
+      "artist": "U2",
+      "title": "Street Of Dreams",
+      "time": "13:54"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:56.004015+02:00",
+      "artist": "Kim Wilde",
+      "title": "Cambodia",
+      "time": "14:03"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:56.004017+02:00",
+      "artist": "Het Algoritme, Freez & Klangstof",
+      "title": "Ogen Dicht",
+      "time": "14:07"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:56.004020+02:00",
+      "artist": "The Drums",
+      "title": "Let's Go Surfing",
+      "time": "14:09"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:56.004021+02:00",
+      "artist": "Patsy Cline",
+      "title": "Crazy",
+      "time": "14:12"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:56.004024+02:00",
+      "artist": "Richard Hawley",
+      "title": "Coles Corner",
+      "time": "14:12"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:56.004026+02:00",
+      "artist": "Beyoncé",
+      "title": "Morning Dew (donk)",
+      "time": "14:17"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:56.004028+02:00",
+      "artist": "The Style Council",
+      "title": "Long Hot Summer",
+      "time": "14:21"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:56.004030+02:00",
+      "artist": "Eels",
+      "title": "Novocaine For The Soul",
+      "time": "14:25"
     }
   ],
-  "search_attempts": [],
-  "added_tracks": [],
+  "search_attempts": [
+    {
+      "timestamp": "2026-07-28T14:26:57.005131+02:00",
+      "artist": "Klaas",
+      "title": "Zeven Tuinen",
+      "result": "primary_match",
+      "uri": "spotify:track:6BQFQxC79W5Eczgn7VVBzR"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:57.575031+02:00",
+      "artist": "Leonard Cohen",
+      "title": "So Long, Marianne",
+      "result": "primary_match",
+      "uri": "spotify:track:0a9LL4ETCcFGsrrfI1oOm5"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:58.123378+02:00",
+      "artist": "The Klf",
+      "title": "Justified And Ancient",
+      "result": "primary_match",
+      "uri": "spotify:track:7E81YAfHOaSlnevLjKMghT"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:58.663323+02:00",
+      "artist": "Frans Kalf",
+      "title": "Nou En",
+      "result": "primary_match",
+      "uri": "spotify:track:6zP3iKpHRyhIuKhIunZhdf"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:59.298620+02:00",
+      "artist": "John Trudell",
+      "title": "Rockin' The Res",
+      "result": "primary_match",
+      "uri": "spotify:track:4LWbQqbWm0dDEUzJCEENQi"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:59.792771+02:00",
+      "artist": "Eurythmics",
+      "title": "Love Is A Stranger",
+      "result": "primary_match",
+      "uri": "spotify:track:2jItmTTkIL6SkvABXsTaYT"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:00.431521+02:00",
+      "artist": "U2",
+      "title": "Street Of Dreams",
+      "result": "primary_match",
+      "uri": "spotify:track:70X6SFkjCUZ0nRBUGXddTn"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:00.948903+02:00",
+      "artist": "Kim Wilde",
+      "title": "Cambodia",
+      "result": "primary_match",
+      "uri": "spotify:track:2HXu7TwzHPAO0ymBHqOOp3"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:01.592476+02:00",
+      "artist": "Het Algoritme, Freez & Klangstof",
+      "title": "Ogen Dicht",
+      "result": "primary_match",
+      "uri": "spotify:track:3EghzNU8bmcsLmlFbHEGmV"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:02.130877+02:00",
+      "artist": "The Drums",
+      "title": "Let's Go Surfing",
+      "result": "primary_match",
+      "uri": "spotify:track:49skdn8Truaufvcz8BXmtT"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:02.791446+02:00",
+      "artist": "Patsy Cline",
+      "title": "Crazy",
+      "result": "primary_match",
+      "uri": "spotify:track:3zpj9dvJABiyMrmLCPw6i8"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:03.627957+02:00",
+      "artist": "Richard Hawley",
+      "title": "Coles Corner",
+      "result": "primary_match",
+      "uri": "spotify:track:05iao1fIyVtzWj4Y286ziX"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:04.386366+02:00",
+      "artist": "Beyoncé",
+      "title": "Morning Dew (donk)",
+      "result": "primary_match",
+      "uri": "spotify:track:4ZYlzwjjAJrflwWg4DJTlT"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:05.057100+02:00",
+      "artist": "The Style Council",
+      "title": "Long Hot Summer",
+      "result": "primary_match",
+      "uri": "spotify:track:62bUqzJCBwQekVyC3k6z2J"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:05.578662+02:00",
+      "artist": "Eels",
+      "title": "Novocaine For The Soul",
+      "result": "primary_match",
+      "uri": "spotify:track:2fKdsBazcOLLIzDiZUQCih"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:06.471081+02:00",
+      "artist": "Maria Callas (sopraan) Philharmonia Orchestra O.l.v. Tullio Serafin",
+      "title": "Andrea Chenier: La Mamma Morta",
+      "result": "fallback_match",
+      "uri": "spotify:track:2rnCae7ZO9bIfQFscasS3q"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:07.016229+02:00",
+      "artist": "Patti Smith",
+      "title": "People Have The Power",
+      "result": "primary_match",
+      "uri": "spotify:track:4GbnjrrobeVLCl1FQ5C0OY"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:07.548914+02:00",
+      "artist": "Arcade Fire",
+      "title": "No Cars Go",
+      "result": "primary_match",
+      "uri": "spotify:track:51xBgzcyzojRpqFW2ICQAB"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:08.079407+02:00",
+      "artist": "Nectar Woode",
+      "title": "Roses In The Dark",
+      "result": "primary_match",
+      "uri": "spotify:track:6G2PQFUnMpou6DwSeD8YZ5"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:08.789251+02:00",
+      "artist": "Billie Eilish",
+      "title": "What Was I Made For?",
+      "result": "primary_match",
+      "uri": "spotify:track:6wf7Yu7cxBSPrRlWeSeK0Q"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:09.288835+02:00",
+      "artist": "France Gall",
+      "title": "Cézanne Peint",
+      "result": "primary_match",
+      "uri": "spotify:track:1V5xlXJUK6YJPnT6jWwQeB"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:09.880657+02:00",
+      "artist": "Camille Yembe",
+      "title": "Rien À Fêter",
+      "result": "primary_match",
+      "uri": "spotify:track:7J9bfRJYMHLAWpAvwSxCxG"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:10.418945+02:00",
+      "artist": "The Killers",
+      "title": "Mr. Brightside",
+      "result": "primary_match",
+      "uri": "spotify:track:3n3Ppam7vgaVa1iaRUc9Lp"
+    }
+  ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-07-28T14:26:57.234511+02:00",
+      "time": "13:32",
+      "artist": "Klaas",
+      "title": "Zeven Tuinen",
+      "uri": "spotify:track:6BQFQxC79W5Eczgn7VVBzR"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:57.822910+02:00",
+      "time": "13:35",
+      "artist": "Leonard Cohen",
+      "title": "So Long, Marianne",
+      "uri": "spotify:track:0a9LL4ETCcFGsrrfI1oOm5"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:58.340347+02:00",
+      "time": "13:41",
+      "artist": "The Klf",
+      "title": "Justified And Ancient",
+      "uri": "spotify:track:7E81YAfHOaSlnevLjKMghT"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:58.943786+02:00",
+      "time": "13:44",
+      "artist": "Frans Kalf",
+      "title": "Nou En",
+      "uri": "spotify:track:6zP3iKpHRyhIuKhIunZhdf"
+    },
+    {
+      "timestamp": "2026-07-28T14:26:59.463782+02:00",
+      "time": "13:47",
+      "artist": "John Trudell",
+      "title": "Rockin' The Res",
+      "uri": "spotify:track:4LWbQqbWm0dDEUzJCEENQi"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:00.095060+02:00",
+      "time": "13:51",
+      "artist": "Eurythmics",
+      "title": "Love Is A Stranger",
+      "uri": "spotify:track:2jItmTTkIL6SkvABXsTaYT"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:00.623636+02:00",
+      "time": "13:54",
+      "artist": "U2",
+      "title": "Street Of Dreams",
+      "uri": "spotify:track:70X6SFkjCUZ0nRBUGXddTn"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:01.259575+02:00",
+      "time": "14:03",
+      "artist": "Kim Wilde",
+      "title": "Cambodia",
+      "uri": "spotify:track:2HXu7TwzHPAO0ymBHqOOp3"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:01.775173+02:00",
+      "time": "14:07",
+      "artist": "Het Algoritme, Freez & Klangstof",
+      "title": "Ogen Dicht",
+      "uri": "spotify:track:3EghzNU8bmcsLmlFbHEGmV"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:02.359323+02:00",
+      "time": "14:09",
+      "artist": "The Drums",
+      "title": "Let's Go Surfing",
+      "uri": "spotify:track:49skdn8Truaufvcz8BXmtT"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:03.010923+02:00",
+      "time": "14:12",
+      "artist": "Patsy Cline",
+      "title": "Crazy",
+      "uri": "spotify:track:3zpj9dvJABiyMrmLCPw6i8"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:03.882693+02:00",
+      "time": "14:12",
+      "artist": "Richard Hawley",
+      "title": "Coles Corner",
+      "uri": "spotify:track:05iao1fIyVtzWj4Y286ziX"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:04.669857+02:00",
+      "time": "14:17",
+      "artist": "Beyoncé",
+      "title": "Morning Dew (donk)",
+      "uri": "spotify:track:4ZYlzwjjAJrflwWg4DJTlT"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:05.275120+02:00",
+      "time": "14:21",
+      "artist": "The Style Council",
+      "title": "Long Hot Summer",
+      "uri": "spotify:track:62bUqzJCBwQekVyC3k6z2J"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:05.766249+02:00",
+      "time": "14:25",
+      "artist": "Eels",
+      "title": "Novocaine For The Soul",
+      "uri": "spotify:track:2fKdsBazcOLLIzDiZUQCih"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:06.690755+02:00",
+      "time": "12:47",
+      "artist": "Maria Callas (sopraan) Philharmonia Orchestra O.l.v. Tullio Serafin",
+      "title": "Andrea Chenier: La Mamma Morta",
+      "uri": "spotify:track:2rnCae7ZO9bIfQFscasS3q"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:07.207473+02:00",
+      "time": "13:06",
+      "artist": "Patti Smith",
+      "title": "People Have The Power",
+      "uri": "spotify:track:4GbnjrrobeVLCl1FQ5C0OY"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:07.732369+02:00",
+      "time": "13:11",
+      "artist": "Arcade Fire",
+      "title": "No Cars Go",
+      "uri": "spotify:track:51xBgzcyzojRpqFW2ICQAB"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:08.415682+02:00",
+      "time": "13:15",
+      "artist": "Nectar Woode",
+      "title": "Roses In The Dark",
+      "uri": "spotify:track:6G2PQFUnMpou6DwSeD8YZ5"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:08.990968+02:00",
+      "time": "13:18",
+      "artist": "Billie Eilish",
+      "title": "What Was I Made For?",
+      "uri": "spotify:track:6wf7Yu7cxBSPrRlWeSeK0Q"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:09.462661+02:00",
+      "time": "13:22",
+      "artist": "France Gall",
+      "title": "Cézanne Peint",
+      "uri": "spotify:track:1V5xlXJUK6YJPnT6jWwQeB"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:10.073378+02:00",
+      "time": "13:26",
+      "artist": "Camille Yembe",
+      "title": "Rien À Fêter",
+      "uri": "spotify:track:7J9bfRJYMHLAWpAvwSxCxG"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:10.774618+02:00",
+      "time": "13:29",
+      "artist": "The Killers",
+      "title": "Mr. Brightside",
+      "uri": "spotify:track:3n3Ppam7vgaVa1iaRUc9Lp"
+    }
+  ],
   "skipped_tracks": [],
   "errors": []
 }

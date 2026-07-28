@@ -1,100 +1,366 @@
 {
-  "timestamp": "2026-07-28T12:40:24.890097+02:00",
+  "timestamp": "2026-07-28T14:28:00.231363+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-07-28T12:40:21.025764+02:00",
+      "timestamp": "2026-07-28T14:27:45.221767+02:00",
       "artist": "TOPheadlines",
       "title": "de hoofdpunten van het nieuws",
-      "time": "10:00"
+      "time": "11:59"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-07-28T12:40:21.825432+02:00",
-      "artist": "Loreen",
-      "title": "Tattoo",
+      "timestamp": "2026-07-28T14:27:46.187795+02:00",
+      "artist": "Fred Again & The Blessed Madonna",
+      "title": "Marea (We've Lost Dancing)",
       "result": "primary_match",
-      "uri": "spotify:track:2HJBsWX5LQK8Y95JzPJ4zp"
+      "uri": "spotify:track:1t0Jmqg1pKVBbxjQFZebeR"
     },
     {
-      "timestamp": "2026-07-28T12:40:22.415657+02:00",
-      "artist": "The Weeknd & Daft Punk",
-      "title": "Starboy",
+      "timestamp": "2026-07-28T14:27:46.631870+02:00",
+      "artist": "Henri PFR",
+      "title": "Sola",
       "result": "primary_match",
-      "uri": "spotify:track:7MXVkk9YMctZqd1Srtv4MB"
+      "uri": "spotify:track:3WZl6OduOSkZdoeawfkqA8"
     },
     {
-      "timestamp": "2026-07-28T12:40:22.905024+02:00",
-      "artist": "Lasgo",
-      "title": "Rise",
-      "result": "primary_match",
-      "uri": "spotify:track:1t7bGWlRDFgb9NHudsKMna"
+      "timestamp": "2026-07-28T14:27:47.556743+02:00",
+      "artist": "Virtual Zone",
+      "title": "Virtual Zone",
+      "result": "fallback_match",
+      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
     },
     {
-      "timestamp": "2026-07-28T12:40:23.413339+02:00",
-      "artist": "Gordo & Reinier Zonneveld",
-      "title": "Loco Loco",
+      "timestamp": "2026-07-28T14:27:48.051984+02:00",
+      "artist": "Raye",
+      "title": "Where Is My Husband (Remix)",
       "result": "primary_match",
-      "uri": "spotify:track:1mZnxNzp17JrPyzDzkoiiC"
+      "uri": "spotify:track:0vYSTV1Lye2Z2zktF6P39C"
     },
     {
-      "timestamp": "2026-07-28T12:40:24.031667+02:00",
-      "artist": "Dua Lipa & Angele",
-      "title": "Fever",
+      "timestamp": "2026-07-28T14:27:48.610806+02:00",
+      "artist": "Karol G",
+      "title": "Si Antes Te Hubiera Conocido",
       "result": "primary_match",
-      "uri": "spotify:track:3wJVBz7gvGTwTWVAxFa6ny"
+      "uri": "spotify:track:6WatFBLVB0x077xWeoVc2k"
     },
     {
-      "timestamp": "2026-07-28T12:40:24.688981+02:00",
-      "artist": "Disciples & Calvin Harris",
-      "title": "How Deep Is Your Love",
+      "timestamp": "2026-07-28T14:27:49.461617+02:00",
+      "artist": "Tim Berg",
+      "title": "Seek Bromance (Avicii Vocal Radio Edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:2kF7FtrJdTy6T4kin6MTym"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:49.937867+02:00",
+      "artist": "Purple Disco Machine & Kungs",
+      "title": "Substitution",
       "result": "primary_match",
-      "uri": "spotify:track:22mek4IiqubGD9ctzxc69s"
+      "uri": "spotify:track:2F2p7b5Xq20mRyEeWYaeUF"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:50.453870+02:00",
+      "artist": "Anders Nilsen",
+      "title": "Salsa Tequila",
+      "result": "primary_match",
+      "uri": "spotify:track:4NNo6yFzKvX4HsTcaH6WIU"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:50.953250+02:00",
+      "artist": "Bebe Rexha & David Guetta",
+      "title": "Sad Girls",
+      "result": "primary_match",
+      "uri": "spotify:track:7zeA0H3xPqjtft7PWjH5ot"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:51.479715+02:00",
+      "artist": "Bruno Mars",
+      "title": "I Just Might",
+      "result": "primary_match",
+      "uri": "spotify:track:12bYYQaLqHliSXvRIYlq8G"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:52.075539+02:00",
+      "artist": "Daddy Yankee & Snow",
+      "title": "Con Calma",
+      "result": "primary_match",
+      "uri": "spotify:track:5w9c2J52mkdntKOmRLeM2m"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:52.591092+02:00",
+      "artist": "Gabry Ponte & LUM!X & Prezioso",
+      "title": "Thunder",
+      "result": "primary_match",
+      "uri": "spotify:track:2USlegnFJLrVLpoVfPimKB"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:53.120023+02:00",
+      "artist": "Avicii & Aloe Blacc",
+      "title": "SOS",
+      "result": "primary_match",
+      "uri": "spotify:track:0n2nEtLP3OzDdi12ziIekx"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:53.568434+02:00",
+      "artist": "Nicky Youre",
+      "title": "Sunroof (Loud Luxury Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:1E8i4Xq9tH2LVWC0b1Sptj"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:54.281830+02:00",
+      "artist": "Lucas & Steve & Jordan Shaw",
+      "title": "Heart First",
+      "result": "primary_match",
+      "uri": "spotify:track:0BAdhKzdPXUt1dVMTuICcv"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:54.909999+02:00",
+      "artist": "Pitbull & Chris Brown",
+      "title": "International Love",
+      "result": "primary_match",
+      "uri": "spotify:track:62zFEHfAYl5kdHYOivj4BC"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:55.447966+02:00",
+      "artist": "Tomas Grey",
+      "title": "Rumors",
+      "result": "primary_match",
+      "uri": "spotify:track:4AHW7Q2TGKwfndbbQvjXmF"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:55.991504+02:00",
+      "artist": "James Hype & Sam Harper & Bobby Harvey",
+      "title": "Waterfalls",
+      "result": "primary_match",
+      "uri": "spotify:track:7vQJweluBnvuS8VYnZyohr"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:56.442900+02:00",
+      "artist": "OSCAR AND THE WOLF",
+      "title": "Breathing",
+      "result": "primary_match",
+      "uri": "spotify:track:5bzDWaYC3FPQ4qjWh4GQOv"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:56.970292+02:00",
+      "artist": "Alan Walker",
+      "title": "Faded",
+      "result": "primary_match",
+      "uri": "spotify:track:7gHs73wELdeycvS48JfIos"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:57.509605+02:00",
+      "artist": "Alesso & OneRepublic",
+      "title": "In Your Eyes",
+      "result": "primary_match",
+      "uri": "spotify:track:0NIIKZEed0nXPz4lHnMaZg"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:58.034722+02:00",
+      "artist": "Marshmello & Kelsea Ballerini",
+      "title": "Another Drink",
+      "result": "primary_match",
+      "uri": "spotify:track:3OeZBIb1CsV2rrNNVeiglf"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:58.597573+02:00",
+      "artist": "Jessy",
+      "title": "Look At Me Now",
+      "result": "primary_match",
+      "uri": "spotify:track:4LjxWt9shlQcaQS27j1VhP"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:59.451385+02:00",
+      "artist": "Faul & Wad Ad & Nico & Vinz & ALTEGO",
+      "title": "How I Feel (Am I Wrong)",
+      "result": "fallback_match",
+      "uri": "spotify:track:3QAAnrgDyRsdBEYNLcJg6Q"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:00.016781+02:00",
+      "artist": "David Guetta & Kelly Rowland",
+      "title": "When Love Takes Over",
+      "result": "primary_match",
+      "uri": "spotify:track:0GWGZA5mxo9nHuSyrj70uo"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-28T12:40:22.018289+02:00",
-      "time": "10:20",
-      "artist": "Loreen",
-      "title": "Tattoo",
-      "uri": "spotify:track:2HJBsWX5LQK8Y95JzPJ4zp"
+      "timestamp": "2026-07-28T14:27:46.379377+02:00",
+      "time": "10:44",
+      "artist": "Fred Again & The Blessed Madonna",
+      "title": "Marea (We've Lost Dancing)",
+      "uri": "spotify:track:1t0Jmqg1pKVBbxjQFZebeR"
     },
     {
-      "timestamp": "2026-07-28T12:40:22.624403+02:00",
-      "time": "10:24",
-      "artist": "The Weeknd & Daft Punk",
-      "title": "Starboy",
-      "uri": "spotify:track:7MXVkk9YMctZqd1Srtv4MB"
+      "timestamp": "2026-07-28T14:27:46.820453+02:00",
+      "time": "10:49",
+      "artist": "Henri PFR",
+      "title": "Sola",
+      "uri": "spotify:track:3WZl6OduOSkZdoeawfkqA8"
     },
     {
-      "timestamp": "2026-07-28T12:40:23.156245+02:00",
-      "time": "10:28",
-      "artist": "Lasgo",
-      "title": "Rise",
-      "uri": "spotify:track:1t7bGWlRDFgb9NHudsKMna"
+      "timestamp": "2026-07-28T14:27:47.757365+02:00",
+      "time": "10:51",
+      "artist": "Virtual Zone",
+      "title": "Virtual Zone",
+      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
     },
     {
-      "timestamp": "2026-07-28T12:40:23.660973+02:00",
-      "time": "10:32",
-      "artist": "Gordo & Reinier Zonneveld",
-      "title": "Loco Loco",
-      "uri": "spotify:track:1mZnxNzp17JrPyzDzkoiiC"
+      "timestamp": "2026-07-28T14:27:48.315348+02:00",
+      "time": "10:55",
+      "artist": "Raye",
+      "title": "Where Is My Husband (Remix)",
+      "uri": "spotify:track:0vYSTV1Lye2Z2zktF6P39C"
     },
     {
-      "timestamp": "2026-07-28T12:40:24.244614+02:00",
-      "time": "10:35",
-      "artist": "Dua Lipa & Angele",
-      "title": "Fever",
-      "uri": "spotify:track:3wJVBz7gvGTwTWVAxFa6ny"
+      "timestamp": "2026-07-28T14:27:48.850083+02:00",
+      "time": "10:57",
+      "artist": "Karol G",
+      "title": "Si Antes Te Hubiera Conocido",
+      "uri": "spotify:track:6WatFBLVB0x077xWeoVc2k"
     },
     {
-      "timestamp": "2026-07-28T12:40:24.889658+02:00",
-      "time": "10:37",
-      "artist": "Disciples & Calvin Harris",
-      "title": "How Deep Is Your Love",
-      "uri": "spotify:track:22mek4IiqubGD9ctzxc69s"
+      "timestamp": "2026-07-28T14:27:49.682419+02:00",
+      "time": "11:06",
+      "artist": "Tim Berg",
+      "title": "Seek Bromance (Avicii Vocal Radio Edit)",
+      "uri": "spotify:track:2kF7FtrJdTy6T4kin6MTym"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:50.108224+02:00",
+      "time": "11:09",
+      "artist": "Purple Disco Machine & Kungs",
+      "title": "Substitution",
+      "uri": "spotify:track:2F2p7b5Xq20mRyEeWYaeUF"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:50.644779+02:00",
+      "time": "11:12",
+      "artist": "Anders Nilsen",
+      "title": "Salsa Tequila",
+      "uri": "spotify:track:4NNo6yFzKvX4HsTcaH6WIU"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:51.138653+02:00",
+      "time": "11:16",
+      "artist": "Bebe Rexha & David Guetta",
+      "title": "Sad Girls",
+      "uri": "spotify:track:7zeA0H3xPqjtft7PWjH5ot"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:51.656071+02:00",
+      "time": "11:20",
+      "artist": "Bruno Mars",
+      "title": "I Just Might",
+      "uri": "spotify:track:12bYYQaLqHliSXvRIYlq8G"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:52.246754+02:00",
+      "time": "11:24",
+      "artist": "Daddy Yankee & Snow",
+      "title": "Con Calma",
+      "uri": "spotify:track:5w9c2J52mkdntKOmRLeM2m"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:52.809354+02:00",
+      "time": "11:27",
+      "artist": "Gabry Ponte & LUM!X & Prezioso",
+      "title": "Thunder",
+      "uri": "spotify:track:2USlegnFJLrVLpoVfPimKB"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:53.305052+02:00",
+      "time": "11:31",
+      "artist": "Avicii & Aloe Blacc",
+      "title": "SOS",
+      "uri": "spotify:track:0n2nEtLP3OzDdi12ziIekx"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:53.840225+02:00",
+      "time": "11:38",
+      "artist": "Nicky Youre",
+      "title": "Sunroof (Loud Luxury Remix)",
+      "uri": "spotify:track:1E8i4Xq9tH2LVWC0b1Sptj"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:54.555780+02:00",
+      "time": "11:43",
+      "artist": "Lucas & Steve & Jordan Shaw",
+      "title": "Heart First",
+      "uri": "spotify:track:0BAdhKzdPXUt1dVMTuICcv"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:55.095473+02:00",
+      "time": "11:46",
+      "artist": "Pitbull & Chris Brown",
+      "title": "International Love",
+      "uri": "spotify:track:62zFEHfAYl5kdHYOivj4BC"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:55.691009+02:00",
+      "time": "11:50",
+      "artist": "Tomas Grey",
+      "title": "Rumors",
+      "uri": "spotify:track:4AHW7Q2TGKwfndbbQvjXmF"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:56.173057+02:00",
+      "time": "11:53",
+      "artist": "James Hype & Sam Harper & Bobby Harvey",
+      "title": "Waterfalls",
+      "uri": "spotify:track:7vQJweluBnvuS8VYnZyohr"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:56.669180+02:00",
+      "time": "11:55",
+      "artist": "OSCAR AND THE WOLF",
+      "title": "Breathing",
+      "uri": "spotify:track:5bzDWaYC3FPQ4qjWh4GQOv"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:57.242819+02:00",
+      "time": "12:01",
+      "artist": "Alan Walker",
+      "title": "Faded",
+      "uri": "spotify:track:7gHs73wELdeycvS48JfIos"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:57.679049+02:00",
+      "time": "12:05",
+      "artist": "Alesso & OneRepublic",
+      "title": "In Your Eyes",
+      "uri": "spotify:track:0NIIKZEed0nXPz4lHnMaZg"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:58.294525+02:00",
+      "time": "12:09",
+      "artist": "Marshmello & Kelsea Ballerini",
+      "title": "Another Drink",
+      "uri": "spotify:track:3OeZBIb1CsV2rrNNVeiglf"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:58.800259+02:00",
+      "time": "12:11",
+      "artist": "Jessy",
+      "title": "Look At Me Now",
+      "uri": "spotify:track:4LjxWt9shlQcaQS27j1VhP"
+    },
+    {
+      "timestamp": "2026-07-28T14:27:59.655939+02:00",
+      "time": "12:19",
+      "artist": "Faul & Wad Ad & Nico & Vinz & ALTEGO",
+      "title": "How I Feel (Am I Wrong)",
+      "uri": "spotify:track:3QAAnrgDyRsdBEYNLcJg6Q"
+    },
+    {
+      "timestamp": "2026-07-28T14:28:00.230972+02:00",
+      "time": "12:24",
+      "artist": "David Guetta & Kelly Rowland",
+      "title": "When Love Takes Over",
+      "uri": "spotify:track:0GWGZA5mxo9nHuSyrj70uo"
     }
   ],
   "skipped_tracks": [],
