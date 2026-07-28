@@ -961,7 +961,7 @@ def process_station(
             save_debug_log(station_id)
             return True
         
-        # Filter nieuwe tracks
+        # Filter nieuwe tracks (niet eerder gezien)
         new_tracks = [t for t in all_tracks if make_play_key(t) not in seen_set]
         
         if not new_tracks:
@@ -980,12 +980,12 @@ def process_station(
         # Trim de playlist voordat we nummers toevoegen
         trim_playlist_if_needed(headers, target_playlist_id, len(new_tracks), max_playlist_size)
         
-        # Voeg tracks toe
+        # Voeg tracks toe - VOEG ALLE NIEUWE TRACKS TOE (ook als ze duplicaat zijn in new_tracks)
         added_count = 0
+        tracks_to_add_to_state = []  # Tracks die we aan de state gaan toevoegen
+        
         for track in new_tracks:
             key = make_play_key(track)
-            if key in seen_set:
-                continue
             
             track_uri = search_spotify_track(station_id, headers, track["artist"], track["title"])
             
@@ -1007,6 +1007,8 @@ def process_station(
                         "uri": track_uri,
                     })
                     print(f"🎉 [{station_id}] [{track['time']}] '{track['artist']} - {track['title']}' toegevoegd!")
+                    # Voeg toe aan de lijst voor state (ook als het al in seen_set zat)
+                    tracks_to_add_to_state.append(key)
                 else:
                     error_msg = add_res.text if add_res else "Geen response"
                     print(f"❌ [{station_id}] Fout bij toevoegen van '{track['artist']} - {track['title']}': {add_res.status_code if add_res else 'N/A'} - {error_msg}")
@@ -1023,9 +1025,9 @@ def process_station(
                     "title": track["title"],
                     "reason": "spotify_not_found",
                 })
-            
-            seen_list.append(key)
-            seen_set.add(key)
+        
+        # Voeg alle succesvol toegevoegde tracks toe aan de state
+        seen_list.extend(tracks_to_add_to_state)
         
         # Sla state op
         state["seen"] = seen_list
@@ -1068,8 +1070,6 @@ def process_station(
             pass
         return False
 
-
-# --- HOOFDPROGRAMMA ---
 def main() -> None:
     """Hoofdprogramma voor multi-station sync."""
     print("🚀 Start Multi-Station Radio to Spotify Sync...")
