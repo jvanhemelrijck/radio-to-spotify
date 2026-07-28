@@ -1,219 +1,23 @@
 {
-  "timestamp": "2026-07-28T10:17:20.478077+02:00",
+  "timestamp": "2026-07-28T10:25:43.456572+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-28T10:17:14.712045+02:00",
-      "artist": "The Chills",
-      "title": "Heavenly Pop Hit",
+      "timestamp": "2026-07-28T10:25:43.244151+02:00",
+      "artist": "Pete Rodriguez",
+      "title": "I Like It Like That",
       "result": "primary_match",
-      "uri": "spotify:track:0iwvgz7kQAnF9DREWhg49g"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:15.113205+02:00",
-      "artist": "Gorki",
-      "title": "Anja",
-      "result": "primary_match",
-      "uri": "spotify:track:5rsaTHqEvSWKL8Tbz87cB2"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:15.569721+02:00",
-      "artist": "Beck",
-      "title": "In The Night",
-      "result": "primary_match",
-      "uri": "spotify:track:2bZfAudzSHbqXRS1o9BBu7"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:15.941520+02:00",
-      "artist": "The Shangri La's",
-      "title": "Leader Of The Pack",
-      "result": "primary_match",
-      "uri": "spotify:track:6O5PIO5pAWxdoxvaUFQ02G"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:16.332154+02:00",
-      "artist": "The Boomtown Rats",
-      "title": "I Don't Like Mondays",
-      "result": "primary_match",
-      "uri": "spotify:track:7JFoeg0arawADjGcz9gBnq"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:16.855387+02:00",
-      "artist": "Leon Bridges",
-      "title": "Light The Way",
-      "result": "primary_match",
-      "uri": "spotify:track:518z7AJPjm0oCI8vEN6S5j"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:17.250555+02:00",
-      "artist": "Zz Top",
-      "title": "Sharp Dressed Man",
-      "result": "primary_match",
-      "uri": "spotify:track:0bRNszTbTFLNlunAeh7eom"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:17.594951+02:00",
-      "artist": "Kylie Minogue",
-      "title": "The Locomotion",
-      "result": "primary_match",
-      "uri": "spotify:track:2uZSdbtZbI0uDYtCromlNi"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:17.992406+02:00",
-      "artist": "Roy Orbison",
-      "title": "Only The Lonely",
-      "result": "primary_match",
-      "uri": "spotify:track:0PkBTqRtN25z3oKasWoKlj"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:18.384904+02:00",
-      "artist": "Thee Marloes",
-      "title": "Di Hotel Malibu",
-      "result": "primary_match",
-      "uri": "spotify:track:7ilegiYVbM3JyKvo6qx2Sw"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:18.753771+02:00",
-      "artist": "Harry Styles",
-      "title": "As It Was",
-      "result": "primary_match",
-      "uri": "spotify:track:4Dvkj6JhhA12EX05fT7y2e"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:19.182353+02:00",
-      "artist": "Devo",
-      "title": "Whip It",
-      "result": "primary_match",
-      "uri": "spotify:track:6QG0wcgoCsa9pqFyTg0rRO"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:19.601932+02:00",
-      "artist": "Say She She",
-      "title": "Under The Sun",
-      "result": "primary_match",
-      "uri": "spotify:track:1LXEOx1oKZWSbSNUJrdmwI"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:19.954092+02:00",
-      "artist": "Natalie Imbruglia",
-      "title": "Torn",
-      "result": "primary_match",
-      "uri": "spotify:track:1Jaah2tmN9Hv81A87KZ1MU"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:20.341657+02:00",
-      "artist": "Chef",
-      "title": "Chocolate Salty Balls",
-      "result": "primary_match",
-      "uri": "spotify:track:0cfoqRqlhFZbkCUuPb3J8P"
+      "uri": "spotify:track:6Wy3X4jSszfisnRscJCHdq"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-28T10:17:14.842005+02:00",
-      "time": "09:15",
-      "artist": "The Chills",
-      "title": "Heavenly Pop Hit",
-      "uri": "spotify:track:0iwvgz7kQAnF9DREWhg49g"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:15.258921+02:00",
-      "time": "09:19",
-      "artist": "Gorki",
-      "title": "Anja",
-      "uri": "spotify:track:5rsaTHqEvSWKL8Tbz87cB2"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:15.720008+02:00",
-      "time": "09:22",
-      "artist": "Beck",
-      "title": "In The Night",
-      "uri": "spotify:track:2bZfAudzSHbqXRS1o9BBu7"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:16.097782+02:00",
-      "time": "09:25",
-      "artist": "The Shangri La's",
-      "title": "Leader Of The Pack",
-      "uri": "spotify:track:6O5PIO5pAWxdoxvaUFQ02G"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:16.616457+02:00",
-      "time": "09:28",
-      "artist": "The Boomtown Rats",
-      "title": "I Don't Like Mondays",
-      "uri": "spotify:track:7JFoeg0arawADjGcz9gBnq"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:16.991955+02:00",
-      "time": "09:32",
-      "artist": "Leon Bridges",
-      "title": "Light The Way",
-      "uri": "spotify:track:518z7AJPjm0oCI8vEN6S5j"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:17.386145+02:00",
-      "time": "09:36",
-      "artist": "Zz Top",
-      "title": "Sharp Dressed Man",
-      "uri": "spotify:track:0bRNszTbTFLNlunAeh7eom"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:17.735513+02:00",
-      "time": "09:40",
-      "artist": "Kylie Minogue",
-      "title": "The Locomotion",
-      "uri": "spotify:track:2uZSdbtZbI0uDYtCromlNi"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:18.120914+02:00",
-      "time": "09:43",
-      "artist": "Roy Orbison",
-      "title": "Only The Lonely",
-      "uri": "spotify:track:0PkBTqRtN25z3oKasWoKlj"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:18.508701+02:00",
-      "time": "09:45",
-      "artist": "Thee Marloes",
-      "title": "Di Hotel Malibu",
-      "uri": "spotify:track:7ilegiYVbM3JyKvo6qx2Sw"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:18.869904+02:00",
-      "time": "09:48",
-      "artist": "Harry Styles",
-      "title": "As It Was",
-      "uri": "spotify:track:4Dvkj6JhhA12EX05fT7y2e"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:19.309994+02:00",
-      "time": "09:51",
-      "artist": "Devo",
-      "title": "Whip It",
-      "uri": "spotify:track:6QG0wcgoCsa9pqFyTg0rRO"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:19.715178+02:00",
-      "time": "09:53",
-      "artist": "Say She She",
-      "title": "Under The Sun",
-      "uri": "spotify:track:1LXEOx1oKZWSbSNUJrdmwI"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:20.101943+02:00",
-      "time": "09:57",
-      "artist": "Natalie Imbruglia",
-      "title": "Torn",
-      "uri": "spotify:track:1Jaah2tmN9Hv81A87KZ1MU"
-    },
-    {
-      "timestamp": "2026-07-28T10:17:20.477573+02:00",
-      "time": "10:03",
-      "artist": "Chef",
-      "title": "Chocolate Salty Balls",
-      "uri": "spotify:track:0cfoqRqlhFZbkCUuPb3J8P"
+      "timestamp": "2026-07-28T10:25:43.456319+02:00",
+      "time": "10:16",
+      "artist": "Pete Rodriguez",
+      "title": "I Like It Like That",
+      "uri": "spotify:track:6Wy3X4jSszfisnRscJCHdq"
     }
   ],
   "skipped_tracks": [],
