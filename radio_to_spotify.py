@@ -835,6 +835,43 @@ def gather_bruzz_tracks(
     return fetch_tracks(station_id, DEFAULT_TIMEOUT)
 
 
+
+def gather_topradio_tracks(
+    station_id: str,
+    config: Dict[str, Any]
+) -> List[Dict[str, str]]:
+    """
+    Verzamelt tracks voor TOPradio.
+    
+    Args:
+        station_id: ID van het station
+        config: Station configuratie
+        
+    Returns:
+        Lijst van track dictionaries
+    """
+    from scrapers.topradio import fetch_tracks
+    return fetch_tracks("", station_id, DEFAULT_TIMEOUT)
+
+
+
+def gather_topradio_tracks(
+    station_id: str,
+    config: Dict[str, Any]
+) -> List[Dict[str, str]]:
+    """
+    Verzamelt tracks voor TOPradio.
+    
+    Args:
+        station_id: ID van het station
+        config: Station configuratie
+        
+    Returns:
+        Lijst van track dictionaries
+    """
+    from scrapers.topradio import fetch_tracks
+    return fetch_tracks("", station_id, DEFAULT_TIMEOUT)
+
 def gather_tracks_for_station(
     station_id: str,
     config: Dict[str, Any],
@@ -861,8 +898,10 @@ def gather_tracks_for_station(
             return gather_nuopderadio_tracks(station_slug, station_id, last_run_local, now_local, config)
         elif station_type == "relisten":
             return gather_relisten_tracks(station_slug, station_id, config)
-        elif station_type == "bruzz_popup":
+        elif station_type == "bruzz_popup" or station_type == "bruzz":
             return gather_bruzz_tracks(station_id, config)
+        elif station_type == "topradio":
+            return gather_topradio_tracks(station_id, config)
         else:
             print(f"⚠️ [{station_id}] Onbekend station type: {station_type}")
             return []
@@ -874,8 +913,6 @@ def gather_tracks_for_station(
         })
         return []
 
-
-# --- HOOFDPROCES PER STATION ---
 def process_station(
     station_id: str,
     config: Dict[str, Any],

@@ -48,7 +48,7 @@ stations:
     max_seen_entries: 5000
 
   topradio:
-    type: relisten
+    type: topradio
     url_slug: topradio
     playlist_name: "TOPradio Zonder Praat"
     playlist_desc: "Automatisch bijgewerkte nummers van TOPradio."
@@ -57,7 +57,7 @@ stations:
     max_seen_entries: 5000
 
   bruzz:
-    type: bruzz_popup
+    type: bruzz
     url_slug: bruzz
     playlist_name: "Bruzz Zonder Praat"
     playlist_desc: "Automatisch bijgewerkte nummers van Bruzz."
