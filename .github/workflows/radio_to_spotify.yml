@@ -1,0 +1,127 @@
+name: Radio to Spotify Sync (Multi-Station)
+
+on:
+  schedule:
+    # Draait elke 15 minuten
+    - cron: '*/15 * * * *'
+  workflow_dispatch: # Handmatig starten via GitHub knop
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20  # Ruimer voor multi-station
+    
+    steps:
+      - name: Code ophalen uit repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Python omgeving instellen
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Dependencies installeren
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+
+      - name: Radio to Spotify script uitvoeren
+        env:
+          # Spotify credentials (geldig voor alle stations)
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
+          
+          # GitHub PAT (voor secrets updaten)
+          GH_PAT: ${{ secrets.GH_PAT }}
+          
+          # Per-station playlist IDs (optioneel, worden automatisch aangemaakt als ze ontbreken)
+          SPOTIFY_PLAYLIST_ID_STUBRU: ${{ secrets.SPOTIFY_PLAYLIST_ID_STUBRU }}
+          SPOTIFY_PLAYLIST_ID_RADIO1: ${{ secrets.SPOTIFY_PLAYLIST_ID_RADIO1 }}
+          SPOTIFY_PLAYLIST_ID_RADIO2: ${{ secrets.SPOTIFY_PLAYLIST_ID_RADIO2 }}
+          SPOTIFY_PLAYLIST_ID_MNM: ${{ secrets.SPOTIFY_PLAYLIST_ID_MNM }}
+          SPOTIFY_PLAYLIST_ID_TOPRADIO: ${{ secrets.SPOTIFY_PLAYLIST_ID_TOPRADIO }}
+          SPOTIFY_PLAYLIST_ID_BRUZZ: ${{ secrets.SPOTIFY_PLAYLIST_ID_BRUZZ }}
+          
+        run: python radio_to_spotify.py
+        continue-on-error: true
+
+      - name: Bewaar state files
+        if: always()  # Voer uit zelfs als script faalt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          
+          # Voeg alle state files toe
+          for file in state_*.json; do
+            if [ -f "$file" ]; then
+              git add "$file"
+            fi
+          done
+          
+          # Commit alleen als er wijzigingen zijn
+          if git diff --cached --quiet; then
+            echo "✅ Geen wijzigingen in state files"
+          else
+            git commit -m "Update sync states - $(date -u +'%Y-%m-%d %H:%M:%S UTC')"
+            
+            # Retry logica voor git push
+            for i in {1..3}; do
+              if git push; then
+                echo "✅ State files succesvol gepusht"
+                break
+              else
+                echo "⚠️ Push poging $i mislukt, wacht 5s..."
+                sleep 5
+                git pull --rebase origin main || git pull origin main
+              fi
+            done
+          fi
+
+      - name: Bewaar debug logs
+        if: always()  # Voer uit zelfs als script faalt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          
+          # Voeg alle debug files toe
+          for file in debug_*.json; do
+            if [ -f "$file" ]; then
+              git add "$file"
+            fi
+          done
+          
+          # Commit alleen als er wijzigingen zijn
+          if git diff --cached --quiet; then
+            echo "✅ Geen wijzigingen in debug logs"
+          else
+            git commit -m "Update debug logs - $(date -u +'%Y-%m-%d %H:%M:%S UTC')"
+            
+            # Retry logica voor git push
+            for i in {1..3}; do
+              if git push; then
+                echo "✅ Debug logs succesvol gepusht"
+                break
+              else
+                echo "⚠️ Push poging $i mislukt, wacht 5s..."
+                sleep 5
+                git pull --rebase origin main || git pull origin main
+              fi
+            done
+          fi
+
+      - name: Rapporteer status
+        if: always()
+        run: |
+          echo "Workflow afgerond op $(date)"
+          if [ ${{ job.status }} == "success" ]; then
+            echo "✅ Workflow succesvol"
+          else
+            echo "⚠️ Workflow had fouten, maar state en logs zijn opgeslagen"
+          fi

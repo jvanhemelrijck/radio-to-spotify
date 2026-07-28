@@ -1,0 +1,66 @@
+stations:
+  stubru:
+    type: nuopderadio
+    url_slug: stubru
+    playlist_name: "StuBru Zonder Praat"
+    playlist_desc: "Automatisch bijgewerkte nummers van Studio Brussel."
+    secret_name: "SPOTIFY_PLAYLIST_ID_STUBRU"
+    max_playlist_size: 9500
+    safe_gap_minutes: 10
+    archive_step_minutes: 40
+    max_lookback_hours: 24
+    max_seen_entries: 5000
+
+  radio1:
+    type: nuopderadio
+    url_slug: radio1
+    playlist_name: "Radio 1 Zonder Praat"
+    playlist_desc: "Automatisch bijgewerkte nummers van Radio 1."
+    secret_name: "SPOTIFY_PLAYLIST_ID_RADIO1"
+    max_playlist_size: 9500
+    safe_gap_minutes: 10
+    archive_step_minutes: 40
+    max_lookback_hours: 24
+    max_seen_entries: 5000
+
+  radio2:
+    type: nuopderadio
+    url_slug: radio2
+    playlist_name: "Radio 2 Zonder Praat"
+    playlist_desc: "Automatisch bijgewerkte nummers van Radio 2."
+    secret_name: "SPOTIFY_PLAYLIST_ID_RADIO2"
+    max_playlist_size: 9500
+    safe_gap_minutes: 10
+    archive_step_minutes: 40
+    max_lookback_hours: 24
+    max_seen_entries: 5000
+
+  mnm:
+    type: nuopderadio
+    url_slug: mnm
+    playlist_name: "MNM Zonder Praat"
+    playlist_desc: "Automatisch bijgewerkte nummers van MNM."
+    secret_name: "SPOTIFY_PLAYLIST_ID_MNM"
+    max_playlist_size: 9500
+    safe_gap_minutes: 10
+    archive_step_minutes: 40
+    max_lookback_hours: 24
+    max_seen_entries: 5000
+
+  topradio:
+    type: relisten
+    url_slug: topradio
+    playlist_name: "TOPradio Zonder Praat"
+    playlist_desc: "Automatisch bijgewerkte nummers van TOPradio."
+    secret_name: "SPOTIFY_PLAYLIST_ID_TOPRADIO"
+    max_playlist_size: 9500
+    max_seen_entries: 5000
+
+  bruzz:
+    type: bruzz_popup
+    url_slug: bruzz
+    playlist_name: "Bruzz Zonder Praat"
+    playlist_desc: "Automatisch bijgewerkte nummers van Bruzz."
+    secret_name: "SPOTIFY_PLAYLIST_ID_BRUZZ"
+    max_playlist_size: 9500
+    max_seen_entries: 5000
