@@ -1,23 +1,65 @@
 {
-  "timestamp": "2026-07-28T10:25:43.456572+02:00",
+  "timestamp": "2026-07-28T11:03:12.860099+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-28T10:25:43.244151+02:00",
-      "artist": "Pete Rodriguez",
-      "title": "I Like It Like That",
+      "timestamp": "2026-07-28T11:03:10.647641+02:00",
+      "artist": "Albert Hammond",
+      "title": "The Free Electric Band",
       "result": "primary_match",
-      "uri": "spotify:track:6Wy3X4jSszfisnRscJCHdq"
+      "uri": "spotify:track:2bbIswC2E2MMSSjcHFD17G"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:11.229377+02:00",
+      "artist": "Bots",
+      "title": "Snotneus",
+      "result": "primary_match",
+      "uri": "spotify:track:3oWURdLIcaqz15ne0n0hXN"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:12.159868+02:00",
+      "artist": "Toon Hermans",
+      "title": "24 Rozen",
+      "result": "fallback_match",
+      "uri": "spotify:track:5eTqVDZLdvn6agzJXJLoDz"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:12.686146+02:00",
+      "artist": "Rusted Root",
+      "title": "Send Me On My Way",
+      "result": "primary_match",
+      "uri": "spotify:track:6hs3SDnbO3f6VQuPO4KBEb"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-28T10:25:43.456319+02:00",
-      "time": "10:16",
-      "artist": "Pete Rodriguez",
-      "title": "I Like It Like That",
-      "uri": "spotify:track:6Wy3X4jSszfisnRscJCHdq"
+      "timestamp": "2026-07-28T11:03:10.873145+02:00",
+      "time": "10:25",
+      "artist": "Albert Hammond",
+      "title": "The Free Electric Band",
+      "uri": "spotify:track:2bbIswC2E2MMSSjcHFD17G"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:11.465638+02:00",
+      "time": "10:31",
+      "artist": "Bots",
+      "title": "Snotneus",
+      "uri": "spotify:track:3oWURdLIcaqz15ne0n0hXN"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:12.418394+02:00",
+      "time": "10:43",
+      "artist": "Toon Hermans",
+      "title": "24 Rozen",
+      "uri": "spotify:track:5eTqVDZLdvn6agzJXJLoDz"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:12.859726+02:00",
+      "time": "10:56",
+      "artist": "Rusted Root",
+      "title": "Send Me On My Way",
+      "uri": "spotify:track:6hs3SDnbO3f6VQuPO4KBEb"
     }
   ],
   "skipped_tracks": [],

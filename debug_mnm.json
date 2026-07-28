@@ -1,37 +1,149 @@
 {
-  "timestamp": "2026-07-28T10:25:46.788044+02:00",
+  "timestamp": "2026-07-28T11:03:24.700543+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-28T10:25:46.187995+02:00",
-      "artist": "Metejoor",
-      "title": "Nooduitgang",
+      "timestamp": "2026-07-28T11:03:19.711219+02:00",
+      "artist": "Myles Smith",
+      "title": "Nice To Meet You",
       "result": "primary_match",
-      "uri": "spotify:track:5rOBfDJVwRRDFNe2YxeXbf"
+      "uri": "spotify:track:726SEjbF3ToEbYbn43gnxl"
     },
     {
-      "timestamp": "2026-07-28T10:25:46.660395+02:00",
-      "artist": "Linkin Park",
-      "title": "In The End",
+      "timestamp": "2026-07-28T11:03:20.215401+02:00",
+      "artist": "Milow",
+      "title": "You And Me (in My Pocket)",
       "result": "primary_match",
-      "uri": "spotify:track:6zyrb7dW1IR4Hrc8nXJsln"
+      "uri": "spotify:track:1aHRZ1RIqGFbuqDaiC5s6N"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:20.711426+02:00",
+      "artist": "Nina Black Feat. Laud",
+      "title": "I Don't Know",
+      "result": "primary_match",
+      "uri": "spotify:track:1qwREk6DrT6AV25E2B7Xx5"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:21.243383+02:00",
+      "artist": "Katy Perry",
+      "title": "The One That Got Away",
+      "result": "primary_match",
+      "uri": "spotify:track:4uQY80TKE1u4ZQZQKHzVEi"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:22.106076+02:00",
+      "artist": "Shakira X Burna Boy",
+      "title": "Dai Dai",
+      "result": "fallback_match",
+      "uri": "spotify:track:0kosUz0jePvjiz4ctmR6wL"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:22.637790+02:00",
+      "artist": "Mr. Belt & Wezol",
+      "title": "It's Not Right (but It's Ok)",
+      "result": "primary_match",
+      "uri": "spotify:track:5OFVzqSeFxGpvDGyHvVeLj"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:23.085800+02:00",
+      "artist": "Mika",
+      "title": "Relax, Take It Easy",
+      "result": "primary_match",
+      "uri": "spotify:track:0KM2y796j63t5RHhvRUxld"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:23.569067+02:00",
+      "artist": "Max & Andy Grammer",
+      "title": "The Thing I Love",
+      "result": "primary_match",
+      "uri": "spotify:track:4wsT99Vv3afkArA5SSHDsu"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:24.041625+02:00",
+      "artist": "Clean Bandit Feat. Jess Glynne",
+      "title": "Rather Be",
+      "result": "primary_match",
+      "uri": "spotify:track:61dCUoMCg28qEBzrW6htYM"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:24.492284+02:00",
+      "artist": "Henri Pfr",
+      "title": "Sola",
+      "result": "primary_match",
+      "uri": "spotify:track:3WZl6OduOSkZdoeawfkqA8"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-28T10:25:46.425547+02:00",
-      "time": "10:19",
-      "artist": "Metejoor",
-      "title": "Nooduitgang",
-      "uri": "spotify:track:5rOBfDJVwRRDFNe2YxeXbf"
+      "timestamp": "2026-07-28T11:03:19.898157+02:00",
+      "time": "10:25",
+      "artist": "Myles Smith",
+      "title": "Nice To Meet You",
+      "uri": "spotify:track:726SEjbF3ToEbYbn43gnxl"
     },
     {
-      "timestamp": "2026-07-28T10:25:46.787544+02:00",
-      "time": "10:23",
-      "artist": "Linkin Park",
-      "title": "In The End",
-      "uri": "spotify:track:6zyrb7dW1IR4Hrc8nXJsln"
+      "timestamp": "2026-07-28T11:03:20.418782+02:00",
+      "time": "10:28",
+      "artist": "Milow",
+      "title": "You And Me (in My Pocket)",
+      "uri": "spotify:track:1aHRZ1RIqGFbuqDaiC5s6N"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:20.923900+02:00",
+      "time": "10:32",
+      "artist": "Nina Black Feat. Laud",
+      "title": "I Don't Know",
+      "uri": "spotify:track:1qwREk6DrT6AV25E2B7Xx5"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:21.459121+02:00",
+      "time": "10:35",
+      "artist": "Katy Perry",
+      "title": "The One That Got Away",
+      "uri": "spotify:track:4uQY80TKE1u4ZQZQKHzVEi"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:22.325075+02:00",
+      "time": "10:40",
+      "artist": "Shakira X Burna Boy",
+      "title": "Dai Dai",
+      "uri": "spotify:track:0kosUz0jePvjiz4ctmR6wL"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:22.810507+02:00",
+      "time": "10:43",
+      "artist": "Mr. Belt & Wezol",
+      "title": "It's Not Right (but It's Ok)",
+      "uri": "spotify:track:5OFVzqSeFxGpvDGyHvVeLj"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:23.276217+02:00",
+      "time": "10:46",
+      "artist": "Mika",
+      "title": "Relax, Take It Easy",
+      "uri": "spotify:track:0KM2y796j63t5RHhvRUxld"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:23.757129+02:00",
+      "time": "10:50",
+      "artist": "Max & Andy Grammer",
+      "title": "The Thing I Love",
+      "uri": "spotify:track:4wsT99Vv3afkArA5SSHDsu"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:24.238638+02:00",
+      "time": "10:53",
+      "artist": "Clean Bandit Feat. Jess Glynne",
+      "title": "Rather Be",
+      "uri": "spotify:track:61dCUoMCg28qEBzrW6htYM"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:24.700145+02:00",
+      "time": "10:56",
+      "artist": "Henri Pfr",
+      "title": "Sola",
+      "uri": "spotify:track:3WZl6OduOSkZdoeawfkqA8"
     }
   ],
   "skipped_tracks": [],

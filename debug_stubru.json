@@ -1,51 +1,107 @@
 {
-  "timestamp": "2026-07-28T10:25:42.269494+02:00",
+  "timestamp": "2026-07-28T11:03:08.778792+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-28T10:25:41.274523+02:00",
-      "artist": "Sombr",
-      "title": "My Body Isn't Ready",
+      "timestamp": "2026-07-28T11:03:05.147504+02:00",
+      "artist": "Slayyyter",
+      "title": "Dance...",
       "result": "primary_match",
-      "uri": "spotify:track:79RJg6MqIJlBuedcMqB9F0"
+      "uri": "spotify:track:5rfOARz6QO73wPATyMtQQZ"
     },
     {
-      "timestamp": "2026-07-28T10:25:41.685754+02:00",
-      "artist": "Sienna Spiro",
-      "title": "Die On This Hill",
+      "timestamp": "2026-07-28T11:03:05.668100+02:00",
+      "artist": "Diana Ross",
+      "title": "Upside Down",
       "result": "primary_match",
-      "uri": "spotify:track:2gYTC8DsplN3RNdpdBcCOQ"
+      "uri": "spotify:track:3pbtBomO4Zt5gGiqsYeiBH"
     },
     {
-      "timestamp": "2026-07-28T10:25:42.129584+02:00",
-      "artist": "Bicep",
-      "title": "Glue",
+      "timestamp": "2026-07-28T11:03:06.271426+02:00",
+      "artist": "Magnus",
+      "title": "Summer's Here",
       "result": "primary_match",
-      "uri": "spotify:track:2aJDlirz6v2a4HREki98cP"
+      "uri": "spotify:track:2kTRzrl2zO2ghx1EBRT9lP"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:06.789753+02:00",
+      "artist": "Adam Port Feat Keinemusik, Stryv & Malachiii",
+      "title": "Move",
+      "result": "primary_match",
+      "uri": "spotify:track:0scd3nh27AYTNXo0KHRmsG"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:07.572761+02:00",
+      "artist": "Kurt Vile",
+      "title": "Waking On A Pretty Day",
+      "result": "fallback_match",
+      "uri": "spotify:track:4cCoZML1dPIQxNjOwDmJGf"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:08.078218+02:00",
+      "artist": "The Xx",
+      "title": "On Hold",
+      "result": "primary_match",
+      "uri": "spotify:track:5w3CRkbTWXfbYepIdFpGUN"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:08.561474+02:00",
+      "artist": "Charli Xcx",
+      "title": "Camera",
+      "result": "primary_match",
+      "uri": "spotify:track:1C95XJLGL9xyMlsES1uVDQ"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-28T10:25:41.411907+02:00",
-      "time": "10:16",
-      "artist": "Sombr",
-      "title": "My Body Isn't Ready",
-      "uri": "spotify:track:79RJg6MqIJlBuedcMqB9F0"
+      "timestamp": "2026-07-28T11:03:05.361190+02:00",
+      "time": "10:26",
+      "artist": "Slayyyter",
+      "title": "Dance...",
+      "uri": "spotify:track:5rfOARz6QO73wPATyMtQQZ"
     },
     {
-      "timestamp": "2026-07-28T10:25:41.861655+02:00",
-      "time": "10:20",
-      "artist": "Sienna Spiro",
-      "title": "Die On This Hill",
-      "uri": "spotify:track:2gYTC8DsplN3RNdpdBcCOQ"
+      "timestamp": "2026-07-28T11:03:05.903358+02:00",
+      "time": "10:30",
+      "artist": "Diana Ross",
+      "title": "Upside Down",
+      "uri": "spotify:track:3pbtBomO4Zt5gGiqsYeiBH"
     },
     {
-      "timestamp": "2026-07-28T10:25:42.269084+02:00",
-      "time": "10:23",
-      "artist": "Bicep",
-      "title": "Glue",
-      "uri": "spotify:track:2aJDlirz6v2a4HREki98cP"
+      "timestamp": "2026-07-28T11:03:06.533921+02:00",
+      "time": "10:36",
+      "artist": "Magnus",
+      "title": "Summer's Here",
+      "uri": "spotify:track:2kTRzrl2zO2ghx1EBRT9lP"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:07.003508+02:00",
+      "time": "10:40",
+      "artist": "Adam Port Feat Keinemusik, Stryv & Malachiii",
+      "title": "Move",
+      "uri": "spotify:track:0scd3nh27AYTNXo0KHRmsG"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:07.799203+02:00",
+      "time": "10:43",
+      "artist": "Kurt Vile",
+      "title": "Waking On A Pretty Day",
+      "uri": "spotify:track:4cCoZML1dPIQxNjOwDmJGf"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:08.279308+02:00",
+      "time": "10:52",
+      "artist": "The Xx",
+      "title": "On Hold",
+      "uri": "spotify:track:5w3CRkbTWXfbYepIdFpGUN"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:08.778216+02:00",
+      "time": "10:56",
+      "artist": "Charli Xcx",
+      "title": "Camera",
+      "uri": "spotify:track:1C95XJLGL9xyMlsES1uVDQ"
     }
   ],
   "skipped_tracks": [],

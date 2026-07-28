@@ -1,9 +1,473 @@
 {
-  "timestamp": "2026-07-28T10:25:49.048588+02:00",
+  "timestamp": "2026-07-28T11:03:44.138953+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
-  "search_attempts": [],
-  "added_tracks": [],
+  "search_attempts": [
+    {
+      "timestamp": "2026-07-28T11:03:26.663499+02:00",
+      "artist": "Calvin Harris & Ellie Goulding",
+      "title": "Miracle",
+      "result": "primary_match",
+      "uri": "spotify:track:5eTaQYBE1yrActixMAeLcZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:27.141942+02:00",
+      "artist": "ANOTR & 54 Ultra",
+      "title": "Talk To You",
+      "result": "primary_match",
+      "uri": "spotify:track:5zEcbencrcP0p5Z8508vWz"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:27.626761+02:00",
+      "artist": "Alesso & Matthew Koma",
+      "title": "Years",
+      "result": "primary_match",
+      "uri": "spotify:track:2KrHwwnKAfSDdOStftigJm"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:28.073546+02:00",
+      "artist": "Ofenbach",
+      "title": "Miles Away",
+      "result": "primary_match",
+      "uri": "spotify:track:4paPZYcTcMQmY6hX9JFfiC"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:28.554630+02:00",
+      "artist": "Clean Bandit & Sean Paul & Anne-Marie",
+      "title": "Rockabye",
+      "result": "primary_match",
+      "uri": "spotify:track:3fvY2U1AzW0diYF0hnBbKt"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:29.058638+02:00",
+      "artist": "Galantis & 5 Seconds of Summer",
+      "title": "Lighter",
+      "result": "primary_match",
+      "uri": "spotify:track:7hdNTegC0TCKKoxB6GTFH3"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:29.743462+02:00",
+      "artist": "Bloodhound Gang",
+      "title": "The Bad Touch",
+      "result": "primary_match",
+      "uri": "spotify:track:5EYdTPdJD74r9EVZBztqGG"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:30.334293+02:00",
+      "artist": "Alok & Khalid",
+      "title": "Dive Into Me",
+      "result": "primary_match",
+      "uri": "spotify:track:2y3qIbsaOPaj0xKv20rbOQ"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:30.898857+02:00",
+      "artist": "David Guetta & Kid Cudi",
+      "title": "Memories",
+      "result": "primary_match",
+      "uri": "spotify:track:7KPr0YxECy4Q1k2F17Sa0Q"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:31.377992+02:00",
+      "artist": "Robin Schulz & KIDDO",
+      "title": "All We Got",
+      "result": "primary_match",
+      "uri": "spotify:track:1iAyJBksvAI6DQEnzv8l1E"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:31.875781+02:00",
+      "artist": "Milk Inc.",
+      "title": "Unstoppable",
+      "result": "primary_match",
+      "uri": "spotify:track:0CVZr5MMrL7WFr74pK515Z"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:32.666644+02:00",
+      "artist": "Kygo & Max McNown",
+      "title": "Take Me Back (TOPtune Of The Week)",
+      "result": "fallback_match",
+      "uri": "spotify:track:7ajnitQVYIKKXFaVUZOSEW"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:33.207432+02:00",
+      "artist": "Alexis Jordan",
+      "title": "Happiness",
+      "result": "primary_match",
+      "uri": "spotify:track:6xKZuua5wKzQBWMLD40NpK"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:33.682768+02:00",
+      "artist": "Jax Jones & Mnek",
+      "title": "Where Did You Go",
+      "result": "primary_match",
+      "uri": "spotify:track:3sa06xVNmLLYIxdNNmVQN8"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:34.197833+02:00",
+      "artist": "Tocadisco",
+      "title": "Streetgirls",
+      "result": "primary_match",
+      "uri": "spotify:track:5oK6kC8wwrNQ1ytZ5dvvXe"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:34.860225+02:00",
+      "artist": "TOPheadlines",
+      "title": "de hoofdpunten van het nieuws",
+      "result": "fallback_match",
+      "uri": "spotify:track:1uRZaZAXSFARonBjKVOdeq"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:35.311675+02:00",
+      "artist": "HUGEL & Imael Angel & Ultra Naté",
+      "title": "Movin' To The Sun",
+      "result": "primary_match",
+      "uri": "spotify:track:4vTsKN15Kqo3Geo9r7FhAN"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:35.844248+02:00",
+      "artist": "Alesha Dixon",
+      "title": "The Boy Does Nothing",
+      "result": "primary_match",
+      "uri": "spotify:track:522GGnq0ZikjsxbiKFLy3D"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:36.407735+02:00",
+      "artist": "HVME",
+      "title": "Goosebumps",
+      "result": "primary_match",
+      "uri": "spotify:track:20McUFi8KCIVdNDLrkTDuZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:37.041631+02:00",
+      "artist": "Jelly Roll",
+      "title": "Run It",
+      "result": "primary_match",
+      "uri": "spotify:track:5GwOJaOWIuRi5eebSRnstT"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:37.668798+02:00",
+      "artist": "KAMRAD",
+      "title": "Be Mine",
+      "result": "primary_match",
+      "uri": "spotify:track:4qVEiT3kaQpOLRK9RyMeR0"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:38.237798+02:00",
+      "artist": "Coldplay",
+      "title": "Higher Power",
+      "result": "primary_match",
+      "uri": "spotify:track:65OR4ywy8Cgs3FDHK82Idl"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:38.768473+02:00",
+      "artist": "David Guetta & Third Party & John Martin",
+      "title": "Human",
+      "result": "primary_match",
+      "uri": "spotify:track:426LH4RVp0WvxX69NQCTGl"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:39.264834+02:00",
+      "artist": "Elvis Presley & Junkie Xl",
+      "title": "A Little Less Conversation",
+      "result": "primary_match",
+      "uri": "spotify:track:4rr0gWiMrF4sOIefs3IEvZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:39.860925+02:00",
+      "artist": "Jonas Blue & Malive",
+      "title": "Edge of Desire",
+      "result": "primary_match",
+      "uri": "spotify:track:4A56h4B9xUuMMXoKuj18HT"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:40.322240+02:00",
+      "artist": "Meduza & Khalid",
+      "title": "Weekend",
+      "result": "primary_match",
+      "uri": "spotify:track:49hQMAGfaJkoMJVBnvmiZG"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:40.865090+02:00",
+      "artist": "Rudimental & John Newman",
+      "title": "Feel The Love",
+      "result": "primary_match",
+      "uri": "spotify:track:0k73nWaD6RPx2sHFEkGPcn"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:41.350823+02:00",
+      "artist": "KATO & Jon",
+      "title": "Turn The Lights Off",
+      "result": "primary_match",
+      "uri": "spotify:track:7apywiCuMzvSZIa0SKeH99"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:41.890863+02:00",
+      "artist": "Guru Josh Project",
+      "title": "Infinity 2008",
+      "result": "primary_match",
+      "uri": "spotify:track:3aQz0z86zrKjd1mcZlonxE"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:42.361997+02:00",
+      "artist": "DJ Licious",
+      "title": "Voices",
+      "result": "primary_match",
+      "uri": "spotify:track:50H7kORRf6hUmq2oV8D7av"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:42.951971+02:00",
+      "artist": "Ely Oaks",
+      "title": "Running Around",
+      "result": "primary_match",
+      "uri": "spotify:track:7yNQ5oPcuCC4wTqTcMRIrE"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:43.419141+02:00",
+      "artist": "Sweet Coffee",
+      "title": "Don't Need You",
+      "result": "primary_match",
+      "uri": "spotify:track:5HnTMLW1QJfFDb51y3a40F"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:43.904489+02:00",
+      "artist": "Bebe Rexha",
+      "title": "New Religion",
+      "result": "primary_match",
+      "uri": "spotify:track:2Lb9ww5vZAnveWnrFQfAKR"
+    }
+  ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-07-28T11:03:26.835411+02:00",
+      "time": "07:03",
+      "artist": "Calvin Harris & Ellie Goulding",
+      "title": "Miracle",
+      "uri": "spotify:track:5eTaQYBE1yrActixMAeLcZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:27.328179+02:00",
+      "time": "07:06",
+      "artist": "ANOTR & 54 Ultra",
+      "title": "Talk To You",
+      "uri": "spotify:track:5zEcbencrcP0p5Z8508vWz"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:27.816112+02:00",
+      "time": "07:09",
+      "artist": "Alesso & Matthew Koma",
+      "title": "Years",
+      "uri": "spotify:track:2KrHwwnKAfSDdOStftigJm"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:28.275897+02:00",
+      "time": "07:13",
+      "artist": "Ofenbach",
+      "title": "Miles Away",
+      "uri": "spotify:track:4paPZYcTcMQmY6hX9JFfiC"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:28.731130+02:00",
+      "time": "07:16",
+      "artist": "Clean Bandit & Sean Paul & Anne-Marie",
+      "title": "Rockabye",
+      "uri": "spotify:track:3fvY2U1AzW0diYF0hnBbKt"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:29.418507+02:00",
+      "time": "07:22",
+      "artist": "Galantis & 5 Seconds of Summer",
+      "title": "Lighter",
+      "uri": "spotify:track:7hdNTegC0TCKKoxB6GTFH3"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:29.917348+02:00",
+      "time": "07:25",
+      "artist": "Bloodhound Gang",
+      "title": "The Bad Touch",
+      "uri": "spotify:track:5EYdTPdJD74r9EVZBztqGG"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:30.548539+02:00",
+      "time": "07:30",
+      "artist": "Alok & Khalid",
+      "title": "Dive Into Me",
+      "uri": "spotify:track:2y3qIbsaOPaj0xKv20rbOQ"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:31.080502+02:00",
+      "time": "07:32",
+      "artist": "David Guetta & Kid Cudi",
+      "title": "Memories",
+      "uri": "spotify:track:7KPr0YxECy4Q1k2F17Sa0Q"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:31.573239+02:00",
+      "time": "07:36",
+      "artist": "Robin Schulz & KIDDO",
+      "title": "All We Got",
+      "uri": "spotify:track:1iAyJBksvAI6DQEnzv8l1E"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:32.085731+02:00",
+      "time": "07:42",
+      "artist": "Milk Inc.",
+      "title": "Unstoppable",
+      "uri": "spotify:track:0CVZr5MMrL7WFr74pK515Z"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:32.901217+02:00",
+      "time": "07:44",
+      "artist": "Kygo & Max McNown",
+      "title": "Take Me Back (TOPtune Of The Week)",
+      "uri": "spotify:track:7ajnitQVYIKKXFaVUZOSEW"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:33.408714+02:00",
+      "time": "07:48",
+      "artist": "Alexis Jordan",
+      "title": "Happiness",
+      "uri": "spotify:track:6xKZuua5wKzQBWMLD40NpK"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:33.860982+02:00",
+      "time": "07:52",
+      "artist": "Jax Jones & Mnek",
+      "title": "Where Did You Go",
+      "uri": "spotify:track:3sa06xVNmLLYIxdNNmVQN8"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:34.393644+02:00",
+      "time": "07:55",
+      "artist": "Tocadisco",
+      "title": "Streetgirls",
+      "uri": "spotify:track:5oK6kC8wwrNQ1ytZ5dvvXe"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:35.032202+02:00",
+      "time": "07:59",
+      "artist": "TOPheadlines",
+      "title": "de hoofdpunten van het nieuws",
+      "uri": "spotify:track:1uRZaZAXSFARonBjKVOdeq"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:35.490423+02:00",
+      "time": "08:01",
+      "artist": "HUGEL & Imael Angel & Ultra Naté",
+      "title": "Movin' To The Sun",
+      "uri": "spotify:track:4vTsKN15Kqo3Geo9r7FhAN"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:36.076130+02:00",
+      "time": "08:03",
+      "artist": "Alesha Dixon",
+      "title": "The Boy Does Nothing",
+      "uri": "spotify:track:522GGnq0ZikjsxbiKFLy3D"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:36.641170+02:00",
+      "time": "08:07",
+      "artist": "HVME",
+      "title": "Goosebumps",
+      "uri": "spotify:track:20McUFi8KCIVdNDLrkTDuZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:37.373828+02:00",
+      "time": "08:10",
+      "artist": "Jelly Roll",
+      "title": "Run It",
+      "uri": "spotify:track:5GwOJaOWIuRi5eebSRnstT"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:37.857325+02:00",
+      "time": "08:13",
+      "artist": "KAMRAD",
+      "title": "Be Mine",
+      "uri": "spotify:track:4qVEiT3kaQpOLRK9RyMeR0"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:38.516388+02:00",
+      "time": "08:17",
+      "artist": "Coldplay",
+      "title": "Higher Power",
+      "uri": "spotify:track:65OR4ywy8Cgs3FDHK82Idl"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:38.955837+02:00",
+      "time": "08:21",
+      "artist": "David Guetta & Third Party & John Martin",
+      "title": "Human",
+      "uri": "spotify:track:426LH4RVp0WvxX69NQCTGl"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:39.498396+02:00",
+      "time": "08:25",
+      "artist": "Elvis Presley & Junkie Xl",
+      "title": "A Little Less Conversation",
+      "uri": "spotify:track:4rr0gWiMrF4sOIefs3IEvZ"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:40.064027+02:00",
+      "time": "08:30",
+      "artist": "Jonas Blue & Malive",
+      "title": "Edge of Desire",
+      "uri": "spotify:track:4A56h4B9xUuMMXoKuj18HT"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:40.501013+02:00",
+      "time": "08:32",
+      "artist": "Meduza & Khalid",
+      "title": "Weekend",
+      "uri": "spotify:track:49hQMAGfaJkoMJVBnvmiZG"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:41.057526+02:00",
+      "time": "08:35",
+      "artist": "Rudimental & John Newman",
+      "title": "Feel The Love",
+      "uri": "spotify:track:0k73nWaD6RPx2sHFEkGPcn"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:41.606270+02:00",
+      "time": "08:41",
+      "artist": "KATO & Jon",
+      "title": "Turn The Lights Off",
+      "uri": "spotify:track:7apywiCuMzvSZIa0SKeH99"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:42.090949+02:00",
+      "time": "08:45",
+      "artist": "Guru Josh Project",
+      "title": "Infinity 2008",
+      "uri": "spotify:track:3aQz0z86zrKjd1mcZlonxE"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:42.565357+02:00",
+      "time": "08:48",
+      "artist": "DJ Licious",
+      "title": "Voices",
+      "uri": "spotify:track:50H7kORRf6hUmq2oV8D7av"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:43.156660+02:00",
+      "time": "08:50",
+      "artist": "Ely Oaks",
+      "title": "Running Around",
+      "uri": "spotify:track:7yNQ5oPcuCC4wTqTcMRIrE"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:43.617529+02:00",
+      "time": "08:53",
+      "artist": "Sweet Coffee",
+      "title": "Don't Need You",
+      "uri": "spotify:track:5HnTMLW1QJfFDb51y3a40F"
+    },
+    {
+      "timestamp": "2026-07-28T11:03:44.138364+02:00",
+      "time": "09:01",
+      "artist": "Bebe Rexha",
+      "title": "New Religion",
+      "uri": "spotify:track:2Lb9ww5vZAnveWnrFQfAKR"
+    }
+  ],
   "skipped_tracks": [],
   "errors": []
 }
