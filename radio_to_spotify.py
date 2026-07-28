@@ -834,8 +834,6 @@ def gather_bruzz_tracks(
     from scrapers.bruzz import fetch_tracks
     return fetch_tracks(station_id, DEFAULT_TIMEOUT)
 
-
-
 def gather_topradio_tracks(
     station_id: str,
     config: Dict[str, Any]
@@ -851,26 +849,8 @@ def gather_topradio_tracks(
         Lijst van track dictionaries
     """
     from scrapers.topradio import fetch_tracks
-    return fetch_tracks("", station_id, DEFAULT_TIMEOUT)
-
-
-
-def gather_topradio_tracks(
-    station_id: str,
-    config: Dict[str, Any]
-) -> List[Dict[str, str]]:
-    """
-    Verzamelt tracks voor TOPradio.
-    
-    Args:
-        station_id: ID van het station
-        config: Station configuratie
-        
-    Returns:
-        Lijst van track dictionaries
-    """
-    from scrapers.topradio import fetch_tracks
-    return fetch_tracks("", station_id, DEFAULT_TIMEOUT)
+    station_slug = config.get('url_slug', 'top')
+    return fetch_tracks(station_slug, station_id, DEFAULT_TIMEOUT)
 
 def gather_tracks_for_station(
     station_id: str,
@@ -961,8 +941,23 @@ def process_station(
             save_debug_log(station_id)
             return True
         
+        # Deduplicatie binnen all_tracks (voor overlappende archief windows)
+        seen_in_all = set()
+        all_tracks_dedup = []
+        for track in all_tracks:
+            key = make_play_key(track)
+            if key not in seen_in_all:
+                seen_in_all.add(key)
+                all_tracks_dedup.append(track)
+            else:
+                log_debug(station_id, "duplicates_removed", {
+                    "artist": track["artist"],
+                    "title": track["title"],
+                    "time": track["time"],
+                })
+        
         # Filter nieuwe tracks (niet eerder gezien)
-        new_tracks = [t for t in all_tracks if make_play_key(t) not in seen_set]
+        new_tracks = [t for t in all_tracks_dedup if make_play_key(t) not in seen_set]
         
         if not new_tracks:
             print(f"⏭️ [{station_id}] Geen nieuwe nummers.")

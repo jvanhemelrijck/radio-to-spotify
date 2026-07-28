@@ -47,7 +47,7 @@ def fetch_tracks(station_slug: str, station_id: str, timeout: int = 10) -> List[
         end_time = now.strftime("%H-%M")
         start_time = (now - timedelta(hours=2)).strftime("%H-%M")
         
-        url = f"https://topradio.be/playlist/top/{date_str}/{start_time}/{end_time}"
+        url = f"https://topradio.be/playlist/{station_slug}/{date_str}/{start_time}/{end_time}"
         
         resp = requests.get(url, headers=headers, timeout=timeout)
         

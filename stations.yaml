@@ -49,18 +49,55 @@ stations:
 
   topradio:
     type: topradio
-    url_slug: topradio
+    url_slug: top
     playlist_name: "TOPradio Zonder Praat"
     playlist_desc: "Automatisch bijgewerkte nummers van TOPradio."
     secret_name: "SPOTIFY_PLAYLIST_ID_TOPRADIO"
     max_playlist_size: 9500
     max_seen_entries: 5000
 
-  bruzz:
-    type: bruzz
-    url_slug: bruzz
-    playlist_name: "Bruzz Zonder Praat"
-    playlist_desc: "Automatisch bijgewerkte nummers van Bruzz."
-    secret_name: "SPOTIFY_PLAYLIST_ID_BRUZZ"
+  topradio_top2:
+    type: topradio
+    url_slug: top2
+    playlist_name: "TOPradio TOP2 Zonder Praat"
+    playlist_desc: "Automatisch bijgewerkte nummers van TOPradio TOP2."
+    secret_name: "SPOTIFY_PLAYLIST_ID_TOPRADIO_TOP2"
     max_playlist_size: 9500
     max_seen_entries: 5000
+
+  topradio_ibiza:
+    type: topradio
+    url_slug: topibiza
+    playlist_name: "TOPradio Ibiza Zonder Praat"
+    playlist_desc: "Automatisch bijgewerkte nummers van TOPradio Ibiza."
+    secret_name: "SPOTIFY_PLAYLIST_ID_TOPRADIO_IBIZA"
+    max_playlist_size: 9500
+    max_seen_entries: 5000
+
+  topradio_retroarena:
+    type: topradio
+    url_slug: topretroarena
+    playlist_name: "TOPradio Retro Arena Zonder Praat"
+    playlist_desc: "Automatisch bijgewerkte nummers van TOPradio Retro Arena."
+    secret_name: "SPOTIFY_PLAYLIST_ID_TOPRADIO_RETROARENA"
+    max_playlist_size: 9500
+    max_seen_entries: 5000
+
+  topradio_techno:
+    type: topradio
+    url_slug: toptechno
+    playlist_name: "TOPradio Techno Zonder Praat"
+    playlist_desc: "Automatisch bijgewerkte nummers van TOPradio Techno."
+    secret_name: "SPOTIFY_PLAYLIST_ID_TOPRADIO_TECHNO"
+    max_playlist_size: 9500
+    max_seen_entries: 5000
+
+  # Bruzz is uitgeschakeld - SPA website die moeilijk te scrapen is
+  # bruzz:
+  #   type: bruzz
+  #   url_slug: bruzz
+  #   playlist_name: "Bruzz Zonder Praat"
+  #   playlist_desc: "Automatisch bijgewerkte nummers van Bruzz."
+  #   secret_name: "SPOTIFY_PLAYLIST_ID_BRUZZ"
+  #   max_playlist_size: 9500
+  #   max_seen_entries: 5000
