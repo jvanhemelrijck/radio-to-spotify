@@ -1,682 +1,1294 @@
 {
-  "timestamp": "2026-07-28T03:05:16.171852+02:00",
+  "timestamp": "2026-07-28T06:29:46.584467+02:00",
   "parsed_tracks": [
     {
-      "timestamp": "2026-07-28T03:05:04.233929+02:00",
+      "timestamp": "2026-07-28T06:29:29.274489+02:00",
+      "time": "06:27",
+      "artist": "Berre",
+      "title": "How Beautiful This Life Is"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.274510+02:00",
+      "time": "06:23",
+      "artist": "Hugel & Ultra Naté",
+      "title": "Movin' To The Sun"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.274515+02:00",
+      "time": "06:20",
+      "artist": "The Opposites",
+      "title": "Slapeloze Nachten"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.274519+02:00",
+      "time": "06:14",
+      "artist": "Sam Fender & Olivia Dean",
+      "title": "Rein Me In"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.274522+02:00",
+      "time": "06:08",
+      "artist": "Empire Of The Sun",
+      "title": "Walking On A Dream"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.274525+02:00",
+      "time": "06:06",
+      "artist": "Jonas Blue & Malive",
+      "title": "Edge Of Desire"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.274528+02:00",
+      "time": "06:02",
+      "artist": "Royal Blood",
+      "title": "I Only Lie When I Love You"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.274532+02:00",
+      "time": "05:56",
+      "artist": "Tom Odell",
+      "title": "Another Love"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.274535+02:00",
+      "time": "05:52",
+      "artist": "Placebo",
+      "title": "Song To Say Goodbye"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.274539+02:00",
+      "time": "05:49",
+      "artist": "Balu Brigada",
+      "title": "So Cold"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.274541+02:00",
+      "time": "05:46",
+      "artist": "Noordkaap",
+      "title": "Ik Hou Van U"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.274544+02:00",
+      "time": "05:43",
+      "artist": "Violet Grohl",
+      "title": "Bug In The Cake"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.274547+02:00",
+      "time": "05:40",
+      "artist": "Milky Chance",
+      "title": "Stolen Dance"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.274550+02:00",
+      "time": "05:36",
+      "artist": "Yong Yello",
+      "title": "Koppigaard"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.274552+02:00",
+      "time": "05:33",
+      "artist": "Intergalactic Lovers",
+      "title": "Delay"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.895713+02:00",
+      "time": "03:27",
+      "artist": "Brihang",
+      "title": "Morsen"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.895732+02:00",
+      "time": "03:24",
+      "artist": "Black Box Revelation",
+      "title": "Stronger"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.895737+02:00",
+      "time": "03:19",
+      "artist": "Nas & Lauryn Hill",
+      "title": "If I Ruled The World"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.895740+02:00",
+      "time": "03:16",
+      "artist": "Yard Act",
+      "title": "Dream Job"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.895744+02:00",
+      "time": "03:13",
+      "artist": "Bloc Party",
+      "title": "Flux"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.895747+02:00",
+      "time": "03:09",
+      "artist": "Coely Feat Dvtch Norris",
+      "title": "Don't Care"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.895750+02:00",
+      "time": "03:06",
+      "artist": "Kids With Buns",
+      "title": "Car Crash"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:29.895753+02:00",
       "time": "03:02",
       "artist": "Ed Sheeran",
       "title": "Shivers"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.233947+02:00",
+      "timestamp": "2026-07-28T06:29:29.895756+02:00",
       "time": "02:56",
       "artist": "Beirut",
       "title": "Nantes"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.233951+02:00",
+      "timestamp": "2026-07-28T06:29:29.895759+02:00",
       "time": "02:53",
       "artist": "The Subs Feat Yves Paquet",
       "title": "Ufo"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.233955+02:00",
+      "timestamp": "2026-07-28T06:29:29.895762+02:00",
       "time": "02:49",
       "artist": "Anotr Feat 54 Ultra",
       "title": "Talk To You"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.233958+02:00",
+      "timestamp": "2026-07-28T06:29:29.895764+02:00",
       "time": "02:46",
       "artist": "Mgmt",
       "title": "Kids"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.233961+02:00",
+      "timestamp": "2026-07-28T06:29:29.895767+02:00",
       "time": "02:42",
       "artist": "Channel Zero",
       "title": "Help"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.233964+02:00",
+      "timestamp": "2026-07-28T06:29:29.895770+02:00",
       "time": "02:39",
       "artist": "Mall Grab & Milky",
       "title": "Just The Way You Are"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.233968+02:00",
-      "time": "02:36",
-      "artist": "Haim",
-      "title": "The Wire"
+      "timestamp": "2026-07-28T06:29:30.282252+02:00",
+      "time": "03:59",
+      "artist": "Earth Wind & Fire",
+      "title": "Let's Groove"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.233971+02:00",
-      "time": "02:32",
-      "artist": "Gotye",
-      "title": "I Feel Better"
+      "timestamp": "2026-07-28T06:29:30.282272+02:00",
+      "time": "03:56",
+      "artist": "Ise",
+      "title": "Kid"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.233974+02:00",
-      "time": "02:28",
-      "artist": "Slayyyter",
-      "title": "Dance..."
+      "timestamp": "2026-07-28T06:29:30.282276+02:00",
+      "time": "03:53",
+      "artist": "Drake Feat Wizkid & Kyla",
+      "title": "One Dance"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.233977+02:00",
-      "time": "02:25",
-      "artist": "Bruno Mars",
-      "title": "Locked Out Of Heaven"
+      "timestamp": "2026-07-28T06:29:30.282280+02:00",
+      "time": "03:49",
+      "artist": "Franz Ferdinand",
+      "title": "Take Me Out"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.233980+02:00",
-      "time": "02:21",
-      "artist": "Bleech 9:3",
-      "title": "Ceiling"
+      "timestamp": "2026-07-28T06:29:30.282283+02:00",
+      "time": "03:46",
+      "artist": "Bluai",
+      "title": "Alive"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.233983+02:00",
-      "time": "02:16",
-      "artist": "Madonna",
-      "title": "Frozen"
+      "timestamp": "2026-07-28T06:29:30.282286+02:00",
+      "time": "03:43",
+      "artist": "Beastie Boys",
+      "title": "Intergalactic"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.233986+02:00",
-      "time": "02:13",
-      "artist": "Wet Leg",
-      "title": "Mangetout"
+      "timestamp": "2026-07-28T06:29:30.282289+02:00",
+      "time": "03:40",
+      "artist": "Zwangere Guy",
+      "title": "Kim Clijsters"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.233989+02:00",
-      "time": "02:10",
-      "artist": "Flume",
-      "title": "Holdin On"
+      "timestamp": "2026-07-28T06:29:30.282291+02:00",
+      "time": "03:37",
+      "artist": "Secondcity",
+      "title": "I Wanna Feel"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.893182+02:00",
-      "time": "01:55",
-      "artist": "Charli Xcx",
-      "title": "Ss26"
+      "timestamp": "2026-07-28T06:29:30.282294+02:00",
+      "time": "03:34",
+      "artist": "Angèle",
+      "title": "Dis-le"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.893200+02:00",
-      "time": "01:51",
-      "artist": "De Jeugd Van Tegenwoordig",
-      "title": "Manon"
+      "timestamp": "2026-07-28T06:29:30.282300+02:00",
+      "time": "03:30",
+      "artist": "Ben Howard",
+      "title": "Keep Your Head Up"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.893205+02:00",
-      "time": "01:48",
-      "artist": "The Kooks",
-      "title": "Ooh La"
+      "timestamp": "2026-07-28T06:29:30.282302+02:00",
+      "time": "03:27",
+      "artist": "Brihang",
+      "title": "Morsen"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.893208+02:00",
-      "time": "01:45",
-      "artist": "Gener8ion & Yung Lean",
-      "title": "Storm Ii"
+      "timestamp": "2026-07-28T06:29:30.282305+02:00",
+      "time": "03:24",
+      "artist": "Black Box Revelation",
+      "title": "Stronger"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.893211+02:00",
-      "time": "01:41",
-      "artist": "The Cranberries",
-      "title": "Linger"
+      "timestamp": "2026-07-28T06:29:30.282310+02:00",
+      "time": "03:19",
+      "artist": "Nas & Lauryn Hill",
+      "title": "If I Ruled The World"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.893214+02:00",
-      "time": "01:38",
-      "artist": "The Beaches",
-      "title": "Edge Of The Earth"
+      "timestamp": "2026-07-28T06:29:30.282313+02:00",
+      "time": "03:16",
+      "artist": "Yard Act",
+      "title": "Dream Job"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.893217+02:00",
-      "time": "01:35",
-      "artist": "Rudimental Feat Ella Eyre",
-      "title": "Waiting All Night"
+      "timestamp": "2026-07-28T06:29:30.869067+02:00",
+      "time": "04:48",
+      "artist": "Radiohead",
+      "title": "Street Spirit (fade Out)"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.893220+02:00",
-      "time": "01:31",
-      "artist": "Jack White",
-      "title": "G.o.d. And The Broken Ribs"
+      "timestamp": "2026-07-28T06:29:30.869087+02:00",
+      "time": "04:45",
+      "artist": "Sylvie Kreusch & Roméo Elvis",
+      "title": "Kiss The Grass (allez Allez)"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.893223+02:00",
-      "time": "01:28",
-      "artist": "Sigma",
-      "title": "Nobody To Love"
+      "timestamp": "2026-07-28T06:29:30.869092+02:00",
+      "time": "04:40",
+      "artist": "Childish Gambino",
+      "title": "Redbone"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.893226+02:00",
-      "time": "01:24",
-      "artist": "Hooverphonic",
-      "title": "Mad About You"
+      "timestamp": "2026-07-28T06:29:30.869095+02:00",
+      "time": "04:36",
+      "artist": "Deus",
+      "title": "Keep You Close"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.893229+02:00",
-      "time": "01:20",
-      "artist": "The Bausa",
-      "title": "Magnetic (samm Remix)"
+      "timestamp": "2026-07-28T06:29:30.869098+02:00",
+      "time": "04:32",
+      "artist": "Bazart Feat Sef & Faisal",
+      "title": "Ooit Komt Er Een Dag"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.893232+02:00",
-      "time": "01:17",
-      "artist": "Eagle-eye Cherry",
-      "title": "Save Tonight"
+      "timestamp": "2026-07-28T06:29:30.869101+02:00",
+      "time": "04:29",
+      "artist": "Fisher",
+      "title": "You Little Beauty"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.893235+02:00",
-      "time": "01:14",
-      "artist": "Girl In Red",
-      "title": "Too Much"
+      "timestamp": "2026-07-28T06:29:30.869104+02:00",
+      "time": "04:25",
+      "artist": "Olivia Rodrigo & Robert Smith",
+      "title": "What's Wrong With Me"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.893237+02:00",
-      "time": "01:11",
-      "artist": "Arctic Monkeys",
-      "title": "When The Sun Goes Down"
+      "timestamp": "2026-07-28T06:29:30.869107+02:00",
+      "time": "04:21",
+      "artist": "Snow",
+      "title": "Informer"
     },
     {
-      "timestamp": "2026-07-28T03:05:04.893240+02:00",
-      "time": "01:08",
-      "artist": "Paul Kalkbrenner",
-      "title": "No Goodbye"
+      "timestamp": "2026-07-28T06:29:30.869111+02:00",
+      "time": "04:18",
+      "artist": "Portland",
+      "title": "Good Girls"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.295415+02:00",
-      "time": "02:36",
-      "artist": "Haim",
-      "title": "The Wire"
+      "timestamp": "2026-07-28T06:29:30.869113+02:00",
+      "time": "04:14",
+      "artist": "Coldplay Feat Avicii",
+      "title": "A Sky Full Of Stars"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.295434+02:00",
-      "time": "02:32",
-      "artist": "Gotye",
-      "title": "I Feel Better"
+      "timestamp": "2026-07-28T06:29:30.869116+02:00",
+      "time": "04:10",
+      "artist": "Snoop Dogg & Pharrell Williams",
+      "title": "Drop It Like It's Hot"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.295439+02:00",
-      "time": "02:28",
-      "artist": "Slayyyter",
-      "title": "Dance..."
+      "timestamp": "2026-07-28T06:29:30.869119+02:00",
+      "time": "04:06",
+      "artist": "Alice Mae",
+      "title": "In A Flash"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.295442+02:00",
-      "time": "02:25",
-      "artist": "Bruno Mars",
-      "title": "Locked Out Of Heaven"
+      "timestamp": "2026-07-28T06:29:30.869122+02:00",
+      "time": "04:02",
+      "artist": "Mark Ronson Feat Lykke Li",
+      "title": "Late Night Feelings"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.295446+02:00",
-      "time": "02:21",
-      "artist": "Bleech 9:3",
-      "title": "Ceiling"
+      "timestamp": "2026-07-28T06:29:30.869125+02:00",
+      "time": "03:59",
+      "artist": "Earth Wind & Fire",
+      "title": "Let's Groove"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.295449+02:00",
-      "time": "02:16",
-      "artist": "Madonna",
-      "title": "Frozen"
+      "timestamp": "2026-07-28T06:29:31.287688+02:00",
+      "time": "05:29",
+      "artist": "Dj Rolando",
+      "title": "Jaguar"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.295452+02:00",
-      "time": "02:13",
-      "artist": "Wet Leg",
-      "title": "Mangetout"
+      "timestamp": "2026-07-28T06:29:31.287708+02:00",
+      "time": "05:25",
+      "artist": "Sombr",
+      "title": "My Body Isn't Ready"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.295454+02:00",
-      "time": "02:10",
-      "artist": "Flume",
-      "title": "Holdin On"
+      "timestamp": "2026-07-28T06:29:31.287712+02:00",
+      "time": "05:21",
+      "artist": "Nick Cave & The Bad Seeds",
+      "title": "The Ship Song"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.295458+02:00",
-      "time": "02:08",
-      "artist": "The Xx",
-      "title": "Islands"
+      "timestamp": "2026-07-28T06:29:31.287716+02:00",
+      "time": "05:18",
+      "artist": "Lenny Lenny",
+      "title": "She Only Loves You (in The Summertime)"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.295461+02:00",
-      "time": "02:05",
-      "artist": "Tove Lo Feat Stromae",
-      "title": "Des Fleurs"
+      "timestamp": "2026-07-28T06:29:31.287719+02:00",
+      "time": "05:15",
+      "artist": "The Wombats",
+      "title": "Let's Dance To Joy Division"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.295466+02:00",
-      "time": "02:02",
-      "artist": "The Vaccines",
-      "title": "Post Break-up Sex"
+      "timestamp": "2026-07-28T06:29:31.287721+02:00",
+      "time": "05:12",
+      "artist": "Adele",
+      "title": "Rumour Has It"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.295470+02:00",
-      "time": "01:57",
-      "artist": "Alanis Morissette",
-      "title": "Ironic"
+      "timestamp": "2026-07-28T06:29:31.287724+02:00",
+      "time": "05:07",
+      "artist": "Muse",
+      "title": "Cryogen"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.295473+02:00",
-      "time": "01:55",
-      "artist": "Charli Xcx",
-      "title": "Ss26"
+      "timestamp": "2026-07-28T06:29:31.287730+02:00",
+      "time": "05:03",
+      "artist": "Dua Lipa",
+      "title": "Love Again"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.295476+02:00",
-      "time": "01:51",
-      "artist": "De Jeugd Van Tegenwoordig",
-      "title": "Manon"
+      "timestamp": "2026-07-28T06:29:31.287734+02:00",
+      "time": "04:56",
+      "artist": "Nothing But Thieves",
+      "title": "Evolution"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.694308+02:00",
-      "time": "03:02",
-      "artist": "Ed Sheeran",
-      "title": "Shivers"
+      "timestamp": "2026-07-28T06:29:31.287737+02:00",
+      "time": "04:52",
+      "artist": "Nelly Furtado Feat Timbaland",
+      "title": "Promiscuous"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.694326+02:00",
-      "time": "02:56",
-      "artist": "Beirut",
-      "title": "Nantes"
+      "timestamp": "2026-07-28T06:29:31.287740+02:00",
+      "time": "04:48",
+      "artist": "Radiohead",
+      "title": "Street Spirit (fade Out)"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.694330+02:00",
-      "time": "02:53",
-      "artist": "The Subs Feat Yves Paquet",
-      "title": "Ufo"
+      "timestamp": "2026-07-28T06:29:31.287743+02:00",
+      "time": "04:45",
+      "artist": "Sylvie Kreusch & Roméo Elvis",
+      "title": "Kiss The Grass (allez Allez)"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.694334+02:00",
-      "time": "02:49",
-      "artist": "Anotr Feat 54 Ultra",
-      "title": "Talk To You"
+      "timestamp": "2026-07-28T06:29:31.287745+02:00",
+      "time": "04:40",
+      "artist": "Childish Gambino",
+      "title": "Redbone"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.694337+02:00",
-      "time": "02:46",
-      "artist": "Mgmt",
-      "title": "Kids"
+      "timestamp": "2026-07-28T06:29:31.287748+02:00",
+      "time": "04:36",
+      "artist": "Deus",
+      "title": "Keep You Close"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.694340+02:00",
-      "time": "02:42",
-      "artist": "Channel Zero",
-      "title": "Help"
+      "timestamp": "2026-07-28T06:29:31.500105+02:00",
+      "time": "06:06",
+      "artist": "Jonas Blue & Malive",
+      "title": "Edge Of Desire"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.694343+02:00",
-      "time": "02:39",
-      "artist": "Mall Grab & Milky",
-      "title": "Just The Way You Are"
+      "timestamp": "2026-07-28T06:29:31.500125+02:00",
+      "time": "06:02",
+      "artist": "Royal Blood",
+      "title": "I Only Lie When I Love You"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.694345+02:00",
-      "time": "02:36",
-      "artist": "Haim",
-      "title": "The Wire"
+      "timestamp": "2026-07-28T06:29:31.500130+02:00",
+      "time": "05:56",
+      "artist": "Tom Odell",
+      "title": "Another Love"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.694349+02:00",
-      "time": "02:32",
-      "artist": "Gotye",
-      "title": "I Feel Better"
+      "timestamp": "2026-07-28T06:29:31.500133+02:00",
+      "time": "05:52",
+      "artist": "Placebo",
+      "title": "Song To Say Goodbye"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.694352+02:00",
-      "time": "02:28",
-      "artist": "Slayyyter",
-      "title": "Dance..."
+      "timestamp": "2026-07-28T06:29:31.500136+02:00",
+      "time": "05:49",
+      "artist": "Balu Brigada",
+      "title": "So Cold"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.694355+02:00",
-      "time": "02:25",
-      "artist": "Bruno Mars",
-      "title": "Locked Out Of Heaven"
+      "timestamp": "2026-07-28T06:29:31.500140+02:00",
+      "time": "05:46",
+      "artist": "Noordkaap",
+      "title": "Ik Hou Van U"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.694357+02:00",
-      "time": "02:21",
-      "artist": "Bleech 9:3",
-      "title": "Ceiling"
+      "timestamp": "2026-07-28T06:29:31.500146+02:00",
+      "time": "05:43",
+      "artist": "Violet Grohl",
+      "title": "Bug In The Cake"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.694360+02:00",
-      "time": "02:16",
-      "artist": "Madonna",
-      "title": "Frozen"
+      "timestamp": "2026-07-28T06:29:31.500149+02:00",
+      "time": "05:40",
+      "artist": "Milky Chance",
+      "title": "Stolen Dance"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.694363+02:00",
-      "time": "02:13",
-      "artist": "Wet Leg",
-      "title": "Mangetout"
+      "timestamp": "2026-07-28T06:29:31.500152+02:00",
+      "time": "05:36",
+      "artist": "Yong Yello",
+      "title": "Koppigaard"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.694366+02:00",
-      "time": "02:10",
-      "artist": "Flume",
-      "title": "Holdin On"
+      "timestamp": "2026-07-28T06:29:31.500155+02:00",
+      "time": "05:33",
+      "artist": "Intergalactic Lovers",
+      "title": "Delay"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.500158+02:00",
+      "time": "05:29",
+      "artist": "Dj Rolando",
+      "title": "Jaguar"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.500161+02:00",
+      "time": "05:25",
+      "artist": "Sombr",
+      "title": "My Body Isn't Ready"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.500163+02:00",
+      "time": "05:21",
+      "artist": "Nick Cave & The Bad Seeds",
+      "title": "The Ship Song"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.500166+02:00",
+      "time": "05:18",
+      "artist": "Lenny Lenny",
+      "title": "She Only Loves You (in The Summertime)"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.500169+02:00",
+      "time": "05:15",
+      "artist": "The Wombats",
+      "title": "Let's Dance To Joy Division"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.694904+02:00",
+      "time": "06:27",
+      "artist": "Berre",
+      "title": "How Beautiful This Life Is"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.694924+02:00",
+      "time": "06:23",
+      "artist": "Hugel & Ultra Naté",
+      "title": "Movin' To The Sun"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.694929+02:00",
+      "time": "06:20",
+      "artist": "The Opposites",
+      "title": "Slapeloze Nachten"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.694932+02:00",
+      "time": "06:14",
+      "artist": "Sam Fender & Olivia Dean",
+      "title": "Rein Me In"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.694935+02:00",
+      "time": "06:08",
+      "artist": "Empire Of The Sun",
+      "title": "Walking On A Dream"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.694938+02:00",
+      "time": "06:06",
+      "artist": "Jonas Blue & Malive",
+      "title": "Edge Of Desire"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.694941+02:00",
+      "time": "06:02",
+      "artist": "Royal Blood",
+      "title": "I Only Lie When I Love You"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.694944+02:00",
+      "time": "05:56",
+      "artist": "Tom Odell",
+      "title": "Another Love"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.694996+02:00",
+      "time": "05:52",
+      "artist": "Placebo",
+      "title": "Song To Say Goodbye"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.694999+02:00",
+      "time": "05:49",
+      "artist": "Balu Brigada",
+      "title": "So Cold"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.695002+02:00",
+      "time": "05:46",
+      "artist": "Noordkaap",
+      "title": "Ik Hou Van U"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.695005+02:00",
+      "time": "05:43",
+      "artist": "Violet Grohl",
+      "title": "Bug In The Cake"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.695008+02:00",
+      "time": "05:40",
+      "artist": "Milky Chance",
+      "title": "Stolen Dance"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.695011+02:00",
+      "time": "05:36",
+      "artist": "Yong Yello",
+      "title": "Koppigaard"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.695013+02:00",
+      "time": "05:33",
+      "artist": "Intergalactic Lovers",
+      "title": "Delay"
     }
   ],
   "duplicates_removed": [
     {
-      "timestamp": "2026-07-28T03:05:05.695172+02:00",
-      "artist": "De Jeugd Van Tegenwoordig",
-      "title": "Manon",
-      "time": "01:51"
+      "timestamp": "2026-07-28T06:29:31.695966+02:00",
+      "artist": "Yard Act",
+      "title": "Dream Job",
+      "time": "03:16"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.695180+02:00",
-      "artist": "Charli Xcx",
-      "title": "Ss26",
-      "time": "01:55"
+      "timestamp": "2026-07-28T06:29:31.695974+02:00",
+      "artist": "Nas & Lauryn Hill",
+      "title": "If I Ruled The World",
+      "time": "03:19"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.695187+02:00",
-      "artist": "Flume",
-      "title": "Holdin On",
-      "time": "02:10"
+      "timestamp": "2026-07-28T06:29:31.695978+02:00",
+      "artist": "Black Box Revelation",
+      "title": "Stronger",
+      "time": "03:24"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.695190+02:00",
-      "artist": "Wet Leg",
-      "title": "Mangetout",
-      "time": "02:13"
+      "timestamp": "2026-07-28T06:29:31.695981+02:00",
+      "artist": "Brihang",
+      "title": "Morsen",
+      "time": "03:27"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.695192+02:00",
-      "artist": "Madonna",
-      "title": "Frozen",
-      "time": "02:16"
+      "timestamp": "2026-07-28T06:29:31.695995+02:00",
+      "artist": "Earth Wind & Fire",
+      "title": "Let's Groove",
+      "time": "03:59"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.695195+02:00",
-      "artist": "Bleech 9:3",
-      "title": "Ceiling",
-      "time": "02:21"
+      "timestamp": "2026-07-28T06:29:31.696004+02:00",
+      "artist": "Deus",
+      "title": "Keep You Close",
+      "time": "04:36"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.695197+02:00",
-      "artist": "Bruno Mars",
-      "title": "Locked Out Of Heaven",
-      "time": "02:25"
+      "timestamp": "2026-07-28T06:29:31.696006+02:00",
+      "artist": "Childish Gambino",
+      "title": "Redbone",
+      "time": "04:40"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.695200+02:00",
-      "artist": "Slayyyter",
-      "title": "Dance...",
-      "time": "02:28"
+      "timestamp": "2026-07-28T06:29:31.696009+02:00",
+      "artist": "Sylvie Kreusch & Roméo Elvis",
+      "title": "Kiss The Grass (allez Allez)",
+      "time": "04:45"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.695202+02:00",
-      "artist": "Gotye",
-      "title": "I Feel Better",
-      "time": "02:32"
+      "timestamp": "2026-07-28T06:29:31.696011+02:00",
+      "artist": "Radiohead",
+      "title": "Street Spirit (fade Out)",
+      "time": "04:48"
     },
     {
-      "timestamp": "2026-07-28T03:05:05.695204+02:00",
-      "artist": "Haim",
-      "title": "The Wire",
-      "time": "02:36"
+      "timestamp": "2026-07-28T06:29:31.696066+02:00",
+      "artist": "The Wombats",
+      "title": "Let's Dance To Joy Division",
+      "time": "05:15"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.696068+02:00",
+      "artist": "Lenny Lenny",
+      "title": "She Only Loves You (in The Summertime)",
+      "time": "05:18"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.696071+02:00",
+      "artist": "Nick Cave & The Bad Seeds",
+      "title": "The Ship Song",
+      "time": "05:21"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.696073+02:00",
+      "artist": "Sombr",
+      "title": "My Body Isn't Ready",
+      "time": "05:25"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.696075+02:00",
+      "artist": "Dj Rolando",
+      "title": "Jaguar",
+      "time": "05:29"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.696082+02:00",
+      "artist": "Intergalactic Lovers",
+      "title": "Delay",
+      "time": "05:33"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.696084+02:00",
+      "artist": "Yong Yello",
+      "title": "Koppigaard",
+      "time": "05:36"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.696086+02:00",
+      "artist": "Milky Chance",
+      "title": "Stolen Dance",
+      "time": "05:40"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.696089+02:00",
+      "artist": "Violet Grohl",
+      "title": "Bug In The Cake",
+      "time": "05:43"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.696091+02:00",
+      "artist": "Noordkaap",
+      "title": "Ik Hou Van U",
+      "time": "05:46"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.696093+02:00",
+      "artist": "Balu Brigada",
+      "title": "So Cold",
+      "time": "05:49"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.696095+02:00",
+      "artist": "Placebo",
+      "title": "Song To Say Goodbye",
+      "time": "05:52"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.696097+02:00",
+      "artist": "Tom Odell",
+      "title": "Another Love",
+      "time": "05:56"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.696099+02:00",
+      "artist": "Royal Blood",
+      "title": "I Only Lie When I Love You",
+      "time": "06:02"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:31.696102+02:00",
+      "artist": "Jonas Blue & Malive",
+      "title": "Edge Of Desire",
+      "time": "06:06"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-07-28T03:05:06.546805+02:00",
-      "artist": "Flume",
-      "title": "Holdin On",
-      "query_primary": "artist:Flume track:Holdin On",
-      "primary_results": 5,
+      "timestamp": "2026-07-28T06:29:32.669028+02:00",
+      "artist": "Milky Chance",
+      "title": "Stolen Dance",
+      "query_primary": "artist:Milky Chance track:Stolen Dance",
+      "primary_results": 4,
       "result": "primary_match",
-      "matched_track": "Flume - Holdin On",
-      "uri": "spotify:track:4s5652m7A8iuDQsZ0UWNcO"
+      "matched_track": "Milky Chance - Stolen Dance",
+      "uri": "spotify:track:34xGLuxM0rkxhCVyMSqwJO"
     },
     {
-      "timestamp": "2026-07-28T03:05:07.171915+02:00",
-      "artist": "Madonna",
-      "title": "Frozen",
-      "query_primary": "artist:Madonna track:Frozen",
+      "timestamp": "2026-07-28T06:29:33.100531+02:00",
+      "artist": "Noordkaap",
+      "title": "Ik Hou Van U",
+      "query_primary": "artist:Noordkaap track:Ik Hou Van U",
+      "primary_results": 4,
+      "result": "primary_match",
+      "matched_track": "Noordkaap - Ik Hou Van U",
+      "uri": "spotify:track:51YihgaPLlhMhsezyCYwza"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:33.619983+02:00",
+      "artist": "Placebo",
+      "title": "Song To Say Goodbye",
+      "query_primary": "artist:Placebo track:Song To Say Goodbye",
+      "primary_results": 4,
+      "result": "primary_match",
+      "matched_track": "Placebo - Song to Say Goodbye",
+      "uri": "spotify:track:6Vkn98iI3sfATzdacZ307z"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:34.065788+02:00",
+      "artist": "Tom Odell",
+      "title": "Another Love",
+      "query_primary": "artist:Tom Odell track:Another Love",
       "primary_results": 3,
       "result": "primary_match",
-      "matched_track": "Madonna - Frozen",
-      "uri": "spotify:track:2II03llydk4YnkBBvoYB3B"
+      "matched_track": "Tom Odell - Another Love - Zwette Edit",
+      "uri": "spotify:track:5snyhxAh55A2wlNRH7VVZJ"
     },
     {
-      "timestamp": "2026-07-28T03:05:07.896659+02:00",
-      "artist": "Gotye",
-      "title": "I Feel Better",
-      "query_primary": "artist:Gotye track:I Feel Better",
-      "primary_results": 4,
-      "result": "primary_match",
-      "matched_track": "Gotye - I Feel Better",
-      "uri": "spotify:track:6K51heKfGcX48fKAxeiIWD"
-    },
-    {
-      "timestamp": "2026-07-28T03:05:08.684843+02:00",
-      "artist": "Haim",
-      "title": "The Wire",
-      "query_primary": "artist:Haim track:The Wire",
-      "primary_results": 4,
-      "result": "primary_match",
-      "matched_track": "HAIM - The Wire",
-      "uri": "spotify:track:7KdF7Zac5eC9jutk9Qret4"
-    },
-    {
-      "timestamp": "2026-07-28T03:05:09.324644+02:00",
-      "artist": "Channel Zero",
-      "title": "Help",
-      "query_primary": "artist:Channel Zero track:Help",
-      "primary_results": 5,
-      "result": "primary_match",
-      "matched_track": "Channel Zero - Help",
-      "uri": "spotify:track:3ehpBUGTWHY2rdssEwjpPP"
-    },
-    {
-      "timestamp": "2026-07-28T03:05:09.934293+02:00",
-      "artist": "Mgmt",
-      "title": "Kids",
-      "query_primary": "artist:Mgmt track:Kids",
-      "primary_results": 4,
-      "result": "primary_match",
-      "matched_track": "MGMT - Kids",
-      "uri": "spotify:track:1jJci4qxiYcOHhQR247rEU"
-    },
-    {
-      "timestamp": "2026-07-28T03:05:10.931662+02:00",
-      "artist": "The Subs Feat Yves Paquet",
-      "title": "Ufo",
-      "query_primary": "artist:The Subs Feat Yves Paquet track:Ufo",
-      "primary_results": 0,
-      "query_fallback": "The Subs Feat Yves Paquet Ufo",
-      "fallback_results": 4,
-      "result": "fallback_match",
-      "matched_track": "The Subs - UFO",
-      "uri": "spotify:track:29L5uVIAUVNUQ8h64lIaua"
-    },
-    {
-      "timestamp": "2026-07-28T03:05:11.448469+02:00",
-      "artist": "Beirut",
-      "title": "Nantes",
-      "query_primary": "artist:Beirut track:Nantes",
-      "primary_results": 1,
-      "result": "primary_match",
-      "matched_track": "Beirut - Nantes",
-      "uri": "spotify:track:1WBSFlSLyOZnSa8fj7a5yC"
-    },
-    {
-      "timestamp": "2026-07-28T03:05:12.200472+02:00",
-      "artist": "Ed Sheeran",
-      "title": "Shivers",
-      "query_primary": "artist:Ed Sheeran track:Shivers",
-      "primary_results": 4,
-      "result": "primary_match",
-      "matched_track": "Ed Sheeran - Shivers",
-      "uri": "spotify:track:50nfwKoDiSYg8zOCREWAm5"
-    },
-    {
-      "timestamp": "2026-07-28T03:05:12.874824+02:00",
-      "artist": "The Cranberries",
-      "title": "Linger",
-      "query_primary": "artist:The Cranberries track:Linger",
-      "primary_results": 3,
-      "result": "primary_match",
-      "matched_track": "The Cranberries - Linger",
-      "uri": "spotify:track:3HHehSGzW9dhs2V7Sod4jX"
-    },
-    {
-      "timestamp": "2026-07-28T03:05:13.392725+02:00",
-      "artist": "The Kooks",
-      "title": "Ooh La",
-      "query_primary": "artist:The Kooks track:Ooh La",
-      "primary_results": 4,
-      "result": "primary_match",
-      "matched_track": "The Kooks - Ooh La",
-      "uri": "spotify:track:2Uf9WTBWMA8S9Lh3k3Rui6"
-    },
-    {
-      "timestamp": "2026-07-28T03:05:14.039761+02:00",
-      "artist": "De Jeugd Van Tegenwoordig",
-      "title": "Manon",
-      "query_primary": "artist:De Jeugd Van Tegenwoordig track:Manon",
+      "timestamp": "2026-07-28T06:29:34.483522+02:00",
+      "artist": "Royal Blood",
+      "title": "I Only Lie When I Love You",
+      "query_primary": "artist:Royal Blood track:I Only Lie When I Love You",
       "primary_results": 2,
       "result": "primary_match",
-      "matched_track": "De Jeugd Van Tegenwoordig - Manon",
-      "uri": "spotify:track:7FGjTXmgLoQ9kNiD5rSmRs"
+      "matched_track": "Royal Blood - I Only Lie When I Love You",
+      "uri": "spotify:track:1LbwMX3159t6QxG3u7DRWe"
     },
     {
-      "timestamp": "2026-07-28T03:05:14.604897+02:00",
-      "artist": "Charli Xcx",
-      "title": "Ss26",
-      "query_primary": "artist:Charli Xcx track:Ss26",
-      "primary_results": 4,
-      "result": "primary_match",
-      "matched_track": "Charli xcx - SS26",
-      "uri": "spotify:track:0g8FizeHVo2cG7qxBfmckf"
-    },
-    {
-      "timestamp": "2026-07-28T03:05:15.310964+02:00",
-      "artist": "Alanis Morissette",
-      "title": "Ironic",
-      "query_primary": "artist:Alanis Morissette track:Ironic",
+      "timestamp": "2026-07-28T06:29:34.900769+02:00",
+      "artist": "Empire Of The Sun",
+      "title": "Walking On A Dream",
+      "query_primary": "artist:Empire Of The Sun track:Walking On A Dream",
       "primary_results": 3,
       "result": "primary_match",
-      "matched_track": "Alanis Morissette - Ironic",
-      "uri": "spotify:track:29YBihzQOmat0U74k4ukdx"
+      "matched_track": "Empire Of The Sun - Walking On A Dream",
+      "uri": "spotify:track:5r5cp9IpziiIsR6b93vcnQ"
     },
     {
-      "timestamp": "2026-07-28T03:05:15.910694+02:00",
-      "artist": "The Xx",
-      "title": "Islands",
-      "query_primary": "artist:The Xx track:Islands",
+      "timestamp": "2026-07-28T06:29:35.281674+02:00",
+      "artist": "The Opposites",
+      "title": "Slapeloze Nachten",
+      "query_primary": "artist:The Opposites track:Slapeloze Nachten",
+      "primary_results": 5,
+      "result": "primary_match",
+      "matched_track": "The Opposites - Slapeloze Nachten",
+      "uri": "spotify:track:652hWPdOUIkKv3a4HJDzBv"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:35.680073+02:00",
+      "artist": "Berre",
+      "title": "How Beautiful This Life Is",
+      "query_primary": "artist:Berre track:How Beautiful This Life Is",
+      "primary_results": 5,
+      "result": "primary_match",
+      "matched_track": "Berre - How Beautiful This Life Is",
+      "uri": "spotify:track:7z8k59NKAcnwK6OOHt3i3k"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:36.120573+02:00",
+      "artist": "Yard Act",
+      "title": "Dream Job",
+      "query_primary": "artist:Yard Act track:Dream Job",
+      "primary_results": 3,
+      "result": "primary_match",
+      "matched_track": "Yard Act - Dream Job",
+      "uri": "spotify:track:3u7PMsVBQ1viIm8tlhotl6"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:36.595242+02:00",
+      "artist": "Nas & Lauryn Hill",
+      "title": "If I Ruled The World",
+      "query_primary": "artist:Nas & Lauryn Hill track:If I Ruled The World",
       "primary_results": 4,
       "result": "primary_match",
-      "matched_track": "The xx - Islands",
-      "uri": "spotify:track:0Rqwa6i410IwhTiugt6vXi"
+      "matched_track": "Nas - If I Ruled the World (Imagine That) (feat. Lauryn Hill)",
+      "uri": "spotify:track:5PQmSHzWnlgG4EBuIqjac2"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:36.961358+02:00",
+      "artist": "Brihang",
+      "title": "Morsen",
+      "query_primary": "artist:Brihang track:Morsen",
+      "primary_results": 2,
+      "result": "primary_match",
+      "matched_track": "Brihang - morsen",
+      "uri": "spotify:track:3dpeJ4ba5fQ7xva83WpL4x"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:37.339952+02:00",
+      "artist": "Ben Howard",
+      "title": "Keep Your Head Up",
+      "query_primary": "artist:Ben Howard track:Keep Your Head Up",
+      "primary_results": 2,
+      "result": "primary_match",
+      "matched_track": "Ben Howard - Keep Your Head Up",
+      "uri": "spotify:track:224HtFMJtjcUGWQuWVwFNN"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:37.690297+02:00",
+      "artist": "Secondcity",
+      "title": "I Wanna Feel",
+      "query_primary": "artist:Secondcity track:I Wanna Feel",
+      "primary_results": 4,
+      "result": "primary_match",
+      "matched_track": "Secondcity - I Wanna Feel - Radio Edit",
+      "uri": "spotify:track:3PgSGAq2cOat72laH7uKFn"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:38.096130+02:00",
+      "artist": "Beastie Boys",
+      "title": "Intergalactic",
+      "query_primary": "artist:Beastie Boys track:Intergalactic",
+      "primary_results": 4,
+      "result": "primary_match",
+      "matched_track": "Beastie Boys - Intergalactic",
+      "uri": "spotify:track:0rVd7bTGtrQUW34xSLzozd"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:38.522908+02:00",
+      "artist": "Franz Ferdinand",
+      "title": "Take Me Out",
+      "query_primary": "artist:Franz Ferdinand track:Take Me Out",
+      "primary_results": 4,
+      "result": "primary_match",
+      "matched_track": "Franz Ferdinand - Take Me Out",
+      "uri": "spotify:track:20I8RduZC2PWMWTDCZuuAN"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:39.356400+02:00",
+      "artist": "Drake Feat Wizkid & Kyla",
+      "title": "One Dance",
+      "query_primary": "artist:Drake Feat Wizkid & Kyla track:One Dance",
+      "primary_results": 0,
+      "query_fallback": "Drake Feat Wizkid & Kyla One Dance",
+      "fallback_results": 5,
+      "result": "fallback_match",
+      "matched_track": "Drake - One Dance",
+      "uri": "spotify:track:1zi7xx7UVEFkmKfv06H8x0"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:39.808935+02:00",
+      "artist": "Earth Wind & Fire",
+      "title": "Let's Groove",
+      "query_primary": "artist:Earth Wind & Fire track:Let's Groove",
+      "primary_results": 4,
+      "result": "primary_match",
+      "matched_track": "Earth, Wind & Fire - Let's Groove",
+      "uri": "spotify:track:3koCCeSaVUyrRo3N2gHrd8"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:40.249827+02:00",
+      "artist": "Mark Ronson Feat Lykke Li",
+      "title": "Late Night Feelings",
+      "query_primary": "artist:Mark Ronson Feat Lykke Li track:Late Night Feelings",
+      "primary_results": 3,
+      "result": "primary_match",
+      "matched_track": "Mark Ronson - Late Night Feelings (feat. Lykke Li)",
+      "uri": "spotify:track:7aQeWViSfRWSEwtJD86Eq0"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:40.701972+02:00",
+      "artist": "Snoop Dogg & Pharrell Williams",
+      "title": "Drop It Like It's Hot",
+      "query_primary": "artist:Snoop Dogg & Pharrell Williams track:Drop It Like It's Hot",
+      "primary_results": 5,
+      "result": "primary_match",
+      "matched_track": "Snoop Dogg - Drop It Like It's Hot",
+      "uri": "spotify:track:2NBQmPrOEEjA8VbeWOQGxO"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:41.365382+02:00",
+      "artist": "Coldplay Feat Avicii",
+      "title": "A Sky Full Of Stars",
+      "query_primary": "artist:Coldplay Feat Avicii track:A Sky Full Of Stars",
+      "primary_results": 0,
+      "query_fallback": "Coldplay Feat Avicii A Sky Full Of Stars",
+      "fallback_results": 5,
+      "result": "fallback_match",
+      "matched_track": "Coldplay - A Sky Full of Stars",
+      "uri": "spotify:track:0FDzzruyVECATHXKHFs9eJ"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:41.790488+02:00",
+      "artist": "Portland",
+      "title": "Good Girls",
+      "query_primary": "artist:Portland track:Good Girls",
+      "primary_results": 2,
+      "result": "primary_match",
+      "matched_track": "Portland - Good Girls",
+      "uri": "spotify:track:1tLVQZj0NlU0i54RfVuwvS"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:42.182345+02:00",
+      "artist": "Snow",
+      "title": "Informer",
+      "query_primary": "artist:Snow track:Informer",
+      "primary_results": 3,
+      "result": "primary_match",
+      "matched_track": "Snow - Informer",
+      "uri": "spotify:track:1Vh9859X6vb3qAn0bqvDfx"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:42.550872+02:00",
+      "artist": "Fisher",
+      "title": "You Little Beauty",
+      "query_primary": "artist:Fisher track:You Little Beauty",
+      "primary_results": 3,
+      "result": "primary_match",
+      "matched_track": "FISHER - You Little Beauty",
+      "uri": "spotify:track:1gRQxbfL4ULWyTosgXSbWT"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:43.005935+02:00",
+      "artist": "Deus",
+      "title": "Keep You Close",
+      "query_primary": "artist:Deus track:Keep You Close",
+      "primary_results": 5,
+      "result": "primary_match",
+      "matched_track": "dEUS - Keep You Close",
+      "uri": "spotify:track:6Tc6yNMsztFOG3qmxRZqEj"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:43.462594+02:00",
+      "artist": "Childish Gambino",
+      "title": "Redbone",
+      "query_primary": "artist:Childish Gambino track:Redbone",
+      "primary_results": 5,
+      "result": "primary_match",
+      "matched_track": "Childish Gambino - Redbone",
+      "uri": "spotify:track:3vQ4T78TTMOjQXGfXVKQJo"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:43.926517+02:00",
+      "artist": "Radiohead",
+      "title": "Street Spirit (fade Out)",
+      "query_primary": "artist:Radiohead track:Street Spirit (fade Out)",
+      "primary_results": 4,
+      "result": "primary_match",
+      "matched_track": "Radiohead - Street Spirit (Fade Out)",
+      "uri": "spotify:track:2QwObYJWyJTiozvs0RI7CF"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:44.752285+02:00",
+      "artist": "Nelly Furtado Feat Timbaland",
+      "title": "Promiscuous",
+      "query_primary": "artist:Nelly Furtado Feat Timbaland track:Promiscuous",
+      "primary_results": 0,
+      "query_fallback": "Nelly Furtado Feat Timbaland Promiscuous",
+      "fallback_results": 5,
+      "result": "fallback_match",
+      "matched_track": "Nelly Furtado - Promiscuous",
+      "uri": "spotify:track:2gam98EZKrF9XuOkU13ApN"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:45.158219+02:00",
+      "artist": "Dua Lipa",
+      "title": "Love Again",
+      "query_primary": "artist:Dua Lipa track:Love Again",
+      "primary_results": 3,
+      "result": "primary_match",
+      "matched_track": "Dua Lipa - Love Again",
+      "uri": "spotify:track:1imMjt1YGNebtrtTAprKV7"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:45.575112+02:00",
+      "artist": "Adele",
+      "title": "Rumour Has It",
+      "query_primary": "artist:Adele track:Rumour Has It",
+      "primary_results": 3,
+      "result": "primary_match",
+      "matched_track": "Adele - Rumour Has It",
+      "uri": "spotify:track:5mFMb5OHI3cN0UjITVztCj"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:45.986897+02:00",
+      "artist": "The Wombats",
+      "title": "Let's Dance To Joy Division",
+      "query_primary": "artist:The Wombats track:Let's Dance To Joy Division",
+      "primary_results": 5,
+      "result": "primary_match",
+      "matched_track": "The Wombats - Let's Dance to Joy Division",
+      "uri": "spotify:track:6HkI90Z8M2YVbT5jpRvovE"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:46.441149+02:00",
+      "artist": "Dj Rolando",
+      "title": "Jaguar",
+      "query_primary": "artist:Dj Rolando track:Jaguar",
+      "primary_results": 4,
+      "result": "primary_match",
+      "matched_track": "Rolando - Knights of the Jaguar",
+      "uri": "spotify:track:3xxARypr8NdEMesYUHSsGK"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-28T03:05:06.851965+02:00",
-      "time": "02:10",
-      "artist": "Flume",
-      "title": "Holdin On",
-      "uri": "spotify:track:4s5652m7A8iuDQsZ0UWNcO"
+      "timestamp": "2026-07-28T06:29:32.844244+02:00",
+      "time": "05:40",
+      "artist": "Milky Chance",
+      "title": "Stolen Dance",
+      "uri": "spotify:track:34xGLuxM0rkxhCVyMSqwJO"
     },
     {
-      "timestamp": "2026-07-28T03:05:07.448612+02:00",
-      "time": "02:16",
-      "artist": "Madonna",
-      "title": "Frozen",
-      "uri": "spotify:track:2II03llydk4YnkBBvoYB3B"
+      "timestamp": "2026-07-28T06:29:33.368558+02:00",
+      "time": "05:46",
+      "artist": "Noordkaap",
+      "title": "Ik Hou Van U",
+      "uri": "spotify:track:51YihgaPLlhMhsezyCYwza"
     },
     {
-      "timestamp": "2026-07-28T03:05:08.221094+02:00",
-      "time": "02:32",
-      "artist": "Gotye",
-      "title": "I Feel Better",
-      "uri": "spotify:track:6K51heKfGcX48fKAxeiIWD"
+      "timestamp": "2026-07-28T06:29:33.779446+02:00",
+      "time": "05:52",
+      "artist": "Placebo",
+      "title": "Song To Say Goodbye",
+      "uri": "spotify:track:6Vkn98iI3sfATzdacZ307z"
     },
     {
-      "timestamp": "2026-07-28T03:05:08.974688+02:00",
-      "time": "02:36",
-      "artist": "Haim",
-      "title": "The Wire",
-      "uri": "spotify:track:7KdF7Zac5eC9jutk9Qret4"
+      "timestamp": "2026-07-28T06:29:34.212859+02:00",
+      "time": "05:56",
+      "artist": "Tom Odell",
+      "title": "Another Love",
+      "uri": "spotify:track:5snyhxAh55A2wlNRH7VVZJ"
     },
     {
-      "timestamp": "2026-07-28T03:05:09.573572+02:00",
-      "time": "02:42",
-      "artist": "Channel Zero",
-      "title": "Help",
-      "uri": "spotify:track:3ehpBUGTWHY2rdssEwjpPP"
+      "timestamp": "2026-07-28T06:29:34.630431+02:00",
+      "time": "06:02",
+      "artist": "Royal Blood",
+      "title": "I Only Lie When I Love You",
+      "uri": "spotify:track:1LbwMX3159t6QxG3u7DRWe"
     },
     {
-      "timestamp": "2026-07-28T03:05:10.242754+02:00",
-      "time": "02:46",
-      "artist": "Mgmt",
-      "title": "Kids",
-      "uri": "spotify:track:1jJci4qxiYcOHhQR247rEU"
+      "timestamp": "2026-07-28T06:29:35.059466+02:00",
+      "time": "06:08",
+      "artist": "Empire Of The Sun",
+      "title": "Walking On A Dream",
+      "uri": "spotify:track:5r5cp9IpziiIsR6b93vcnQ"
     },
     {
-      "timestamp": "2026-07-28T03:05:11.166404+02:00",
-      "time": "02:53",
-      "artist": "The Subs Feat Yves Paquet",
-      "title": "Ufo",
-      "uri": "spotify:track:29L5uVIAUVNUQ8h64lIaua"
+      "timestamp": "2026-07-28T06:29:35.433291+02:00",
+      "time": "06:20",
+      "artist": "The Opposites",
+      "title": "Slapeloze Nachten",
+      "uri": "spotify:track:652hWPdOUIkKv3a4HJDzBv"
     },
     {
-      "timestamp": "2026-07-28T03:05:11.708518+02:00",
-      "time": "02:56",
-      "artist": "Beirut",
-      "title": "Nantes",
-      "uri": "spotify:track:1WBSFlSLyOZnSa8fj7a5yC"
+      "timestamp": "2026-07-28T06:29:35.860391+02:00",
+      "time": "06:27",
+      "artist": "Berre",
+      "title": "How Beautiful This Life Is",
+      "uri": "spotify:track:7z8k59NKAcnwK6OOHt3i3k"
     },
     {
-      "timestamp": "2026-07-28T03:05:12.481883+02:00",
-      "time": "03:02",
-      "artist": "Ed Sheeran",
-      "title": "Shivers",
-      "uri": "spotify:track:50nfwKoDiSYg8zOCREWAm5"
+      "timestamp": "2026-07-28T06:29:36.345345+02:00",
+      "time": "03:16",
+      "artist": "Yard Act",
+      "title": "Dream Job",
+      "uri": "spotify:track:3u7PMsVBQ1viIm8tlhotl6"
     },
     {
-      "timestamp": "2026-07-28T03:05:13.090421+02:00",
-      "time": "01:41",
-      "artist": "The Cranberries",
-      "title": "Linger",
-      "uri": "spotify:track:3HHehSGzW9dhs2V7Sod4jX"
+      "timestamp": "2026-07-28T06:29:36.738773+02:00",
+      "time": "03:19",
+      "artist": "Nas & Lauryn Hill",
+      "title": "If I Ruled The World",
+      "uri": "spotify:track:5PQmSHzWnlgG4EBuIqjac2"
     },
     {
-      "timestamp": "2026-07-28T03:05:13.692466+02:00",
-      "time": "01:48",
-      "artist": "The Kooks",
-      "title": "Ooh La",
-      "uri": "spotify:track:2Uf9WTBWMA8S9Lh3k3Rui6"
+      "timestamp": "2026-07-28T06:29:37.104780+02:00",
+      "time": "03:27",
+      "artist": "Brihang",
+      "title": "Morsen",
+      "uri": "spotify:track:3dpeJ4ba5fQ7xva83WpL4x"
     },
     {
-      "timestamp": "2026-07-28T03:05:14.266854+02:00",
-      "time": "01:51",
-      "artist": "De Jeugd Van Tegenwoordig",
-      "title": "Manon",
-      "uri": "spotify:track:7FGjTXmgLoQ9kNiD5rSmRs"
+      "timestamp": "2026-07-28T06:29:37.490105+02:00",
+      "time": "03:30",
+      "artist": "Ben Howard",
+      "title": "Keep Your Head Up",
+      "uri": "spotify:track:224HtFMJtjcUGWQuWVwFNN"
     },
     {
-      "timestamp": "2026-07-28T03:05:14.945202+02:00",
-      "time": "01:55",
-      "artist": "Charli Xcx",
-      "title": "Ss26",
-      "uri": "spotify:track:0g8FizeHVo2cG7qxBfmckf"
+      "timestamp": "2026-07-28T06:29:37.855247+02:00",
+      "time": "03:37",
+      "artist": "Secondcity",
+      "title": "I Wanna Feel",
+      "uri": "spotify:track:3PgSGAq2cOat72laH7uKFn"
     },
     {
-      "timestamp": "2026-07-28T03:05:15.577556+02:00",
-      "time": "01:57",
-      "artist": "Alanis Morissette",
-      "title": "Ironic",
-      "uri": "spotify:track:29YBihzQOmat0U74k4ukdx"
+      "timestamp": "2026-07-28T06:29:38.247533+02:00",
+      "time": "03:43",
+      "artist": "Beastie Boys",
+      "title": "Intergalactic",
+      "uri": "spotify:track:0rVd7bTGtrQUW34xSLzozd"
     },
     {
-      "timestamp": "2026-07-28T03:05:16.171257+02:00",
-      "time": "02:08",
-      "artist": "The Xx",
-      "title": "Islands",
-      "uri": "spotify:track:0Rqwa6i410IwhTiugt6vXi"
+      "timestamp": "2026-07-28T06:29:38.872311+02:00",
+      "time": "03:49",
+      "artist": "Franz Ferdinand",
+      "title": "Take Me Out",
+      "uri": "spotify:track:20I8RduZC2PWMWTDCZuuAN"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:39.485859+02:00",
+      "time": "03:53",
+      "artist": "Drake Feat Wizkid & Kyla",
+      "title": "One Dance",
+      "uri": "spotify:track:1zi7xx7UVEFkmKfv06H8x0"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:39.957173+02:00",
+      "time": "03:59",
+      "artist": "Earth Wind & Fire",
+      "title": "Let's Groove",
+      "uri": "spotify:track:3koCCeSaVUyrRo3N2gHrd8"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:40.407353+02:00",
+      "time": "04:02",
+      "artist": "Mark Ronson Feat Lykke Li",
+      "title": "Late Night Feelings",
+      "uri": "spotify:track:7aQeWViSfRWSEwtJD86Eq0"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:40.851889+02:00",
+      "time": "04:10",
+      "artist": "Snoop Dogg & Pharrell Williams",
+      "title": "Drop It Like It's Hot",
+      "uri": "spotify:track:2NBQmPrOEEjA8VbeWOQGxO"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:41.564337+02:00",
+      "time": "04:14",
+      "artist": "Coldplay Feat Avicii",
+      "title": "A Sky Full Of Stars",
+      "uri": "spotify:track:0FDzzruyVECATHXKHFs9eJ"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:41.934686+02:00",
+      "time": "04:18",
+      "artist": "Portland",
+      "title": "Good Girls",
+      "uri": "spotify:track:1tLVQZj0NlU0i54RfVuwvS"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:42.339545+02:00",
+      "time": "04:21",
+      "artist": "Snow",
+      "title": "Informer",
+      "uri": "spotify:track:1Vh9859X6vb3qAn0bqvDfx"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:42.730092+02:00",
+      "time": "04:29",
+      "artist": "Fisher",
+      "title": "You Little Beauty",
+      "uri": "spotify:track:1gRQxbfL4ULWyTosgXSbWT"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:43.184664+02:00",
+      "time": "04:36",
+      "artist": "Deus",
+      "title": "Keep You Close",
+      "uri": "spotify:track:6Tc6yNMsztFOG3qmxRZqEj"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:43.663772+02:00",
+      "time": "04:40",
+      "artist": "Childish Gambino",
+      "title": "Redbone",
+      "uri": "spotify:track:3vQ4T78TTMOjQXGfXVKQJo"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:44.118949+02:00",
+      "time": "04:48",
+      "artist": "Radiohead",
+      "title": "Street Spirit (fade Out)",
+      "uri": "spotify:track:2QwObYJWyJTiozvs0RI7CF"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:44.901863+02:00",
+      "time": "04:52",
+      "artist": "Nelly Furtado Feat Timbaland",
+      "title": "Promiscuous",
+      "uri": "spotify:track:2gam98EZKrF9XuOkU13ApN"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:45.343399+02:00",
+      "time": "05:03",
+      "artist": "Dua Lipa",
+      "title": "Love Again",
+      "uri": "spotify:track:1imMjt1YGNebtrtTAprKV7"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:45.707961+02:00",
+      "time": "05:12",
+      "artist": "Adele",
+      "title": "Rumour Has It",
+      "uri": "spotify:track:5mFMb5OHI3cN0UjITVztCj"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:46.195687+02:00",
+      "time": "05:15",
+      "artist": "The Wombats",
+      "title": "Let's Dance To Joy Division",
+      "uri": "spotify:track:6HkI90Z8M2YVbT5jpRvovE"
+    },
+    {
+      "timestamp": "2026-07-28T06:29:46.583867+02:00",
+      "time": "05:29",
+      "artist": "Dj Rolando",
+      "title": "Jaguar",
+      "uri": "spotify:track:3xxARypr8NdEMesYUHSsGK"
     }
   ],
   "skipped_tracks": [],
