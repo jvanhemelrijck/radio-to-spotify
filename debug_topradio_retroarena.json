@@ -1,457 +1,275 @@
 {
-  "timestamp": "2026-07-28T14:28:55.833771+02:00",
+  "timestamp": "2026-07-28T17:05:05.346911+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-28T14:28:38.276919+02:00",
-      "artist": "DJ Hyperactive",
-      "title": "Wide Open",
+      "timestamp": "2026-07-28T17:04:51.682613+02:00",
+      "artist": "Team Deep",
+      "title": "Morninglight",
       "result": "primary_match",
-      "uri": "spotify:track:477I4wif0etzeupmlQzTxl"
+      "uri": "spotify:track:3upQUSVe7MBSWcrJvMaeME"
     },
     {
-      "timestamp": "2026-07-28T14:28:38.846988+02:00",
-      "artist": "Viper",
-      "title": "Titty Twister",
-      "result": "primary_match",
-      "uri": "spotify:track:4Mtkmh6oOT5vLAkN1iCq8V"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:39.430107+02:00",
-      "artist": "The Mackenzie & Jessy",
-      "title": "I Am Free",
-      "result": "primary_match",
-      "uri": "spotify:track:2x9sSaWVwkJV8EhLoifpd2"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:39.979330+02:00",
-      "artist": "Robert Armani",
-      "title": "Watch It",
-      "result": "primary_match",
-      "uri": "spotify:track:2nFZbTBewg3yc9nBFXYTKJ"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:40.534412+02:00",
-      "artist": "Benny Benassi pres. The Biz",
-      "title": "Satisfaction",
-      "result": "primary_match",
-      "uri": "spotify:track:1n7omixiROWs5q6xpWiQuL"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:40.977110+02:00",
-      "artist": "Tiësto",
-      "title": "Adagio For Strings",
-      "result": "primary_match",
-      "uri": "spotify:track:6TnnyFi6wLxV74NFpgNX0r"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:41.526688+02:00",
-      "artist": "White Knight",
-      "title": "Orgasm (No Time The End)",
-      "result": "primary_match",
-      "uri": "spotify:track:4fB5d1VDF62dWKzP1hwgdM"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:41.981260+02:00",
-      "artist": "Energy 52",
-      "title": "Cafe Del Mar (Original Three 'n' One Mix)",
-      "result": "primary_match",
-      "uri": "spotify:track:19sueFcM9uKAhyFdWY6ylr"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:42.448984+02:00",
-      "artist": "Mad Traxx",
-      "title": "In The Future",
-      "result": "primary_match",
-      "uri": "spotify:track:6CdT9DQTfpuwPzckVeDVg5"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:43.029999+02:00",
-      "artist": "Green Velvet",
-      "title": "Harmageddon",
-      "result": "primary_match",
-      "uri": "spotify:track:5mwkHxbdWcUVHWxp3cEqvy"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:43.537809+02:00",
-      "artist": "Freefall",
-      "title": "Skydive",
-      "result": "primary_match",
-      "uri": "spotify:track:19zRuBFTGX97XkcRIlLg3S"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:44.097383+02:00",
-      "artist": "Tom Novy",
-      "title": "Your Body",
-      "result": "primary_match",
-      "uri": "spotify:track:0jwYW50Xctkw18syigz5il"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:44.906104+02:00",
-      "artist": "The Amazing",
-      "title": "Qu'est-ce Que Vous Voulez",
-      "result": "primary_match",
-      "uri": "spotify:track:2uZvOdzETn1wLEuUg0HpPL"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:45.439918+02:00",
-      "artist": "Dem Rats",
-      "title": "Now This",
-      "result": "primary_match",
-      "uri": "spotify:track:0xo8n4W4yOYPzlTiAHNEwK"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:46.005672+02:00",
-      "artist": "Tyrome",
-      "title": "Noxious",
-      "result": "primary_match",
-      "uri": "spotify:track:2ZcLjo20hTHh0mM2kf0fWD"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:46.555574+02:00",
-      "artist": "Monika Kruse",
-      "title": "Latin Lovers",
-      "result": "primary_match",
-      "uri": "spotify:track:1YB65Lo727ADbfvuFax3Fe"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:47.109488+02:00",
-      "artist": "X-Filter & DJ H.S.",
-      "title": "Come On",
-      "result": "primary_match",
-      "uri": "spotify:track:1qyfvsMUfTz1SJSQtRrPEP"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:47.563658+02:00",
-      "artist": "Beyond",
-      "title": "Opus",
-      "result": "primary_match",
-      "uri": "spotify:track:4SQxoyPPhIzOz4wfQ1yItc"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:48.142554+02:00",
-      "artist": "Alice D In Wonderland",
-      "title": "Time Problem",
-      "result": "primary_match",
-      "uri": "spotify:track:51U2r0KfylG7KWrZiBfxUY"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:48.676725+02:00",
-      "artist": "Samuel Paganini",
-      "title": "Reachin Out",
-      "result": "primary_match",
-      "uri": "spotify:track:1wr2IEB8rn2fWMER6PzgPM"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:49.299708+02:00",
-      "artist": "Underworld",
-      "title": "Born Slippy",
-      "result": "primary_match",
-      "uri": "spotify:track:7xQYVjs4wZNdCwO0EeAWMC"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:49.730004+02:00",
-      "artist": "Antares",
-      "title": "Bright Side of the Sun",
-      "result": "primary_match",
-      "uri": "spotify:track:24vvgRlvXN0TvFA1CAgPsQ"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:50.210273+02:00",
-      "artist": "Tranceball",
-      "title": "Calyptus",
-      "result": "primary_match",
-      "uri": "spotify:track:2ArholARa7ehbx1F24oLMZ"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:50.955076+02:00",
-      "artist": "Doc In The Box",
-      "title": "Stop That",
+      "timestamp": "2026-07-28T17:04:52.533349+02:00",
+      "artist": "RMB",
+      "title": "Love Is An Ocean (Santini & Stephenson Remix)",
       "result": "fallback_match",
-      "uri": "spotify:track:1udwFobQ1JoOdWPQrp2b6u"
+      "uri": "spotify:track:1e76P3bvQOXDnfthrU4hLp"
     },
     {
-      "timestamp": "2026-07-28T14:28:51.497663+02:00",
-      "artist": "Derb",
-      "title": "Derb",
+      "timestamp": "2026-07-28T17:04:53.184676+02:00",
+      "artist": "D. Vision",
+      "title": "Funky",
       "result": "primary_match",
-      "uri": "spotify:track:38qvgQXYHatAXkXqhltrbN"
+      "uri": "spotify:track:1W5ZHOVTpMavbqI3h85PRJ"
     },
     {
-      "timestamp": "2026-07-28T14:28:52.016865+02:00",
-      "artist": "Metro Dade",
-      "title": "The Andor Voyage",
+      "timestamp": "2026-07-28T17:04:53.728516+02:00",
+      "artist": "Out Of Grace",
+      "title": "Anglia",
       "result": "primary_match",
-      "uri": "spotify:track:0fptOCFVTyBk2iWGsOYFyD"
+      "uri": "spotify:track:0x9jxx4lvuYbtt1imNL2ZP"
     },
     {
-      "timestamp": "2026-07-28T14:28:52.569973+02:00",
-      "artist": "Puncher",
-      "title": "The Wall",
-      "result": "primary_match",
-      "uri": "spotify:track:5lIwP8hVvNBEkcKaC42PJB"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:53.042115+02:00",
-      "artist": "Goldtrix",
-      "title": "It's Love (Goldtrix Club Mix)",
-      "result": "primary_match",
-      "uri": "spotify:track:3id4AZrR48LhwcO8P6oFKr"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:53.595604+02:00",
-      "artist": "Indo Tribe",
-      "title": "Owl",
-      "result": "primary_match",
-      "uri": "spotify:track:2MD3GdzgPWI3JB5NC6UvrJ"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:54.545504+02:00",
-      "artist": "Mephisto",
-      "title": "Euphemia",
+      "timestamp": "2026-07-28T17:04:54.560841+02:00",
+      "artist": "Our Destination",
+      "title": "No Escape",
       "result": "fallback_match",
-      "uri": "spotify:track:650JUFEr3jazkRBiyto3a8"
+      "uri": "spotify:track:6e3F1pz262XJ9n74DArbt4"
     },
     {
-      "timestamp": "2026-07-28T14:28:55.098175+02:00",
-      "artist": "DJ Fred & Arnold T.",
-      "title": "Delirium",
+      "timestamp": "2026-07-28T17:04:55.170335+02:00",
+      "artist": "Zombie Nation",
+      "title": "Kernkraft 400",
       "result": "primary_match",
-      "uri": "spotify:track:3wHwXJ3rjsHdPONtnvIaBY"
+      "uri": "spotify:track:6PUzxtIHkv346yP89NzP9X"
     },
     {
-      "timestamp": "2026-07-28T14:28:55.647769+02:00",
-      "artist": "Butch",
-      "title": "Amelie",
+      "timestamp": "2026-07-28T17:04:55.755773+02:00",
+      "artist": "Rui Da Silva & Cassandra",
+      "title": "Touch Me",
       "result": "primary_match",
-      "uri": "spotify:track:3gbkeDyA5McF85MxAiv96Q"
+      "uri": "spotify:track:6j8nh1kHwezw8pkC2eU87F"
+    },
+    {
+      "timestamp": "2026-07-28T17:04:56.302269+02:00",
+      "artist": "Frankie Bones",
+      "title": "The Way U Like It",
+      "result": "primary_match",
+      "uri": "spotify:track:62NXW3I9mvY0Kiai0Ni5Fy"
+    },
+    {
+      "timestamp": "2026-07-28T17:04:56.854393+02:00",
+      "artist": "Silvio Ecomo",
+      "title": "No Dip",
+      "result": "primary_match",
+      "uri": "spotify:track:0XG6JEmr982io7qUf9UgwO"
+    },
+    {
+      "timestamp": "2026-07-28T17:04:57.447752+02:00",
+      "artist": "Emmanuel Top",
+      "title": "Acid Phase",
+      "result": "primary_match",
+      "uri": "spotify:track:2haFMwFbUyAWBZB5MaESPC"
+    },
+    {
+      "timestamp": "2026-07-28T17:04:58.126945+02:00",
+      "artist": "Airwave",
+      "title": "Above The Sky",
+      "result": "primary_match",
+      "uri": "spotify:track:6CAE29oVIgGV6bBUOgnsLr"
+    },
+    {
+      "timestamp": "2026-07-28T17:04:59.099741+02:00",
+      "artist": "Belgica Wave",
+      "title": "The Wave",
+      "result": "fallback_match",
+      "uri": "spotify:track:2nkW7EjOGNLp4hCZ9Vacij"
+    },
+    {
+      "timestamp": "2026-07-28T17:05:00.157433+02:00",
+      "artist": "The Squeakers & Cindy",
+      "title": "Pleasure",
+      "result": "fallback_match",
+      "uri": "spotify:track:5ZwpryFo4tIcG0wn5HkvSM"
+    },
+    {
+      "timestamp": "2026-07-28T17:05:00.790053+02:00",
+      "artist": "Raven Maize",
+      "title": "The Real Life",
+      "result": "primary_match",
+      "uri": "spotify:track:7CYjLSma62crnb2NTcpNEe"
+    },
+    {
+      "timestamp": "2026-07-28T17:05:01.701348+02:00",
+      "artist": "Steve W.",
+      "title": "Best of the Best 144",
+      "result": "fallback_match",
+      "uri": "spotify:track:5FZxsHWIvUsmSK1IAvm2pp"
+    },
+    {
+      "timestamp": "2026-07-28T17:05:02.687176+02:00",
+      "artist": "Steve W.",
+      "title": "Best of the Best 143",
+      "result": "fallback_match",
+      "uri": "spotify:track:2amYUbGjR7HysKynCYSY0d"
+    },
+    {
+      "timestamp": "2026-07-28T17:05:03.463613+02:00",
+      "artist": "Steve W.",
+      "title": "Best of the Best 142",
+      "result": "fallback_match",
+      "uri": "spotify:track:5FZxsHWIvUsmSK1IAvm2pp"
+    },
+    {
+      "timestamp": "2026-07-28T17:05:04.312100+02:00",
+      "artist": "Steve W.",
+      "title": "Best of the Best 141",
+      "result": "fallback_match",
+      "uri": "spotify:track:5FZxsHWIvUsmSK1IAvm2pp"
+    },
+    {
+      "timestamp": "2026-07-28T17:05:05.090593+02:00",
+      "artist": "DJ V-nyl",
+      "title": "DJ V-nyl in the mix 69.1",
+      "result": "fallback_match",
+      "uri": "spotify:track:6PvHZ5vVjUhngh0t3pIsPc"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-28T14:28:38.485787+02:00",
-      "time": "10:29",
-      "artist": "DJ Hyperactive",
-      "title": "Wide Open",
-      "uri": "spotify:track:477I4wif0etzeupmlQzTxl"
+      "timestamp": "2026-07-28T17:04:51.877621+02:00",
+      "time": "13:04",
+      "artist": "Team Deep",
+      "title": "Morninglight",
+      "uri": "spotify:track:3upQUSVe7MBSWcrJvMaeME"
     },
     {
-      "timestamp": "2026-07-28T14:28:39.053813+02:00",
-      "time": "10:33",
-      "artist": "Viper",
-      "title": "Titty Twister",
-      "uri": "spotify:track:4Mtkmh6oOT5vLAkN1iCq8V"
+      "timestamp": "2026-07-28T17:04:52.740139+02:00",
+      "time": "13:09",
+      "artist": "RMB",
+      "title": "Love Is An Ocean (Santini & Stephenson Remix)",
+      "uri": "spotify:track:1e76P3bvQOXDnfthrU4hLp"
     },
     {
-      "timestamp": "2026-07-28T14:28:39.663643+02:00",
-      "time": "10:37",
-      "artist": "The Mackenzie & Jessy",
-      "title": "I Am Free",
-      "uri": "spotify:track:2x9sSaWVwkJV8EhLoifpd2"
+      "timestamp": "2026-07-28T17:04:53.429699+02:00",
+      "time": "13:14",
+      "artist": "D. Vision",
+      "title": "Funky",
+      "uri": "spotify:track:1W5ZHOVTpMavbqI3h85PRJ"
     },
     {
-      "timestamp": "2026-07-28T14:28:40.208054+02:00",
-      "time": "10:41",
-      "artist": "Robert Armani",
-      "title": "Watch It",
-      "uri": "spotify:track:2nFZbTBewg3yc9nBFXYTKJ"
+      "timestamp": "2026-07-28T17:04:53.938714+02:00",
+      "time": "13:18",
+      "artist": "Out Of Grace",
+      "title": "Anglia",
+      "uri": "spotify:track:0x9jxx4lvuYbtt1imNL2ZP"
     },
     {
-      "timestamp": "2026-07-28T14:28:40.703251+02:00",
-      "time": "10:45",
-      "artist": "Benny Benassi pres. The Biz",
-      "title": "Satisfaction",
-      "uri": "spotify:track:1n7omixiROWs5q6xpWiQuL"
+      "timestamp": "2026-07-28T17:04:54.785016+02:00",
+      "time": "13:22",
+      "artist": "Our Destination",
+      "title": "No Escape",
+      "uri": "spotify:track:6e3F1pz262XJ9n74DArbt4"
     },
     {
-      "timestamp": "2026-07-28T14:28:41.248771+02:00",
-      "time": "10:48",
-      "artist": "Tiësto",
-      "title": "Adagio For Strings",
-      "uri": "spotify:track:6TnnyFi6wLxV74NFpgNX0r"
+      "timestamp": "2026-07-28T17:04:55.407595+02:00",
+      "time": "13:26",
+      "artist": "Zombie Nation",
+      "title": "Kernkraft 400",
+      "uri": "spotify:track:6PUzxtIHkv346yP89NzP9X"
     },
     {
-      "timestamp": "2026-07-28T14:28:41.712354+02:00",
-      "time": "10:52",
-      "artist": "White Knight",
-      "title": "Orgasm (No Time The End)",
-      "uri": "spotify:track:4fB5d1VDF62dWKzP1hwgdM"
+      "timestamp": "2026-07-28T17:04:55.962759+02:00",
+      "time": "13:30",
+      "artist": "Rui Da Silva & Cassandra",
+      "title": "Touch Me",
+      "uri": "spotify:track:6j8nh1kHwezw8pkC2eU87F"
     },
     {
-      "timestamp": "2026-07-28T14:28:42.168681+02:00",
-      "time": "10:56",
-      "artist": "Energy 52",
-      "title": "Cafe Del Mar (Original Three 'n' One Mix)",
-      "uri": "spotify:track:19sueFcM9uKAhyFdWY6ylr"
+      "timestamp": "2026-07-28T17:04:56.552950+02:00",
+      "time": "13:33",
+      "artist": "Frankie Bones",
+      "title": "The Way U Like It",
+      "uri": "spotify:track:62NXW3I9mvY0Kiai0Ni5Fy"
     },
     {
-      "timestamp": "2026-07-28T14:28:42.651559+02:00",
-      "time": "11:00",
-      "artist": "Mad Traxx",
-      "title": "In The Future",
-      "uri": "spotify:track:6CdT9DQTfpuwPzckVeDVg5"
+      "timestamp": "2026-07-28T17:04:57.106748+02:00",
+      "time": "13:37",
+      "artist": "Silvio Ecomo",
+      "title": "No Dip",
+      "uri": "spotify:track:0XG6JEmr982io7qUf9UgwO"
     },
     {
-      "timestamp": "2026-07-28T14:28:43.198002+02:00",
-      "time": "11:03",
-      "artist": "Green Velvet",
-      "title": "Harmageddon",
-      "uri": "spotify:track:5mwkHxbdWcUVHWxp3cEqvy"
+      "timestamp": "2026-07-28T17:04:57.707449+02:00",
+      "time": "13:40",
+      "artist": "Emmanuel Top",
+      "title": "Acid Phase",
+      "uri": "spotify:track:2haFMwFbUyAWBZB5MaESPC"
     },
     {
-      "timestamp": "2026-07-28T14:28:43.709311+02:00",
-      "time": "11:07",
-      "artist": "Freefall",
-      "title": "Skydive",
-      "uri": "spotify:track:19zRuBFTGX97XkcRIlLg3S"
+      "timestamp": "2026-07-28T17:04:58.411067+02:00",
+      "time": "13:44",
+      "artist": "Airwave",
+      "title": "Above The Sky",
+      "uri": "spotify:track:6CAE29oVIgGV6bBUOgnsLr"
     },
     {
-      "timestamp": "2026-07-28T14:28:44.314981+02:00",
-      "time": "11:12",
-      "artist": "Tom Novy",
-      "title": "Your Body",
-      "uri": "spotify:track:0jwYW50Xctkw18syigz5il"
+      "timestamp": "2026-07-28T17:04:59.363517+02:00",
+      "time": "13:48",
+      "artist": "Belgica Wave",
+      "title": "The Wave",
+      "uri": "spotify:track:2nkW7EjOGNLp4hCZ9Vacij"
     },
     {
-      "timestamp": "2026-07-28T14:28:45.104438+02:00",
-      "time": "11:15",
-      "artist": "The Amazing",
-      "title": "Qu'est-ce Que Vous Voulez",
-      "uri": "spotify:track:2uZvOdzETn1wLEuUg0HpPL"
+      "timestamp": "2026-07-28T17:05:00.364021+02:00",
+      "time": "13:52",
+      "artist": "The Squeakers & Cindy",
+      "title": "Pleasure",
+      "uri": "spotify:track:5ZwpryFo4tIcG0wn5HkvSM"
     },
     {
-      "timestamp": "2026-07-28T14:28:45.624114+02:00",
-      "time": "11:19",
-      "artist": "Dem Rats",
-      "title": "Now This",
-      "uri": "spotify:track:0xo8n4W4yOYPzlTiAHNEwK"
+      "timestamp": "2026-07-28T17:05:00.999582+02:00",
+      "time": "13:56",
+      "artist": "Raven Maize",
+      "title": "The Real Life",
+      "uri": "spotify:track:7CYjLSma62crnb2NTcpNEe"
     },
     {
-      "timestamp": "2026-07-28T14:28:46.236367+02:00",
-      "time": "11:22",
-      "artist": "Tyrome",
-      "title": "Noxious",
-      "uri": "spotify:track:2ZcLjo20hTHh0mM2kf0fWD"
+      "timestamp": "2026-07-28T17:05:02.089413+02:00",
+      "time": "14:00",
+      "artist": "Steve W.",
+      "title": "Best of the Best 144",
+      "uri": "spotify:track:5FZxsHWIvUsmSK1IAvm2pp"
     },
     {
-      "timestamp": "2026-07-28T14:28:46.751414+02:00",
-      "time": "11:25",
-      "artist": "Monika Kruse",
-      "title": "Latin Lovers",
-      "uri": "spotify:track:1YB65Lo727ADbfvuFax3Fe"
+      "timestamp": "2026-07-28T17:05:02.884479+02:00",
+      "time": "14:15",
+      "artist": "Steve W.",
+      "title": "Best of the Best 143",
+      "uri": "spotify:track:2amYUbGjR7HysKynCYSY0d"
     },
     {
-      "timestamp": "2026-07-28T14:28:47.283658+02:00",
-      "time": "11:29",
-      "artist": "X-Filter & DJ H.S.",
-      "title": "Come On",
-      "uri": "spotify:track:1qyfvsMUfTz1SJSQtRrPEP"
+      "timestamp": "2026-07-28T17:05:03.726254+02:00",
+      "time": "14:30",
+      "artist": "Steve W.",
+      "title": "Best of the Best 142",
+      "uri": "spotify:track:5FZxsHWIvUsmSK1IAvm2pp"
     },
     {
-      "timestamp": "2026-07-28T14:28:47.787050+02:00",
-      "time": "11:33",
-      "artist": "Beyond",
-      "title": "Opus",
-      "uri": "spotify:track:4SQxoyPPhIzOz4wfQ1yItc"
+      "timestamp": "2026-07-28T17:05:04.526524+02:00",
+      "time": "14:45",
+      "artist": "Steve W.",
+      "title": "Best of the Best 141",
+      "uri": "spotify:track:5FZxsHWIvUsmSK1IAvm2pp"
     },
     {
-      "timestamp": "2026-07-28T14:28:48.316093+02:00",
-      "time": "11:37",
-      "artist": "Alice D In Wonderland",
-      "title": "Time Problem",
-      "uri": "spotify:track:51U2r0KfylG7KWrZiBfxUY"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:48.871340+02:00",
-      "time": "11:40",
-      "artist": "Samuel Paganini",
-      "title": "Reachin Out",
-      "uri": "spotify:track:1wr2IEB8rn2fWMER6PzgPM"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:49.475387+02:00",
-      "time": "11:44",
-      "artist": "Underworld",
-      "title": "Born Slippy",
-      "uri": "spotify:track:7xQYVjs4wZNdCwO0EeAWMC"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:49.928633+02:00",
-      "time": "11:48",
-      "artist": "Antares",
-      "title": "Bright Side of the Sun",
-      "uri": "spotify:track:24vvgRlvXN0TvFA1CAgPsQ"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:50.403788+02:00",
-      "time": "11:52",
-      "artist": "Tranceball",
-      "title": "Calyptus",
-      "uri": "spotify:track:2ArholARa7ehbx1F24oLMZ"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:51.197977+02:00",
-      "time": "11:55",
-      "artist": "Doc In The Box",
-      "title": "Stop That",
-      "uri": "spotify:track:1udwFobQ1JoOdWPQrp2b6u"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:51.728087+02:00",
-      "time": "12:00",
-      "artist": "Derb",
-      "title": "Derb",
-      "uri": "spotify:track:38qvgQXYHatAXkXqhltrbN"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:52.209628+02:00",
-      "time": "12:03",
-      "artist": "Metro Dade",
-      "title": "The Andor Voyage",
-      "uri": "spotify:track:0fptOCFVTyBk2iWGsOYFyD"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:52.755015+02:00",
-      "time": "12:07",
-      "artist": "Puncher",
-      "title": "The Wall",
-      "uri": "spotify:track:5lIwP8hVvNBEkcKaC42PJB"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:53.269354+02:00",
-      "time": "12:10",
-      "artist": "Goldtrix",
-      "title": "It's Love (Goldtrix Club Mix)",
-      "uri": "spotify:track:3id4AZrR48LhwcO8P6oFKr"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:53.889832+02:00",
-      "time": "12:14",
-      "artist": "Indo Tribe",
-      "title": "Owl",
-      "uri": "spotify:track:2MD3GdzgPWI3JB5NC6UvrJ"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:54.788047+02:00",
-      "time": "12:18",
-      "artist": "Mephisto",
-      "title": "Euphemia",
-      "uri": "spotify:track:650JUFEr3jazkRBiyto3a8"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:55.296832+02:00",
-      "time": "12:22",
-      "artist": "DJ Fred & Arnold T.",
-      "title": "Delirium",
-      "uri": "spotify:track:3wHwXJ3rjsHdPONtnvIaBY"
-    },
-    {
-      "timestamp": "2026-07-28T14:28:55.833192+02:00",
-      "time": "12:25",
-      "artist": "Butch",
-      "title": "Amelie",
-      "uri": "spotify:track:3gbkeDyA5McF85MxAiv96Q"
+      "timestamp": "2026-07-28T17:05:05.346483+02:00",
+      "time": "15:00",
+      "artist": "DJ V-nyl",
+      "title": "DJ V-nyl in the mix 69.1",
+      "uri": "spotify:track:6PvHZ5vVjUhngh0t3pIsPc"
     }
   ],
   "skipped_tracks": [],
