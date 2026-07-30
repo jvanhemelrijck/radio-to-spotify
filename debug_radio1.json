@@ -1,240 +1,632 @@
 {
-  "timestamp": "2026-07-30T13:54:54.557010+02:00",
+  "timestamp": "2026-07-30T16:13:26.226317+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-07-30T13:54:51.085106+02:00",
-      "artist": "Dua Lipa",
-      "title": "Falling Forever",
-      "time": "12:41"
+      "timestamp": "2026-07-30T16:13:04.601141+02:00",
+      "artist": "Earth Wind And Fire",
+      "title": "September",
+      "time": "14:03"
     },
     {
-      "timestamp": "2026-07-30T13:54:51.085133+02:00",
-      "artist": "Jungle",
-      "title": "Someday, Somewhere",
-      "time": "12:57"
+      "timestamp": "2026-07-30T16:13:04.601159+02:00",
+      "artist": "Seal",
+      "title": "Crazy",
+      "time": "14:06"
     },
     {
-      "timestamp": "2026-07-30T13:54:51.085137+02:00",
-      "artist": "Raymond Van Het Groenewoud",
-      "title": "Warme Dagen",
-      "time": "13:07"
+      "timestamp": "2026-07-30T16:13:04.601163+02:00",
+      "artist": "Fatoumata Diawara Feat. Damon Albarn",
+      "title": "Nsera",
+      "time": "14:11"
     },
     {
-      "timestamp": "2026-07-30T13:54:51.085140+02:00",
-      "artist": "Godley And Creme",
-      "title": "An Englishman In New York",
-      "time": "13:11"
+      "timestamp": "2026-07-30T16:13:04.601167+02:00",
+      "artist": "Angèle",
+      "title": "Dis-le",
+      "time": "14:15"
     },
     {
-      "timestamp": "2026-07-30T13:54:51.085144+02:00",
-      "artist": "U2",
-      "title": "Street Of Dreams",
-      "time": "13:17"
+      "timestamp": "2026-07-30T16:13:04.601170+02:00",
+      "artist": "Billie Eilish",
+      "title": "No Time To Die",
+      "time": "14:19"
     },
     {
-      "timestamp": "2026-07-30T13:54:51.085146+02:00",
-      "artist": "Sault",
-      "title": "Bitter Streets",
-      "time": "13:21"
+      "timestamp": "2026-07-30T16:13:04.601173+02:00",
+      "artist": "Ertebrekers",
+      "title": "'t Zuden",
+      "time": "14:22"
     },
     {
-      "timestamp": "2026-07-30T13:54:51.085150+02:00",
-      "artist": "K.zia",
-      "title": "Call For Chance",
-      "time": "13:24"
+      "timestamp": "2026-07-30T16:13:04.601396+02:00",
+      "artist": "Alpha Blondy",
+      "title": "Travailler C'est Trop Dur",
+      "time": "14:41"
     },
     {
-      "timestamp": "2026-07-30T13:54:51.085154+02:00",
-      "artist": "Warhaus",
-      "title": "Time Bomb",
-      "time": "13:28"
+      "timestamp": "2026-07-30T16:13:04.601402+02:00",
+      "artist": "Kevin Morby",
+      "title": "100,000",
+      "time": "14:45"
     },
     {
-      "timestamp": "2026-07-30T13:54:51.085158+02:00",
-      "artist": "Selah Sue And The Gallands",
-      "title": "In A Minute",
-      "time": "13:33"
+      "timestamp": "2026-07-30T16:13:04.601405+02:00",
+      "artist": "Crowded House",
+      "title": "World Where You Live",
+      "time": "14:50"
     },
     {
-      "timestamp": "2026-07-30T13:54:51.085161+02:00",
-      "artist": "Lady Wray",
+      "timestamp": "2026-07-30T16:13:04.601408+02:00",
+      "artist": "Steely Dan",
       "title": "Do It Again",
-      "time": "13:36"
+      "time": "14:53"
     },
     {
-      "timestamp": "2026-07-30T13:54:51.085163+02:00",
-      "artist": "Eefje De Visser",
-      "title": "Storm",
-      "time": "13:40"
+      "timestamp": "2026-07-30T16:13:04.601447+02:00",
+      "artist": "George Ezra",
+      "title": "Shotgun",
+      "time": "15:17"
     },
     {
-      "timestamp": "2026-07-30T13:54:51.085166+02:00",
-      "artist": "Stretch",
-      "title": "Why Did You Do It?",
-      "time": "13:43"
+      "timestamp": "2026-07-30T16:13:04.601455+02:00",
+      "artist": "Triggerfinger",
+      "title": "Through The Beam",
+      "time": "15:20"
     },
     {
-      "timestamp": "2026-07-30T13:54:51.085168+02:00",
-      "artist": "The War On Drugs",
-      "title": "Holding On",
-      "time": "13:47"
+      "timestamp": "2026-07-30T16:13:04.601461+02:00",
+      "artist": "Aarde Aan Daan",
+      "title": "Goed",
+      "time": "15:23"
     },
     {
-      "timestamp": "2026-07-30T13:54:51.085172+02:00",
-      "artist": "Alicia Keys",
-      "title": "You Don't Know My Name",
-      "time": "13:52"
+      "timestamp": "2026-07-30T16:13:04.601466+02:00",
+      "artist": "Black Eyed Peas",
+      "title": "Let's Get It Started",
+      "time": "15:26"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:04.601470+02:00",
+      "artist": "Spin Doctors",
+      "title": "Two Princes",
+      "time": "15:30"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:04.601476+02:00",
+      "artist": "Camille Yembe",
+      "title": "Rien À Fêter",
+      "time": "15:34"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:04.601565+02:00",
+      "artist": "George Ezra",
+      "title": "Shotgun",
+      "time": "15:17"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:04.601574+02:00",
+      "artist": "Triggerfinger",
+      "title": "Through The Beam",
+      "time": "15:20"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:04.601579+02:00",
+      "artist": "Aarde Aan Daan",
+      "title": "Goed",
+      "time": "15:23"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:04.601584+02:00",
+      "artist": "Black Eyed Peas",
+      "title": "Let's Get It Started",
+      "time": "15:26"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:04.601588+02:00",
+      "artist": "Spin Doctors",
+      "title": "Two Princes",
+      "time": "15:30"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:04.601593+02:00",
+      "artist": "Camille Yembe",
+      "title": "Rien À Fêter",
+      "time": "15:34"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:04.601597+02:00",
+      "artist": "U.s. Girls",
+      "title": "Only Daedalus",
+      "time": "15:37"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:04.601601+02:00",
+      "artist": "Klaas",
+      "title": "Zeven Tuinen",
+      "time": "15:41"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:04.601604+02:00",
+      "artist": "The Stranglers",
+      "title": "Always The Sun",
+      "time": "15:44"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:04.601608+02:00",
+      "artist": "Ibeyi",
+      "title": "Aset",
+      "time": "15:48"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:04.601611+02:00",
+      "artist": "David Byrne",
+      "title": "Girls On My Mind",
+      "time": "15:51"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:04.601615+02:00",
+      "artist": "Passenger",
+      "title": "Let Her Go",
+      "time": "15:54"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:04.601625+02:00",
+      "artist": "Poliça",
+      "title": "Dark Star",
+      "time": "16:03"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:04.601629+02:00",
+      "artist": "Frans Kalf",
+      "title": "Nou En",
+      "time": "16:08"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:04.601633+02:00",
+      "artist": "Kasper Van Kooten",
+      "title": "De Ziekte Van Download",
+      "time": "16:11"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-07-30T13:54:51.517798+02:00",
-      "artist": "Dua Lipa",
-      "title": "Falling Forever",
-      "result": "no_match"
+      "timestamp": "2026-07-30T16:13:05.186769+02:00",
+      "artist": "George Ezra",
+      "title": "Shotgun",
+      "result": "primary_match",
+      "uri": "spotify:track:4ofwffwvvnbSkrMSCKQDaC"
     },
     {
-      "timestamp": "2026-07-30T13:54:51.787386+02:00",
-      "artist": "Jungle",
-      "title": "Someday, Somewhere",
-      "result": "no_match"
+      "timestamp": "2026-07-30T16:13:05.853417+02:00",
+      "artist": "Triggerfinger",
+      "title": "Through The Beam",
+      "result": "primary_match",
+      "uri": "spotify:track:1T7gsBDPGe9Txw9J8ChpA0"
     },
     {
-      "timestamp": "2026-07-30T13:54:52.051167+02:00",
-      "artist": "Raymond Van Het Groenewoud",
-      "title": "Warme Dagen",
-      "result": "no_match"
+      "timestamp": "2026-07-30T16:13:06.497252+02:00",
+      "artist": "Aarde Aan Daan",
+      "title": "Goed",
+      "result": "primary_match",
+      "uri": "spotify:track:6rbVWWBrB9clrWQdZl3e6h"
     },
     {
-      "timestamp": "2026-07-30T13:54:52.309783+02:00",
-      "artist": "Godley And Creme",
-      "title": "An Englishman In New York",
-      "result": "no_match"
+      "timestamp": "2026-07-30T16:13:07.221496+02:00",
+      "artist": "Black Eyed Peas",
+      "title": "Let's Get It Started",
+      "result": "primary_match",
+      "uri": "spotify:track:4hfIVhq0F0zFUcrbecsYmo"
     },
     {
-      "timestamp": "2026-07-30T13:54:52.577611+02:00",
-      "artist": "Sault",
-      "title": "Bitter Streets",
-      "result": "no_match"
+      "timestamp": "2026-07-30T16:13:07.862978+02:00",
+      "artist": "Spin Doctors",
+      "title": "Two Princes",
+      "result": "primary_match",
+      "uri": "spotify:track:1XhyuTKVjwdxSBwMjZ29wq"
     },
     {
-      "timestamp": "2026-07-30T13:54:52.839891+02:00",
+      "timestamp": "2026-07-30T16:13:08.498462+02:00",
+      "artist": "U.s. Girls",
+      "title": "Only Daedalus",
+      "result": "primary_match",
+      "uri": "spotify:track:2Gb5ErtYH3Ih5k9I6ibjXp"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:09.178632+02:00",
+      "artist": "The Stranglers",
+      "title": "Always The Sun",
+      "result": "primary_match",
+      "uri": "spotify:track:5m2zSfp6RIGeutiwBdX2uB"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:09.833226+02:00",
+      "artist": "Ibeyi",
+      "title": "Aset",
+      "result": "primary_match",
+      "uri": "spotify:track:0CCYEKKPKcpgoRIuXJPtNx"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:10.479646+02:00",
+      "artist": "David Byrne",
+      "title": "Girls On My Mind",
+      "result": "primary_match",
+      "uri": "spotify:track:6qgiYx4deHv657qWpGwlo6"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:11.148112+02:00",
+      "artist": "Passenger",
+      "title": "Let Her Go",
+      "result": "primary_match",
+      "uri": "spotify:track:5KReHDo8W8w9bKTY3KxPy3"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:11.933937+02:00",
+      "artist": "Poliça",
+      "title": "Dark Star",
+      "result": "primary_match",
+      "uri": "spotify:track:0vTRzQ8v0ma3FUaHPFllKO"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:12.573930+02:00",
+      "artist": "Kasper Van Kooten",
+      "title": "De Ziekte Van Download",
+      "result": "primary_match",
+      "uri": "spotify:track:7GxIE3UyALb7AHHPkfPWT9"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:13.690906+02:00",
       "artist": "K.zia",
       "title": "Call For Chance",
-      "result": "no_match"
+      "result": "fallback_match",
+      "uri": "spotify:track:5y2ijHECwFYWqcAHKTZgzD"
     },
     {
-      "timestamp": "2026-07-30T13:54:53.101614+02:00",
+      "timestamp": "2026-07-30T16:13:14.284543+02:00",
       "artist": "Warhaus",
       "title": "Time Bomb",
-      "result": "no_match"
+      "result": "primary_match",
+      "uri": "spotify:track:5caKLxhma0wCpofWfJICtr"
     },
     {
-      "timestamp": "2026-07-30T13:54:53.364858+02:00",
+      "timestamp": "2026-07-30T16:13:14.997690+02:00",
       "artist": "Lady Wray",
       "title": "Do It Again",
-      "result": "no_match"
+      "result": "primary_match",
+      "uri": "spotify:track:0JEL0mNhB89bnkvPAuffd4"
     },
     {
-      "timestamp": "2026-07-30T13:54:53.648138+02:00",
+      "timestamp": "2026-07-30T16:13:15.667269+02:00",
       "artist": "Eefje De Visser",
       "title": "Storm",
-      "result": "no_match"
+      "result": "primary_match",
+      "uri": "spotify:track:4orcc1xBc4DJiQatgioXBo"
     },
     {
-      "timestamp": "2026-07-30T13:54:53.916044+02:00",
+      "timestamp": "2026-07-30T16:13:16.337245+02:00",
       "artist": "Stretch",
       "title": "Why Did You Do It?",
-      "result": "no_match"
+      "result": "primary_match",
+      "uri": "spotify:track:38DAUnVJ0zqOdRuW7RG3sl"
     },
     {
-      "timestamp": "2026-07-30T13:54:54.184925+02:00",
+      "timestamp": "2026-07-30T16:13:17.006529+02:00",
       "artist": "The War On Drugs",
       "title": "Holding On",
-      "result": "no_match"
+      "result": "primary_match",
+      "uri": "spotify:track:2h5CXy8Pme1lTY3CUAEI1i"
     },
     {
-      "timestamp": "2026-07-30T13:54:54.454543+02:00",
+      "timestamp": "2026-07-30T16:13:17.714842+02:00",
       "artist": "Alicia Keys",
       "title": "You Don't Know My Name",
-      "result": "no_match"
+      "result": "primary_match",
+      "uri": "spotify:track:6LGwYMXXgURfaequXipzHx"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:18.460402+02:00",
+      "artist": "Earth Wind And Fire",
+      "title": "September",
+      "result": "primary_match",
+      "uri": "spotify:track:2grjqo0Frpf2okIBiifQKs"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:19.118910+02:00",
+      "artist": "Seal",
+      "title": "Crazy",
+      "result": "primary_match",
+      "uri": "spotify:track:6Vz7vzOpCwKeSQlfViibuY"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:20.019352+02:00",
+      "artist": "Fatoumata Diawara Feat. Damon Albarn",
+      "title": "Nsera",
+      "result": "fallback_match",
+      "uri": "spotify:track:6SAOPcmSMo11o9cdcYvphA"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:20.686986+02:00",
+      "artist": "Billie Eilish",
+      "title": "No Time To Die",
+      "result": "primary_match",
+      "uri": "spotify:track:73SpzrcaHk0RQPFP73vqVR"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:21.364052+02:00",
+      "artist": "The Staple Singers",
+      "title": "Respect Yourself",
+      "result": "primary_match",
+      "uri": "spotify:track:4lzTyLYXb3ED01TSLCJ1Hz"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:21.991508+02:00",
+      "artist": "Grace Jones",
+      "title": "Well Well Well",
+      "result": "primary_match",
+      "uri": "spotify:track:2MDagEp6xAdHUN4J2hDLG6"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:22.599377+02:00",
+      "artist": "New Musik",
+      "title": "Living By Numbers",
+      "result": "primary_match",
+      "uri": "spotify:track:2pugP777iY75myaoxMlsLf"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:23.170961+02:00",
+      "artist": "Alpha Blondy",
+      "title": "Travailler C'est Trop Dur",
+      "result": "primary_match",
+      "uri": "spotify:track:49zqi43x4T5afzYe6KCkrK"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:23.892857+02:00",
+      "artist": "Crowded House",
+      "title": "World Where You Live",
+      "result": "primary_match",
+      "uri": "spotify:track:5nVvBPLrL5VAPvhyy5dvTI"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:24.598763+02:00",
+      "artist": "Amy Macdonald",
+      "title": "This Is The Life",
+      "result": "primary_match",
+      "uri": "spotify:track:6mPP0C4nen46ff0KLFKoCK"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:25.352378+02:00",
+      "artist": "Jay-z",
+      "title": "Hard Knock Life",
+      "result": "primary_match",
+      "uri": "spotify:track:5Tl0HJvynZtKdSUMKbFVVX"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:25.923500+02:00",
+      "artist": "Baby Rose",
+      "title": "But, Nvm",
+      "result": "primary_match",
+      "uri": "spotify:track:7ktnXbGn8XERn7H3LXWvJG"
     }
   ],
-  "added_tracks": [],
-  "skipped_tracks": [
+  "added_tracks": [
     {
-      "timestamp": "2026-07-30T13:54:51.518662+02:00",
-      "artist": "Dua Lipa",
-      "title": "Falling Forever",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-30T16:13:05.408469+02:00",
+      "time": "15:17",
+      "artist": "George Ezra",
+      "title": "Shotgun",
+      "uri": "spotify:track:4ofwffwvvnbSkrMSCKQDaC"
     },
     {
-      "timestamp": "2026-07-30T13:54:51.788293+02:00",
-      "artist": "Jungle",
-      "title": "Someday, Somewhere",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-30T16:13:06.094617+02:00",
+      "time": "15:20",
+      "artist": "Triggerfinger",
+      "title": "Through The Beam",
+      "uri": "spotify:track:1T7gsBDPGe9Txw9J8ChpA0"
     },
     {
-      "timestamp": "2026-07-30T13:54:52.052182+02:00",
-      "artist": "Raymond Van Het Groenewoud",
-      "title": "Warme Dagen",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-30T16:13:06.735972+02:00",
+      "time": "15:23",
+      "artist": "Aarde Aan Daan",
+      "title": "Goed",
+      "uri": "spotify:track:6rbVWWBrB9clrWQdZl3e6h"
     },
     {
-      "timestamp": "2026-07-30T13:54:52.310500+02:00",
-      "artist": "Godley And Creme",
-      "title": "An Englishman In New York",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-30T16:13:07.458527+02:00",
+      "time": "15:26",
+      "artist": "Black Eyed Peas",
+      "title": "Let's Get It Started",
+      "uri": "spotify:track:4hfIVhq0F0zFUcrbecsYmo"
     },
     {
-      "timestamp": "2026-07-30T13:54:52.578491+02:00",
-      "artist": "Sault",
-      "title": "Bitter Streets",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-30T16:13:08.081715+02:00",
+      "time": "15:30",
+      "artist": "Spin Doctors",
+      "title": "Two Princes",
+      "uri": "spotify:track:1XhyuTKVjwdxSBwMjZ29wq"
     },
     {
-      "timestamp": "2026-07-30T13:54:52.841804+02:00",
+      "timestamp": "2026-07-30T16:13:08.728608+02:00",
+      "time": "15:37",
+      "artist": "U.s. Girls",
+      "title": "Only Daedalus",
+      "uri": "spotify:track:2Gb5ErtYH3Ih5k9I6ibjXp"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:09.424301+02:00",
+      "time": "15:44",
+      "artist": "The Stranglers",
+      "title": "Always The Sun",
+      "uri": "spotify:track:5m2zSfp6RIGeutiwBdX2uB"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:10.068793+02:00",
+      "time": "15:48",
+      "artist": "Ibeyi",
+      "title": "Aset",
+      "uri": "spotify:track:0CCYEKKPKcpgoRIuXJPtNx"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:10.704244+02:00",
+      "time": "15:51",
+      "artist": "David Byrne",
+      "title": "Girls On My Mind",
+      "uri": "spotify:track:6qgiYx4deHv657qWpGwlo6"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:11.461944+02:00",
+      "time": "15:54",
+      "artist": "Passenger",
+      "title": "Let Her Go",
+      "uri": "spotify:track:5KReHDo8W8w9bKTY3KxPy3"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:12.173827+02:00",
+      "time": "16:03",
+      "artist": "Poliça",
+      "title": "Dark Star",
+      "uri": "spotify:track:0vTRzQ8v0ma3FUaHPFllKO"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:12.882781+02:00",
+      "time": "16:11",
+      "artist": "Kasper Van Kooten",
+      "title": "De Ziekte Van Download",
+      "uri": "spotify:track:7GxIE3UyALb7AHHPkfPWT9"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:13.904352+02:00",
+      "time": "13:24",
       "artist": "K.zia",
       "title": "Call For Chance",
-      "reason": "spotify_not_found"
+      "uri": "spotify:track:5y2ijHECwFYWqcAHKTZgzD"
     },
     {
-      "timestamp": "2026-07-30T13:54:53.102356+02:00",
+      "timestamp": "2026-07-30T16:13:14.563097+02:00",
+      "time": "13:28",
       "artist": "Warhaus",
       "title": "Time Bomb",
-      "reason": "spotify_not_found"
+      "uri": "spotify:track:5caKLxhma0wCpofWfJICtr"
     },
     {
-      "timestamp": "2026-07-30T13:54:53.366438+02:00",
+      "timestamp": "2026-07-30T16:13:15.220011+02:00",
+      "time": "13:36",
       "artist": "Lady Wray",
       "title": "Do It Again",
-      "reason": "spotify_not_found"
+      "uri": "spotify:track:0JEL0mNhB89bnkvPAuffd4"
     },
     {
-      "timestamp": "2026-07-30T13:54:53.648950+02:00",
+      "timestamp": "2026-07-30T16:13:15.890059+02:00",
+      "time": "13:40",
       "artist": "Eefje De Visser",
       "title": "Storm",
-      "reason": "spotify_not_found"
+      "uri": "spotify:track:4orcc1xBc4DJiQatgioXBo"
     },
     {
-      "timestamp": "2026-07-30T13:54:53.917088+02:00",
+      "timestamp": "2026-07-30T16:13:16.614923+02:00",
+      "time": "13:43",
       "artist": "Stretch",
       "title": "Why Did You Do It?",
-      "reason": "spotify_not_found"
+      "uri": "spotify:track:38DAUnVJ0zqOdRuW7RG3sl"
     },
     {
-      "timestamp": "2026-07-30T13:54:54.185789+02:00",
+      "timestamp": "2026-07-30T16:13:17.269402+02:00",
+      "time": "13:47",
       "artist": "The War On Drugs",
       "title": "Holding On",
-      "reason": "spotify_not_found"
+      "uri": "spotify:track:2h5CXy8Pme1lTY3CUAEI1i"
     },
     {
-      "timestamp": "2026-07-30T13:54:54.455536+02:00",
+      "timestamp": "2026-07-30T16:13:17.954001+02:00",
+      "time": "13:52",
       "artist": "Alicia Keys",
       "title": "You Don't Know My Name",
-      "reason": "spotify_not_found"
+      "uri": "spotify:track:6LGwYMXXgURfaequXipzHx"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:18.664559+02:00",
+      "time": "14:03",
+      "artist": "Earth Wind And Fire",
+      "title": "September",
+      "uri": "spotify:track:2grjqo0Frpf2okIBiifQKs"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:19.339100+02:00",
+      "time": "14:06",
+      "artist": "Seal",
+      "title": "Crazy",
+      "uri": "spotify:track:6Vz7vzOpCwKeSQlfViibuY"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:20.275133+02:00",
+      "time": "14:11",
+      "artist": "Fatoumata Diawara Feat. Damon Albarn",
+      "title": "Nsera",
+      "uri": "spotify:track:6SAOPcmSMo11o9cdcYvphA"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:20.920622+02:00",
+      "time": "14:19",
+      "artist": "Billie Eilish",
+      "title": "No Time To Die",
+      "uri": "spotify:track:73SpzrcaHk0RQPFP73vqVR"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:21.578227+02:00",
+      "time": "14:26",
+      "artist": "The Staple Singers",
+      "title": "Respect Yourself",
+      "uri": "spotify:track:4lzTyLYXb3ED01TSLCJ1Hz"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:22.198196+02:00",
+      "time": "14:31",
+      "artist": "Grace Jones",
+      "title": "Well Well Well",
+      "uri": "spotify:track:2MDagEp6xAdHUN4J2hDLG6"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:22.801061+02:00",
+      "time": "14:35",
+      "artist": "New Musik",
+      "title": "Living By Numbers",
+      "uri": "spotify:track:2pugP777iY75myaoxMlsLf"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:23.443892+02:00",
+      "time": "14:41",
+      "artist": "Alpha Blondy",
+      "title": "Travailler C'est Trop Dur",
+      "uri": "spotify:track:49zqi43x4T5afzYe6KCkrK"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:24.141965+02:00",
+      "time": "14:50",
+      "artist": "Crowded House",
+      "title": "World Where You Live",
+      "uri": "spotify:track:5nVvBPLrL5VAPvhyy5dvTI"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:24.933949+02:00",
+      "time": "15:03",
+      "artist": "Amy Macdonald",
+      "title": "This Is The Life",
+      "uri": "spotify:track:6mPP0C4nen46ff0KLFKoCK"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:25.563232+02:00",
+      "time": "15:10",
+      "artist": "Jay-z",
+      "title": "Hard Knock Life",
+      "uri": "spotify:track:5Tl0HJvynZtKdSUMKbFVVX"
+    },
+    {
+      "timestamp": "2026-07-30T16:13:26.124500+02:00",
+      "time": "15:14",
+      "artist": "Baby Rose",
+      "title": "But, Nvm",
+      "uri": "spotify:track:7ktnXbGn8XERn7H3LXWvJG"
     }
   ],
+  "skipped_tracks": [],
   "errors": []
 }
