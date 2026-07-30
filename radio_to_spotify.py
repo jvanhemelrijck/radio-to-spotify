@@ -5,8 +5,11 @@ Haalt gespeelde nummers op voor meerdere zenders:
 - VRT (StuBru, Radio 1, Radio 2, MNM) via NuOpDeRadio
 - TOPradio (en subzenders) via topradio.be
 
-Elk nummer wordt uniek toegevoegd (op artiest+titel) via state files per station,
-zodat de playlists niet blijven groeien door herhalingen.
+Elk nummer wordt uniek toegevoegd (op artiest+titel) via state files per station.
+Dedup gebeurt binnen een rollend venster (reseen_after_days): een nummer dat
+langer dan dat venster geleden voor het laatst werd toegevoegd, mag opnieuw.
+Zo blijft de playlist een "recent gespeeld"-lijst in plaats van een permanent
+groeiend archief.
 
 Configuratie via stations.yaml.
 """
@@ -33,8 +36,8 @@ GITHUB_API = "https://api.github.com"
 BRUSSELS_TZ = ZoneInfo("Europe/Brussels")
 
 # Default waarden (kunnen overschreven worden per station in stations.yaml)
-DEFAULT_MAX_SEEN_ENTRIES = 5000
-DEFAULT_MAX_PLAYLIST_SIZE = 9500
+DEFAULT_RESEEN_AFTER_DAYS = 7
+DEFAULT_MAX_PLAYLIST_SIZE = 300
 DEFAULT_SAFE_GAP_MINUTES = 10
 DEFAULT_ARCHIVE_STEP_MINUTES = 40
 DEFAULT_MAX_LOOKBACK_HOURS = 24
@@ -162,50 +165,74 @@ def load_state(station_id: str) -> Dict[str, Any]:
         station_id: ID van het station
 
     Returns:
-        State dictionary met 'seen' en 'last_run_at'
+        State dictionary met 'seen' (dict van 'artiest::titel' -> laatst-gezien
+        ISO-tijdstip) en 'last_run_at'
     """
     state_file = get_state_file(station_id)
     if not os.path.exists(state_file):
-        return {"seen": [], "last_run_at": None}
+        return {"seen": {}, "last_run_at": None}
 
     try:
         with open(state_file, "r", encoding="utf-8") as f:
             data = json.load(f)
-            raw_seen = data.get("seen", [])
+            raw_seen = data.get("seen", {})
+            now_iso = datetime.now(BRUSSELS_TZ).isoformat()
 
-            # Migratie: ondersteunt oude '|' en nieuwe '::' formaten
-            migrated = set()
-            for key in raw_seen:
-                if "::" in key:
-                    migrated.add(key)
-                elif "|" in key:
-                    parts = key.split("|")
-                    if len(parts) >= 2:
-                        migrated.add(f"{parts[-2]}::{parts[-1]}")
-                else:
-                    migrated.add(key)
+            migrated: Dict[str, str] = {}
+
+            if isinstance(raw_seen, dict):
+                # Al in het nieuwe formaat (key -> ISO-tijdstip)
+                migrated = dict(raw_seen)
+            else:
+                # Oud formaat: platte lijst van '::'- of '|'-sleutels, zonder
+                # tijdstip. Alle gemigreerde sleutels krijgen "nu" als
+                # tijdstip, zodat ze niet meteen na de migratie als "nieuw"
+                # gelden (het venster start dan pas vanaf de migratie).
+                for key in raw_seen:
+                    if "::" in key:
+                        migrated[key] = now_iso
+                    elif "|" in key:
+                        parts = key.split("|")
+                        if len(parts) >= 2:
+                            migrated[f"{parts[-2]}::{parts[-1]}"] = now_iso
+                    else:
+                        migrated[key] = now_iso
 
             return {
-                "seen": list(migrated),
+                "seen": migrated,
                 "last_run_at": data.get("last_run_at"),
             }
     except Exception as e:
         print(f"⚠️ {state_file} onleesbaar ({e}). Start met lege state.")
-        return {"seen": [], "last_run_at": None}
+        return {"seen": {}, "last_run_at": None}
 
 
-def save_state(station_id: str, state: Dict[str, Any], max_seen_entries: int = DEFAULT_MAX_SEEN_ENTRIES) -> None:
+def save_state(
+    station_id: str,
+    state: Dict[str, Any],
+    reseen_after_days: int = DEFAULT_RESEEN_AFTER_DAYS,
+) -> None:
     """
     Bewaart de state voor een station.
 
     Args:
         station_id: ID van het station
         state: State dictionary
-        max_seen_entries: Maximale aantal seen entries om op te slaan
+        reseen_after_days: Rollend venster in dagen. Sleutels ouder dan dit
+            venster worden opgeruimd — ze tellen toch niet meer mee voor dedup,
+            dus het bestand blijft klein zonder aparte entry-limiet.
     """
-    # Forceer de limiet om geheugenlekken te voorkomen
-    if "seen" in state:
-        state["seen"] = state["seen"][-max_seen_entries:]
+    seen = state.get("seen", {})
+    if seen:
+        cutoff = datetime.now(BRUSSELS_TZ) - timedelta(days=reseen_after_days)
+        pruned: Dict[str, str] = {}
+        for key, ts in seen.items():
+            try:
+                if datetime.fromisoformat(ts) >= cutoff:
+                    pruned[key] = ts
+            except Exception:
+                continue  # onleesbaar tijdstip: sleutel laten vervallen
+        state["seen"] = pruned
 
     state_file = get_state_file(station_id)
     try:
@@ -228,6 +255,28 @@ def make_play_key(track: Dict[str, str]) -> str:
         Unieke sleutel string
     """
     return f"{track['artist']}::{track['title']}".lower()
+
+
+def is_recently_seen(seen: Dict[str, str], key: str, reseen_after_days: int) -> bool:
+    """
+    Checkt of een track binnen het rollend venster al is toegevoegd.
+
+    Args:
+        seen: Dict van key -> laatst-gezien ISO-tijdstip
+        key: De play-key om te checken
+        reseen_after_days: Grootte van het rollend venster in dagen
+
+    Returns:
+        True als de track binnen het venster valt (dus geblokkeerd is)
+    """
+    ts = seen.get(key)
+    if ts is None:
+        return False
+    try:
+        last_seen = datetime.fromisoformat(ts)
+    except Exception:
+        return False
+    return (datetime.now(BRUSSELS_TZ) - last_seen) <= timedelta(days=reseen_after_days)
 
 
 def request_with_retry(
@@ -884,9 +933,8 @@ def process_station(
         init_debug_log(station_id)
 
         state = load_state(station_id)
-        seen_list = state.get("seen", [])
-        seen_set = set(seen_list)
-        max_seen_entries = config.get("max_seen_entries", DEFAULT_MAX_SEEN_ENTRIES)
+        seen = state.get("seen", {})
+        reseen_after_days = config.get("reseen_after_days", DEFAULT_RESEEN_AFTER_DAYS)
 
         last_run_local = None
         if state.get("last_run_at"):
@@ -900,7 +948,7 @@ def process_station(
         if not all_tracks:
             print(f"🛑 [{station_id}] Geen nummers gevonden.")
             state["last_run_at"] = now_local.isoformat()
-            save_state(station_id, state, max_seen_entries)
+            save_state(station_id, state, reseen_after_days)
             save_debug_log(station_id)
             return True
 
@@ -919,12 +967,15 @@ def process_station(
                     "time": track["time"],
                 })
 
-        new_tracks = [t for t in all_tracks_dedup if make_play_key(t) not in seen_set]
+        new_tracks = [
+            t for t in all_tracks_dedup
+            if not is_recently_seen(seen, make_play_key(t), reseen_after_days)
+        ]
 
         if not new_tracks:
             print(f"⏭️ [{station_id}] Geen nieuwe nummers.")
             state["last_run_at"] = now_local.isoformat()
-            save_state(station_id, state, max_seen_entries)
+            save_state(station_id, state, reseen_after_days)
             save_debug_log(station_id)
             return True
 
@@ -936,7 +987,6 @@ def process_station(
         trim_playlist_if_needed(headers, target_playlist_id, len(new_tracks), max_playlist_size)
 
         added_count = 0
-        tracks_to_add_to_state = []
 
         for track in new_tracks:
             key = make_play_key(track)
@@ -961,7 +1011,7 @@ def process_station(
                         "uri": track_uri,
                     })
                     print(f"🎉 [{station_id}] [{track['time']}] '{track['artist']} - {track['title']}' toegevoegd!")
-                    tracks_to_add_to_state.append(key)
+                    seen[key] = now_local.isoformat()
                 else:
                     error_msg = add_res.text if add_res else "Geen response"
                     print(f"❌ [{station_id}] Fout bij toevoegen van '{track['artist']} - {track['title']}': {add_res.status_code if add_res else 'N/A'} - {error_msg}")
@@ -979,11 +1029,9 @@ def process_station(
                     "reason": "spotify_not_found",
                 })
 
-        seen_list.extend(tracks_to_add_to_state)
-
-        state["seen"] = seen_list
+        state["seen"] = seen
         state["last_run_at"] = now_local.isoformat()
-        save_state(station_id, state, max_seen_entries)
+        save_state(station_id, state, reseen_after_days)
         save_debug_log(station_id)
 
         print(f"✅ [{station_id}] {added_count}/{len(new_tracks)} nieuwe nummers toegevoegd.")
