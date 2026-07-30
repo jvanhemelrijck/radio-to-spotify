@@ -6,6 +6,10 @@ on:
     - cron: '*/15 * * * *'
   workflow_dispatch: # Handmatig starten via GitHub knop
 
+concurrency:
+  group: radio-to-spotify-sync
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -33,6 +37,9 @@ jobs:
 
       - name: Radio to Spotify script uitvoeren
         env:
+          # Zorgt dat print()-regels meteen in de log verschijnen, niet pas na afloop
+          PYTHONUNBUFFERED: "1"
+
           # Spotify credentials (geldig voor alle stations)
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
@@ -47,6 +54,10 @@ jobs:
           SPOTIFY_PLAYLIST_ID_RADIO2: ${{ secrets.SPOTIFY_PLAYLIST_ID_RADIO2 }}
           SPOTIFY_PLAYLIST_ID_MNM: ${{ secrets.SPOTIFY_PLAYLIST_ID_MNM }}
           SPOTIFY_PLAYLIST_ID_TOPRADIO: ${{ secrets.SPOTIFY_PLAYLIST_ID_TOPRADIO }}
+          SPOTIFY_PLAYLIST_ID_TOPRADIO_TOP2: ${{ secrets.SPOTIFY_PLAYLIST_ID_TOPRADIO_TOP2 }}
+          SPOTIFY_PLAYLIST_ID_TOPRADIO_IBIZA: ${{ secrets.SPOTIFY_PLAYLIST_ID_TOPRADIO_IBIZA }}
+          SPOTIFY_PLAYLIST_ID_TOPRADIO_RETROARENA: ${{ secrets.SPOTIFY_PLAYLIST_ID_TOPRADIO_RETROARENA }}
+          SPOTIFY_PLAYLIST_ID_TOPRADIO_TECHNO: ${{ secrets.SPOTIFY_PLAYLIST_ID_TOPRADIO_TECHNO }}
           SPOTIFY_PLAYLIST_ID_BRUZZ: ${{ secrets.SPOTIFY_PLAYLIST_ID_BRUZZ }}
           
         run: python radio_to_spotify.py
