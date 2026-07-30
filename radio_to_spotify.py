@@ -42,6 +42,8 @@ DEFAULT_SAFE_GAP_MINUTES = 10
 DEFAULT_ARCHIVE_STEP_MINUTES = 40
 DEFAULT_MAX_LOOKBACK_HOURS = 24
 DEFAULT_TIMEOUT = 10
+MAX_RETRY_AFTER_SECONDS = 30  # boven deze duur: niet blind wachten binnen de job
+INTER_REQUEST_PAUSE_SECONDS = 0.1  # kleine pauze tussen Spotify-verzoeken, dempt bursts
 
 # Globale debug logging
 debug_logs: Dict[str, Dict[str, Any]] = {}
@@ -320,6 +322,13 @@ def request_with_retry(
 
             if resp.status_code == 429:
                 retry_after = int(resp.headers.get("Retry-After", 2))
+                if retry_after > MAX_RETRY_AFTER_SECONDS:
+                    print(
+                        f"⛔ Rate limited (429) met Retry-After van {retry_after}s "
+                        f"— te lang om binnen deze job op te wachten. Verzoek wordt "
+                        f"als mislukt beschouwd zodat de run kan doorlopen."
+                    )
+                    return resp
                 print(f"⏳ Rate limited (429). Wacht {retry_after}s...")
                 time.sleep(retry_after)
                 continue
@@ -1028,6 +1037,8 @@ def process_station(
                     "title": track["title"],
                     "reason": "spotify_not_found",
                 })
+
+            time.sleep(INTER_REQUEST_PAUSE_SECONDS)
 
         state["seen"] = seen
         state["last_run_at"] = now_local.isoformat()
