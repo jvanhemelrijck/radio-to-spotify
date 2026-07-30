@@ -1,352 +1,412 @@
 {
-  "timestamp": "2026-07-30T18:02:15.175581+02:00",
+  "timestamp": "2026-07-30T19:51:21.785852+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-07-30T18:02:05.408624+02:00",
-      "artist": "Isabelle A",
-      "title": "Smeek Maar Niet Om Mij",
-      "time": "16:17"
+      "timestamp": "2026-07-30T19:51:09.926977+02:00",
+      "artist": "George Michael",
+      "title": "Freedom",
+      "time": "18:17"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408640+02:00",
-      "artist": "Doe Maar",
-      "title": "Sinds Een Dag Of Twee",
-      "time": "16:21"
+      "timestamp": "2026-07-30T19:51:09.926997+02:00",
+      "artist": "Kaiser Chiefs",
+      "title": "Ruby",
+      "time": "18:22"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408644+02:00",
-      "artist": "Olivia Dean",
-      "title": "So Easy (to Fall In Love)",
-      "time": "16:24"
+      "timestamp": "2026-07-30T19:51:09.927001+02:00",
+      "artist": "Udo",
+      "title": "Als De Wereld Morgen Eindigt",
+      "time": "18:29"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408647+02:00",
-      "artist": "Bart Peeters",
-      "title": "De Bevalligste",
-      "time": "16:27"
+      "timestamp": "2026-07-30T19:51:09.927004+02:00",
+      "artist": "Udo",
+      "title": "Als De Wereld Morgen Eindigt",
+      "time": "18:30"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408650+02:00",
-      "artist": "Mark Ronson Feat. Bruno Mars",
-      "title": "Uptown Funk",
-      "time": "16:33"
+      "timestamp": "2026-07-30T19:51:09.927007+02:00",
+      "artist": "Gunther Neefs",
+      "title": "Bluf Bluf",
+      "time": "18:33"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408652+02:00",
-      "artist": "Cher",
-      "title": "Strong Enough",
-      "time": "16:39"
+      "timestamp": "2026-07-30T19:51:09.927034+02:00",
+      "artist": "U2",
+      "title": "With Or Without You",
+      "time": "18:48"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408654+02:00",
-      "artist": "Berre",
-      "title": "Running",
-      "time": "16:46"
+      "timestamp": "2026-07-30T19:51:09.927038+02:00",
+      "artist": "Kylie Minogue",
+      "title": "Spinning Around",
+      "time": "18:53"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408676+02:00",
-      "artist": "Berre",
-      "title": "Running",
-      "time": "16:46"
+      "timestamp": "2026-07-30T19:51:09.927040+02:00",
+      "artist": "The Communards",
+      "title": "Don't Leave Me This Way",
+      "time": "18:55"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408678+02:00",
-      "artist": "Bryan Adams",
-      "title": "Run To You",
-      "time": "16:51"
+      "timestamp": "2026-07-30T19:51:09.927043+02:00",
+      "artist": "Dolly Parton",
+      "title": "9 To 5",
+      "time": "19:03"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408680+02:00",
-      "artist": "Amy Macdonald",
-      "title": "This Is The Life",
-      "time": "16:55"
+      "timestamp": "2026-07-30T19:51:09.927045+02:00",
+      "artist": "Milk Inc.",
+      "title": "Medicine",
+      "time": "19:05"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408682+02:00",
-      "artist": "Blondie",
-      "title": "Call Me",
-      "time": "17:06"
+      "timestamp": "2026-07-30T19:51:09.927110+02:00",
+      "artist": "Udo",
+      "title": "Als De Wereld Morgen Eindigt",
+      "time": "18:30"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408685+02:00",
-      "artist": "Kat Deluna",
-      "title": "Mala Mía",
-      "time": "17:11"
+      "timestamp": "2026-07-30T19:51:09.927123+02:00",
+      "artist": "U2",
+      "title": "With Or Without You",
+      "time": "18:48"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408687+02:00",
-      "artist": "Shakira",
-      "title": "Zoo",
-      "time": "17:14"
+      "timestamp": "2026-07-30T19:51:09.927127+02:00",
+      "artist": "Kylie Minogue",
+      "title": "Spinning Around",
+      "time": "18:53"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408689+02:00",
-      "artist": "Shirley Bassey",
-      "title": "This Is My Life",
-      "time": "17:19"
+      "timestamp": "2026-07-30T19:51:09.927131+02:00",
+      "artist": "The Communards",
+      "title": "Don't Leave Me This Way",
+      "time": "18:55"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408691+02:00",
-      "artist": "Jeremie Vrielynck",
-      "title": "Op Weg Naar Mezelf",
-      "time": "17:25"
+      "timestamp": "2026-07-30T19:51:09.927135+02:00",
+      "artist": "Dolly Parton",
+      "title": "9 To 5",
+      "time": "19:03"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408753+02:00",
-      "artist": "Berre",
-      "title": "Running",
-      "time": "16:46"
+      "timestamp": "2026-07-30T19:51:09.927139+02:00",
+      "artist": "Milk Inc.",
+      "title": "Medicine",
+      "time": "19:05"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408760+02:00",
-      "artist": "Bryan Adams",
-      "title": "Run To You",
-      "time": "16:51"
+      "timestamp": "2026-07-30T19:51:09.927143+02:00",
+      "artist": "Dr.alban",
+      "title": "It's My Life",
+      "time": "19:09"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408764+02:00",
-      "artist": "Amy Macdonald",
-      "title": "This Is The Life",
-      "time": "16:55"
+      "timestamp": "2026-07-30T19:51:09.927147+02:00",
+      "artist": "Meau",
+      "title": "Dat Heb Jij Gedaan",
+      "time": "19:16"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408768+02:00",
-      "artist": "Blondie",
-      "title": "Call Me",
-      "time": "17:06"
+      "timestamp": "2026-07-30T19:51:09.927150+02:00",
+      "artist": "The Motors",
+      "title": "Airport",
+      "time": "19:22"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408772+02:00",
-      "artist": "Kat Deluna",
-      "title": "Mala Mía",
-      "time": "17:11"
+      "timestamp": "2026-07-30T19:51:09.927153+02:00",
+      "artist": "Lady Gaga",
+      "title": "Lovegame",
+      "time": "19:26"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408776+02:00",
-      "artist": "Shakira",
-      "title": "Zoo",
-      "time": "17:14"
+      "timestamp": "2026-07-30T19:51:09.927157+02:00",
+      "artist": "Cock Robin",
+      "title": "Thought You Were On My Side",
+      "time": "19:30"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408780+02:00",
-      "artist": "Shirley Bassey",
-      "title": "This Is My Life",
-      "time": "17:19"
+      "timestamp": "2026-07-30T19:51:09.927161+02:00",
+      "artist": "Dasha",
+      "title": "Austin",
+      "time": "19:34"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408783+02:00",
-      "artist": "Jeremie Vrielynck",
-      "title": "Op Weg Naar Mezelf",
-      "time": "17:25"
+      "timestamp": "2026-07-30T19:51:09.927164+02:00",
+      "artist": "Nick Kamen",
+      "title": "I Promised Myself",
+      "time": "19:39"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408787+02:00",
-      "artist": "Dua Lipa",
-      "title": "Dance The Night",
-      "time": "17:33"
+      "timestamp": "2026-07-30T19:51:09.927168+02:00",
+      "artist": "Metejoor",
+      "title": "Nooduitgang",
+      "time": "19:44"
     },
     {
-      "timestamp": "2026-07-30T18:02:05.408791+02:00",
-      "artist": "Goo Goo Dolls",
-      "title": "Iris",
-      "time": "17:37"
-    },
-    {
-      "timestamp": "2026-07-30T18:02:05.408794+02:00",
-      "artist": "Willy Sommers",
-      "title": "De Eerste Keer",
-      "time": "17:41"
-    },
-    {
-      "timestamp": "2026-07-30T18:02:05.408798+02:00",
-      "artist": "Prince",
-      "title": "Kiss",
-      "time": "17:48"
-    },
-    {
-      "timestamp": "2026-07-30T18:02:05.408801+02:00",
-      "artist": "Angele Feat. Romeo Elvis",
-      "title": "Tout Oublier",
-      "time": "17:51"
-    },
-    {
-      "timestamp": "2026-07-30T18:02:05.408805+02:00",
-      "artist": "Alex Warren",
-      "title": "Passenger",
-      "time": "17:55"
+      "timestamp": "2026-07-30T19:51:09.927171+02:00",
+      "artist": "The Buggles",
+      "title": "Video Killed The Radio Star",
+      "time": "19:47"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-07-30T18:02:06.109268+02:00",
-      "artist": "Berre",
-      "title": "Running",
+      "timestamp": "2026-07-30T19:51:10.424128+02:00",
+      "artist": "U2",
+      "title": "With Or Without You",
       "result": "primary_match",
-      "uri": "spotify:track:02givixTza4EAvCigV40A8"
+      "uri": "spotify:track:6ADSaE87h8Y3lccZlBJdXH"
     },
     {
-      "timestamp": "2026-07-30T18:02:06.991790+02:00",
-      "artist": "Bryan Adams",
-      "title": "Run To You",
+      "timestamp": "2026-07-30T19:51:11.057091+02:00",
+      "artist": "Kylie Minogue",
+      "title": "Spinning Around",
       "result": "primary_match",
-      "uri": "spotify:track:2RWFncSWZEhSRRifqiDNVV"
+      "uri": "spotify:track:3eXI3pYpiY1nRwhvW0c8Qi"
     },
     {
-      "timestamp": "2026-07-30T18:02:07.686436+02:00",
-      "artist": "Amy Macdonald",
-      "title": "This Is The Life",
+      "timestamp": "2026-07-30T19:51:11.675170+02:00",
+      "artist": "The Communards",
+      "title": "Don't Leave Me This Way",
       "result": "primary_match",
-      "uri": "spotify:track:6mPP0C4nen46ff0KLFKoCK"
+      "uri": "spotify:track:0ire4j2mcGovF5JA1D2cTp"
     },
     {
-      "timestamp": "2026-07-30T18:02:08.444021+02:00",
-      "artist": "Blondie",
-      "title": "Call Me",
+      "timestamp": "2026-07-30T19:51:12.281320+02:00",
+      "artist": "Dolly Parton",
+      "title": "9 To 5",
       "result": "primary_match",
-      "uri": "spotify:track:7HKxTNVlkHsfMLhigmhC0I"
+      "uri": "spotify:track:4w3tQBXhn5345eUXDGBWZG"
     },
     {
-      "timestamp": "2026-07-30T18:02:09.095974+02:00",
-      "artist": "Kat Deluna",
-      "title": "Mala Mía",
+      "timestamp": "2026-07-30T19:51:12.874480+02:00",
+      "artist": "Dr.alban",
+      "title": "It's My Life",
       "result": "primary_match",
-      "uri": "spotify:track:2ptQrhGlBY7qVMm8VbuAY8"
+      "uri": "spotify:track:4TOGkYS141L15SkVosAp7Z"
     },
     {
-      "timestamp": "2026-07-30T18:02:09.769148+02:00",
-      "artist": "Shirley Bassey",
-      "title": "This Is My Life",
+      "timestamp": "2026-07-30T19:51:13.575679+02:00",
+      "artist": "Meau",
+      "title": "Dat Heb Jij Gedaan",
       "result": "primary_match",
-      "uri": "spotify:track:7nNpgxKfC0GmUw7jCJLpon"
+      "uri": "spotify:track:4wn7cO2iHlWueXGDd4gH9g"
     },
     {
-      "timestamp": "2026-07-30T18:02:10.505002+02:00",
-      "artist": "Dua Lipa",
-      "title": "Dance The Night",
+      "timestamp": "2026-07-30T19:51:14.153091+02:00",
+      "artist": "The Motors",
+      "title": "Airport",
       "result": "primary_match",
-      "uri": "spotify:track:2FVg0TeILQ218KJOrnUioY"
+      "uri": "spotify:track:6F0CQMioZrqgkp3oHx4hpY"
     },
     {
-      "timestamp": "2026-07-30T18:02:11.225692+02:00",
-      "artist": "Goo Goo Dolls",
-      "title": "Iris",
+      "timestamp": "2026-07-30T19:51:14.728040+02:00",
+      "artist": "Lady Gaga",
+      "title": "Lovegame",
       "result": "primary_match",
-      "uri": "spotify:track:6Qyc6fS4DsZjB2mRW9DsQs"
+      "uri": "spotify:track:0eH2eHURaXUP15D8gQlfjx"
     },
     {
-      "timestamp": "2026-07-30T18:02:12.045122+02:00",
-      "artist": "Prince",
-      "title": "Kiss",
+      "timestamp": "2026-07-30T19:51:15.498014+02:00",
+      "artist": "Cock Robin",
+      "title": "Thought You Were On My Side",
       "result": "primary_match",
-      "uri": "spotify:track:62LJFaYihsdVrrkgUOJC05"
+      "uri": "spotify:track:2pWbFXpoivV3KacFt3vhT7"
     },
     {
-      "timestamp": "2026-07-30T18:02:13.073482+02:00",
-      "artist": "Angele Feat. Romeo Elvis",
-      "title": "Tout Oublier",
-      "result": "fallback_match",
-      "uri": "spotify:track:06O3hxudc6V0BOuoCFSy71"
-    },
-    {
-      "timestamp": "2026-07-30T18:02:14.018854+02:00",
-      "artist": "Doe Maar",
-      "title": "Sinds Een Dag Of Twee",
-      "result": "fallback_match",
-      "uri": "spotify:track:3xhC6V6XlBhW78ovjwzaoL"
-    },
-    {
-      "timestamp": "2026-07-30T18:02:14.781020+02:00",
-      "artist": "Mark Ronson Feat. Bruno Mars",
-      "title": "Uptown Funk",
+      "timestamp": "2026-07-30T19:51:16.254975+02:00",
+      "artist": "Dasha",
+      "title": "Austin",
       "result": "primary_match",
-      "uri": "spotify:track:32OlwWuMpZ6b0aN2RZOeMS"
+      "uri": "spotify:track:69wVo2cAAD7O9XSpSpTBAu"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:16.938909+02:00",
+      "artist": "Nick Kamen",
+      "title": "I Promised Myself",
+      "result": "primary_match",
+      "uri": "spotify:track:5jVJAojK3LFKETjI2gYb8O"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:17.599185+02:00",
+      "artist": "The Buggles",
+      "title": "Video Killed The Radio Star",
+      "result": "primary_match",
+      "uri": "spotify:track:7o7E1nrHWncYY7PY94gCiX"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:18.247423+02:00",
+      "artist": "Belinda Carlisle",
+      "title": "Heaven Is A Place On Earth",
+      "result": "primary_match",
+      "uri": "spotify:track:05yiiw2F3XXoighyveZTDs"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:18.899869+02:00",
+      "artist": "George Michael",
+      "title": "Freedom",
+      "result": "primary_match",
+      "uri": "spotify:track:4dT3qLUU6fFUmomLzk2cUA"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:19.589304+02:00",
+      "artist": "Kaiser Chiefs",
+      "title": "Ruby",
+      "result": "primary_match",
+      "uri": "spotify:track:2sgBTNHz9ckmqj3rx3ez4M"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:20.271021+02:00",
+      "artist": "Gunther Neefs",
+      "title": "Bluf Bluf",
+      "result": "primary_match",
+      "uri": "spotify:track:51IbfUBzDUCmWN7vIny7SA"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:20.932548+02:00",
+      "artist": "Ed Sheeran",
+      "title": "Azizam",
+      "result": "primary_match",
+      "uri": "spotify:track:0sCvjs8IVBhxXVhg7jQemt"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:21.506069+02:00",
+      "artist": "Janet Jackson",
+      "title": "Together Again",
+      "result": "primary_match",
+      "uri": "spotify:track:1aJnGme5ZRltYTp8FJ52eZ"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-30T18:02:06.318941+02:00",
-      "time": "16:46",
-      "artist": "Berre",
-      "title": "Running",
-      "uri": "spotify:track:02givixTza4EAvCigV40A8"
+      "timestamp": "2026-07-30T19:51:10.607965+02:00",
+      "time": "18:48",
+      "artist": "U2",
+      "title": "With Or Without You",
+      "uri": "spotify:track:6ADSaE87h8Y3lccZlBJdXH"
     },
     {
-      "timestamp": "2026-07-30T18:02:07.239785+02:00",
-      "time": "16:51",
-      "artist": "Bryan Adams",
-      "title": "Run To You",
-      "uri": "spotify:track:2RWFncSWZEhSRRifqiDNVV"
+      "timestamp": "2026-07-30T19:51:11.241885+02:00",
+      "time": "18:53",
+      "artist": "Kylie Minogue",
+      "title": "Spinning Around",
+      "uri": "spotify:track:3eXI3pYpiY1nRwhvW0c8Qi"
     },
     {
-      "timestamp": "2026-07-30T18:02:07.937698+02:00",
-      "time": "16:55",
-      "artist": "Amy Macdonald",
-      "title": "This Is The Life",
-      "uri": "spotify:track:6mPP0C4nen46ff0KLFKoCK"
+      "timestamp": "2026-07-30T19:51:11.858145+02:00",
+      "time": "18:55",
+      "artist": "The Communards",
+      "title": "Don't Leave Me This Way",
+      "uri": "spotify:track:0ire4j2mcGovF5JA1D2cTp"
     },
     {
-      "timestamp": "2026-07-30T18:02:08.732262+02:00",
-      "time": "17:06",
-      "artist": "Blondie",
-      "title": "Call Me",
-      "uri": "spotify:track:7HKxTNVlkHsfMLhigmhC0I"
+      "timestamp": "2026-07-30T19:51:12.487071+02:00",
+      "time": "19:03",
+      "artist": "Dolly Parton",
+      "title": "9 To 5",
+      "uri": "spotify:track:4w3tQBXhn5345eUXDGBWZG"
     },
     {
-      "timestamp": "2026-07-30T18:02:09.302732+02:00",
-      "time": "17:11",
-      "artist": "Kat Deluna",
-      "title": "Mala Mía",
-      "uri": "spotify:track:2ptQrhGlBY7qVMm8VbuAY8"
+      "timestamp": "2026-07-30T19:51:13.112787+02:00",
+      "time": "19:09",
+      "artist": "Dr.alban",
+      "title": "It's My Life",
+      "uri": "spotify:track:4TOGkYS141L15SkVosAp7Z"
     },
     {
-      "timestamp": "2026-07-30T18:02:10.000852+02:00",
-      "time": "17:19",
-      "artist": "Shirley Bassey",
-      "title": "This Is My Life",
-      "uri": "spotify:track:7nNpgxKfC0GmUw7jCJLpon"
+      "timestamp": "2026-07-30T19:51:13.740830+02:00",
+      "time": "19:16",
+      "artist": "Meau",
+      "title": "Dat Heb Jij Gedaan",
+      "uri": "spotify:track:4wn7cO2iHlWueXGDd4gH9g"
     },
     {
-      "timestamp": "2026-07-30T18:02:10.729698+02:00",
-      "time": "17:33",
-      "artist": "Dua Lipa",
-      "title": "Dance The Night",
-      "uri": "spotify:track:2FVg0TeILQ218KJOrnUioY"
+      "timestamp": "2026-07-30T19:51:14.330184+02:00",
+      "time": "19:22",
+      "artist": "The Motors",
+      "title": "Airport",
+      "uri": "spotify:track:6F0CQMioZrqgkp3oHx4hpY"
     },
     {
-      "timestamp": "2026-07-30T18:02:11.445518+02:00",
-      "time": "17:37",
-      "artist": "Goo Goo Dolls",
-      "title": "Iris",
-      "uri": "spotify:track:6Qyc6fS4DsZjB2mRW9DsQs"
+      "timestamp": "2026-07-30T19:51:14.929638+02:00",
+      "time": "19:26",
+      "artist": "Lady Gaga",
+      "title": "Lovegame",
+      "uri": "spotify:track:0eH2eHURaXUP15D8gQlfjx"
     },
     {
-      "timestamp": "2026-07-30T18:02:12.297388+02:00",
-      "time": "17:48",
-      "artist": "Prince",
-      "title": "Kiss",
-      "uri": "spotify:track:62LJFaYihsdVrrkgUOJC05"
+      "timestamp": "2026-07-30T19:51:15.724199+02:00",
+      "time": "19:30",
+      "artist": "Cock Robin",
+      "title": "Thought You Were On My Side",
+      "uri": "spotify:track:2pWbFXpoivV3KacFt3vhT7"
     },
     {
-      "timestamp": "2026-07-30T18:02:13.290953+02:00",
-      "time": "17:51",
-      "artist": "Angele Feat. Romeo Elvis",
-      "title": "Tout Oublier",
-      "uri": "spotify:track:06O3hxudc6V0BOuoCFSy71"
+      "timestamp": "2026-07-30T19:51:16.432188+02:00",
+      "time": "19:34",
+      "artist": "Dasha",
+      "title": "Austin",
+      "uri": "spotify:track:69wVo2cAAD7O9XSpSpTBAu"
     },
     {
-      "timestamp": "2026-07-30T18:02:14.317874+02:00",
-      "time": "16:21",
-      "artist": "Doe Maar",
-      "title": "Sinds Een Dag Of Twee",
-      "uri": "spotify:track:3xhC6V6XlBhW78ovjwzaoL"
+      "timestamp": "2026-07-30T19:51:17.183129+02:00",
+      "time": "19:39",
+      "artist": "Nick Kamen",
+      "title": "I Promised Myself",
+      "uri": "spotify:track:5jVJAojK3LFKETjI2gYb8O"
     },
     {
-      "timestamp": "2026-07-30T18:02:15.073989+02:00",
-      "time": "16:33",
-      "artist": "Mark Ronson Feat. Bruno Mars",
-      "title": "Uptown Funk",
-      "uri": "spotify:track:32OlwWuMpZ6b0aN2RZOeMS"
+      "timestamp": "2026-07-30T19:51:17.829548+02:00",
+      "time": "19:47",
+      "artist": "The Buggles",
+      "title": "Video Killed The Radio Star",
+      "uri": "spotify:track:7o7E1nrHWncYY7PY94gCiX"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:18.456660+02:00",
+      "time": "18:06",
+      "artist": "Belinda Carlisle",
+      "title": "Heaven Is A Place On Earth",
+      "uri": "spotify:track:05yiiw2F3XXoighyveZTDs"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:19.163049+02:00",
+      "time": "18:17",
+      "artist": "George Michael",
+      "title": "Freedom",
+      "uri": "spotify:track:4dT3qLUU6fFUmomLzk2cUA"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:19.858276+02:00",
+      "time": "18:22",
+      "artist": "Kaiser Chiefs",
+      "title": "Ruby",
+      "uri": "spotify:track:2sgBTNHz9ckmqj3rx3ez4M"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:20.524635+02:00",
+      "time": "18:33",
+      "artist": "Gunther Neefs",
+      "title": "Bluf Bluf",
+      "uri": "spotify:track:51IbfUBzDUCmWN7vIny7SA"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:21.112464+02:00",
+      "time": "18:36",
+      "artist": "Ed Sheeran",
+      "title": "Azizam",
+      "uri": "spotify:track:0sCvjs8IVBhxXVhg7jQemt"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:21.684062+02:00",
+      "time": "18:41",
+      "artist": "Janet Jackson",
+      "title": "Together Again",
+      "uri": "spotify:track:1aJnGme5ZRltYTp8FJ52eZ"
     }
   ],
   "skipped_tracks": [],

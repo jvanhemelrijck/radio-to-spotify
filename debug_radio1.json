@@ -1,400 +1,412 @@
 {
-  "timestamp": "2026-07-30T18:02:04.319190+02:00",
+  "timestamp": "2026-07-30T19:51:08.085078+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-07-30T18:01:51.409952+02:00",
-      "artist": "James Brown",
-      "title": "Cold Sweat",
-      "time": "16:24"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.409968+02:00",
-      "artist": "Seu Jorge & Marisa Monte",
-      "title": "Quando Chego",
-      "time": "16:31"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.409972+02:00",
-      "artist": "Gotye",
-      "title": "Learn-a-lil Givin-an-lovin'",
-      "time": "16:35"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.409975+02:00",
-      "artist": "Few Bits",
-      "title": "Bubble Trouble",
-      "time": "16:38"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410139+02:00",
-      "artist": "Gotye",
-      "title": "Learn-a-lil Givin-an-lovin'",
-      "time": "16:35"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410143+02:00",
-      "artist": "Few Bits",
-      "title": "Bubble Trouble",
-      "time": "16:38"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410146+02:00",
-      "artist": "Weezer",
-      "title": "Island In The Sun",
-      "time": "16:41"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410150+02:00",
-      "artist": "Calexico",
-      "title": "The Crystal Frontier",
-      "time": "16:44"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410152+02:00",
-      "artist": "Twee Belgen",
-      "title": "Lena",
-      "time": "16:48"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410155+02:00",
-      "artist": "Dove Ellis",
-      "title": "Pale Song",
-      "time": "16:52"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410157+02:00",
-      "artist": "Buckshot Lefonque",
-      "title": "Another Day",
-      "time": "16:54"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410159+02:00",
-      "artist": "The Drums",
-      "title": "Let's Go Surfing",
-      "time": "17:06"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410161+02:00",
-      "artist": "Merol",
-      "title": "Baby",
-      "time": "17:11"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410163+02:00",
-      "artist": "Joe Jackson",
-      "title": "Be My Number Two",
-      "time": "17:23"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410166+02:00",
-      "artist": "Billy Joel",
-      "title": "River Of Dreams",
-      "time": "17:27"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410168+02:00",
-      "artist": "Chaka Khan Feat. Snoop Dogg",
-      "title": "Boogie's In My Soul",
-      "time": "17:39"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410231+02:00",
-      "artist": "Gotye",
-      "title": "Learn-a-lil Givin-an-lovin'",
-      "time": "16:35"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410240+02:00",
-      "artist": "Few Bits",
-      "title": "Bubble Trouble",
-      "time": "16:38"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410244+02:00",
-      "artist": "Weezer",
-      "title": "Island In The Sun",
-      "time": "16:41"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410248+02:00",
-      "artist": "Calexico",
-      "title": "The Crystal Frontier",
-      "time": "16:44"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410252+02:00",
-      "artist": "Twee Belgen",
-      "title": "Lena",
-      "time": "16:48"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410255+02:00",
-      "artist": "Dove Ellis",
-      "title": "Pale Song",
-      "time": "16:52"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410259+02:00",
-      "artist": "Buckshot Lefonque",
-      "title": "Another Day",
-      "time": "16:54"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410262+02:00",
-      "artist": "The Drums",
-      "title": "Let's Go Surfing",
-      "time": "17:06"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410266+02:00",
-      "artist": "Merol",
-      "title": "Baby",
-      "time": "17:11"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410270+02:00",
-      "artist": "Joe Jackson",
-      "title": "Be My Number Two",
-      "time": "17:23"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410273+02:00",
-      "artist": "Billy Joel",
-      "title": "River Of Dreams",
-      "time": "17:27"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410277+02:00",
-      "artist": "Chaka Khan Feat. Snoop Dogg",
-      "title": "Boogie's In My Soul",
-      "time": "17:39"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410281+02:00",
-      "artist": "Miles Kane",
-      "title": "Electric Flower",
-      "time": "17:51"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:51.410286+02:00",
+      "timestamp": "2026-07-30T19:50:55.407419+02:00",
       "artist": "Isabelle A",
       "title": "Hé, Lekker Beest (originele Versie)",
       "time": "17:55"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407436+02:00",
+      "artist": "The Rembrandts",
+      "title": "I'll Be There For You",
+      "time": "18:22"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407440+02:00",
+      "artist": "Das Pop",
+      "title": "Different Class",
+      "time": "18:25"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407443+02:00",
+      "artist": "Fleetwood Mac",
+      "title": "Dreams",
+      "time": "18:29"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407446+02:00",
+      "artist": "Zaz",
+      "title": "Je Veux",
+      "time": "18:33"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407448+02:00",
+      "artist": "Eels",
+      "title": "Beautiful Freak",
+      "time": "18:37"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407452+02:00",
+      "artist": "Het Zesde Metaal",
+      "title": "Ploegsteert",
+      "time": "18:40"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407455+02:00",
+      "artist": "Manu Chao",
+      "title": "Bongo Bong",
+      "time": "18:44"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407722+02:00",
+      "artist": "Rosalía",
+      "title": "Focu 'ranni",
+      "time": "18:55"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407727+02:00",
+      "artist": "Balthazar",
+      "title": "Bathroom Lovin': Situations",
+      "time": "19:03"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407730+02:00",
+      "artist": "Paul Mccartney",
+      "title": "Days We Left Behind",
+      "time": "19:07"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407854+02:00",
+      "artist": "Rosalía",
+      "title": "Focu 'ranni",
+      "time": "18:55"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407864+02:00",
+      "artist": "Balthazar",
+      "title": "Bathroom Lovin': Situations",
+      "time": "19:03"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407868+02:00",
+      "artist": "Paul Mccartney",
+      "title": "Days We Left Behind",
+      "time": "19:07"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407873+02:00",
+      "artist": "Mari Froes",
+      "title": "Como Ouro",
+      "time": "19:10"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407876+02:00",
+      "artist": "De Mens",
+      "title": "Jeroen Brouwers (schrijft Een Boek)",
+      "time": "19:13"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407880+02:00",
+      "artist": "The Xx",
+      "title": "Islands",
+      "time": "19:16"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407886+02:00",
+      "artist": "Prince",
+      "title": "Sexy Mf",
+      "time": "19:18"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407896+02:00",
+      "artist": "K.zia Feat. Zap Mama",
+      "title": "Déjà",
+      "time": "19:24"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407900+02:00",
+      "artist": "Bob Marley",
+      "title": "Is This Love",
+      "time": "19:27"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407904+02:00",
+      "artist": "Wolf Alice",
+      "title": "Just Two Girls",
+      "time": "19:31"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407908+02:00",
+      "artist": "Roxy Music",
+      "title": "Love Is The Drug",
+      "time": "19:35"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407911+02:00",
+      "artist": "Jungle",
+      "title": "The Wave",
+      "time": "19:39"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407915+02:00",
+      "artist": "Moby",
+      "title": "In This World",
+      "time": "19:42"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:55.407919+02:00",
+      "artist": "Adja",
+      "title": "A Moment",
+      "time": "19:42"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-07-30T18:01:52.535442+02:00",
-      "artist": "Gotye",
-      "title": "Learn-a-lil Givin-an-lovin'",
+      "timestamp": "2026-07-30T19:50:56.423933+02:00",
+      "artist": "Balthazar",
+      "title": "Bathroom Lovin': Situations",
       "result": "fallback_match",
-      "uri": "spotify:track:1VlG3nPeiyuALyaBi2AbKv"
+      "uri": "spotify:track:70YJ7wUI6nubA9CV7yXM6G"
     },
     {
-      "timestamp": "2026-07-30T18:01:53.249245+02:00",
-      "artist": "Weezer",
-      "title": "Island In The Sun",
+      "timestamp": "2026-07-30T19:50:56.994938+02:00",
+      "artist": "De Mens",
+      "title": "Jeroen Brouwers (schrijft Een Boek)",
       "result": "primary_match",
-      "uri": "spotify:track:3rD6tbJtoEvX7csD3llThF"
+      "uri": "spotify:track:5v4nmF04MPd5Xs6fgTSVQ2"
     },
     {
-      "timestamp": "2026-07-30T18:01:54.385273+02:00",
-      "artist": "Calexico",
-      "title": "The Crystal Frontier",
+      "timestamp": "2026-07-30T19:50:57.617992+02:00",
+      "artist": "The Xx",
+      "title": "Islands",
+      "result": "primary_match",
+      "uri": "spotify:track:0Rqwa6i410IwhTiugt6vXi"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:58.291710+02:00",
+      "artist": "Prince",
+      "title": "Sexy Mf",
+      "result": "primary_match",
+      "uri": "spotify:track:3DqvBu9MpNNz4UToUXDJ4u"
+    },
+    {
+      "timestamp": "2026-07-30T19:50:59.263766+02:00",
+      "artist": "K.zia Feat. Zap Mama",
+      "title": "Déjà",
       "result": "fallback_match",
-      "uri": "spotify:track:63lqCYGwtmoQiM5VAzAaDz"
+      "uri": "spotify:track:6nKimCoHLsTTXoXRjmMOZl"
     },
     {
-      "timestamp": "2026-07-30T18:01:55.401533+02:00",
-      "artist": "Twee Belgen",
-      "title": "Lena",
-      "result": "fallback_match",
-      "uri": "spotify:track:5nJS7pqeZlPQioI9F135sO"
-    },
-    {
-      "timestamp": "2026-07-30T18:01:56.016439+02:00",
-      "artist": "Dove Ellis",
-      "title": "Pale Song",
+      "timestamp": "2026-07-30T19:50:59.829595+02:00",
+      "artist": "Bob Marley",
+      "title": "Is This Love",
       "result": "primary_match",
-      "uri": "spotify:track:4eaWT26MQU3xfjni9MySYF"
+      "uri": "spotify:track:6JRLFiX9NJSoRRKxowlBYr"
     },
     {
-      "timestamp": "2026-07-30T18:01:56.787879+02:00",
-      "artist": "Buckshot Lefonque",
-      "title": "Another Day",
+      "timestamp": "2026-07-30T19:51:00.488242+02:00",
+      "artist": "Wolf Alice",
+      "title": "Just Two Girls",
       "result": "primary_match",
-      "uri": "spotify:track:2NbCpuyXXxNKQIALVzLQGQ"
+      "uri": "spotify:track:5yKfoYiHtMr7v6A1dk5ooh"
     },
     {
-      "timestamp": "2026-07-30T18:01:57.431847+02:00",
-      "artist": "Merol",
-      "title": "Baby",
+      "timestamp": "2026-07-30T19:51:01.315856+02:00",
+      "artist": "Roxy Music",
+      "title": "Love Is The Drug",
       "result": "primary_match",
-      "uri": "spotify:track:2nMSFMpTUlVK9vnfrOOyoA"
+      "uri": "spotify:track:3wtMkvedoWMQ3XTKv7tqcZ"
     },
     {
-      "timestamp": "2026-07-30T18:01:58.071923+02:00",
-      "artist": "Joe Jackson",
-      "title": "Be My Number Two",
+      "timestamp": "2026-07-30T19:51:01.952915+02:00",
+      "artist": "Moby",
+      "title": "In This World",
       "result": "primary_match",
-      "uri": "spotify:track:5UFBEYaigXPoScwPOK4Wft"
+      "uri": "spotify:track:7uCnDfUGb0vtjonHaSv6ka"
     },
     {
-      "timestamp": "2026-07-30T18:01:58.808101+02:00",
-      "artist": "Billy Joel",
-      "title": "River Of Dreams",
+      "timestamp": "2026-07-30T19:51:02.537610+02:00",
+      "artist": "Adja",
+      "title": "A Moment",
       "result": "primary_match",
-      "uri": "spotify:track:30qVCFYKBtAENjTIBA8FPZ"
+      "uri": "spotify:track:1v6UuMrgMISMcmLGg3IG7m"
     },
     {
-      "timestamp": "2026-07-30T18:02:00.009058+02:00",
-      "artist": "Chaka Khan Feat. Snoop Dogg",
-      "title": "Boogie's In My Soul",
-      "result": "fallback_match",
-      "uri": "spotify:track:3auasA1oQjH9hXr5Ux72Sk"
-    },
-    {
-      "timestamp": "2026-07-30T18:02:00.668521+02:00",
-      "artist": "Miles Kane",
-      "title": "Electric Flower",
+      "timestamp": "2026-07-30T19:51:03.219241+02:00",
+      "artist": "The Rembrandts",
+      "title": "I'll Be There For You",
       "result": "primary_match",
-      "uri": "spotify:track:4RmDi8al3juy2A0RVQifBm"
+      "uri": "spotify:track:15tHagkk8z306XkyOHqiip"
     },
     {
-      "timestamp": "2026-07-30T18:02:01.790206+02:00",
-      "artist": "Isabelle A",
-      "title": "Hé, Lekker Beest (originele Versie)",
-      "result": "fallback_match",
-      "uri": "spotify:track:5G6Xng4Wm58jAFMTAHS3Tx"
-    },
-    {
-      "timestamp": "2026-07-30T18:02:02.601243+02:00",
-      "artist": "Phil Collins",
-      "title": "I Missed Again",
+      "timestamp": "2026-07-30T19:51:03.840322+02:00",
+      "artist": "Fleetwood Mac",
+      "title": "Dreams",
       "result": "primary_match",
-      "uri": "spotify:track:5GgdUHZtIg0aP5Kt07n14J"
+      "uri": "spotify:track:0ofHAoxe9vBkTCp2UQIavz"
     },
     {
-      "timestamp": "2026-07-30T18:02:03.276857+02:00",
-      "artist": "Jamiroquai",
-      "title": "Alright",
+      "timestamp": "2026-07-30T19:51:04.417845+02:00",
+      "artist": "Zaz",
+      "title": "Je Veux",
       "result": "primary_match",
-      "uri": "spotify:track:2WkHXAVVMgRnBmQ3HYAVla"
+      "uri": "spotify:track:734dz1YaFITwawPpM25fSt"
     },
     {
-      "timestamp": "2026-07-30T18:02:03.972266+02:00",
-      "artist": "James Brown",
-      "title": "Cold Sweat",
+      "timestamp": "2026-07-30T19:51:04.963329+02:00",
+      "artist": "Eels",
+      "title": "Beautiful Freak",
       "result": "primary_match",
-      "uri": "spotify:track:3GWM2gYAWWBrrh1h9F8DEc"
+      "uri": "spotify:track:7Gv2Fa9CR0VGCz84qnC34p"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:05.600544+02:00",
+      "artist": "Het Zesde Metaal",
+      "title": "Ploegsteert",
+      "result": "primary_match",
+      "uri": "spotify:track:1MQYvodrxpZjpnYX07zMnL"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:06.276329+02:00",
+      "artist": "Manu Chao",
+      "title": "Bongo Bong",
+      "result": "primary_match",
+      "uri": "spotify:track:00SmB7n85SKROGjybsyq5i"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:06.867154+02:00",
+      "artist": "Ciska Ciska",
+      "title": "Utopia",
+      "result": "primary_match",
+      "uri": "spotify:track:645Nzy8pjijHCGktPNEv5O"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:07.735630+02:00",
+      "artist": "Ike & Tina Turner",
+      "title": "Proud Mary",
+      "result": "primary_match",
+      "uri": "spotify:track:4ppxp8rJB8eOhM9TFm6dK2"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-30T18:01:52.747589+02:00",
-      "time": "16:35",
-      "artist": "Gotye",
-      "title": "Learn-a-lil Givin-an-lovin'",
-      "uri": "spotify:track:1VlG3nPeiyuALyaBi2AbKv"
+      "timestamp": "2026-07-30T19:50:56.605712+02:00",
+      "time": "19:03",
+      "artist": "Balthazar",
+      "title": "Bathroom Lovin': Situations",
+      "uri": "spotify:track:70YJ7wUI6nubA9CV7yXM6G"
     },
     {
-      "timestamp": "2026-07-30T18:01:53.494035+02:00",
-      "time": "16:41",
-      "artist": "Weezer",
-      "title": "Island In The Sun",
-      "uri": "spotify:track:3rD6tbJtoEvX7csD3llThF"
+      "timestamp": "2026-07-30T19:50:57.246132+02:00",
+      "time": "19:13",
+      "artist": "De Mens",
+      "title": "Jeroen Brouwers (schrijft Een Boek)",
+      "uri": "spotify:track:5v4nmF04MPd5Xs6fgTSVQ2"
     },
     {
-      "timestamp": "2026-07-30T18:01:54.626684+02:00",
-      "time": "16:44",
-      "artist": "Calexico",
-      "title": "The Crystal Frontier",
-      "uri": "spotify:track:63lqCYGwtmoQiM5VAzAaDz"
+      "timestamp": "2026-07-30T19:50:57.840364+02:00",
+      "time": "19:16",
+      "artist": "The Xx",
+      "title": "Islands",
+      "uri": "spotify:track:0Rqwa6i410IwhTiugt6vXi"
     },
     {
-      "timestamp": "2026-07-30T18:01:55.613578+02:00",
-      "time": "16:48",
-      "artist": "Twee Belgen",
-      "title": "Lena",
-      "uri": "spotify:track:5nJS7pqeZlPQioI9F135sO"
+      "timestamp": "2026-07-30T19:50:58.487356+02:00",
+      "time": "19:18",
+      "artist": "Prince",
+      "title": "Sexy Mf",
+      "uri": "spotify:track:3DqvBu9MpNNz4UToUXDJ4u"
     },
     {
-      "timestamp": "2026-07-30T18:01:56.295162+02:00",
-      "time": "16:52",
-      "artist": "Dove Ellis",
-      "title": "Pale Song",
-      "uri": "spotify:track:4eaWT26MQU3xfjni9MySYF"
+      "timestamp": "2026-07-30T19:50:59.433451+02:00",
+      "time": "19:24",
+      "artist": "K.zia Feat. Zap Mama",
+      "title": "Déjà",
+      "uri": "spotify:track:6nKimCoHLsTTXoXRjmMOZl"
     },
     {
-      "timestamp": "2026-07-30T18:01:56.988544+02:00",
-      "time": "16:54",
-      "artist": "Buckshot Lefonque",
-      "title": "Another Day",
-      "uri": "spotify:track:2NbCpuyXXxNKQIALVzLQGQ"
+      "timestamp": "2026-07-30T19:51:00.062485+02:00",
+      "time": "19:27",
+      "artist": "Bob Marley",
+      "title": "Is This Love",
+      "uri": "spotify:track:6JRLFiX9NJSoRRKxowlBYr"
     },
     {
-      "timestamp": "2026-07-30T18:01:57.653745+02:00",
-      "time": "17:11",
-      "artist": "Merol",
-      "title": "Baby",
-      "uri": "spotify:track:2nMSFMpTUlVK9vnfrOOyoA"
+      "timestamp": "2026-07-30T19:51:00.732231+02:00",
+      "time": "19:31",
+      "artist": "Wolf Alice",
+      "title": "Just Two Girls",
+      "uri": "spotify:track:5yKfoYiHtMr7v6A1dk5ooh"
     },
     {
-      "timestamp": "2026-07-30T18:01:58.379670+02:00",
-      "time": "17:23",
-      "artist": "Joe Jackson",
-      "title": "Be My Number Two",
-      "uri": "spotify:track:5UFBEYaigXPoScwPOK4Wft"
+      "timestamp": "2026-07-30T19:51:01.537440+02:00",
+      "time": "19:35",
+      "artist": "Roxy Music",
+      "title": "Love Is The Drug",
+      "uri": "spotify:track:3wtMkvedoWMQ3XTKv7tqcZ"
     },
     {
-      "timestamp": "2026-07-30T18:01:59.039255+02:00",
-      "time": "17:27",
-      "artist": "Billy Joel",
-      "title": "River Of Dreams",
-      "uri": "spotify:track:30qVCFYKBtAENjTIBA8FPZ"
+      "timestamp": "2026-07-30T19:51:02.152623+02:00",
+      "time": "19:42",
+      "artist": "Moby",
+      "title": "In This World",
+      "uri": "spotify:track:7uCnDfUGb0vtjonHaSv6ka"
     },
     {
-      "timestamp": "2026-07-30T18:02:00.225687+02:00",
-      "time": "17:39",
-      "artist": "Chaka Khan Feat. Snoop Dogg",
-      "title": "Boogie's In My Soul",
-      "uri": "spotify:track:3auasA1oQjH9hXr5Ux72Sk"
+      "timestamp": "2026-07-30T19:51:02.817690+02:00",
+      "time": "19:42",
+      "artist": "Adja",
+      "title": "A Moment",
+      "uri": "spotify:track:1v6UuMrgMISMcmLGg3IG7m"
     },
     {
-      "timestamp": "2026-07-30T18:02:00.957212+02:00",
-      "time": "17:51",
-      "artist": "Miles Kane",
-      "title": "Electric Flower",
-      "uri": "spotify:track:4RmDi8al3juy2A0RVQifBm"
+      "timestamp": "2026-07-30T19:51:03.427605+02:00",
+      "time": "18:22",
+      "artist": "The Rembrandts",
+      "title": "I'll Be There For You",
+      "uri": "spotify:track:15tHagkk8z306XkyOHqiip"
     },
     {
-      "timestamp": "2026-07-30T18:02:02.019968+02:00",
-      "time": "17:55",
-      "artist": "Isabelle A",
-      "title": "Hé, Lekker Beest (originele Versie)",
-      "uri": "spotify:track:5G6Xng4Wm58jAFMTAHS3Tx"
+      "timestamp": "2026-07-30T19:51:04.069462+02:00",
+      "time": "18:29",
+      "artist": "Fleetwood Mac",
+      "title": "Dreams",
+      "uri": "spotify:track:0ofHAoxe9vBkTCp2UQIavz"
     },
     {
-      "timestamp": "2026-07-30T18:02:02.817652+02:00",
-      "time": "16:14",
-      "artist": "Phil Collins",
-      "title": "I Missed Again",
-      "uri": "spotify:track:5GgdUHZtIg0aP5Kt07n14J"
+      "timestamp": "2026-07-30T19:51:04.587236+02:00",
+      "time": "18:33",
+      "artist": "Zaz",
+      "title": "Je Veux",
+      "uri": "spotify:track:734dz1YaFITwawPpM25fSt"
     },
     {
-      "timestamp": "2026-07-30T18:02:03.512477+02:00",
-      "time": "16:18",
-      "artist": "Jamiroquai",
-      "title": "Alright",
-      "uri": "spotify:track:2WkHXAVVMgRnBmQ3HYAVla"
+      "timestamp": "2026-07-30T19:51:05.207523+02:00",
+      "time": "18:37",
+      "artist": "Eels",
+      "title": "Beautiful Freak",
+      "uri": "spotify:track:7Gv2Fa9CR0VGCz84qnC34p"
     },
     {
-      "timestamp": "2026-07-30T18:02:04.217485+02:00",
-      "time": "16:24",
-      "artist": "James Brown",
-      "title": "Cold Sweat",
-      "uri": "spotify:track:3GWM2gYAWWBrrh1h9F8DEc"
+      "timestamp": "2026-07-30T19:51:05.813600+02:00",
+      "time": "18:40",
+      "artist": "Het Zesde Metaal",
+      "title": "Ploegsteert",
+      "uri": "spotify:track:1MQYvodrxpZjpnYX07zMnL"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:06.481360+02:00",
+      "time": "18:44",
+      "artist": "Manu Chao",
+      "title": "Bongo Bong",
+      "uri": "spotify:track:00SmB7n85SKROGjybsyq5i"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:07.048795+02:00",
+      "time": "18:47",
+      "artist": "Ciska Ciska",
+      "title": "Utopia",
+      "uri": "spotify:track:645Nzy8pjijHCGktPNEv5O"
+    },
+    {
+      "timestamp": "2026-07-30T19:51:07.983454+02:00",
+      "time": "18:51",
+      "artist": "Ike & Tina Turner",
+      "title": "Proud Mary",
+      "uri": "spotify:track:4ppxp8rJB8eOhM9TFm6dK2"
     }
   ],
   "skipped_tracks": [],
