@@ -1,39 +1,143 @@
 {
-  "timestamp": "2026-07-31T23:30:51.177701+02:00",
+  "timestamp": "2026-08-01T00:38:27.274324+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T23:30:49.775619+02:00",
-      "artist": "DJ V-nyl",
-      "title": "DJ V-nyl in the mix 88.2",
-      "result": "fallback_match",
-      "uri": "spotify:track:1Jq7VmkrvMxGphj0YUgOoR"
+      "timestamp": "2026-08-01T00:38:23.939867+02:00",
+      "artist": "DJ Jason",
+      "title": "DJ Jason in the mix 74.2",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:50.786668+02:00",
-      "artist": "DJ Jason",
-      "title": "DJ Jason in the mix 74.1",
-      "result": "fallback_match",
-      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
-    }
-  ],
-  "added_tracks": [
-    {
-      "timestamp": "2026-07-31T23:30:49.994794+02:00",
-      "time": "20:30",
-      "artist": "DJ V-nyl",
-      "title": "DJ V-nyl in the mix 88.2",
-      "uri": "spotify:track:1Jq7VmkrvMxGphj0YUgOoR"
+      "timestamp": "2026-08-01T00:38:24.255448+02:00",
+      "artist": "The Ultimate Seduction",
+      "title": "House Nation",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:51.077020+02:00",
-      "time": "21:00",
-      "artist": "DJ Jason",
-      "title": "DJ Jason in the mix 74.1",
-      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
+      "timestamp": "2026-08-01T00:38:24.582923+02:00",
+      "artist": "Coone",
+      "title": "Hardcore Vibes",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:24.879070+02:00",
+      "artist": "Toxic Two",
+      "title": "Rave Generator",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:25.202846+02:00",
+      "artist": "La Bush Team",
+      "title": "The Temple Of House (Marino Stephano Club Mix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:25.532452+02:00",
+      "artist": "Manu Kenton",
+      "title": "Afrodisiak",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:25.845320+02:00",
+      "artist": "Kristine W.",
+      "title": "Feel What You Want",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:26.159264+02:00",
+      "artist": "Benjamin Bates",
+      "title": "Whole",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:26.467579+02:00",
+      "artist": "Krizz & Shah",
+      "title": "Space",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:26.853611+02:00",
+      "artist": "Party Freaks",
+      "title": "Handwork",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:27.171860+02:00",
+      "artist": "Synap",
+      "title": "6 - Logic Beat",
+      "result": "no_match"
     }
   ],
-  "skipped_tracks": [],
+  "added_tracks": [],
+  "skipped_tracks": [
+    {
+      "timestamp": "2026-08-01T00:38:23.940869+02:00",
+      "artist": "DJ Jason",
+      "title": "DJ Jason in the mix 74.2",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:24.256609+02:00",
+      "artist": "The Ultimate Seduction",
+      "title": "House Nation",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:24.584289+02:00",
+      "artist": "Coone",
+      "title": "Hardcore Vibes",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:24.880039+02:00",
+      "artist": "Toxic Two",
+      "title": "Rave Generator",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:25.204128+02:00",
+      "artist": "La Bush Team",
+      "title": "The Temple Of House (Marino Stephano Club Mix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:25.533653+02:00",
+      "artist": "Manu Kenton",
+      "title": "Afrodisiak",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:25.846388+02:00",
+      "artist": "Kristine W.",
+      "title": "Feel What You Want",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:26.160491+02:00",
+      "artist": "Benjamin Bates",
+      "title": "Whole",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:26.468794+02:00",
+      "artist": "Krizz & Shah",
+      "title": "Space",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:26.854644+02:00",
+      "artist": "Party Freaks",
+      "title": "Handwork",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:27.173148+02:00",
+      "artist": "Synap",
+      "title": "6 - Logic Beat",
+      "reason": "spotify_not_found"
+    }
+  ],
   "errors": []
 }

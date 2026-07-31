@@ -1,179 +1,155 @@
 {
-  "timestamp": "2026-07-31T23:31:01.906261+02:00",
+  "timestamp": "2026-08-01T00:38:32.948800+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T23:30:52.654401+02:00",
-      "artist": "Marie Vaunt",
-      "title": "That Acid",
-      "result": "primary_match",
-      "uri": "spotify:track:5qYT2yz53B2yb5wK7f4goK"
+      "timestamp": "2026-08-01T00:38:29.376202+02:00",
+      "artist": "Astrix",
+      "title": "Coolio (Darwish Remix)",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:53.388230+02:00",
-      "artist": "Reinier Zonneveld & Miro",
-      "title": "Shining (Reinier Zonneveld Filth On Acid Remix)",
-      "result": "primary_match",
-      "uri": "spotify:track:4Sq8VGSGRbkAHxpkMKId6B"
+      "timestamp": "2026-08-01T00:38:29.751780+02:00",
+      "artist": "VanNood & Dew & Ashes",
+      "title": "Arrival",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:54.506998+02:00",
-      "artist": "Age Of Love",
-      "title": "The Age Of Love (Charlotte de Witte & Enrico Sangiuliano Remix - Radio Edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:6R84ZlQF7gGkPB6o3GLZXB"
+      "timestamp": "2026-08-01T00:38:30.046719+02:00",
+      "artist": "Pan-Pot",
+      "title": "Funke",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:55.146066+02:00",
-      "artist": "ANNA",
-      "title": "Dimensions",
-      "result": "primary_match",
-      "uri": "spotify:track:0LRSjrfUQaq0d1Mcg3RqvN"
+      "timestamp": "2026-08-01T00:38:30.356270+02:00",
+      "artist": "Nikolauss",
+      "title": "Follow the Path",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:56.070332+02:00",
-      "artist": "Mateo! & NoNameLeft",
-      "title": "Jorawalo (Original Mix)",
-      "result": "fallback_match",
-      "uri": "spotify:track:6iVfu7ZE1FxcrOCTDoiInR"
+      "timestamp": "2026-08-01T00:38:30.650809+02:00",
+      "artist": "Spektre & Juliet Fox",
+      "title": "Spektre & Juliet Fox - Thinking About You",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:56.706645+02:00",
-      "artist": "Flour",
-      "title": "Visitors",
-      "result": "primary_match",
-      "uri": "spotify:track:1IITI9Nvrx16l1xHPGFVAT"
+      "timestamp": "2026-08-01T00:38:30.962059+02:00",
+      "artist": "Beico & Beico & Mt93",
+      "title": "Let There Be Dark",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:57.692992+02:00",
-      "artist": "Kebin Van Reeken",
-      "title": "Capsule (Original Mix)",
-      "result": "fallback_match",
-      "uri": "spotify:track:2wTCIV460U5vlIDsIwTR41"
+      "timestamp": "2026-08-01T00:38:31.280360+02:00",
+      "artist": "dubspeeka",
+      "title": "Mod 3 (Hardspace Mix)",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:58.425684+02:00",
-      "artist": "Joyhauser",
-      "title": "Elements",
-      "result": "primary_match",
-      "uri": "spotify:track:5F0jX0RsLAJ06Hu3oLbA2i"
+      "timestamp": "2026-08-01T00:38:31.613010+02:00",
+      "artist": "Charlotte de Witte & Amelie Lens",
+      "title": "One Mind",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:59.327639+02:00",
-      "artist": "Julian Jewell",
-      "title": "Mars",
-      "result": "fallback_match",
-      "uri": "spotify:track:2stYEICPpP84tNkhVBUobN"
+      "timestamp": "2026-08-01T00:38:31.921513+02:00",
+      "artist": "Rdlf",
+      "title": "Venom (Original Mix)",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:59.922145+02:00",
-      "artist": "Belocca & A*S*Y*S",
-      "title": "Under Pressure",
-      "result": "primary_match",
-      "uri": "spotify:track:0M07XMvl0ylY9VVt69LsJu"
+      "timestamp": "2026-08-01T00:38:32.233537+02:00",
+      "artist": "Twins Project",
+      "title": "Bass in Your Face (Space 92 Remix)",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:31:00.685752+02:00",
-      "artist": "Enrico Sangiuliano & Charlotte De Witte",
-      "title": "Reflection",
-      "result": "primary_match",
-      "uri": "spotify:track:21WIoAisDlLyEsRAZX35CT"
+      "timestamp": "2026-08-01T00:38:32.540574+02:00",
+      "artist": "VENTUR",
+      "title": "Let It Kick",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:31:01.608303+02:00",
-      "artist": "Adam Beyer & Green Velvet & Layton Giordani",
-      "title": "Space Date / Rome Future (Space Date (Original Mix))",
-      "result": "fallback_match",
-      "uri": "spotify:track:6Z7g4cGUd0qpAdaY1jadz4"
+      "timestamp": "2026-08-01T00:38:32.846286+02:00",
+      "artist": "Liquid Soul",
+      "title": "Crazy People (Victor Ruiz Remix)",
+      "result": "no_match"
     }
   ],
-  "added_tracks": [
+  "added_tracks": [],
+  "skipped_tracks": [
     {
-      "timestamp": "2026-07-31T23:30:52.899578+02:00",
-      "time": "20:11",
-      "artist": "Marie Vaunt",
-      "title": "That Acid",
-      "uri": "spotify:track:5qYT2yz53B2yb5wK7f4goK"
+      "timestamp": "2026-08-01T00:38:29.377458+02:00",
+      "artist": "Astrix",
+      "title": "Coolio (Darwish Remix)",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:53.703664+02:00",
-      "time": "20:14",
-      "artist": "Reinier Zonneveld & Miro",
-      "title": "Shining (Reinier Zonneveld Filth On Acid Remix)",
-      "uri": "spotify:track:4Sq8VGSGRbkAHxpkMKId6B"
+      "timestamp": "2026-08-01T00:38:29.752906+02:00",
+      "artist": "VanNood & Dew & Ashes",
+      "title": "Arrival",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:54.726392+02:00",
-      "time": "20:19",
-      "artist": "Age Of Love",
-      "title": "The Age Of Love (Charlotte de Witte & Enrico Sangiuliano Remix - Radio Edit)",
-      "uri": "spotify:track:6R84ZlQF7gGkPB6o3GLZXB"
+      "timestamp": "2026-08-01T00:38:30.047881+02:00",
+      "artist": "Pan-Pot",
+      "title": "Funke",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:55.323937+02:00",
-      "time": "20:29",
-      "artist": "ANNA",
-      "title": "Dimensions",
-      "uri": "spotify:track:0LRSjrfUQaq0d1Mcg3RqvN"
+      "timestamp": "2026-08-01T00:38:30.357497+02:00",
+      "artist": "Nikolauss",
+      "title": "Follow the Path",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:56.330019+02:00",
-      "time": "20:35",
-      "artist": "Mateo! & NoNameLeft",
-      "title": "Jorawalo (Original Mix)",
-      "uri": "spotify:track:6iVfu7ZE1FxcrOCTDoiInR"
+      "timestamp": "2026-08-01T00:38:30.652100+02:00",
+      "artist": "Spektre & Juliet Fox",
+      "title": "Spektre & Juliet Fox - Thinking About You",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:56.920224+02:00",
-      "time": "20:40",
-      "artist": "Flour",
-      "title": "Visitors",
-      "uri": "spotify:track:1IITI9Nvrx16l1xHPGFVAT"
+      "timestamp": "2026-08-01T00:38:30.963301+02:00",
+      "artist": "Beico & Beico & Mt93",
+      "title": "Let There Be Dark",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:57.995880+02:00",
-      "time": "20:45",
-      "artist": "Kebin Van Reeken",
-      "title": "Capsule (Original Mix)",
-      "uri": "spotify:track:2wTCIV460U5vlIDsIwTR41"
+      "timestamp": "2026-08-01T00:38:31.281439+02:00",
+      "artist": "dubspeeka",
+      "title": "Mod 3 (Hardspace Mix)",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:58.601491+02:00",
-      "time": "20:53",
-      "artist": "Joyhauser",
-      "title": "Elements",
-      "uri": "spotify:track:5F0jX0RsLAJ06Hu3oLbA2i"
+      "timestamp": "2026-08-01T00:38:31.614617+02:00",
+      "artist": "Charlotte de Witte & Amelie Lens",
+      "title": "One Mind",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:59.514882+02:00",
-      "time": "21:00",
-      "artist": "Julian Jewell",
-      "title": "Mars",
-      "uri": "spotify:track:2stYEICPpP84tNkhVBUobN"
+      "timestamp": "2026-08-01T00:38:31.922710+02:00",
+      "artist": "Rdlf",
+      "title": "Venom (Original Mix)",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:31:00.190209+02:00",
-      "time": "21:06",
-      "artist": "Belocca & A*S*Y*S",
-      "title": "Under Pressure",
-      "uri": "spotify:track:0M07XMvl0ylY9VVt69LsJu"
+      "timestamp": "2026-08-01T00:38:32.234966+02:00",
+      "artist": "Twins Project",
+      "title": "Bass in Your Face (Space 92 Remix)",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:31:00.885438+02:00",
-      "time": "21:12",
-      "artist": "Enrico Sangiuliano & Charlotte De Witte",
-      "title": "Reflection",
-      "uri": "spotify:track:21WIoAisDlLyEsRAZX35CT"
+      "timestamp": "2026-08-01T00:38:32.541869+02:00",
+      "artist": "VENTUR",
+      "title": "Let It Kick",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:31:01.805016+02:00",
-      "time": "21:19",
-      "artist": "Adam Beyer & Green Velvet & Layton Giordani",
-      "title": "Space Date / Rome Future (Space Date (Original Mix))",
-      "uri": "spotify:track:6Z7g4cGUd0qpAdaY1jadz4"
+      "timestamp": "2026-08-01T00:38:32.847521+02:00",
+      "artist": "Liquid Soul",
+      "title": "Crazy People (Victor Ruiz Remix)",
+      "reason": "spotify_not_found"
     }
   ],
-  "skipped_tracks": [],
   "errors": []
 }

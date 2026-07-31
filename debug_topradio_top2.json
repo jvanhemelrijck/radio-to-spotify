@@ -1,165 +1,155 @@
 {
-  "timestamp": "2026-07-31T23:30:38.318275+02:00",
+  "timestamp": "2026-08-01T00:38:16.826385+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T23:30:30.281106+02:00",
-      "artist": "Rampa & Adam Port & &ME & Boys Noize & Vinson & Keinemusik",
-      "title": "Crazy for It",
-      "result": "primary_match",
-      "uri": "spotify:track:0nZUQdt97RJ429I0FuAO2r"
+      "timestamp": "2026-08-01T00:38:13.262736+02:00",
+      "artist": "Fairmont",
+      "title": "Gazebo",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:31.028238+02:00",
-      "artist": "Joe Smooth",
-      "title": "Promised Land",
-      "result": "primary_match",
-      "uri": "spotify:track:796T2ROxTNibXRjVhjSzCa"
+      "timestamp": "2026-08-01T00:38:13.576033+02:00",
+      "artist": "Wamdue Project",
+      "title": "King Of My Castle",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:31.703782+02:00",
-      "artist": "Disclosure & Sam Smith",
-      "title": "Latch",
-      "result": "primary_match",
-      "uri": "spotify:track:51ODNNDZm21HU7wI7cccRr"
+      "timestamp": "2026-08-01T00:38:13.883594+02:00",
+      "artist": "FISHER & AATIG",
+      "title": "Take It Off",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:32.551762+02:00",
-      "artist": "James Hype",
-      "title": "Lose Control",
-      "result": "primary_match",
-      "uri": "spotify:track:3DLWVhaowApIGw1JnJj6GS"
+      "timestamp": "2026-08-01T00:38:14.205144+02:00",
+      "artist": "Oxia",
+      "title": "Domino",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:33.177735+02:00",
-      "artist": "Roger Sanchez",
-      "title": "Another Chance",
-      "result": "primary_match",
-      "uri": "spotify:track:0EoGXXi91KSqAIY7SSgizW"
+      "timestamp": "2026-08-01T00:38:14.574857+02:00",
+      "artist": "Harry Hayes",
+      "title": "I Did You Wrong",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:33.833473+02:00",
-      "artist": "Silva Bumpa",
-      "title": "Doin' It",
-      "result": "primary_match",
-      "uri": "spotify:track:4bdbgZDx6LkHTNyy5PZW9h"
+      "timestamp": "2026-08-01T00:38:14.873779+02:00",
+      "artist": "KC Lights",
+      "title": "Girl",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:34.546273+02:00",
-      "artist": "Maxim Lany",
-      "title": "Renaissance",
-      "result": "primary_match",
-      "uri": "spotify:track:54BRPq80jxvZMDYLZKd21s"
+      "timestamp": "2026-08-01T00:38:15.188302+02:00",
+      "artist": "Prince",
+      "title": "When Doves Cry (Freemasons Remix)",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:35.610717+02:00",
-      "artist": "Oscar And The Wolf",
-      "title": "Strange Entity (Beyron Remix)",
-      "result": "fallback_match",
-      "uri": "spotify:track:3TuITweXB29YB1Uo9O4KEZ"
+      "timestamp": "2026-08-01T00:38:15.486788+02:00",
+      "artist": "DJ Hyperactive",
+      "title": "Wide Open",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:36.431830+02:00",
-      "artist": "Hannah Laing & HVRR",
-      "title": "Party All The Time",
-      "result": "primary_match",
-      "uri": "spotify:track:49iD1q5Z58aEDqCemEXpS1"
+      "timestamp": "2026-08-01T00:38:15.811611+02:00",
+      "artist": "The Chainsmokers & Kim Petras",
+      "title": "Don't Lie",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:37.153498+02:00",
-      "artist": "Deadmau5",
-      "title": "Faxing Berlin",
-      "result": "primary_match",
-      "uri": "spotify:track:1MJ0WXFroNxA9q2qFmh2E7"
+      "timestamp": "2026-08-01T00:38:16.112855+02:00",
+      "artist": "Alan Braxe & Fred Falke",
+      "title": "Intro",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:37.901659+02:00",
-      "artist": "Jack Back",
-      "title": "(It Happens) Sometimes",
-      "result": "primary_match",
-      "uri": "spotify:track:4psxV3oAIDBXKL2oS9KcFq"
+      "timestamp": "2026-08-01T00:38:16.410602+02:00",
+      "artist": "Pete Heller",
+      "title": "Big Love",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:16.723886+02:00",
+      "artist": "Zerb & Sofiya Nzau",
+      "title": "Mwaki (Tiesto's VIP Mix)",
+      "result": "no_match"
     }
   ],
-  "added_tracks": [
+  "added_tracks": [],
+  "skipped_tracks": [
     {
-      "timestamp": "2026-07-31T23:30:30.610285+02:00",
-      "time": "20:08",
-      "artist": "Rampa & Adam Port & &ME & Boys Noize & Vinson & Keinemusik",
-      "title": "Crazy for It",
-      "uri": "spotify:track:0nZUQdt97RJ429I0FuAO2r"
+      "timestamp": "2026-08-01T00:38:13.264181+02:00",
+      "artist": "Fairmont",
+      "title": "Gazebo",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:31.234989+02:00",
-      "time": "20:12",
-      "artist": "Joe Smooth",
-      "title": "Promised Land",
-      "uri": "spotify:track:796T2ROxTNibXRjVhjSzCa"
+      "timestamp": "2026-08-01T00:38:13.577198+02:00",
+      "artist": "Wamdue Project",
+      "title": "King Of My Castle",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:31.922449+02:00",
-      "time": "20:17",
-      "artist": "Disclosure & Sam Smith",
-      "title": "Latch",
-      "uri": "spotify:track:51ODNNDZm21HU7wI7cccRr"
+      "timestamp": "2026-08-01T00:38:13.884743+02:00",
+      "artist": "FISHER & AATIG",
+      "title": "Take It Off",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:32.752968+02:00",
-      "time": "20:27",
-      "artist": "James Hype",
-      "title": "Lose Control",
-      "uri": "spotify:track:3DLWVhaowApIGw1JnJj6GS"
+      "timestamp": "2026-08-01T00:38:14.206015+02:00",
+      "artist": "Oxia",
+      "title": "Domino",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:33.393065+02:00",
-      "time": "20:33",
-      "artist": "Roger Sanchez",
-      "title": "Another Chance",
-      "uri": "spotify:track:0EoGXXi91KSqAIY7SSgizW"
+      "timestamp": "2026-08-01T00:38:14.575706+02:00",
+      "artist": "Harry Hayes",
+      "title": "I Did You Wrong",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:34.033144+02:00",
-      "time": "20:41",
-      "artist": "Silva Bumpa",
-      "title": "Doin' It",
-      "uri": "spotify:track:4bdbgZDx6LkHTNyy5PZW9h"
+      "timestamp": "2026-08-01T00:38:14.874639+02:00",
+      "artist": "KC Lights",
+      "title": "Girl",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:34.774411+02:00",
-      "time": "20:45",
-      "artist": "Maxim Lany",
-      "title": "Renaissance",
-      "uri": "spotify:track:54BRPq80jxvZMDYLZKd21s"
+      "timestamp": "2026-08-01T00:38:15.189720+02:00",
+      "artist": "Prince",
+      "title": "When Doves Cry (Freemasons Remix)",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:35.826996+02:00",
-      "time": "20:52",
-      "artist": "Oscar And The Wolf",
-      "title": "Strange Entity (Beyron Remix)",
-      "uri": "spotify:track:3TuITweXB29YB1Uo9O4KEZ"
+      "timestamp": "2026-08-01T00:38:15.488259+02:00",
+      "artist": "DJ Hyperactive",
+      "title": "Wide Open",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:36.702877+02:00",
-      "time": "21:11",
-      "artist": "Hannah Laing & HVRR",
-      "title": "Party All The Time",
-      "uri": "spotify:track:49iD1q5Z58aEDqCemEXpS1"
+      "timestamp": "2026-08-01T00:38:15.812825+02:00",
+      "artist": "The Chainsmokers & Kim Petras",
+      "title": "Don't Lie",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:37.370114+02:00",
-      "time": "21:15",
-      "artist": "Deadmau5",
-      "title": "Faxing Berlin",
-      "uri": "spotify:track:1MJ0WXFroNxA9q2qFmh2E7"
+      "timestamp": "2026-08-01T00:38:16.113693+02:00",
+      "artist": "Alan Braxe & Fred Falke",
+      "title": "Intro",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:38.217210+02:00",
-      "time": "21:21",
-      "artist": "Jack Back",
-      "title": "(It Happens) Sometimes",
-      "uri": "spotify:track:4psxV3oAIDBXKL2oS9KcFq"
+      "timestamp": "2026-08-01T00:38:16.411724+02:00",
+      "artist": "Pete Heller",
+      "title": "Big Love",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T00:38:16.725106+02:00",
+      "artist": "Zerb & Sofiya Nzau",
+      "title": "Mwaki (Tiesto's VIP Mix)",
+      "reason": "spotify_not_found"
     }
   ],
-  "skipped_tracks": [],
   "errors": []
 }

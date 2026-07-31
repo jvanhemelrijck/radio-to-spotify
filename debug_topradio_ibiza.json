@@ -1,165 +1,107 @@
 {
-  "timestamp": "2026-07-31T23:30:47.973971+02:00",
+  "timestamp": "2026-08-01T00:38:21.660834+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T23:30:39.795630+02:00",
-      "artist": "Gadjo & Alexandra Prince",
-      "title": "So Many Times",
-      "result": "primary_match",
-      "uri": "spotify:track:5pBcAiIOgK12dxBSpKjulg"
+      "timestamp": "2026-08-01T00:38:19.027911+02:00",
+      "artist": "Afro Medusa",
+      "title": "Pasilda (Knee Deep Mix)",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:40.384345+02:00",
-      "artist": "Roger Sanchez",
-      "title": "Another Chance",
-      "result": "primary_match",
-      "uri": "spotify:track:0EoGXXi91KSqAIY7SSgizW"
+      "timestamp": "2026-08-01T00:38:19.352638+02:00",
+      "artist": "The Bausa",
+      "title": "Magnetic",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:41.113704+02:00",
-      "artist": "Tez Cadey",
-      "title": "Seve",
-      "result": "primary_match",
-      "uri": "spotify:track:6UqRGwjwYL0stXbaodTxwo"
+      "timestamp": "2026-08-01T00:38:19.661002+02:00",
+      "artist": "Karim Naas & R.A.E",
+      "title": "LUV IT (edit)",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:41.873926+02:00",
-      "artist": "Sidekick",
-      "title": "Deep Fear",
-      "result": "primary_match",
-      "uri": "spotify:track:1ltUCO9rSXPYDaNvqkm8PS"
+      "timestamp": "2026-08-01T00:38:19.977588+02:00",
+      "artist": "Alok & me n ü & Ten Fé",
+      "title": "Superrich",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:42.923849+02:00",
-      "artist": "Mkaya",
-      "title": "Gbon",
-      "result": "primary_match",
-      "uri": "spotify:track:4kyCZlgiGO5l3JjptAxX6K"
+      "timestamp": "2026-08-01T00:38:20.516257+02:00",
+      "artist": "Shimza & AR/CO & Kasango",
+      "title": "Fire Fire",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:43.630319+02:00",
-      "artist": "Peggy Gou",
-      "title": "It Makes You Forget (Itgehane)",
-      "result": "primary_match",
-      "uri": "spotify:track:1GZJu6ciZ55S8Kp1s8Z5ex"
+      "timestamp": "2026-08-01T00:38:20.814713+02:00",
+      "artist": "Kings Of Tomorrow",
+      "title": "Finally",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:44.260704+02:00",
-      "artist": "CamelPhat & Cristoph",
-      "title": "Breathe",
-      "result": "primary_match",
-      "uri": "spotify:track:6TR0FGw4zhlGbQALN065AI"
+      "timestamp": "2026-08-01T00:38:21.260417+02:00",
+      "artist": "Tech It Deep",
+      "title": "Maria Maria",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T23:30:44.984035+02:00",
-      "artist": "Mr. Belt & Wezol & RUZE",
-      "title": "Ain't Nobody",
-      "result": "primary_match",
-      "uri": "spotify:track:2gnEndVbpPiaSAn2gEA0WH"
-    },
-    {
-      "timestamp": "2026-07-31T23:30:45.880438+02:00",
-      "artist": "Alex Wann & Route 94 & Jess Glynne",
-      "title": "My Love",
-      "result": "primary_match",
-      "uri": "spotify:track:2nljjiWhzVIugb5vgEMQQk"
-    },
-    {
-      "timestamp": "2026-07-31T23:30:46.626630+02:00",
-      "artist": "Superfunk & Holseek & Ron Carroll",
-      "title": "Lucky Star",
-      "result": "primary_match",
-      "uri": "spotify:track:2IMYd9xzr2jJ6GOpYcmJ7Q"
-    },
-    {
-      "timestamp": "2026-07-31T23:30:47.647956+02:00",
-      "artist": "Emanuele Esposito & Gianni Romano",
-      "title": "It's Not Right (feat. Helen Tesfazghi)",
-      "result": "fallback_match",
-      "uri": "spotify:track:74q2WqZmVGjDDDT1e3CQ7t"
+      "timestamp": "2026-08-01T00:38:21.558362+02:00",
+      "artist": "Arno Cost",
+      "title": "Magenta",
+      "result": "no_match"
     }
   ],
-  "added_tracks": [
+  "added_tracks": [],
+  "skipped_tracks": [
     {
-      "timestamp": "2026-07-31T23:30:40.006435+02:00",
-      "time": "20:07",
-      "artist": "Gadjo & Alexandra Prince",
-      "title": "So Many Times",
-      "uri": "spotify:track:5pBcAiIOgK12dxBSpKjulg"
+      "timestamp": "2026-08-01T00:38:19.029240+02:00",
+      "artist": "Afro Medusa",
+      "title": "Pasilda (Knee Deep Mix)",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:40.620370+02:00",
-      "time": "20:16",
-      "artist": "Roger Sanchez",
-      "title": "Another Chance",
-      "uri": "spotify:track:0EoGXXi91KSqAIY7SSgizW"
+      "timestamp": "2026-08-01T00:38:19.353566+02:00",
+      "artist": "The Bausa",
+      "title": "Magnetic",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:41.321754+02:00",
-      "time": "20:22",
-      "artist": "Tez Cadey",
-      "title": "Seve",
-      "uri": "spotify:track:6UqRGwjwYL0stXbaodTxwo"
+      "timestamp": "2026-08-01T00:38:19.662308+02:00",
+      "artist": "Karim Naas & R.A.E",
+      "title": "LUV IT (edit)",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:42.256690+02:00",
-      "time": "20:30",
-      "artist": "Sidekick",
-      "title": "Deep Fear",
-      "uri": "spotify:track:1ltUCO9rSXPYDaNvqkm8PS"
+      "timestamp": "2026-08-01T00:38:19.978829+02:00",
+      "artist": "Alok & me n ü & Ten Fé",
+      "title": "Superrich",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:43.161276+02:00",
-      "time": "20:39",
-      "artist": "Mkaya",
-      "title": "Gbon",
-      "uri": "spotify:track:4kyCZlgiGO5l3JjptAxX6K"
+      "timestamp": "2026-08-01T00:38:20.518042+02:00",
+      "artist": "Shimza & AR/CO & Kasango",
+      "title": "Fire Fire",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:43.864392+02:00",
-      "time": "20:41",
-      "artist": "Peggy Gou",
-      "title": "It Makes You Forget (Itgehane)",
-      "uri": "spotify:track:1GZJu6ciZ55S8Kp1s8Z5ex"
+      "timestamp": "2026-08-01T00:38:20.815885+02:00",
+      "artist": "Kings Of Tomorrow",
+      "title": "Finally",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:44.485139+02:00",
-      "time": "20:51",
-      "artist": "CamelPhat & Cristoph",
-      "title": "Breathe",
-      "uri": "spotify:track:6TR0FGw4zhlGbQALN065AI"
+      "timestamp": "2026-08-01T00:38:21.261461+02:00",
+      "artist": "Tech It Deep",
+      "title": "Maria Maria",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T23:30:45.217171+02:00",
-      "time": "20:54",
-      "artist": "Mr. Belt & Wezol & RUZE",
-      "title": "Ain't Nobody",
-      "uri": "spotify:track:2gnEndVbpPiaSAn2gEA0WH"
-    },
-    {
-      "timestamp": "2026-07-31T23:30:46.175469+02:00",
-      "time": "21:09",
-      "artist": "Alex Wann & Route 94 & Jess Glynne",
-      "title": "My Love",
-      "uri": "spotify:track:2nljjiWhzVIugb5vgEMQQk"
-    },
-    {
-      "timestamp": "2026-07-31T23:30:46.879833+02:00",
-      "time": "21:20",
-      "artist": "Superfunk & Holseek & Ron Carroll",
-      "title": "Lucky Star",
-      "uri": "spotify:track:2IMYd9xzr2jJ6GOpYcmJ7Q"
-    },
-    {
-      "timestamp": "2026-07-31T23:30:47.872590+02:00",
-      "time": "21:26",
-      "artist": "Emanuele Esposito & Gianni Romano",
-      "title": "It's Not Right (feat. Helen Tesfazghi)",
-      "uri": "spotify:track:74q2WqZmVGjDDDT1e3CQ7t"
+      "timestamp": "2026-08-01T00:38:21.559499+02:00",
+      "artist": "Arno Cost",
+      "title": "Magenta",
+      "reason": "spotify_not_found"
     }
   ],
-  "skipped_tracks": [],
   "errors": []
 }
