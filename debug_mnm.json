@@ -1,581 +1,454 @@
 {
-  "timestamp": "2026-07-31T06:44:59.283776+02:00",
+  "timestamp": "2026-07-31T09:39:03.417191+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-07-31T06:44:39.949633+02:00",
-      "artist": "Alesso & Onerepublic",
-      "title": "In Your Eyes",
-      "time": "03:18"
+      "timestamp": "2026-07-31T09:38:52.411281+02:00",
+      "artist": "Max & Andy Grammer",
+      "title": "The Thing I Love",
+      "time": "06:55"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949654+02:00",
-      "artist": "Angèle",
-      "title": "Balance Ton Quoi",
-      "time": "03:22"
+      "timestamp": "2026-07-31T09:38:52.411290+02:00",
+      "artist": "Meduza & James Carter Feat. Elley Duhé & Fast Boy",
+      "title": "Bad Memories",
+      "time": "06:58"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949658+02:00",
-      "artist": "Bebe Rexha & Faithless",
-      "title": "New Religion",
-      "time": "03:25"
+      "timestamp": "2026-07-31T09:38:52.411294+02:00",
+      "artist": "Anotr Feat. 54 Ultra",
+      "title": "Talk To You",
+      "time": "07:03"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949828+02:00",
-      "artist": "Cyril",
-      "title": "Stumblin' In",
-      "time": "04:03"
+      "timestamp": "2026-07-31T09:38:52.411364+02:00",
+      "artist": "Camila Cabello Feat. Young Thug",
+      "title": "Havana",
+      "time": "07:35"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949844+02:00",
-      "artist": "Anyma & Ellie Goulding",
-      "title": "Hypnotized",
-      "time": "04:44"
+      "timestamp": "2026-07-31T09:38:52.411367+02:00",
+      "artist": "Jonas Blue & Malive",
+      "title": "Edge Of Desire",
+      "time": "07:40"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949853+02:00",
-      "artist": "Raye",
-      "title": "Where Is My Husband!",
-      "time": "05:19"
+      "timestamp": "2026-07-31T09:38:52.411370+02:00",
+      "artist": "Clouseau",
+      "title": "En Dans",
+      "time": "07:43"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949855+02:00",
-      "artist": "Dean Lewis",
-      "title": "Be Alright",
-      "time": "05:22"
+      "timestamp": "2026-07-31T09:38:52.411372+02:00",
+      "artist": "Coldplay",
+      "title": "Hymn For The Weekend",
+      "time": "07:47"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949857+02:00",
+      "timestamp": "2026-07-31T09:38:52.411375+02:00",
+      "artist": "Topic & Becky G",
+      "title": "Sorry Papi",
+      "time": "07:51"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:52.411380+02:00",
+      "artist": "Swedish House Mafia",
+      "title": "Wait So Long",
+      "time": "08:04"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:52.411382+02:00",
+      "artist": "Sombr",
+      "title": "Homewrecker",
+      "time": "08:09"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:52.411385+02:00",
+      "artist": "Nelly Furtado Feat. Timbaland",
+      "title": "Promiscuous",
+      "time": "08:12"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:52.411387+02:00",
+      "artist": "Jennifer Lopez & David Guetta",
+      "title": "Save Me Tonight",
+      "time": "08:19"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:52.411389+02:00",
+      "artist": "Ed Sheeran",
+      "title": "Azizam",
+      "time": "08:25"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:52.411391+02:00",
+      "artist": "Shakira X Burna Boy",
+      "title": "Dai Dai",
+      "time": "08:29"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:52.411394+02:00",
+      "artist": "Martin Garrix & U2",
+      "title": "Fireflies",
+      "time": "08:36"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:52.411396+02:00",
+      "artist": "Lady Gaga Feat. Colby O'donis",
+      "title": "Just Dance",
+      "time": "08:42"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:52.411401+02:00",
+      "artist": "Shakira X Burna Boy",
+      "title": "Dai Dai",
+      "time": "08:29"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:52.411403+02:00",
+      "artist": "Martin Garrix & U2",
+      "title": "Fireflies",
+      "time": "08:36"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:52.411405+02:00",
+      "artist": "Lady Gaga Feat. Colby O'donis",
+      "title": "Just Dance",
+      "time": "08:42"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:52.411408+02:00",
+      "artist": "Teddy Swims",
+      "title": "Mr. Know It All",
+      "time": "08:47"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:52.411410+02:00",
+      "artist": "Justin Bieber Feat. Nicki Minaj",
+      "title": "Beauty And A Beat",
+      "time": "08:50"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:52.411413+02:00",
       "artist": "Kris Kross Amsterdam, Luísa Sonza & Willy William",
       "title": "Big Hit - My Oh My",
-      "time": "05:25"
+      "time": "08:56"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949862+02:00",
-      "artist": "Laura Tesoro",
-      "title": "Plastic Paradise",
-      "time": "05:57"
+      "timestamp": "2026-07-31T09:38:52.411415+02:00",
+      "artist": "Ofenbach",
+      "title": "Miles Away",
+      "time": "09:02"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949864+02:00",
-      "artist": "Rosé & Bruno Mars",
-      "title": "Apt.",
-      "time": "06:02"
+      "timestamp": "2026-07-31T09:38:52.411417+02:00",
+      "artist": "Roxy Dekker",
+      "title": "Sugardaddy",
+      "time": "09:08"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949865+02:00",
-      "artist": "Henri Pfr",
-      "title": "Sola",
-      "time": "06:05"
+      "timestamp": "2026-07-31T09:38:52.411420+02:00",
+      "artist": "Damiano David",
+      "title": "Born With A Broken Heart",
+      "time": "09:10"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949925+02:00",
-      "artist": "Laura Tesoro",
-      "title": "Plastic Paradise",
-      "time": "05:57"
+      "timestamp": "2026-07-31T09:38:52.411422+02:00",
+      "artist": "Sienna Spiro",
+      "title": "Material Lover",
+      "time": "09:15"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949928+02:00",
-      "artist": "Rosé & Bruno Mars",
-      "title": "Apt.",
-      "time": "06:02"
+      "timestamp": "2026-07-31T09:38:52.411494+02:00",
+      "artist": "Shakira X Burna Boy",
+      "title": "Dai Dai",
+      "time": "08:29"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949930+02:00",
-      "artist": "Henri Pfr",
-      "title": "Sola",
-      "time": "06:05"
+      "timestamp": "2026-07-31T09:38:52.411502+02:00",
+      "artist": "Martin Garrix & U2",
+      "title": "Fireflies",
+      "time": "08:36"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949932+02:00",
-      "artist": "Nelly And Kelly",
-      "title": "Dilemma",
-      "time": "06:08"
+      "timestamp": "2026-07-31T09:38:52.411506+02:00",
+      "artist": "Lady Gaga Feat. Colby O'donis",
+      "title": "Just Dance",
+      "time": "08:42"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949934+02:00",
-      "artist": "Zara Larsson",
-      "title": "Midnight Sun",
-      "time": "06:13"
+      "timestamp": "2026-07-31T09:38:52.411511+02:00",
+      "artist": "Teddy Swims",
+      "title": "Mr. Know It All",
+      "time": "08:47"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949936+02:00",
-      "artist": "Onerepublic",
-      "title": "Run",
-      "time": "06:15"
+      "timestamp": "2026-07-31T09:38:52.411515+02:00",
+      "artist": "Justin Bieber Feat. Nicki Minaj",
+      "title": "Beauty And A Beat",
+      "time": "08:50"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949938+02:00",
-      "artist": "Antoon",
-      "title": "De Enige",
-      "time": "06:18"
+      "timestamp": "2026-07-31T09:38:52.411520+02:00",
+      "artist": "Kris Kross Amsterdam, Luísa Sonza & Willy William",
+      "title": "Big Hit - My Oh My",
+      "time": "08:56"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949939+02:00",
-      "artist": "Pink",
-      "title": "Raise Your Glass",
-      "time": "06:22"
+      "timestamp": "2026-07-31T09:38:52.411524+02:00",
+      "artist": "Ofenbach",
+      "title": "Miles Away",
+      "time": "09:02"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949942+02:00",
-      "artist": "Angèle",
-      "title": "Bruxelles Je T'aime",
-      "time": "06:26"
+      "timestamp": "2026-07-31T09:38:52.411529+02:00",
+      "artist": "Roxy Dekker",
+      "title": "Sugardaddy",
+      "time": "09:08"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949943+02:00",
-      "artist": "Cameron Whitcomb",
-      "title": "Medusa",
-      "time": "06:29"
+      "timestamp": "2026-07-31T09:38:52.411566+02:00",
+      "artist": "Damiano David",
+      "title": "Born With A Broken Heart",
+      "time": "09:10"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949945+02:00",
-      "artist": "Nina Black Feat. Laud",
-      "title": "I Don't Know",
-      "time": "06:32"
+      "timestamp": "2026-07-31T09:38:52.411572+02:00",
+      "artist": "Sienna Spiro",
+      "title": "Material Lover",
+      "time": "09:15"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949947+02:00",
-      "artist": "Tlc",
-      "title": "No Scrubs",
-      "time": "06:34"
+      "timestamp": "2026-07-31T09:38:52.411576+02:00",
+      "artist": "Kamrad",
+      "title": "Be Mine",
+      "time": "09:19"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949949+02:00",
-      "artist": "Kygo Feat. Khalid & Gryffin",
-      "title": "Save My Love",
-      "time": "06:38"
+      "timestamp": "2026-07-31T09:38:52.411581+02:00",
+      "artist": "Rihanna Feat. Drake",
+      "title": "Work",
+      "time": "09:24"
     },
     {
-      "timestamp": "2026-07-31T06:44:39.949951+02:00",
-      "artist": "Marshmello Feat. Bastille",
-      "title": "Happier",
-      "time": "06:42"
+      "timestamp": "2026-07-31T09:38:52.411586+02:00",
+      "artist": "Bruno Mars",
+      "title": "On My Soul",
+      "time": "09:27"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:52.411590+02:00",
+      "artist": "Eurythmics",
+      "title": "Sweet Dreams (are Made Of This)",
+      "time": "09:30"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:52.411595+02:00",
+      "artist": "Clean Bandit Feat. Jess Glynne",
+      "title": "Rather Be",
+      "time": "09:35"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T06:44:40.398281+02:00",
-      "artist": "Rosé & Bruno Mars",
-      "title": "Apt.",
-      "result": "primary_match",
-      "uri": "spotify:track:4wJ5Qq0jBN4ajy7ouZIV1c"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:40.990109+02:00",
-      "artist": "Nelly And Kelly",
-      "title": "Dilemma",
-      "result": "primary_match",
-      "uri": "spotify:track:1dW4a1WgWvgbANkzHjqUL6"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:41.591869+02:00",
-      "artist": "Onerepublic",
-      "title": "Run",
-      "result": "primary_match",
-      "uri": "spotify:track:07fbDnkKdZGk1gLvknxrns"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:42.201136+02:00",
-      "artist": "Pink",
-      "title": "Raise Your Glass",
-      "result": "primary_match",
-      "uri": "spotify:track:1gv4xPanImH17bKZ9rOveR"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:42.737473+02:00",
-      "artist": "Angèle",
-      "title": "Bruxelles Je T'aime",
-      "result": "primary_match",
-      "uri": "spotify:track:4sOjKbpa7RLZVRNxcO26eb"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:43.387374+02:00",
-      "artist": "Cameron Whitcomb",
-      "title": "Medusa",
-      "result": "primary_match",
-      "uri": "spotify:track:7E47zOXHdx0Ob0Bu5GxCs6"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:43.999920+02:00",
-      "artist": "Tlc",
-      "title": "No Scrubs",
-      "result": "primary_match",
-      "uri": "spotify:track:65YUjU1RCMobliXwXtfpzA"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:44.918812+02:00",
-      "artist": "Marshmello Feat. Bastille",
-      "title": "Happier",
+      "timestamp": "2026-07-31T09:38:53.238052+02:00",
+      "artist": "Lady Gaga Feat. Colby O'donis",
+      "title": "Just Dance",
       "result": "fallback_match",
-      "uri": "spotify:track:7BqHUALzNBTanL6OvsqmC1"
+      "uri": "spotify:track:0k5fQFCsESZ9jrHXcVh0B4"
     },
     {
-      "timestamp": "2026-07-31T06:44:45.465833+02:00",
-      "artist": "Snow Patrol",
-      "title": "Just Say Yes",
+      "timestamp": "2026-07-31T09:38:54.186475+02:00",
+      "artist": "Justin Bieber Feat. Nicki Minaj",
+      "title": "Beauty And A Beat",
+      "result": "fallback_match",
+      "uri": "spotify:track:190jyVPHYjAqEaOGmMzdyk"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:55.154286+02:00",
+      "artist": "Rihanna Feat. Drake",
+      "title": "Work",
+      "result": "fallback_match",
+      "uri": "spotify:track:72TFWvU3wUYdUuxejTTIzt"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:55.833439+02:00",
+      "artist": "Eurythmics",
+      "title": "Sweet Dreams (are Made Of This)",
       "result": "primary_match",
-      "uri": "spotify:track:4k7P2LIQco8YCVbIZl1vZB"
+      "uri": "spotify:track:1TfqLAPs4K3s2rJMoCokcS"
     },
     {
-      "timestamp": "2026-07-31T06:44:46.078425+02:00",
-      "artist": "Cian Ducrot",
-      "title": "I'll Be Waiting",
+      "timestamp": "2026-07-31T09:38:56.749919+02:00",
+      "artist": "Pussycat Dolls Feat. Busta Rhymes",
+      "title": "Don't Cha",
+      "result": "fallback_match",
+      "uri": "spotify:track:0BxfFnk0YzONqvmrkO0QrB"
+    },
+    {
+      "timestamp": "2026-07-31T09:38:57.403117+02:00",
+      "artist": "Meduza & James Carter Feat. Elley Duhé & Fast Boy",
+      "title": "Bad Memories",
       "result": "primary_match",
-      "uri": "spotify:track:2nRaAETFbe39JVCFSVDkcc"
+      "uri": "spotify:track:3rb0tMq42WfggucPm0HHkA"
     },
     {
-      "timestamp": "2026-07-31T06:44:46.701368+02:00",
-      "artist": "Angèle",
-      "title": "Balance Ton Quoi",
+      "timestamp": "2026-07-31T09:38:58.010649+02:00",
+      "artist": "Anne-marie",
+      "title": "Ciao Adios",
       "result": "primary_match",
-      "uri": "spotify:track:2jX5c5RFp0A9E1GDsvGxIa"
+      "uri": "spotify:track:01BC4Xj5tfsfV8DLDrma7q"
     },
     {
-      "timestamp": "2026-07-31T06:44:47.399515+02:00",
-      "artist": "Shaboozey",
-      "title": "A Bar Song (tipsy)",
+      "timestamp": "2026-07-31T09:38:58.680959+02:00",
+      "artist": "Metejoor & Luna",
+      "title": "Stuk",
       "result": "primary_match",
-      "uri": "spotify:track:2FQrifJ1N335Ljm3TjTVVf"
+      "uri": "spotify:track:49BsomzPsrybT3lmKhyVNZ"
     },
     {
-      "timestamp": "2026-07-31T06:44:48.056889+02:00",
-      "artist": "Bon Jovi",
-      "title": "Livin' On A Prayer",
+      "timestamp": "2026-07-31T09:38:59.411238+02:00",
+      "artist": "Black Eyed Peas",
+      "title": "I Gotta Feeling",
       "result": "primary_match",
-      "uri": "spotify:track:37ZJ0p5Jm13JPevGcx4SkF"
+      "uri": "spotify:track:2H1047e0oMSj10dgp7p2VG"
     },
     {
-      "timestamp": "2026-07-31T06:44:48.741958+02:00",
-      "artist": "Kings Of Leon",
-      "title": "Use Somebody",
+      "timestamp": "2026-07-31T09:39:00.100117+02:00",
+      "artist": "Ariana Grande",
+      "title": "Petal",
       "result": "primary_match",
-      "uri": "spotify:track:5VGlqQANWDKJFl0MBG3sg2"
+      "uri": "spotify:track:70pVCVMGjmIWPbWXDwf11e"
     },
     {
-      "timestamp": "2026-07-31T06:44:49.526473+02:00",
-      "artist": "Regi Feat. Jake Reese & Ot",
-      "title": "Kom Wat Dichterbij",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:49.962568+02:00",
-      "artist": "Paul & Fritz Kalkbrenner",
-      "title": "Sky And Sand",
+      "timestamp": "2026-07-31T09:39:00.761861+02:00",
+      "artist": "Clouseau",
+      "title": "En Dans",
       "result": "primary_match",
-      "uri": "spotify:track:3ZSqMer9RLSglvi18bWXYV"
+      "uri": "spotify:track:0yqUysJdfdi7lPdFpsBRvh"
     },
     {
-      "timestamp": "2026-07-31T06:44:50.582304+02:00",
-      "artist": "Hozier",
-      "title": "Too Sweet",
+      "timestamp": "2026-07-31T09:39:01.478088+02:00",
+      "artist": "Coldplay",
+      "title": "Hymn For The Weekend",
       "result": "primary_match",
-      "uri": "spotify:track:3HMY0r2BAdpasXMY8rseR0"
+      "uri": "spotify:track:7iXr5Ke8gBteNYwNe0UENp"
     },
     {
-      "timestamp": "2026-07-31T06:44:51.212861+02:00",
-      "artist": "David Guetta & Sia",
-      "title": "Beautiful People",
-      "result": "primary_match",
-      "uri": "spotify:track:4TwEdnSiTPDR1vg1QZ5K8W"
+      "timestamp": "2026-07-31T09:39:02.390689+02:00",
+      "artist": "Nelly Furtado Feat. Timbaland",
+      "title": "Promiscuous",
+      "result": "fallback_match",
+      "uri": "spotify:track:2gam98EZKrF9XuOkU13ApN"
     },
     {
-      "timestamp": "2026-07-31T06:44:51.820358+02:00",
-      "artist": "Celine Dion",
-      "title": "It's All Coming Back To Me Now",
-      "result": "primary_match",
-      "uri": "spotify:track:5EQzuYfTZt7B2LqlvTF49l"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:52.366373+02:00",
-      "artist": "Sheppard",
-      "title": "Coming Home",
-      "result": "primary_match",
-      "uri": "spotify:track:2MKXUXZIViCGpoFyysFpoj"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:53.001580+02:00",
-      "artist": "Jay-z / Linkin Park",
-      "title": "Numb / Encore",
-      "result": "primary_match",
-      "uri": "spotify:track:7dyluIqv7QYVTXXZiMWPHW"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:53.553095+02:00",
+      "timestamp": "2026-07-31T09:39:03.058084+02:00",
       "artist": "Ed Sheeran",
-      "title": "Camera",
+      "title": "Azizam",
       "result": "primary_match",
-      "uri": "spotify:track:6vqyk3mbDBv3npTpctYoka"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:54.121663+02:00",
-      "artist": "John Legend",
-      "title": "Love Me Now",
-      "result": "primary_match",
-      "uri": "spotify:track:6nxQdXa1uAL0rY72wPZu89"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:54.949987+02:00",
-      "artist": "Alcazar",
-      "title": "Crying At The Discotheque",
-      "result": "fallback_match",
-      "uri": "spotify:track:0mt8R6gjYGqVNVh4rAZ5Lg"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:55.543341+02:00",
-      "artist": "James Hype & Miggy Dela Rosa",
-      "title": "Ferrari",
-      "result": "primary_match",
-      "uri": "spotify:track:4zN21mbAuaD0WqtmaTZZeP"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:56.115469+02:00",
-      "artist": "Dean Lewis",
-      "title": "Be Alright",
-      "result": "primary_match",
-      "uri": "spotify:track:0mykm0224toIdK7M0qHAYU"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:56.731563+02:00",
-      "artist": "Whitney Houston",
-      "title": "I Wanna Dance With Somebody (who Loves Me)",
-      "result": "primary_match",
-      "uri": "spotify:track:3lVZi163UlgmyUlWAXwbkD"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:57.504868+02:00",
-      "artist": "Lauren Daigle",
-      "title": "You Say",
-      "result": "primary_match",
-      "uri": "spotify:track:6Up545NUflOiXo8cEraH49"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:58.105466+02:00",
-      "artist": "Gayle",
-      "title": "Abcdefu",
-      "result": "primary_match",
-      "uri": "spotify:track:4fouWK6XVHhzl78KzQ1UjL"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:58.990864+02:00",
-      "artist": "The Script",
-      "title": "Breakeven",
-      "result": "primary_match",
-      "uri": "spotify:track:285hMzLhJwHVLe9QT9qilk"
+      "uri": "spotify:track:542th0l13cjyy4qeMx8S0l"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T06:44:40.574511+02:00",
-      "time": "06:02",
-      "artist": "Rosé & Bruno Mars",
-      "title": "Apt.",
-      "uri": "spotify:track:4wJ5Qq0jBN4ajy7ouZIV1c"
+      "timestamp": "2026-07-31T09:38:53.451940+02:00",
+      "time": "08:42",
+      "artist": "Lady Gaga Feat. Colby O'donis",
+      "title": "Just Dance",
+      "uri": "spotify:track:0k5fQFCsESZ9jrHXcVh0B4"
     },
     {
-      "timestamp": "2026-07-31T06:44:41.203761+02:00",
-      "time": "06:08",
-      "artist": "Nelly And Kelly",
-      "title": "Dilemma",
-      "uri": "spotify:track:1dW4a1WgWvgbANkzHjqUL6"
+      "timestamp": "2026-07-31T09:38:54.402779+02:00",
+      "time": "08:50",
+      "artist": "Justin Bieber Feat. Nicki Minaj",
+      "title": "Beauty And A Beat",
+      "uri": "spotify:track:190jyVPHYjAqEaOGmMzdyk"
     },
     {
-      "timestamp": "2026-07-31T06:44:41.764181+02:00",
-      "time": "06:15",
-      "artist": "Onerepublic",
-      "title": "Run",
-      "uri": "spotify:track:07fbDnkKdZGk1gLvknxrns"
+      "timestamp": "2026-07-31T09:38:55.459501+02:00",
+      "time": "09:24",
+      "artist": "Rihanna Feat. Drake",
+      "title": "Work",
+      "uri": "spotify:track:72TFWvU3wUYdUuxejTTIzt"
     },
     {
-      "timestamp": "2026-07-31T06:44:42.365699+02:00",
-      "time": "06:22",
-      "artist": "Pink",
-      "title": "Raise Your Glass",
-      "uri": "spotify:track:1gv4xPanImH17bKZ9rOveR"
+      "timestamp": "2026-07-31T09:38:56.036335+02:00",
+      "time": "09:30",
+      "artist": "Eurythmics",
+      "title": "Sweet Dreams (are Made Of This)",
+      "uri": "spotify:track:1TfqLAPs4K3s2rJMoCokcS"
     },
     {
-      "timestamp": "2026-07-31T06:44:42.988577+02:00",
-      "time": "06:26",
-      "artist": "Angèle",
-      "title": "Bruxelles Je T'aime",
-      "uri": "spotify:track:4sOjKbpa7RLZVRNxcO26eb"
+      "timestamp": "2026-07-31T09:38:57.015614+02:00",
+      "time": "06:48",
+      "artist": "Pussycat Dolls Feat. Busta Rhymes",
+      "title": "Don't Cha",
+      "uri": "spotify:track:0BxfFnk0YzONqvmrkO0QrB"
     },
     {
-      "timestamp": "2026-07-31T06:44:43.574977+02:00",
-      "time": "06:29",
-      "artist": "Cameron Whitcomb",
-      "title": "Medusa",
-      "uri": "spotify:track:7E47zOXHdx0Ob0Bu5GxCs6"
+      "timestamp": "2026-07-31T09:38:57.601408+02:00",
+      "time": "06:58",
+      "artist": "Meduza & James Carter Feat. Elley Duhé & Fast Boy",
+      "title": "Bad Memories",
+      "uri": "spotify:track:3rb0tMq42WfggucPm0HHkA"
     },
     {
-      "timestamp": "2026-07-31T06:44:44.186121+02:00",
-      "time": "06:34",
-      "artist": "Tlc",
-      "title": "No Scrubs",
-      "uri": "spotify:track:65YUjU1RCMobliXwXtfpzA"
+      "timestamp": "2026-07-31T09:38:58.250636+02:00",
+      "time": "07:08",
+      "artist": "Anne-marie",
+      "title": "Ciao Adios",
+      "uri": "spotify:track:01BC4Xj5tfsfV8DLDrma7q"
     },
     {
-      "timestamp": "2026-07-31T06:44:45.084394+02:00",
-      "time": "06:42",
-      "artist": "Marshmello Feat. Bastille",
-      "title": "Happier",
-      "uri": "spotify:track:7BqHUALzNBTanL6OvsqmC1"
+      "timestamp": "2026-07-31T09:38:58.932988+02:00",
+      "time": "07:12",
+      "artist": "Metejoor & Luna",
+      "title": "Stuk",
+      "uri": "spotify:track:49BsomzPsrybT3lmKhyVNZ"
     },
     {
-      "timestamp": "2026-07-31T06:44:45.640783+02:00",
-      "time": "03:09",
-      "artist": "Snow Patrol",
-      "title": "Just Say Yes",
-      "uri": "spotify:track:4k7P2LIQco8YCVbIZl1vZB"
+      "timestamp": "2026-07-31T09:38:59.686918+02:00",
+      "time": "07:20",
+      "artist": "Black Eyed Peas",
+      "title": "I Gotta Feeling",
+      "uri": "spotify:track:2H1047e0oMSj10dgp7p2VG"
     },
     {
-      "timestamp": "2026-07-31T06:44:46.256574+02:00",
-      "time": "03:15",
-      "artist": "Cian Ducrot",
-      "title": "I'll Be Waiting",
-      "uri": "spotify:track:2nRaAETFbe39JVCFSVDkcc"
+      "timestamp": "2026-07-31T09:39:00.299229+02:00",
+      "time": "07:27",
+      "artist": "Ariana Grande",
+      "title": "Petal",
+      "uri": "spotify:track:70pVCVMGjmIWPbWXDwf11e"
     },
     {
-      "timestamp": "2026-07-31T06:44:46.896641+02:00",
-      "time": "03:22",
-      "artist": "Angèle",
-      "title": "Balance Ton Quoi",
-      "uri": "spotify:track:2jX5c5RFp0A9E1GDsvGxIa"
+      "timestamp": "2026-07-31T09:39:00.965914+02:00",
+      "time": "07:43",
+      "artist": "Clouseau",
+      "title": "En Dans",
+      "uri": "spotify:track:0yqUysJdfdi7lPdFpsBRvh"
     },
     {
-      "timestamp": "2026-07-31T06:44:47.635783+02:00",
-      "time": "03:28",
-      "artist": "Shaboozey",
-      "title": "A Bar Song (tipsy)",
-      "uri": "spotify:track:2FQrifJ1N335Ljm3TjTVVf"
+      "timestamp": "2026-07-31T09:39:01.740608+02:00",
+      "time": "07:47",
+      "artist": "Coldplay",
+      "title": "Hymn For The Weekend",
+      "uri": "spotify:track:7iXr5Ke8gBteNYwNe0UENp"
     },
     {
-      "timestamp": "2026-07-31T06:44:48.261696+02:00",
-      "time": "03:33",
-      "artist": "Bon Jovi",
-      "title": "Livin' On A Prayer",
-      "uri": "spotify:track:37ZJ0p5Jm13JPevGcx4SkF"
+      "timestamp": "2026-07-31T09:39:02.644098+02:00",
+      "time": "08:12",
+      "artist": "Nelly Furtado Feat. Timbaland",
+      "title": "Promiscuous",
+      "uri": "spotify:track:2gam98EZKrF9XuOkU13ApN"
     },
     {
-      "timestamp": "2026-07-31T06:44:48.909969+02:00",
-      "time": "03:46",
-      "artist": "Kings Of Leon",
-      "title": "Use Somebody",
-      "uri": "spotify:track:5VGlqQANWDKJFl0MBG3sg2"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:50.184489+02:00",
-      "time": "04:08",
-      "artist": "Paul & Fritz Kalkbrenner",
-      "title": "Sky And Sand",
-      "uri": "spotify:track:3ZSqMer9RLSglvi18bWXYV"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:50.773106+02:00",
-      "time": "04:14",
-      "artist": "Hozier",
-      "title": "Too Sweet",
-      "uri": "spotify:track:3HMY0r2BAdpasXMY8rseR0"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:51.444193+02:00",
-      "time": "04:27",
-      "artist": "David Guetta & Sia",
-      "title": "Beautiful People",
-      "uri": "spotify:track:4TwEdnSiTPDR1vg1QZ5K8W"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:52.015902+02:00",
-      "time": "04:33",
-      "artist": "Celine Dion",
-      "title": "It's All Coming Back To Me Now",
-      "uri": "spotify:track:5EQzuYfTZt7B2LqlvTF49l"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:52.618692+02:00",
-      "time": "04:40",
-      "artist": "Sheppard",
-      "title": "Coming Home",
-      "uri": "spotify:track:2MKXUXZIViCGpoFyysFpoj"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:53.174522+02:00",
-      "time": "04:47",
-      "artist": "Jay-z / Linkin Park",
-      "title": "Numb / Encore",
-      "uri": "spotify:track:7dyluIqv7QYVTXXZiMWPHW"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:53.763827+02:00",
-      "time": "04:56",
+      "timestamp": "2026-07-31T09:39:03.315790+02:00",
+      "time": "08:25",
       "artist": "Ed Sheeran",
-      "title": "Camera",
-      "uri": "spotify:track:6vqyk3mbDBv3npTpctYoka"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:54.335417+02:00",
-      "time": "04:59",
-      "artist": "John Legend",
-      "title": "Love Me Now",
-      "uri": "spotify:track:6nxQdXa1uAL0rY72wPZu89"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:55.121860+02:00",
-      "time": "05:10",
-      "artist": "Alcazar",
-      "title": "Crying At The Discotheque",
-      "uri": "spotify:track:0mt8R6gjYGqVNVh4rAZ5Lg"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:55.711667+02:00",
-      "time": "05:16",
-      "artist": "James Hype & Miggy Dela Rosa",
-      "title": "Ferrari",
-      "uri": "spotify:track:4zN21mbAuaD0WqtmaTZZeP"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:56.353037+02:00",
-      "time": "05:22",
-      "artist": "Dean Lewis",
-      "title": "Be Alright",
-      "uri": "spotify:track:0mykm0224toIdK7M0qHAYU"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:57.023020+02:00",
-      "time": "05:35",
-      "artist": "Whitney Houston",
-      "title": "I Wanna Dance With Somebody (who Loves Me)",
-      "uri": "spotify:track:3lVZi163UlgmyUlWAXwbkD"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:57.725699+02:00",
-      "time": "05:43",
-      "artist": "Lauren Daigle",
-      "title": "You Say",
-      "uri": "spotify:track:6Up545NUflOiXo8cEraH49"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:58.281171+02:00",
-      "time": "05:47",
-      "artist": "Gayle",
-      "title": "Abcdefu",
-      "uri": "spotify:track:4fouWK6XVHhzl78KzQ1UjL"
-    },
-    {
-      "timestamp": "2026-07-31T06:44:59.182299+02:00",
-      "time": "05:53",
-      "artist": "The Script",
-      "title": "Breakeven",
-      "uri": "spotify:track:285hMzLhJwHVLe9QT9qilk"
+      "title": "Azizam",
+      "uri": "spotify:track:542th0l13cjyy4qeMx8S0l"
     }
   ],
-  "skipped_tracks": [
-    {
-      "timestamp": "2026-07-31T06:44:49.527274+02:00",
-      "artist": "Regi Feat. Jake Reese & Ot",
-      "title": "Kom Wat Dichterbij",
-      "reason": "spotify_not_found"
-    }
-  ],
+  "skipped_tracks": [],
   "errors": []
 }
