@@ -34,18 +34,7 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
-          
-      - name: Debug - scrapers map inspecteren
-        run: |
-          echo "--- Bestanden in scrapers/ ---"
-          ls -la scrapers/
-          echo ""
-          echo "--- Bestandsnamen met onzichtbare tekens zichtbaar gemaakt ---"
-          ls scrapers/ | cat -A
-          echo ""
-          echo "--- Kan Python scrapers.topradio vinden? ---"
-          python3 -c "import scrapers.topradio; print('GEVONDEN OP:', scrapers.topradio.__file__)" || echo "NIET GEVONDEN"
-      
+               
       - name: Radio to Spotify script uitvoeren
         env:
           # Zorgt dat print()-regels meteen in de log verschijnen, niet pas na afloop
