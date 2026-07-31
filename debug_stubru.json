@@ -1,505 +1,603 @@
 {
-  "timestamp": "2026-07-31T14:28:27.940662+02:00",
+  "timestamp": "2026-07-31T17:03:42.613747+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-07-31T14:28:21.808612+02:00",
-      "artist": "Sylvie Kreusch & Roméo Elvis",
-      "title": "Kiss The Grass (allez Allez)",
-      "time": "12:18"
+      "timestamp": "2026-07-31T17:03:22.198722+02:00",
+      "artist": "The Bausa",
+      "title": "Magnetic (samm Remix)",
+      "time": "14:29"
     },
     {
-      "timestamp": "2026-07-31T14:28:21.808630+02:00",
-      "artist": "Jose Gonzalez",
-      "title": "Heartbeats",
-      "time": "12:23"
+      "timestamp": "2026-07-31T17:03:22.198746+02:00",
+      "artist": "Ida Engberg",
+      "title": "Disco Volante",
+      "time": "14:36"
     },
     {
-      "timestamp": "2026-07-31T14:28:21.808634+02:00",
-      "artist": "Sons",
-      "title": "Ricochet (live)",
-      "time": "12:28"
+      "timestamp": "2026-07-31T17:03:22.198751+02:00",
+      "artist": "Royal Blood",
+      "title": "Trouble's Coming",
+      "time": "14:40"
     },
     {
-      "timestamp": "2026-07-31T14:28:21.808637+02:00",
-      "artist": "Infinity Ink",
-      "title": "Infinity",
-      "time": "12:34"
+      "timestamp": "2026-07-31T17:03:22.198755+02:00",
+      "artist": "Bibi Seck",
+      "title": "Box",
+      "time": "14:44"
     },
     {
-      "timestamp": "2026-07-31T14:28:21.808641+02:00",
-      "artist": "Nina Simone & Felix Da Housecat",
-      "title": "Sinnerman",
-      "time": "12:37"
+      "timestamp": "2026-07-31T17:03:22.198758+02:00",
+      "artist": "Wet Leg",
+      "title": "Mangetout",
+      "time": "14:47"
     },
     {
-      "timestamp": "2026-07-31T14:28:21.808643+02:00",
-      "artist": "Elton John",
-      "title": "Rocket Man (i Think It's Going To Be A Long Long Time)",
-      "time": "12:42"
+      "timestamp": "2026-07-31T17:03:22.198929+02:00",
+      "artist": "Hugel, Topic & Arash Feat Daecolm",
+      "title": "I Adore You",
+      "time": "15:13"
     },
     {
-      "timestamp": "2026-07-31T14:28:21.808878+02:00",
-      "artist": "Dean Turnley",
-      "title": "Actin' Tough",
-      "time": "13:07"
+      "timestamp": "2026-07-31T17:03:22.198933+02:00",
+      "artist": "Imagine Dragons Feat Kendrick Lamar",
+      "title": "Radioactive",
+      "time": "15:17"
     },
     {
-      "timestamp": "2026-07-31T14:28:21.808884+02:00",
+      "timestamp": "2026-07-31T17:03:22.198937+02:00",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Can't Stop",
+      "time": "15:22"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:22.198941+02:00",
+      "artist": "J.bernardt",
+      "title": "Four In The Morning",
+      "time": "15:26"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:22.198944+02:00",
+      "artist": "Billie Eilish",
+      "title": "Bury A Friend",
+      "time": "15:30"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:22.198951+02:00",
+      "artist": "Chappell Roan",
+      "title": "Pink Pony Club",
+      "time": "15:48"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:22.198954+02:00",
+      "artist": "Balu Brigada",
+      "title": "So Cold",
+      "time": "15:52"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:22.198956+02:00",
+      "artist": "Ramones",
+      "title": "Blitzkrieg Bop",
+      "time": "15:56"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:22.198958+02:00",
+      "artist": "Of Monsters And Men",
+      "title": "Little Talks",
+      "time": "16:03"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:22.198961+02:00",
+      "artist": "The Buggles",
+      "title": "Video Killed The Radio Star",
+      "time": "16:13"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:22.199041+02:00",
+      "artist": "Chappell Roan",
+      "title": "Pink Pony Club",
+      "time": "15:48"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:22.199045+02:00",
+      "artist": "Balu Brigada",
+      "title": "So Cold",
+      "time": "15:52"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:22.199048+02:00",
+      "artist": "Ramones",
+      "title": "Blitzkrieg Bop",
+      "time": "15:56"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:22.199052+02:00",
+      "artist": "Of Monsters And Men",
+      "title": "Little Talks",
+      "time": "16:03"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:22.199056+02:00",
+      "artist": "The Buggles",
+      "title": "Video Killed The Radio Star",
+      "time": "16:13"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:22.199059+02:00",
       "artist": "Nothing But Thieves",
-      "title": "Is Everybody Going Crazy?",
-      "time": "13:10"
+      "title": "Evolution",
+      "time": "16:16"
     },
     {
-      "timestamp": "2026-07-31T14:28:21.808888+02:00",
-      "artist": "The Frames",
-      "title": "Falling Slowly",
-      "time": "13:14"
+      "timestamp": "2026-07-31T17:03:22.199062+02:00",
+      "artist": "Peggy Gou",
+      "title": "(it Goes Like) Nanana",
+      "time": "16:21"
     },
     {
-      "timestamp": "2026-07-31T14:28:21.808891+02:00",
-      "artist": "Deus",
-      "title": "The Architect",
-      "time": "13:19"
+      "timestamp": "2026-07-31T17:03:22.199066+02:00",
+      "artist": "Queens Of The Stone Age",
+      "title": "Make It Wit Chu (live)",
+      "time": "16:27"
     },
     {
-      "timestamp": "2026-07-31T14:28:21.808901+02:00",
-      "artist": "Years & Years",
-      "title": "Take Shelter",
-      "time": "13:29"
+      "timestamp": "2026-07-31T17:03:22.199069+02:00",
+      "artist": "Charli Xcx",
+      "title": "Camera",
+      "time": "16:35"
     },
     {
-      "timestamp": "2026-07-31T14:28:21.808904+02:00",
-      "artist": "Black Box Revelation",
-      "title": "Stronger",
-      "time": "13:33"
+      "timestamp": "2026-07-31T17:03:22.199072+02:00",
+      "artist": "Shouse",
+      "title": "Love Tonight (vintage Culture Remix)",
+      "time": "16:38"
     },
     {
-      "timestamp": "2026-07-31T14:28:21.808906+02:00",
-      "artist": "Dominic Fike",
-      "title": "Misses",
-      "time": "13:36"
+      "timestamp": "2026-07-31T17:03:22.199075+02:00",
+      "artist": "Diana Ross",
+      "title": "Upside Down",
+      "time": "16:44"
     },
     {
-      "timestamp": "2026-07-31T14:28:21.808909+02:00",
-      "artist": "Delerium",
-      "title": "Silence '08",
-      "time": "13:39"
+      "timestamp": "2026-07-31T17:03:22.199078+02:00",
+      "artist": "Gener8ion & Yung Lean",
+      "title": "Storm Ii",
+      "time": "16:48"
     },
     {
-      "timestamp": "2026-07-31T14:28:21.808911+02:00",
-      "artist": "Phoebe Bridgers",
-      "title": "Lost Boys",
-      "time": "13:42"
+      "timestamp": "2026-07-31T17:03:22.199082+02:00",
+      "artist": "Lynyrd Skynyrd",
+      "title": "Sweet Home Alabama",
+      "time": "16:51"
     },
     {
-      "timestamp": "2026-07-31T14:28:21.808914+02:00",
-      "artist": "Oasis",
-      "title": "Don't Look Back In Anger",
-      "time": "13:46"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.808916+02:00",
-      "artist": "Madonna",
-      "title": "Holiday",
-      "time": "13:51"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.808918+02:00",
-      "artist": "Bastille",
-      "title": "Pompeii",
-      "time": "13:55"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.808921+02:00",
-      "artist": "Goose",
-      "title": "Synrise",
-      "time": "14:02"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.809016+02:00",
-      "artist": "Years & Years",
-      "title": "Take Shelter",
-      "time": "13:29"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.809024+02:00",
-      "artist": "Black Box Revelation",
-      "title": "Stronger",
-      "time": "13:33"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.809028+02:00",
-      "artist": "Dominic Fike",
-      "title": "Misses",
-      "time": "13:36"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.809032+02:00",
-      "artist": "Delerium",
-      "title": "Silence '08",
-      "time": "13:39"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.809036+02:00",
-      "artist": "Phoebe Bridgers",
-      "title": "Lost Boys",
-      "time": "13:42"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.809039+02:00",
-      "artist": "Oasis",
-      "title": "Don't Look Back In Anger",
-      "time": "13:46"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.809044+02:00",
-      "artist": "Madonna",
-      "title": "Holiday",
-      "time": "13:51"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.809047+02:00",
-      "artist": "Bastille",
-      "title": "Pompeii",
-      "time": "13:55"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.809051+02:00",
-      "artist": "Goose",
-      "title": "Synrise",
-      "time": "14:02"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.809055+02:00",
-      "artist": "Matt Berninger",
-      "title": "Martini Me Fatso",
-      "time": "14:05"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.809059+02:00",
-      "artist": "The Offspring",
-      "title": "Pretty Fly (for A White Guy)",
-      "time": "14:10"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.809062+02:00",
-      "artist": "Tove Lo Feat Stromae",
-      "title": "Des Fleurs",
-      "time": "14:13"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.809066+02:00",
-      "artist": "The Black Keys",
-      "title": "Tighten Up",
-      "time": "14:16"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.809070+02:00",
-      "artist": "Eminem",
-      "title": "Lose Yourself",
-      "time": "14:19"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:21.809074+02:00",
-      "artist": "James Blake",
-      "title": "Trying Times",
-      "time": "14:24"
+      "timestamp": "2026-07-31T17:03:22.199085+02:00",
+      "artist": "The Haunted Youth",
+      "title": "Forget Me",
+      "time": "16:56"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T14:28:22.796680+02:00",
-      "artist": "Years & Years",
-      "title": "Take Shelter",
+      "timestamp": "2026-07-31T17:03:23.209753+02:00",
+      "artist": "Chappell Roan",
+      "title": "Pink Pony Club",
       "result": "primary_match",
-      "uri": "spotify:track:3uHuSLxlSUwgGjEaVXAQOt"
+      "uri": "spotify:track:6393yGahSJ9slVdOwSxOVR"
     },
     {
-      "timestamp": "2026-07-31T14:28:23.225058+02:00",
-      "artist": "Dominic Fike",
-      "title": "Misses",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:03:23.953214+02:00",
+      "artist": "Balu Brigada",
+      "title": "So Cold",
+      "result": "primary_match",
+      "uri": "spotify:track:297PYWIVLP38C1a92ND8Kv"
     },
     {
-      "timestamp": "2026-07-31T14:28:23.437712+02:00",
-      "artist": "Delerium",
-      "title": "Silence '08",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:03:24.564878+02:00",
+      "artist": "Ramones",
+      "title": "Blitzkrieg Bop",
+      "result": "primary_match",
+      "uri": "spotify:track:22ea9e9wspXjaR7qfqfsdS"
     },
     {
-      "timestamp": "2026-07-31T14:28:23.646407+02:00",
-      "artist": "Oasis",
-      "title": "Don't Look Back In Anger",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:03:25.157336+02:00",
+      "artist": "Of Monsters And Men",
+      "title": "Little Talks",
+      "result": "primary_match",
+      "uri": "spotify:track:2ihCaVdNZmnHZWt0fvAM7B"
     },
     {
-      "timestamp": "2026-07-31T14:28:23.853596+02:00",
-      "artist": "Madonna",
-      "title": "Holiday",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:03:25.734770+02:00",
+      "artist": "The Buggles",
+      "title": "Video Killed The Radio Star",
+      "result": "primary_match",
+      "uri": "spotify:track:7o7E1nrHWncYY7PY94gCiX"
     },
     {
-      "timestamp": "2026-07-31T14:28:24.062079+02:00",
-      "artist": "Bastille",
-      "title": "Pompeii",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:03:26.340341+02:00",
+      "artist": "Peggy Gou",
+      "title": "(it Goes Like) Nanana",
+      "result": "primary_match",
+      "uri": "spotify:track:5Hijdt7rmbj9fUJdXEs6Nz"
     },
     {
-      "timestamp": "2026-07-31T14:28:24.269930+02:00",
+      "timestamp": "2026-07-31T17:03:27.039354+02:00",
+      "artist": "Queens Of The Stone Age",
+      "title": "Make It Wit Chu (live)",
+      "result": "primary_match",
+      "uri": "spotify:track:2Kxe8BLU9n7yULCuRBwjX6"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:27.619252+02:00",
+      "artist": "Shouse",
+      "title": "Love Tonight (vintage Culture Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:2oItpV7Q0leGKArlmLLP1m"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:28.231221+02:00",
+      "artist": "Lynyrd Skynyrd",
+      "title": "Sweet Home Alabama",
+      "result": "primary_match",
+      "uri": "spotify:track:1SeYQC7vZTBWNESbDQXulh"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:28.788657+02:00",
       "artist": "Goose",
       "title": "Synrise",
-      "result": "no_match"
+      "result": "primary_match",
+      "uri": "spotify:track:4SD5ttMTZP2HF3EP9bWe4W"
     },
     {
-      "timestamp": "2026-07-31T14:28:24.478818+02:00",
+      "timestamp": "2026-07-31T17:03:29.400126+02:00",
       "artist": "The Offspring",
       "title": "Pretty Fly (for A White Guy)",
-      "result": "no_match"
+      "result": "primary_match",
+      "uri": "spotify:track:3SFXsFpeGmBTtQvKiwYMDA"
     },
     {
-      "timestamp": "2026-07-31T14:28:24.685827+02:00",
+      "timestamp": "2026-07-31T17:03:30.281685+02:00",
       "artist": "Tove Lo Feat Stromae",
       "title": "Des Fleurs",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T14:28:24.887550+02:00",
+      "timestamp": "2026-07-31T17:03:30.649909+02:00",
       "artist": "The Black Keys",
       "title": "Tighten Up",
-      "result": "no_match"
+      "result": "primary_match",
+      "uri": "spotify:track:3C542UknrX76XSRXTyQ1Qg"
     },
     {
-      "timestamp": "2026-07-31T14:28:25.109884+02:00",
+      "timestamp": "2026-07-31T17:03:31.197933+02:00",
       "artist": "Eminem",
       "title": "Lose Yourself",
-      "result": "no_match"
+      "result": "primary_match",
+      "uri": "spotify:track:5Z01UMMf7V1o0MzF86s6WJ"
     },
     {
-      "timestamp": "2026-07-31T14:28:25.323098+02:00",
+      "timestamp": "2026-07-31T17:03:31.868936+02:00",
       "artist": "James Blake",
       "title": "Trying Times",
-      "result": "no_match"
+      "result": "primary_match",
+      "uri": "spotify:track:52T8TTMESX21406wvTdQDY"
     },
     {
-      "timestamp": "2026-07-31T14:28:25.535891+02:00",
-      "artist": "Jose Gonzalez",
-      "title": "Heartbeats",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:03:32.431856+02:00",
+      "artist": "The War On Drugs",
+      "title": "Under The Pressure",
+      "result": "primary_match",
+      "uri": "spotify:track:5j58jhAFzAy0keSuQYsQBn"
     },
     {
-      "timestamp": "2026-07-31T14:28:25.741939+02:00",
-      "artist": "Sons",
-      "title": "Ricochet (live)",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:03:33.231976+02:00",
+      "artist": "Ida Engberg",
+      "title": "Disco Volante",
+      "result": "primary_match",
+      "uri": "spotify:track:6bRITQDeMJPTbQcdAEpZY0"
     },
     {
-      "timestamp": "2026-07-31T14:28:25.953373+02:00",
-      "artist": "Infinity Ink",
-      "title": "Infinity",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:03:34.130916+02:00",
+      "artist": "Royal Blood",
+      "title": "Trouble's Coming",
+      "result": "primary_match",
+      "uri": "spotify:track:6voIJ7OWwRabSZDC77D5Hp"
     },
     {
-      "timestamp": "2026-07-31T14:28:26.157869+02:00",
-      "artist": "Nina Simone & Felix Da Housecat",
-      "title": "Sinnerman",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:03:34.745333+02:00",
+      "artist": "Bibi Seck",
+      "title": "Box",
+      "result": "primary_match",
+      "uri": "spotify:track:0iRusRtyHdPGupYmewSrQY"
     },
     {
-      "timestamp": "2026-07-31T14:28:26.370411+02:00",
-      "artist": "Elton John",
-      "title": "Rocket Man (i Think It's Going To Be A Long Long Time)",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:03:35.517670+02:00",
+      "artist": "Tiga",
+      "title": "You Gonna Want Me",
+      "result": "primary_match",
+      "uri": "spotify:track:3GjQ7r5SWFnMMbwfp22aF3"
     },
     {
-      "timestamp": "2026-07-31T14:28:26.581085+02:00",
-      "artist": "Taylor Swift Feat Bon Iver",
-      "title": "Exile",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:03:36.217657+02:00",
+      "artist": "Muse",
+      "title": "Mercy",
+      "result": "primary_match",
+      "uri": "spotify:track:2qkmPUG7ARsRwhVICQVwQS"
     },
     {
-      "timestamp": "2026-07-31T14:28:26.785963+02:00",
-      "artist": "Jamie Lidell",
-      "title": "Little Bit Of Feel Good",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:03:36.789731+02:00",
+      "artist": "Arctic Monkeys",
+      "title": "R U Mine?",
+      "result": "primary_match",
+      "uri": "spotify:track:2AT8iROs4FQueDv2c8q2KE"
     },
     {
-      "timestamp": "2026-07-31T14:28:26.995579+02:00",
-      "artist": "Ed Sheeran",
-      "title": "Shape Of You",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:03:37.396599+02:00",
+      "artist": "Editors",
+      "title": "Karma Climb",
+      "result": "primary_match",
+      "uri": "spotify:track:68butMBtpX9o7DlTnpVH0h"
     },
     {
-      "timestamp": "2026-07-31T14:28:27.207674+02:00",
-      "artist": "Nothing But Thieves",
-      "title": "Is Everybody Going Crazy?",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:03:38.141031+02:00",
+      "artist": "Hugel, Topic & Arash Feat Daecolm",
+      "title": "I Adore You",
+      "result": "primary_match",
+      "uri": "spotify:track:5nPbKG04fhLkIAjcPFaZq7"
     },
     {
-      "timestamp": "2026-07-31T14:28:27.420365+02:00",
-      "artist": "The Frames",
-      "title": "Falling Slowly",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:03:39.170756+02:00",
+      "artist": "Imagine Dragons Feat Kendrick Lamar",
+      "title": "Radioactive",
+      "result": "fallback_match",
+      "uri": "spotify:track:7LC3W7O9Yg5tmLHRCNl3wB"
     },
     {
-      "timestamp": "2026-07-31T14:28:27.625450+02:00",
-      "artist": "Deus",
-      "title": "The Architect",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:03:39.860557+02:00",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Can't Stop",
+      "result": "primary_match",
+      "uri": "spotify:track:4BcS4LomxUnQpzx4hCaJTs"
     },
     {
-      "timestamp": "2026-07-31T14:28:27.838267+02:00",
-      "artist": "Mk & Chrystal",
-      "title": "Dior",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:03:40.532349+02:00",
+      "artist": "Billie Eilish",
+      "title": "Bury A Friend",
+      "result": "primary_match",
+      "uri": "spotify:track:4SSnFejRGlZikf02HLewEF"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:41.163097+02:00",
+      "artist": "Underworld",
+      "title": "Born Slippy",
+      "result": "primary_match",
+      "uri": "spotify:track:7xQYVjs4wZNdCwO0EeAWMC"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:41.684228+02:00",
+      "artist": "The Kooks",
+      "title": "Ooh La",
+      "result": "primary_match",
+      "uri": "spotify:track:2Uf9WTBWMA8S9Lh3k3Rui6"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:42.331531+02:00",
+      "artist": "Funk Tribu",
+      "title": "Azul",
+      "result": "primary_match",
+      "uri": "spotify:track:1KOTY2OVnEgua9eY76WxvT"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T14:28:23.018552+02:00",
-      "time": "13:29",
-      "artist": "Years & Years",
-      "title": "Take Shelter",
-      "uri": "spotify:track:3uHuSLxlSUwgGjEaVXAQOt"
+      "timestamp": "2026-07-31T17:03:23.558475+02:00",
+      "time": "15:48",
+      "artist": "Chappell Roan",
+      "title": "Pink Pony Club",
+      "uri": "spotify:track:6393yGahSJ9slVdOwSxOVR"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:24.147590+02:00",
+      "time": "15:52",
+      "artist": "Balu Brigada",
+      "title": "So Cold",
+      "uri": "spotify:track:297PYWIVLP38C1a92ND8Kv"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:24.785082+02:00",
+      "time": "15:56",
+      "artist": "Ramones",
+      "title": "Blitzkrieg Bop",
+      "uri": "spotify:track:22ea9e9wspXjaR7qfqfsdS"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:25.334519+02:00",
+      "time": "16:03",
+      "artist": "Of Monsters And Men",
+      "title": "Little Talks",
+      "uri": "spotify:track:2ihCaVdNZmnHZWt0fvAM7B"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:25.945008+02:00",
+      "time": "16:13",
+      "artist": "The Buggles",
+      "title": "Video Killed The Radio Star",
+      "uri": "spotify:track:7o7E1nrHWncYY7PY94gCiX"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:26.630566+02:00",
+      "time": "16:21",
+      "artist": "Peggy Gou",
+      "title": "(it Goes Like) Nanana",
+      "uri": "spotify:track:5Hijdt7rmbj9fUJdXEs6Nz"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:27.244611+02:00",
+      "time": "16:27",
+      "artist": "Queens Of The Stone Age",
+      "title": "Make It Wit Chu (live)",
+      "uri": "spotify:track:2Kxe8BLU9n7yULCuRBwjX6"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:27.798078+02:00",
+      "time": "16:38",
+      "artist": "Shouse",
+      "title": "Love Tonight (vintage Culture Remix)",
+      "uri": "spotify:track:2oItpV7Q0leGKArlmLLP1m"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:28.422376+02:00",
+      "time": "16:51",
+      "artist": "Lynyrd Skynyrd",
+      "title": "Sweet Home Alabama",
+      "uri": "spotify:track:1SeYQC7vZTBWNESbDQXulh"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:28.954084+02:00",
+      "time": "14:02",
+      "artist": "Goose",
+      "title": "Synrise",
+      "uri": "spotify:track:4SD5ttMTZP2HF3EP9bWe4W"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:29.587208+02:00",
+      "time": "14:10",
+      "artist": "The Offspring",
+      "title": "Pretty Fly (for A White Guy)",
+      "uri": "spotify:track:3SFXsFpeGmBTtQvKiwYMDA"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:30.806523+02:00",
+      "time": "14:16",
+      "artist": "The Black Keys",
+      "title": "Tighten Up",
+      "uri": "spotify:track:3C542UknrX76XSRXTyQ1Qg"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:31.440433+02:00",
+      "time": "14:19",
+      "artist": "Eminem",
+      "title": "Lose Yourself",
+      "uri": "spotify:track:5Z01UMMf7V1o0MzF86s6WJ"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:32.044930+02:00",
+      "time": "14:24",
+      "artist": "James Blake",
+      "title": "Trying Times",
+      "uri": "spotify:track:52T8TTMESX21406wvTdQDY"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:32.823102+02:00",
+      "time": "14:32",
+      "artist": "The War On Drugs",
+      "title": "Under The Pressure",
+      "uri": "spotify:track:5j58jhAFzAy0keSuQYsQBn"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:33.430309+02:00",
+      "time": "14:36",
+      "artist": "Ida Engberg",
+      "title": "Disco Volante",
+      "uri": "spotify:track:6bRITQDeMJPTbQcdAEpZY0"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:34.380048+02:00",
+      "time": "14:40",
+      "artist": "Royal Blood",
+      "title": "Trouble's Coming",
+      "uri": "spotify:track:6voIJ7OWwRabSZDC77D5Hp"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:34.979179+02:00",
+      "time": "14:44",
+      "artist": "Bibi Seck",
+      "title": "Box",
+      "uri": "spotify:track:0iRusRtyHdPGupYmewSrQY"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:35.800156+02:00",
+      "time": "14:51",
+      "artist": "Tiga",
+      "title": "You Gonna Want Me",
+      "uri": "spotify:track:3GjQ7r5SWFnMMbwfp22aF3"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:36.414214+02:00",
+      "time": "14:54",
+      "artist": "Muse",
+      "title": "Mercy",
+      "uri": "spotify:track:2qkmPUG7ARsRwhVICQVwQS"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:37.028724+02:00",
+      "time": "15:02",
+      "artist": "Arctic Monkeys",
+      "title": "R U Mine?",
+      "uri": "spotify:track:2AT8iROs4FQueDv2c8q2KE"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:37.665189+02:00",
+      "time": "15:10",
+      "artist": "Editors",
+      "title": "Karma Climb",
+      "uri": "spotify:track:68butMBtpX9o7DlTnpVH0h"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:38.454102+02:00",
+      "time": "15:13",
+      "artist": "Hugel, Topic & Arash Feat Daecolm",
+      "title": "I Adore You",
+      "uri": "spotify:track:5nPbKG04fhLkIAjcPFaZq7"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:39.448659+02:00",
+      "time": "15:17",
+      "artist": "Imagine Dragons Feat Kendrick Lamar",
+      "title": "Radioactive",
+      "uri": "spotify:track:7LC3W7O9Yg5tmLHRCNl3wB"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:40.119736+02:00",
+      "time": "15:22",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Can't Stop",
+      "uri": "spotify:track:4BcS4LomxUnQpzx4hCaJTs"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:40.775473+02:00",
+      "time": "15:30",
+      "artist": "Billie Eilish",
+      "title": "Bury A Friend",
+      "uri": "spotify:track:4SSnFejRGlZikf02HLewEF"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:41.318743+02:00",
+      "time": "15:36",
+      "artist": "Underworld",
+      "title": "Born Slippy",
+      "uri": "spotify:track:7xQYVjs4wZNdCwO0EeAWMC"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:41.993523+02:00",
+      "time": "15:41",
+      "artist": "The Kooks",
+      "title": "Ooh La",
+      "uri": "spotify:track:2Uf9WTBWMA8S9Lh3k3Rui6"
+    },
+    {
+      "timestamp": "2026-07-31T17:03:42.512386+02:00",
+      "time": "15:44",
+      "artist": "Funk Tribu",
+      "title": "Azul",
+      "uri": "spotify:track:1KOTY2OVnEgua9eY76WxvT"
     }
   ],
   "skipped_tracks": [
     {
-      "timestamp": "2026-07-31T14:28:23.226103+02:00",
-      "artist": "Dominic Fike",
-      "title": "Misses",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:23.438771+02:00",
-      "artist": "Delerium",
-      "title": "Silence '08",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:23.647577+02:00",
-      "artist": "Oasis",
-      "title": "Don't Look Back In Anger",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:23.854706+02:00",
-      "artist": "Madonna",
-      "title": "Holiday",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:24.063045+02:00",
-      "artist": "Bastille",
-      "title": "Pompeii",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:24.270906+02:00",
-      "artist": "Goose",
-      "title": "Synrise",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:24.479830+02:00",
-      "artist": "The Offspring",
-      "title": "Pretty Fly (for A White Guy)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:24.687202+02:00",
+      "timestamp": "2026-07-31T17:03:30.282636+02:00",
       "artist": "Tove Lo Feat Stromae",
       "title": "Des Fleurs",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:24.888445+02:00",
-      "artist": "The Black Keys",
-      "title": "Tighten Up",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:25.110992+02:00",
-      "artist": "Eminem",
-      "title": "Lose Yourself",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:25.324229+02:00",
-      "artist": "James Blake",
-      "title": "Trying Times",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:25.536937+02:00",
-      "artist": "Jose Gonzalez",
-      "title": "Heartbeats",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:25.743005+02:00",
-      "artist": "Sons",
-      "title": "Ricochet (live)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:25.954481+02:00",
-      "artist": "Infinity Ink",
-      "title": "Infinity",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:26.158890+02:00",
-      "artist": "Nina Simone & Felix Da Housecat",
-      "title": "Sinnerman",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:26.371649+02:00",
-      "artist": "Elton John",
-      "title": "Rocket Man (i Think It's Going To Be A Long Long Time)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:26.582075+02:00",
-      "artist": "Taylor Swift Feat Bon Iver",
-      "title": "Exile",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:26.787071+02:00",
-      "artist": "Jamie Lidell",
-      "title": "Little Bit Of Feel Good",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:26.996626+02:00",
-      "artist": "Ed Sheeran",
-      "title": "Shape Of You",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:27.208770+02:00",
-      "artist": "Nothing But Thieves",
-      "title": "Is Everybody Going Crazy?",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:27.421400+02:00",
-      "artist": "The Frames",
-      "title": "Falling Slowly",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:27.626601+02:00",
-      "artist": "Deus",
-      "title": "The Architect",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:27.839379+02:00",
-      "artist": "Mk & Chrystal",
-      "title": "Dior",
       "reason": "spotify_not_found"
     }
   ],

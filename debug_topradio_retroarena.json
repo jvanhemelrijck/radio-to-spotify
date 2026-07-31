@@ -1,275 +1,291 @@
 {
-  "timestamp": "2026-07-31T14:29:05.208533+02:00",
+  "timestamp": "2026-07-31T17:05:33.606470+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T14:29:00.641075+02:00",
-      "artist": "Different Gear & Sia",
-      "title": "Drink To Get Drunk",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:19.798582+02:00",
+      "artist": "Toneking",
+      "title": "Pneu",
+      "result": "primary_match",
+      "uri": "spotify:track:1QclOOCDTSBhSj7CLe8GUr"
     },
     {
-      "timestamp": "2026-07-31T14:29:00.850955+02:00",
-      "artist": "Massiv'",
-      "title": "Rush",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:20.429095+02:00",
+      "artist": "Jaydee",
+      "title": "Plastic Dreams",
+      "result": "primary_match",
+      "uri": "spotify:track:5mES4lfufA5pVgj9JAHbUI"
     },
     {
-      "timestamp": "2026-07-31T14:29:01.058619+02:00",
-      "artist": "Tiësto",
-      "title": "Lethal Industry",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:21.345701+02:00",
+      "artist": "Paul Van Dyk",
+      "title": "For An Angel 98 (Pvd E Werk Club Mix)",
+      "result": "fallback_match",
+      "uri": "spotify:track:2g2ObG4CPkpOSKLqffImGn"
     },
     {
-      "timestamp": "2026-07-31T14:29:01.314114+02:00",
-      "artist": "Apotheosis",
-      "title": "Ô Fortuna (Apocalypse Chorus Mix)",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:21.917732+02:00",
+      "artist": "Poogie Bear",
+      "title": "This Is Los Angeles",
+      "result": "primary_match",
+      "uri": "spotify:track:4mF4vUGSrJeObwbhyNmjZK"
     },
     {
-      "timestamp": "2026-07-31T14:29:01.520590+02:00",
-      "artist": "The Operator",
-      "title": "This Is The Ultimate",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:22.564764+02:00",
+      "artist": "Darkman",
+      "title": "Illegale",
+      "result": "primary_match",
+      "uri": "spotify:track:7eZoJhCuBPzltubTSissXB"
     },
     {
-      "timestamp": "2026-07-31T14:29:01.726014+02:00",
-      "artist": "People Of Cactus",
-      "title": "Traky",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:23.503733+02:00",
+      "artist": "Just A Man",
+      "title": "I'm Sorry (MD Remix)",
+      "result": "fallback_match",
+      "uri": "spotify:track:3txxp1cp2jSoBQebwq2pTv"
     },
     {
-      "timestamp": "2026-07-31T14:29:01.944059+02:00",
-      "artist": "Speedy J",
-      "title": "Pullover",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:24.201318+02:00",
+      "artist": "Octave One",
+      "title": "Black Water",
+      "result": "primary_match",
+      "uri": "spotify:track:3etLHAzGr30F9G4bnUpdxw"
     },
     {
-      "timestamp": "2026-07-31T14:29:02.155087+02:00",
-      "artist": "Sono",
-      "title": "Keep Control",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:24.763372+02:00",
+      "artist": "Insider",
+      "title": "Boots On The Run",
+      "result": "primary_match",
+      "uri": "spotify:track:1eoIyKrR0PaULmaCKumojb"
     },
     {
-      "timestamp": "2026-07-31T14:29:02.371022+02:00",
-      "artist": "Brandon Cooke & Roxanne Shante",
-      "title": "Sharp As A Knife",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:25.391054+02:00",
+      "artist": "Thunderball",
+      "title": "It's Your DJ",
+      "result": "primary_match",
+      "uri": "spotify:track:2dCP2Qf4hOwBGP61POlwtG"
     },
     {
-      "timestamp": "2026-07-31T14:29:02.584834+02:00",
-      "artist": "State Of House",
-      "title": "Pacific Dance",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:25.988961+02:00",
+      "artist": "Rune",
+      "title": "Calabria",
+      "result": "primary_match",
+      "uri": "spotify:track:6lYdV7rTtv3dVpQ89htlRU"
     },
     {
-      "timestamp": "2026-07-31T14:29:02.792887+02:00",
-      "artist": "Jack The Ripper",
-      "title": "Whores In Da House",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:26.545663+02:00",
+      "artist": "IIO",
+      "title": "Rapture",
+      "result": "primary_match",
+      "uri": "spotify:track:0OSAJEA0ekX6pr2nuiPzX7"
     },
     {
-      "timestamp": "2026-07-31T14:29:02.998257+02:00",
-      "artist": "Afro Celt Sound System",
-      "title": "Release",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:27.185956+02:00",
+      "artist": "Daft Punk",
+      "title": "Rock n' Roll",
+      "result": "primary_match",
+      "uri": "spotify:track:1nluqUxDKnwWyScYVeQHXa"
     },
     {
-      "timestamp": "2026-07-31T14:29:03.208067+02:00",
-      "artist": "Digital Express",
-      "title": "The Club",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:27.886446+02:00",
+      "artist": "Oxia",
+      "title": "Domino",
+      "result": "primary_match",
+      "uri": "spotify:track:0XZYS57wx4hk8FAzc9MxfQ"
     },
     {
-      "timestamp": "2026-07-31T14:29:03.421763+02:00",
-      "artist": "Solo",
-      "title": "La Cocaina",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:28.445956+02:00",
+      "artist": "Honey C",
+      "title": "Stop The Disease",
+      "result": "primary_match",
+      "uri": "spotify:track:6FmkN8KtW6PqwzFTnaya07"
     },
     {
-      "timestamp": "2026-07-31T14:29:03.630672+02:00",
-      "artist": "Felix",
-      "title": "Don't You Want Me",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:29.098705+02:00",
+      "artist": "Born In The 70s",
+      "title": "Feeling Sorry",
+      "result": "primary_match",
+      "uri": "spotify:track:7DjPVwQPFfmlNy22onkzIw"
     },
     {
-      "timestamp": "2026-07-31T14:29:03.834510+02:00",
-      "artist": "Una",
-      "title": "Can You Hear Me",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:29.785619+02:00",
+      "artist": "Steve W.",
+      "title": "12 The Best Of The Best",
+      "result": "primary_match",
+      "uri": "spotify:track:7yadVLii5G5eXaKrGV9tIj"
     },
     {
-      "timestamp": "2026-07-31T14:29:04.049089+02:00",
-      "artist": "Embargo!",
-      "title": "Embargo!",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:30.543756+02:00",
+      "artist": "Steve W.",
+      "title": "11 The Best Of The Best",
+      "result": "primary_match",
+      "uri": "spotify:track:5P9E5zJrMRucvRRl4ZOHhS"
     },
     {
-      "timestamp": "2026-07-31T14:29:04.258290+02:00",
-      "artist": "DJ Bountyhunter",
-      "title": "Woops",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:31.177625+02:00",
+      "artist": "Steve W.",
+      "title": "10 The Best Of The Best",
+      "result": "primary_match",
+      "uri": "spotify:track:6VJQkNBgXwPFTjRx1CQvsl"
     },
     {
-      "timestamp": "2026-07-31T14:29:04.466769+02:00",
-      "artist": "Chab Ft JD Davis",
-      "title": "Closer To Me",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:32.265597+02:00",
+      "artist": "Steve W.",
+      "title": "09 The Best Of The Best",
+      "result": "fallback_match",
+      "uri": "spotify:track:2DgCXdsjJzuqxGggiYLroW"
     },
     {
-      "timestamp": "2026-07-31T14:29:04.680771+02:00",
-      "artist": "Yves Deruyter",
-      "title": "Sexy Animals",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-07-31T14:29:04.898690+02:00",
-      "artist": "DJ Fred & Arnold T.",
-      "title": "Wall Street",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-07-31T14:29:05.106205+02:00",
-      "artist": "Danny Tenaglia",
-      "title": "Music Is The Answer",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:05:33.351242+02:00",
+      "artist": "DJ Jymmi",
+      "title": "DJ Jymmi in the mix 91.1",
+      "result": "fallback_match",
+      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
     }
   ],
-  "added_tracks": [],
-  "skipped_tracks": [
+  "added_tracks": [
     {
-      "timestamp": "2026-07-31T14:29:00.642120+02:00",
-      "artist": "Different Gear & Sia",
-      "title": "Drink To Get Drunk",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:19.962844+02:00",
+      "time": "12:33",
+      "artist": "Toneking",
+      "title": "Pneu",
+      "uri": "spotify:track:1QclOOCDTSBhSj7CLe8GUr"
     },
     {
-      "timestamp": "2026-07-31T14:29:00.851989+02:00",
-      "artist": "Massiv'",
-      "title": "Rush",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:20.661233+02:00",
+      "time": "12:45",
+      "artist": "Jaydee",
+      "title": "Plastic Dreams",
+      "uri": "spotify:track:5mES4lfufA5pVgj9JAHbUI"
     },
     {
-      "timestamp": "2026-07-31T14:29:01.059803+02:00",
-      "artist": "Tiësto",
-      "title": "Lethal Industry",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:21.492265+02:00",
+      "time": "12:49",
+      "artist": "Paul Van Dyk",
+      "title": "For An Angel 98 (Pvd E Werk Club Mix)",
+      "uri": "spotify:track:2g2ObG4CPkpOSKLqffImGn"
     },
     {
-      "timestamp": "2026-07-31T14:29:01.315156+02:00",
-      "artist": "Apotheosis",
-      "title": "Ô Fortuna (Apocalypse Chorus Mix)",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:22.111616+02:00",
+      "time": "12:52",
+      "artist": "Poogie Bear",
+      "title": "This Is Los Angeles",
+      "uri": "spotify:track:4mF4vUGSrJeObwbhyNmjZK"
     },
     {
-      "timestamp": "2026-07-31T14:29:01.521565+02:00",
-      "artist": "The Operator",
-      "title": "This Is The Ultimate",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:22.766388+02:00",
+      "time": "13:00",
+      "artist": "Darkman",
+      "title": "Illegale",
+      "uri": "spotify:track:7eZoJhCuBPzltubTSissXB"
     },
     {
-      "timestamp": "2026-07-31T14:29:01.727291+02:00",
-      "artist": "People Of Cactus",
-      "title": "Traky",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:23.793208+02:00",
+      "time": "13:03",
+      "artist": "Just A Man",
+      "title": "I'm Sorry (MD Remix)",
+      "uri": "spotify:track:3txxp1cp2jSoBQebwq2pTv"
     },
     {
-      "timestamp": "2026-07-31T14:29:01.945225+02:00",
-      "artist": "Speedy J",
-      "title": "Pullover",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:24.394118+02:00",
+      "time": "13:12",
+      "artist": "Octave One",
+      "title": "Black Water",
+      "uri": "spotify:track:3etLHAzGr30F9G4bnUpdxw"
     },
     {
-      "timestamp": "2026-07-31T14:29:02.156216+02:00",
-      "artist": "Sono",
-      "title": "Keep Control",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:24.916326+02:00",
+      "time": "13:15",
+      "artist": "Insider",
+      "title": "Boots On The Run",
+      "uri": "spotify:track:1eoIyKrR0PaULmaCKumojb"
     },
     {
-      "timestamp": "2026-07-31T14:29:02.372172+02:00",
-      "artist": "Brandon Cooke & Roxanne Shante",
-      "title": "Sharp As A Knife",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:25.620762+02:00",
+      "time": "13:19",
+      "artist": "Thunderball",
+      "title": "It's Your DJ",
+      "uri": "spotify:track:2dCP2Qf4hOwBGP61POlwtG"
     },
     {
-      "timestamp": "2026-07-31T14:29:02.586245+02:00",
-      "artist": "State Of House",
-      "title": "Pacific Dance",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:26.150797+02:00",
+      "time": "13:27",
+      "artist": "Rune",
+      "title": "Calabria",
+      "uri": "spotify:track:6lYdV7rTtv3dVpQ89htlRU"
     },
     {
-      "timestamp": "2026-07-31T14:29:02.793980+02:00",
-      "artist": "Jack The Ripper",
-      "title": "Whores In Da House",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:26.733450+02:00",
+      "time": "13:37",
+      "artist": "IIO",
+      "title": "Rapture",
+      "uri": "spotify:track:0OSAJEA0ekX6pr2nuiPzX7"
     },
     {
-      "timestamp": "2026-07-31T14:29:02.999327+02:00",
-      "artist": "Afro Celt Sound System",
-      "title": "Release",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:27.331036+02:00",
+      "time": "13:44",
+      "artist": "Daft Punk",
+      "title": "Rock n' Roll",
+      "uri": "spotify:track:1nluqUxDKnwWyScYVeQHXa"
     },
     {
-      "timestamp": "2026-07-31T14:29:03.209106+02:00",
-      "artist": "Digital Express",
-      "title": "The Club",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:28.036506+02:00",
+      "time": "13:47",
+      "artist": "Oxia",
+      "title": "Domino",
+      "uri": "spotify:track:0XZYS57wx4hk8FAzc9MxfQ"
     },
     {
-      "timestamp": "2026-07-31T14:29:03.422880+02:00",
-      "artist": "Solo",
-      "title": "La Cocaina",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:28.601233+02:00",
+      "time": "13:51",
+      "artist": "Honey C",
+      "title": "Stop The Disease",
+      "uri": "spotify:track:6FmkN8KtW6PqwzFTnaya07"
     },
     {
-      "timestamp": "2026-07-31T14:29:03.631727+02:00",
-      "artist": "Felix",
-      "title": "Don't You Want Me",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:29.323858+02:00",
+      "time": "13:56",
+      "artist": "Born In The 70s",
+      "title": "Feeling Sorry",
+      "uri": "spotify:track:7DjPVwQPFfmlNy22onkzIw"
     },
     {
-      "timestamp": "2026-07-31T14:29:03.835494+02:00",
-      "artist": "Una",
-      "title": "Can You Hear Me",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:30.013321+02:00",
+      "time": "14:00",
+      "artist": "Steve W.",
+      "title": "12 The Best Of The Best",
+      "uri": "spotify:track:7yadVLii5G5eXaKrGV9tIj"
     },
     {
-      "timestamp": "2026-07-31T14:29:04.050261+02:00",
-      "artist": "Embargo!",
-      "title": "Embargo!",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:30.746595+02:00",
+      "time": "14:15",
+      "artist": "Steve W.",
+      "title": "11 The Best Of The Best",
+      "uri": "spotify:track:5P9E5zJrMRucvRRl4ZOHhS"
     },
     {
-      "timestamp": "2026-07-31T14:29:04.259443+02:00",
-      "artist": "DJ Bountyhunter",
-      "title": "Woops",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:31.327851+02:00",
+      "time": "14:30",
+      "artist": "Steve W.",
+      "title": "10 The Best Of The Best",
+      "uri": "spotify:track:6VJQkNBgXwPFTjRx1CQvsl"
     },
     {
-      "timestamp": "2026-07-31T14:29:04.467819+02:00",
-      "artist": "Chab Ft JD Davis",
-      "title": "Closer To Me",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:32.551573+02:00",
+      "time": "14:45",
+      "artist": "Steve W.",
+      "title": "09 The Best Of The Best",
+      "uri": "spotify:track:2DgCXdsjJzuqxGggiYLroW"
     },
     {
-      "timestamp": "2026-07-31T14:29:04.681768+02:00",
-      "artist": "Yves Deruyter",
-      "title": "Sexy Animals",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:29:04.899788+02:00",
-      "artist": "DJ Fred & Arnold T.",
-      "title": "Wall Street",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:29:05.107375+02:00",
-      "artist": "Danny Tenaglia",
-      "title": "Music Is The Answer",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:05:33.505240+02:00",
+      "time": "15:00",
+      "artist": "DJ Jymmi",
+      "title": "DJ Jymmi in the mix 91.1",
+      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
     }
   ],
+  "skipped_tracks": [],
   "errors": []
 }

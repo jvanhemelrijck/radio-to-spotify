@@ -1,227 +1,221 @@
 {
-  "timestamp": "2026-07-31T14:28:49.453613+02:00",
+  "timestamp": "2026-07-31T17:04:49.490371+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T14:28:45.810790+02:00",
-      "artist": "HUGEL & Ultra Naté",
-      "title": "Free (You Got To Live)",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:04:40.260177+02:00",
+      "artist": "Manuals & Bryan V & Jordan Jade",
+      "title": "Where Do I Go",
+      "result": "primary_match",
+      "uri": "spotify:track:2jLeUaPDHq5fmJi66AidTJ"
     },
     {
-      "timestamp": "2026-07-31T14:28:46.020344+02:00",
-      "artist": "Martin Solveig & GTA",
-      "title": "Intoxicated",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:04:40.827763+02:00",
+      "artist": "Prospa & Cloonee",
+      "title": "Free Your Mind",
+      "result": "primary_match",
+      "uri": "spotify:track:0eaO2gaO8hVph2GIO7TEa6"
     },
     {
-      "timestamp": "2026-07-31T14:28:46.226472+02:00",
-      "artist": "Mau P",
-      "title": "neck",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:04:41.412707+02:00",
+      "artist": "The Bausa",
+      "title": "Magnetic",
+      "result": "primary_match",
+      "uri": "spotify:track:4hFDFmMnSYZ32ssqNUOCjt"
     },
     {
-      "timestamp": "2026-07-31T14:28:46.431738+02:00",
-      "artist": "Nicki Minaj",
-      "title": "Starships",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:04:42.007445+02:00",
+      "artist": "Shakira & Burna Boy",
+      "title": "Dai Dai",
+      "result": "primary_match",
+      "uri": "spotify:track:0kosUz0jePvjiz4ctmR6wL"
     },
     {
-      "timestamp": "2026-07-31T14:28:46.639434+02:00",
-      "artist": "Tiesto & Tate McRae",
-      "title": "10:35",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:04:42.935785+02:00",
+      "artist": "Swedish House Mafia & Lykke Li",
+      "title": "Happiness Is So Sad (TOPtune Of The Week)",
+      "result": "fallback_match",
+      "uri": "spotify:track:5Vz9XUiw2emOIRLobTMEkD"
     },
     {
-      "timestamp": "2026-07-31T14:28:46.844573+02:00",
-      "artist": "Bob Sinclar",
-      "title": "Love Generation",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:04:43.553333+02:00",
+      "artist": "James Hype & Miggy Dela Rosa",
+      "title": "Ferrari",
+      "result": "primary_match",
+      "uri": "spotify:track:5YlN4AKmuR7eKxSrk3cMJo"
     },
     {
-      "timestamp": "2026-07-31T14:28:47.055268+02:00",
-      "artist": "Ariana Grande",
-      "title": "Yes, and",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:04:44.095758+02:00",
+      "artist": "Rihanna",
+      "title": "Disturbia",
+      "result": "primary_match",
+      "uri": "spotify:track:2VOomzT6VavJOGBeySqaMc"
     },
     {
-      "timestamp": "2026-07-31T14:28:47.261423+02:00",
-      "artist": "DJ Fresh & Ella Eyre",
-      "title": "Gravity",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:04:44.653918+02:00",
+      "artist": "Raphi",
+      "title": "Giving U",
+      "result": "primary_match",
+      "uri": "spotify:track:1F0IPLyOoXYgRfjpRj1B9P"
     },
     {
-      "timestamp": "2026-07-31T14:28:47.464452+02:00",
-      "artist": "Claptone & Chicane & Moya Brennan",
-      "title": "Saltwater",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:04:45.550504+02:00",
+      "artist": "Miley Cyrus",
+      "title": "Flowers (Dj Dark Remix)",
+      "result": "fallback_match",
+      "uri": "spotify:track:7DSAEUvxU8FajXtRloy8M0"
     },
     {
-      "timestamp": "2026-07-31T14:28:47.669064+02:00",
-      "artist": "Milky & Mall Grab",
-      "title": "Just The Way You Are",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:04:46.130480+02:00",
+      "artist": "Aitch",
+      "title": "RMB (Ring My Bell)",
+      "result": "primary_match",
+      "uri": "spotify:track:3z1qPPLWf0ytO4NyHS8pqS"
     },
     {
-      "timestamp": "2026-07-31T14:28:47.881265+02:00",
-      "artist": "Kris Kross Amsterdam & Luísa Sonza & Willy William",
-      "title": "My Oh My",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:04:46.828232+02:00",
+      "artist": "AFROJACK",
+      "title": "Never Forget You",
+      "result": "primary_match",
+      "uri": "spotify:track:5j68TaDRcPBdh27OjKr4l6"
     },
     {
-      "timestamp": "2026-07-31T14:28:48.088218+02:00",
-      "artist": "Kygo & Khalid & Gryffin",
-      "title": "Save My Love",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:04:47.386332+02:00",
+      "artist": "Energy 52",
+      "title": "Cafe Del Mar",
+      "result": "primary_match",
+      "uri": "spotify:track:791WQUn8PePLamJVPgGKZC"
     },
     {
-      "timestamp": "2026-07-31T14:28:48.299618+02:00",
-      "artist": "Justé & Sam Harper",
-      "title": "Just A Little",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:04:48.059597+02:00",
+      "artist": "Spiller",
+      "title": "Groovejet (If This Ain't Love) (not without friends Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:6yb14tUTLWfBStXgcQJbPV"
     },
     {
-      "timestamp": "2026-07-31T14:28:48.507753+02:00",
-      "artist": "Ofenbach & Starsailor",
-      "title": "Four To The Floor",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:04:48.662614+02:00",
+      "artist": "Joel Corry & Galantis & Izzy Bizu",
+      "title": "Stay a Little Longer",
+      "result": "primary_match",
+      "uri": "spotify:track:4XX7JWVhePhfXzJWURbiDW"
     },
     {
-      "timestamp": "2026-07-31T14:28:48.712793+02:00",
-      "artist": "Madonna",
-      "title": "Danceteria",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:48.919129+02:00",
-      "artist": "Kygo & Max McNown",
-      "title": "Take Me Back",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:49.142219+02:00",
-      "artist": "Robin Schulz",
-      "title": "Better Times",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:49.351263+02:00",
-      "artist": "BL3SS",
-      "title": "Terms and conditions",
-      "result": "no_match"
+      "timestamp": "2026-07-31T17:04:49.239992+02:00",
+      "artist": "Tiesto & KSHMR & Vassy",
+      "title": "Secrets",
+      "result": "primary_match",
+      "uri": "spotify:track:0NIC4unbe5KZOp1d9T7OaF"
     }
   ],
-  "added_tracks": [],
-  "skipped_tracks": [
+  "added_tracks": [
     {
-      "timestamp": "2026-07-31T14:28:45.811728+02:00",
-      "artist": "HUGEL & Ultra Naté",
-      "title": "Free (You Got To Live)",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:04:40.483909+02:00",
+      "time": "13:01",
+      "artist": "Manuals & Bryan V & Jordan Jade",
+      "title": "Where Do I Go",
+      "uri": "spotify:track:2jLeUaPDHq5fmJi66AidTJ"
     },
     {
-      "timestamp": "2026-07-31T14:28:46.021536+02:00",
-      "artist": "Martin Solveig & GTA",
-      "title": "Intoxicated",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:04:40.993894+02:00",
+      "time": "13:33",
+      "artist": "Prospa & Cloonee",
+      "title": "Free Your Mind",
+      "uri": "spotify:track:0eaO2gaO8hVph2GIO7TEa6"
     },
     {
-      "timestamp": "2026-07-31T14:28:46.227464+02:00",
-      "artist": "Mau P",
-      "title": "neck",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:04:41.625088+02:00",
+      "time": "13:37",
+      "artist": "The Bausa",
+      "title": "Magnetic",
+      "uri": "spotify:track:4hFDFmMnSYZ32ssqNUOCjt"
     },
     {
-      "timestamp": "2026-07-31T14:28:46.432823+02:00",
-      "artist": "Nicki Minaj",
-      "title": "Starships",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:04:42.286081+02:00",
+      "time": "13:40",
+      "artist": "Shakira & Burna Boy",
+      "title": "Dai Dai",
+      "uri": "spotify:track:0kosUz0jePvjiz4ctmR6wL"
     },
     {
-      "timestamp": "2026-07-31T14:28:46.640419+02:00",
-      "artist": "Tiesto & Tate McRae",
-      "title": "10:35",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:04:43.104075+02:00",
+      "time": "13:47",
+      "artist": "Swedish House Mafia & Lykke Li",
+      "title": "Happiness Is So Sad (TOPtune Of The Week)",
+      "uri": "spotify:track:5Vz9XUiw2emOIRLobTMEkD"
     },
     {
-      "timestamp": "2026-07-31T14:28:46.845506+02:00",
-      "artist": "Bob Sinclar",
-      "title": "Love Generation",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:04:43.726693+02:00",
+      "time": "14:02",
+      "artist": "James Hype & Miggy Dela Rosa",
+      "title": "Ferrari",
+      "uri": "spotify:track:5YlN4AKmuR7eKxSrk3cMJo"
     },
     {
-      "timestamp": "2026-07-31T14:28:47.056394+02:00",
-      "artist": "Ariana Grande",
-      "title": "Yes, and",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:04:44.252633+02:00",
+      "time": "14:05",
+      "artist": "Rihanna",
+      "title": "Disturbia",
+      "uri": "spotify:track:2VOomzT6VavJOGBeySqaMc"
     },
     {
-      "timestamp": "2026-07-31T14:28:47.262495+02:00",
-      "artist": "DJ Fresh & Ella Eyre",
-      "title": "Gravity",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:04:44.840154+02:00",
+      "time": "14:10",
+      "artist": "Raphi",
+      "title": "Giving U",
+      "uri": "spotify:track:1F0IPLyOoXYgRfjpRj1B9P"
     },
     {
-      "timestamp": "2026-07-31T14:28:47.465531+02:00",
-      "artist": "Claptone & Chicane & Moya Brennan",
-      "title": "Saltwater",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:04:45.694245+02:00",
+      "time": "14:12",
+      "artist": "Miley Cyrus",
+      "title": "Flowers (Dj Dark Remix)",
+      "uri": "spotify:track:7DSAEUvxU8FajXtRloy8M0"
     },
     {
-      "timestamp": "2026-07-31T14:28:47.669948+02:00",
-      "artist": "Milky & Mall Grab",
-      "title": "Just The Way You Are",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:04:46.425522+02:00",
+      "time": "14:16",
+      "artist": "Aitch",
+      "title": "RMB (Ring My Bell)",
+      "uri": "spotify:track:3z1qPPLWf0ytO4NyHS8pqS"
     },
     {
-      "timestamp": "2026-07-31T14:28:47.882454+02:00",
-      "artist": "Kris Kross Amsterdam & Luísa Sonza & Willy William",
-      "title": "My Oh My",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:04:46.992416+02:00",
+      "time": "14:20",
+      "artist": "AFROJACK",
+      "title": "Never Forget You",
+      "uri": "spotify:track:5j68TaDRcPBdh27OjKr4l6"
     },
     {
-      "timestamp": "2026-07-31T14:28:48.089189+02:00",
-      "artist": "Kygo & Khalid & Gryffin",
-      "title": "Save My Love",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:04:47.717683+02:00",
+      "time": "14:26",
+      "artist": "Energy 52",
+      "title": "Cafe Del Mar",
+      "uri": "spotify:track:791WQUn8PePLamJVPgGKZC"
     },
     {
-      "timestamp": "2026-07-31T14:28:48.300736+02:00",
-      "artist": "Justé & Sam Harper",
-      "title": "Just A Little",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:04:48.282592+02:00",
+      "time": "14:33",
+      "artist": "Spiller",
+      "title": "Groovejet (If This Ain't Love) (not without friends Remix)",
+      "uri": "spotify:track:6yb14tUTLWfBStXgcQJbPV"
     },
     {
-      "timestamp": "2026-07-31T14:28:48.508837+02:00",
-      "artist": "Ofenbach & Starsailor",
-      "title": "Four To The Floor",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:04:48.807453+02:00",
+      "time": "14:43",
+      "artist": "Joel Corry & Galantis & Izzy Bizu",
+      "title": "Stay a Little Longer",
+      "uri": "spotify:track:4XX7JWVhePhfXzJWURbiDW"
     },
     {
-      "timestamp": "2026-07-31T14:28:48.713695+02:00",
-      "artist": "Madonna",
-      "title": "Danceteria",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:48.920323+02:00",
-      "artist": "Kygo & Max McNown",
-      "title": "Take Me Back",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:49.143264+02:00",
-      "artist": "Robin Schulz",
-      "title": "Better Times",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-07-31T14:28:49.352404+02:00",
-      "artist": "BL3SS",
-      "title": "Terms and conditions",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T17:04:49.389442+02:00",
+      "time": "14:52",
+      "artist": "Tiesto & KSHMR & Vassy",
+      "title": "Secrets",
+      "uri": "spotify:track:0NIC4unbe5KZOp1d9T7OaF"
     }
   ],
+  "skipped_tracks": [],
   "errors": []
 }
