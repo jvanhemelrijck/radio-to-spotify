@@ -1,605 +1,408 @@
 {
-  "timestamp": "2026-07-31T17:03:42.613747+02:00",
+  "timestamp": "2026-07-31T18:58:12.746764+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-07-31T17:03:22.198722+02:00",
-      "artist": "The Bausa",
-      "title": "Magnetic (samm Remix)",
-      "time": "14:29"
+      "timestamp": "2026-07-31T18:58:00.195580+02:00",
+      "artist": "John Summit & Sub Focus Feat Julia Church",
+      "title": "Go Back",
+      "time": "17:17"
     },
     {
-      "timestamp": "2026-07-31T17:03:22.198746+02:00",
-      "artist": "Ida Engberg",
-      "title": "Disco Volante",
-      "time": "14:36"
+      "timestamp": "2026-07-31T18:58:00.195600+02:00",
+      "artist": "Junior Jack",
+      "title": "Stupidisco",
+      "time": "17:21"
     },
     {
-      "timestamp": "2026-07-31T17:03:22.198751+02:00",
-      "artist": "Royal Blood",
-      "title": "Trouble's Coming",
-      "time": "14:40"
+      "timestamp": "2026-07-31T18:58:00.195604+02:00",
+      "artist": "The Strokes",
+      "title": "Lonely In The Future",
+      "time": "17:25"
     },
     {
-      "timestamp": "2026-07-31T17:03:22.198755+02:00",
-      "artist": "Bibi Seck",
-      "title": "Box",
-      "time": "14:44"
+      "timestamp": "2026-07-31T18:58:00.195608+02:00",
+      "artist": "Brihang",
+      "title": "Steentje",
+      "time": "17:28"
     },
     {
-      "timestamp": "2026-07-31T17:03:22.198758+02:00",
-      "artist": "Wet Leg",
-      "title": "Mangetout",
-      "time": "14:47"
+      "timestamp": "2026-07-31T18:58:00.195610+02:00",
+      "artist": "Jonas Blue & Malive",
+      "title": "Edge Of Desire",
+      "time": "17:33"
     },
     {
-      "timestamp": "2026-07-31T17:03:22.198929+02:00",
-      "artist": "Hugel, Topic & Arash Feat Daecolm",
-      "title": "I Adore You",
-      "time": "15:13"
+      "timestamp": "2026-07-31T18:58:00.195613+02:00",
+      "artist": "Iron Maiden",
+      "title": "Run To The Hills",
+      "time": "17:35"
     },
     {
-      "timestamp": "2026-07-31T17:03:22.198933+02:00",
-      "artist": "Imagine Dragons Feat Kendrick Lamar",
-      "title": "Radioactive",
-      "time": "15:17"
+      "timestamp": "2026-07-31T18:58:00.195788+02:00",
+      "artist": "Rage Against The Machine",
+      "title": "Killing In The Name",
+      "time": "17:51"
     },
     {
-      "timestamp": "2026-07-31T17:03:22.198937+02:00",
-      "artist": "Red Hot Chili Peppers",
-      "title": "Can't Stop",
-      "time": "15:22"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:22.198941+02:00",
-      "artist": "J.bernardt",
-      "title": "Four In The Morning",
-      "time": "15:26"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:22.198944+02:00",
+      "timestamp": "2026-07-31T18:58:00.195793+02:00",
       "artist": "Billie Eilish",
-      "title": "Bury A Friend",
-      "time": "15:30"
+      "title": "Bad Guy",
+      "time": "17:55"
     },
     {
-      "timestamp": "2026-07-31T17:03:22.198951+02:00",
-      "artist": "Chappell Roan",
-      "title": "Pink Pony Club",
-      "time": "15:48"
+      "timestamp": "2026-07-31T18:58:00.195796+02:00",
+      "artist": "Yungblud",
+      "title": "Zombie",
+      "time": "18:03"
     },
     {
-      "timestamp": "2026-07-31T17:03:22.198954+02:00",
-      "artist": "Balu Brigada",
-      "title": "So Cold",
-      "time": "15:52"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:22.198956+02:00",
-      "artist": "Ramones",
-      "title": "Blitzkrieg Bop",
-      "time": "15:56"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:22.198958+02:00",
-      "artist": "Of Monsters And Men",
-      "title": "Little Talks",
-      "time": "16:03"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:22.198961+02:00",
-      "artist": "The Buggles",
-      "title": "Video Killed The Radio Star",
-      "time": "16:13"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:22.199041+02:00",
-      "artist": "Chappell Roan",
-      "title": "Pink Pony Club",
-      "time": "15:48"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:22.199045+02:00",
-      "artist": "Balu Brigada",
-      "title": "So Cold",
-      "time": "15:52"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:22.199048+02:00",
-      "artist": "Ramones",
-      "title": "Blitzkrieg Bop",
-      "time": "15:56"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:22.199052+02:00",
-      "artist": "Of Monsters And Men",
-      "title": "Little Talks",
-      "time": "16:03"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:22.199056+02:00",
-      "artist": "The Buggles",
-      "title": "Video Killed The Radio Star",
-      "time": "16:13"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:22.199059+02:00",
-      "artist": "Nothing But Thieves",
-      "title": "Evolution",
-      "time": "16:16"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:22.199062+02:00",
-      "artist": "Peggy Gou",
-      "title": "(it Goes Like) Nanana",
-      "time": "16:21"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:22.199066+02:00",
-      "artist": "Queens Of The Stone Age",
-      "title": "Make It Wit Chu (live)",
-      "time": "16:27"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:22.199069+02:00",
-      "artist": "Charli Xcx",
-      "title": "Camera",
-      "time": "16:35"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:22.199072+02:00",
-      "artist": "Shouse",
-      "title": "Love Tonight (vintage Culture Remix)",
-      "time": "16:38"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:22.199075+02:00",
+      "timestamp": "2026-07-31T18:58:00.195799+02:00",
       "artist": "Diana Ross",
-      "title": "Upside Down",
-      "time": "16:44"
+      "title": "I'm Coming Out",
+      "time": "18:09"
     },
     {
-      "timestamp": "2026-07-31T17:03:22.199078+02:00",
-      "artist": "Gener8ion & Yung Lean",
-      "title": "Storm Ii",
-      "time": "16:48"
+      "timestamp": "2026-07-31T18:58:00.195802+02:00",
+      "artist": "Fat Dog",
+      "title": "Go Fuck Urself",
+      "time": "18:14"
     },
     {
-      "timestamp": "2026-07-31T17:03:22.199082+02:00",
-      "artist": "Lynyrd Skynyrd",
-      "title": "Sweet Home Alabama",
-      "time": "16:51"
+      "timestamp": "2026-07-31T18:58:00.195877+02:00",
+      "artist": "Rage Against The Machine",
+      "title": "Killing In The Name",
+      "time": "17:51"
     },
     {
-      "timestamp": "2026-07-31T17:03:22.199085+02:00",
-      "artist": "The Haunted Youth",
-      "title": "Forget Me",
-      "time": "16:56"
+      "timestamp": "2026-07-31T18:58:00.196085+02:00",
+      "artist": "Billie Eilish",
+      "title": "Bad Guy",
+      "time": "17:55"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:00.196090+02:00",
+      "artist": "Yungblud",
+      "title": "Zombie",
+      "time": "18:03"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:00.196094+02:00",
+      "artist": "Diana Ross",
+      "title": "I'm Coming Out",
+      "time": "18:09"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:00.196097+02:00",
+      "artist": "Fat Dog",
+      "title": "Go Fuck Urself",
+      "time": "18:14"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:00.196101+02:00",
+      "artist": "Chase & Status Feat Plan B",
+      "title": "End Credits",
+      "time": "18:18"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:00.196105+02:00",
+      "artist": "Lenny Lenny",
+      "title": "She Only Loves You (in The Summertime)",
+      "time": "18:21"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:00.196109+02:00",
+      "artist": "Florence + The Machine",
+      "title": "Hunger (live)",
+      "time": "18:26"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:00.196113+02:00",
+      "artist": "Wunderhorse",
+      "title": "The Rope",
+      "time": "18:29"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:00.196117+02:00",
+      "artist": "Robyn Feat Zara Larsson",
+      "title": "Talk To Me, Zara",
+      "time": "18:32"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:00.196120+02:00",
+      "artist": "Prospa & Cloonee",
+      "title": "Free Your Mind",
+      "time": "18:36"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:00.196124+02:00",
+      "artist": "Talking Heads",
+      "title": "Burning Down The House",
+      "time": "18:40"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:00.196128+02:00",
+      "artist": "Dijon",
+      "title": "Yamaha",
+      "time": "18:53"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T17:03:23.209753+02:00",
-      "artist": "Chappell Roan",
-      "title": "Pink Pony Club",
+      "timestamp": "2026-07-31T18:58:01.086643+02:00",
+      "artist": "Rage Against The Machine",
+      "title": "Killing In The Name",
       "result": "primary_match",
-      "uri": "spotify:track:6393yGahSJ9slVdOwSxOVR"
+      "uri": "spotify:track:59WN2psjkt1tyaxjspN8fp"
     },
     {
-      "timestamp": "2026-07-31T17:03:23.953214+02:00",
-      "artist": "Balu Brigada",
-      "title": "So Cold",
-      "result": "primary_match",
-      "uri": "spotify:track:297PYWIVLP38C1a92ND8Kv"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:24.564878+02:00",
-      "artist": "Ramones",
-      "title": "Blitzkrieg Bop",
-      "result": "primary_match",
-      "uri": "spotify:track:22ea9e9wspXjaR7qfqfsdS"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:25.157336+02:00",
-      "artist": "Of Monsters And Men",
-      "title": "Little Talks",
-      "result": "primary_match",
-      "uri": "spotify:track:2ihCaVdNZmnHZWt0fvAM7B"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:25.734770+02:00",
-      "artist": "The Buggles",
-      "title": "Video Killed The Radio Star",
-      "result": "primary_match",
-      "uri": "spotify:track:7o7E1nrHWncYY7PY94gCiX"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:26.340341+02:00",
-      "artist": "Peggy Gou",
-      "title": "(it Goes Like) Nanana",
-      "result": "primary_match",
-      "uri": "spotify:track:5Hijdt7rmbj9fUJdXEs6Nz"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:27.039354+02:00",
-      "artist": "Queens Of The Stone Age",
-      "title": "Make It Wit Chu (live)",
-      "result": "primary_match",
-      "uri": "spotify:track:2Kxe8BLU9n7yULCuRBwjX6"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:27.619252+02:00",
-      "artist": "Shouse",
-      "title": "Love Tonight (vintage Culture Remix)",
-      "result": "primary_match",
-      "uri": "spotify:track:2oItpV7Q0leGKArlmLLP1m"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:28.231221+02:00",
-      "artist": "Lynyrd Skynyrd",
-      "title": "Sweet Home Alabama",
-      "result": "primary_match",
-      "uri": "spotify:track:1SeYQC7vZTBWNESbDQXulh"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:28.788657+02:00",
-      "artist": "Goose",
-      "title": "Synrise",
-      "result": "primary_match",
-      "uri": "spotify:track:4SD5ttMTZP2HF3EP9bWe4W"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:29.400126+02:00",
-      "artist": "The Offspring",
-      "title": "Pretty Fly (for A White Guy)",
-      "result": "primary_match",
-      "uri": "spotify:track:3SFXsFpeGmBTtQvKiwYMDA"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:30.281685+02:00",
-      "artist": "Tove Lo Feat Stromae",
-      "title": "Des Fleurs",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:30.649909+02:00",
-      "artist": "The Black Keys",
-      "title": "Tighten Up",
-      "result": "primary_match",
-      "uri": "spotify:track:3C542UknrX76XSRXTyQ1Qg"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:31.197933+02:00",
-      "artist": "Eminem",
-      "title": "Lose Yourself",
-      "result": "primary_match",
-      "uri": "spotify:track:5Z01UMMf7V1o0MzF86s6WJ"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:31.868936+02:00",
-      "artist": "James Blake",
-      "title": "Trying Times",
-      "result": "primary_match",
-      "uri": "spotify:track:52T8TTMESX21406wvTdQDY"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:32.431856+02:00",
-      "artist": "The War On Drugs",
-      "title": "Under The Pressure",
-      "result": "primary_match",
-      "uri": "spotify:track:5j58jhAFzAy0keSuQYsQBn"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:33.231976+02:00",
-      "artist": "Ida Engberg",
-      "title": "Disco Volante",
-      "result": "primary_match",
-      "uri": "spotify:track:6bRITQDeMJPTbQcdAEpZY0"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:34.130916+02:00",
-      "artist": "Royal Blood",
-      "title": "Trouble's Coming",
-      "result": "primary_match",
-      "uri": "spotify:track:6voIJ7OWwRabSZDC77D5Hp"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:34.745333+02:00",
-      "artist": "Bibi Seck",
-      "title": "Box",
-      "result": "primary_match",
-      "uri": "spotify:track:0iRusRtyHdPGupYmewSrQY"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:35.517670+02:00",
-      "artist": "Tiga",
-      "title": "You Gonna Want Me",
-      "result": "primary_match",
-      "uri": "spotify:track:3GjQ7r5SWFnMMbwfp22aF3"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:36.217657+02:00",
-      "artist": "Muse",
-      "title": "Mercy",
-      "result": "primary_match",
-      "uri": "spotify:track:2qkmPUG7ARsRwhVICQVwQS"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:36.789731+02:00",
-      "artist": "Arctic Monkeys",
-      "title": "R U Mine?",
-      "result": "primary_match",
-      "uri": "spotify:track:2AT8iROs4FQueDv2c8q2KE"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:37.396599+02:00",
-      "artist": "Editors",
-      "title": "Karma Climb",
-      "result": "primary_match",
-      "uri": "spotify:track:68butMBtpX9o7DlTnpVH0h"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:38.141031+02:00",
-      "artist": "Hugel, Topic & Arash Feat Daecolm",
-      "title": "I Adore You",
-      "result": "primary_match",
-      "uri": "spotify:track:5nPbKG04fhLkIAjcPFaZq7"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:39.170756+02:00",
-      "artist": "Imagine Dragons Feat Kendrick Lamar",
-      "title": "Radioactive",
-      "result": "fallback_match",
-      "uri": "spotify:track:7LC3W7O9Yg5tmLHRCNl3wB"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:39.860557+02:00",
-      "artist": "Red Hot Chili Peppers",
-      "title": "Can't Stop",
-      "result": "primary_match",
-      "uri": "spotify:track:4BcS4LomxUnQpzx4hCaJTs"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:40.532349+02:00",
+      "timestamp": "2026-07-31T18:58:01.777885+02:00",
       "artist": "Billie Eilish",
-      "title": "Bury A Friend",
+      "title": "Bad Guy",
       "result": "primary_match",
-      "uri": "spotify:track:4SSnFejRGlZikf02HLewEF"
+      "uri": "spotify:track:1hewNsVmijBqjKvFRQfk4m"
     },
     {
-      "timestamp": "2026-07-31T17:03:41.163097+02:00",
-      "artist": "Underworld",
-      "title": "Born Slippy",
+      "timestamp": "2026-07-31T18:58:02.630568+02:00",
+      "artist": "Yungblud",
+      "title": "Zombie",
       "result": "primary_match",
-      "uri": "spotify:track:7xQYVjs4wZNdCwO0EeAWMC"
+      "uri": "spotify:track:7DQotDUGnJkXgNJv363GXF"
     },
     {
-      "timestamp": "2026-07-31T17:03:41.684228+02:00",
-      "artist": "The Kooks",
-      "title": "Ooh La",
+      "timestamp": "2026-07-31T18:58:03.175239+02:00",
+      "artist": "Diana Ross",
+      "title": "I'm Coming Out",
       "result": "primary_match",
-      "uri": "spotify:track:2Uf9WTBWMA8S9Lh3k3Rui6"
+      "uri": "spotify:track:3SnGymj6ijE2iuUfWxLo1q"
     },
     {
-      "timestamp": "2026-07-31T17:03:42.331531+02:00",
-      "artist": "Funk Tribu",
-      "title": "Azul",
+      "timestamp": "2026-07-31T18:58:03.761524+02:00",
+      "artist": "Fat Dog",
+      "title": "Go Fuck Urself",
       "result": "primary_match",
-      "uri": "spotify:track:1KOTY2OVnEgua9eY76WxvT"
+      "uri": "spotify:track:6Jr1FqvrGFjYJgUzaS8CGP"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:04.404823+02:00",
+      "artist": "Chase & Status Feat Plan B",
+      "title": "End Credits",
+      "result": "primary_match",
+      "uri": "spotify:track:64I0O6ZipYryKte1cHA2EY"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:04.967533+02:00",
+      "artist": "Florence + The Machine",
+      "title": "Hunger (live)",
+      "result": "primary_match",
+      "uri": "spotify:track:0r3h0nGSEROnwwg3MGTm6N"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:05.670012+02:00",
+      "artist": "Wunderhorse",
+      "title": "The Rope",
+      "result": "primary_match",
+      "uri": "spotify:track:6HYHIPcS5U0PLhD6u43MRX"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:06.894530+02:00",
+      "artist": "Robyn Feat Zara Larsson",
+      "title": "Talk To Me, Zara",
+      "result": "fallback_match",
+      "uri": "spotify:track:3SI1ESntI5Fv9BtXShVtZQ"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:07.824053+02:00",
+      "artist": "Talking Heads",
+      "title": "Burning Down The House",
+      "result": "primary_match",
+      "uri": "spotify:track:2VNfJpwdEQBLyXajaa6LWT"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:08.410841+02:00",
+      "artist": "Sam Fender",
+      "title": "Hypersonic Missiles",
+      "result": "primary_match",
+      "uri": "spotify:track:6CltzquypraYIlWFp48m1O"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:09.073414+02:00",
+      "artist": "Channel Zero",
+      "title": "Help",
+      "result": "primary_match",
+      "uri": "spotify:track:3ehpBUGTWHY2rdssEwjpPP"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:09.636872+02:00",
+      "artist": "John Summit & Sub Focus Feat Julia Church",
+      "title": "Go Back",
+      "result": "primary_match",
+      "uri": "spotify:track:68R0zVUeMJ2C852Ov6d2Mh"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:10.150752+02:00",
+      "artist": "Junior Jack",
+      "title": "Stupidisco",
+      "result": "primary_match",
+      "uri": "spotify:track:4kqv0fA0vF1vNwlVQqewdL"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:10.730084+02:00",
+      "artist": "Brihang",
+      "title": "Steentje",
+      "result": "primary_match",
+      "uri": "spotify:track:60xlfUguwsEGAcUaxoKjrr"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:11.345558+02:00",
+      "artist": "Iron Maiden",
+      "title": "Run To The Hills",
+      "result": "primary_match",
+      "uri": "spotify:track:4Zc7TCHzuNwL0AFBlyLdyr"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:11.902682+02:00",
+      "artist": "The Subs & Ogenn",
+      "title": "I Want To Dance Again",
+      "result": "primary_match",
+      "uri": "spotify:track:69eK7wEw17fAsNeOkUU3Wm"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:12.416893+02:00",
+      "artist": "Men At Work",
+      "title": "Down Under",
+      "result": "primary_match",
+      "uri": "spotify:track:3ZZq9396zv8pcn5GYVhxUi"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T17:03:23.558475+02:00",
-      "time": "15:48",
-      "artist": "Chappell Roan",
-      "title": "Pink Pony Club",
-      "uri": "spotify:track:6393yGahSJ9slVdOwSxOVR"
+      "timestamp": "2026-07-31T18:58:01.337390+02:00",
+      "time": "17:51",
+      "artist": "Rage Against The Machine",
+      "title": "Killing In The Name",
+      "uri": "spotify:track:59WN2psjkt1tyaxjspN8fp"
     },
     {
-      "timestamp": "2026-07-31T17:03:24.147590+02:00",
-      "time": "15:52",
-      "artist": "Balu Brigada",
-      "title": "So Cold",
-      "uri": "spotify:track:297PYWIVLP38C1a92ND8Kv"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:24.785082+02:00",
-      "time": "15:56",
-      "artist": "Ramones",
-      "title": "Blitzkrieg Bop",
-      "uri": "spotify:track:22ea9e9wspXjaR7qfqfsdS"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:25.334519+02:00",
-      "time": "16:03",
-      "artist": "Of Monsters And Men",
-      "title": "Little Talks",
-      "uri": "spotify:track:2ihCaVdNZmnHZWt0fvAM7B"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:25.945008+02:00",
-      "time": "16:13",
-      "artist": "The Buggles",
-      "title": "Video Killed The Radio Star",
-      "uri": "spotify:track:7o7E1nrHWncYY7PY94gCiX"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:26.630566+02:00",
-      "time": "16:21",
-      "artist": "Peggy Gou",
-      "title": "(it Goes Like) Nanana",
-      "uri": "spotify:track:5Hijdt7rmbj9fUJdXEs6Nz"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:27.244611+02:00",
-      "time": "16:27",
-      "artist": "Queens Of The Stone Age",
-      "title": "Make It Wit Chu (live)",
-      "uri": "spotify:track:2Kxe8BLU9n7yULCuRBwjX6"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:27.798078+02:00",
-      "time": "16:38",
-      "artist": "Shouse",
-      "title": "Love Tonight (vintage Culture Remix)",
-      "uri": "spotify:track:2oItpV7Q0leGKArlmLLP1m"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:28.422376+02:00",
-      "time": "16:51",
-      "artist": "Lynyrd Skynyrd",
-      "title": "Sweet Home Alabama",
-      "uri": "spotify:track:1SeYQC7vZTBWNESbDQXulh"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:28.954084+02:00",
-      "time": "14:02",
-      "artist": "Goose",
-      "title": "Synrise",
-      "uri": "spotify:track:4SD5ttMTZP2HF3EP9bWe4W"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:29.587208+02:00",
-      "time": "14:10",
-      "artist": "The Offspring",
-      "title": "Pretty Fly (for A White Guy)",
-      "uri": "spotify:track:3SFXsFpeGmBTtQvKiwYMDA"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:30.806523+02:00",
-      "time": "14:16",
-      "artist": "The Black Keys",
-      "title": "Tighten Up",
-      "uri": "spotify:track:3C542UknrX76XSRXTyQ1Qg"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:31.440433+02:00",
-      "time": "14:19",
-      "artist": "Eminem",
-      "title": "Lose Yourself",
-      "uri": "spotify:track:5Z01UMMf7V1o0MzF86s6WJ"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:32.044930+02:00",
-      "time": "14:24",
-      "artist": "James Blake",
-      "title": "Trying Times",
-      "uri": "spotify:track:52T8TTMESX21406wvTdQDY"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:32.823102+02:00",
-      "time": "14:32",
-      "artist": "The War On Drugs",
-      "title": "Under The Pressure",
-      "uri": "spotify:track:5j58jhAFzAy0keSuQYsQBn"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:33.430309+02:00",
-      "time": "14:36",
-      "artist": "Ida Engberg",
-      "title": "Disco Volante",
-      "uri": "spotify:track:6bRITQDeMJPTbQcdAEpZY0"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:34.380048+02:00",
-      "time": "14:40",
-      "artist": "Royal Blood",
-      "title": "Trouble's Coming",
-      "uri": "spotify:track:6voIJ7OWwRabSZDC77D5Hp"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:34.979179+02:00",
-      "time": "14:44",
-      "artist": "Bibi Seck",
-      "title": "Box",
-      "uri": "spotify:track:0iRusRtyHdPGupYmewSrQY"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:35.800156+02:00",
-      "time": "14:51",
-      "artist": "Tiga",
-      "title": "You Gonna Want Me",
-      "uri": "spotify:track:3GjQ7r5SWFnMMbwfp22aF3"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:36.414214+02:00",
-      "time": "14:54",
-      "artist": "Muse",
-      "title": "Mercy",
-      "uri": "spotify:track:2qkmPUG7ARsRwhVICQVwQS"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:37.028724+02:00",
-      "time": "15:02",
-      "artist": "Arctic Monkeys",
-      "title": "R U Mine?",
-      "uri": "spotify:track:2AT8iROs4FQueDv2c8q2KE"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:37.665189+02:00",
-      "time": "15:10",
-      "artist": "Editors",
-      "title": "Karma Climb",
-      "uri": "spotify:track:68butMBtpX9o7DlTnpVH0h"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:38.454102+02:00",
-      "time": "15:13",
-      "artist": "Hugel, Topic & Arash Feat Daecolm",
-      "title": "I Adore You",
-      "uri": "spotify:track:5nPbKG04fhLkIAjcPFaZq7"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:39.448659+02:00",
-      "time": "15:17",
-      "artist": "Imagine Dragons Feat Kendrick Lamar",
-      "title": "Radioactive",
-      "uri": "spotify:track:7LC3W7O9Yg5tmLHRCNl3wB"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:40.119736+02:00",
-      "time": "15:22",
-      "artist": "Red Hot Chili Peppers",
-      "title": "Can't Stop",
-      "uri": "spotify:track:4BcS4LomxUnQpzx4hCaJTs"
-    },
-    {
-      "timestamp": "2026-07-31T17:03:40.775473+02:00",
-      "time": "15:30",
+      "timestamp": "2026-07-31T18:58:02.024207+02:00",
+      "time": "17:55",
       "artist": "Billie Eilish",
-      "title": "Bury A Friend",
-      "uri": "spotify:track:4SSnFejRGlZikf02HLewEF"
+      "title": "Bad Guy",
+      "uri": "spotify:track:1hewNsVmijBqjKvFRQfk4m"
     },
     {
-      "timestamp": "2026-07-31T17:03:41.318743+02:00",
-      "time": "15:36",
-      "artist": "Underworld",
-      "title": "Born Slippy",
-      "uri": "spotify:track:7xQYVjs4wZNdCwO0EeAWMC"
+      "timestamp": "2026-07-31T18:58:02.796687+02:00",
+      "time": "18:03",
+      "artist": "Yungblud",
+      "title": "Zombie",
+      "uri": "spotify:track:7DQotDUGnJkXgNJv363GXF"
     },
     {
-      "timestamp": "2026-07-31T17:03:41.993523+02:00",
-      "time": "15:41",
-      "artist": "The Kooks",
-      "title": "Ooh La",
-      "uri": "spotify:track:2Uf9WTBWMA8S9Lh3k3Rui6"
+      "timestamp": "2026-07-31T18:58:03.365737+02:00",
+      "time": "18:09",
+      "artist": "Diana Ross",
+      "title": "I'm Coming Out",
+      "uri": "spotify:track:3SnGymj6ijE2iuUfWxLo1q"
     },
     {
-      "timestamp": "2026-07-31T17:03:42.512386+02:00",
-      "time": "15:44",
-      "artist": "Funk Tribu",
-      "title": "Azul",
-      "uri": "spotify:track:1KOTY2OVnEgua9eY76WxvT"
+      "timestamp": "2026-07-31T18:58:03.993414+02:00",
+      "time": "18:14",
+      "artist": "Fat Dog",
+      "title": "Go Fuck Urself",
+      "uri": "spotify:track:6Jr1FqvrGFjYJgUzaS8CGP"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:04.593517+02:00",
+      "time": "18:18",
+      "artist": "Chase & Status Feat Plan B",
+      "title": "End Credits",
+      "uri": "spotify:track:64I0O6ZipYryKte1cHA2EY"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:05.317181+02:00",
+      "time": "18:26",
+      "artist": "Florence + The Machine",
+      "title": "Hunger (live)",
+      "uri": "spotify:track:0r3h0nGSEROnwwg3MGTm6N"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:06.165460+02:00",
+      "time": "18:29",
+      "artist": "Wunderhorse",
+      "title": "The Rope",
+      "uri": "spotify:track:6HYHIPcS5U0PLhD6u43MRX"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:07.421345+02:00",
+      "time": "18:32",
+      "artist": "Robyn Feat Zara Larsson",
+      "title": "Talk To Me, Zara",
+      "uri": "spotify:track:3SI1ESntI5Fv9BtXShVtZQ"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:08.036091+02:00",
+      "time": "18:40",
+      "artist": "Talking Heads",
+      "title": "Burning Down The House",
+      "uri": "spotify:track:2VNfJpwdEQBLyXajaa6LWT"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:08.603995+02:00",
+      "time": "17:03",
+      "artist": "Sam Fender",
+      "title": "Hypersonic Missiles",
+      "uri": "spotify:track:6CltzquypraYIlWFp48m1O"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:09.262440+02:00",
+      "time": "17:10",
+      "artist": "Channel Zero",
+      "title": "Help",
+      "uri": "spotify:track:3ehpBUGTWHY2rdssEwjpPP"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:09.814502+02:00",
+      "time": "17:17",
+      "artist": "John Summit & Sub Focus Feat Julia Church",
+      "title": "Go Back",
+      "uri": "spotify:track:68R0zVUeMJ2C852Ov6d2Mh"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:10.395553+02:00",
+      "time": "17:21",
+      "artist": "Junior Jack",
+      "title": "Stupidisco",
+      "uri": "spotify:track:4kqv0fA0vF1vNwlVQqewdL"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:10.970625+02:00",
+      "time": "17:28",
+      "artist": "Brihang",
+      "title": "Steentje",
+      "uri": "spotify:track:60xlfUguwsEGAcUaxoKjrr"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:11.505293+02:00",
+      "time": "17:35",
+      "artist": "Iron Maiden",
+      "title": "Run To The Hills",
+      "uri": "spotify:track:4Zc7TCHzuNwL0AFBlyLdyr"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:12.072807+02:00",
+      "time": "17:40",
+      "artist": "The Subs & Ogenn",
+      "title": "I Want To Dance Again",
+      "uri": "spotify:track:69eK7wEw17fAsNeOkUU3Wm"
+    },
+    {
+      "timestamp": "2026-07-31T18:58:12.645567+02:00",
+      "time": "17:46",
+      "artist": "Men At Work",
+      "title": "Down Under",
+      "uri": "spotify:track:3ZZq9396zv8pcn5GYVhxUi"
     }
   ],
-  "skipped_tracks": [
-    {
-      "timestamp": "2026-07-31T17:03:30.282636+02:00",
-      "artist": "Tove Lo Feat Stromae",
-      "title": "Des Fleurs",
-      "reason": "spotify_not_found"
-    }
-  ],
+  "skipped_tracks": [],
   "errors": []
 }

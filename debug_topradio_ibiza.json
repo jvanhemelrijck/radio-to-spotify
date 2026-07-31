@@ -1,457 +1,317 @@
 {
-  "timestamp": "2026-07-31T17:05:18.406386+02:00",
+  "timestamp": "2026-07-31T18:59:17.435828+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T17:04:56.883728+02:00",
-      "artist": "Alon",
-      "title": "Feeling Low",
+      "timestamp": "2026-07-31T18:59:03.805991+02:00",
+      "artist": "Franky Rizardo",
+      "title": "Shinjuku",
       "result": "primary_match",
-      "uri": "spotify:track:3uhAgsPsYM6ZQxQ7fGOidu"
+      "uri": "spotify:track:0niU8VMrQzSNhrmsiLlmeS"
     },
     {
-      "timestamp": "2026-07-31T17:04:57.490772+02:00",
-      "artist": "Karim Naas & Kuala",
-      "title": "Bayahiya",
+      "timestamp": "2026-07-31T18:59:04.463082+02:00",
+      "artist": "Disciples",
+      "title": "They Don't Know",
       "result": "primary_match",
-      "uri": "spotify:track:6aItU0u6aXpgHozlrqv06j"
+      "uri": "spotify:track:61BelHHS1kfXAmMMchw43o"
     },
     {
-      "timestamp": "2026-07-31T17:04:58.152170+02:00",
-      "artist": "Maesic & Marshall Jefferson",
-      "title": "Life Is Simple (feat. Salomé Das)",
+      "timestamp": "2026-07-31T18:59:04.952575+02:00",
+      "artist": "Lost Frequencies & The Temper Trap",
+      "title": "Sweet Disposition (A Moment A Love)",
       "result": "primary_match",
-      "uri": "spotify:track:2FBUIDONRzGjqDS8sxBsbh"
+      "uri": "spotify:track:0D57lQnn110jGaup4NguSI"
     },
     {
-      "timestamp": "2026-07-31T17:04:58.885011+02:00",
-      "artist": "Purple Disco Machine & Benjamin Ingrosso & Nile Rodgers",
-      "title": "Honey Boy",
+      "timestamp": "2026-07-31T18:59:05.551494+02:00",
+      "artist": "Felix Jaehn & Jasmine Thompson",
+      "title": "Ain't Nobody (Loves Me Better)",
       "result": "primary_match",
-      "uri": "spotify:track:1NpIUD4KqHaMT91kw0YV40"
+      "uri": "spotify:track:3vbqb78xzvD3CJl7ZeW83c"
     },
     {
-      "timestamp": "2026-07-31T17:04:59.396142+02:00",
-      "artist": "Roman Müller",
-      "title": "Fall in Love",
+      "timestamp": "2026-07-31T18:59:06.277673+02:00",
+      "artist": "Vanco & AYA",
+      "title": "Ma Tnsani (Yalla Habibi)",
       "result": "primary_match",
-      "uri": "spotify:track:271JR1KloSIQQC19EGOGia"
+      "uri": "spotify:track:01WFjqzUwrD4nfSQsHMVNm"
     },
     {
-      "timestamp": "2026-07-31T17:05:00.274524+02:00",
-      "artist": "Rafael",
-      "title": "Gotta Be Cool",
+      "timestamp": "2026-07-31T18:59:06.830187+02:00",
+      "artist": "Mathieu Koss",
+      "title": "The Beach",
       "result": "primary_match",
-      "uri": "spotify:track:0BYTKcBcRU9w9S8QqbTIUR"
+      "uri": "spotify:track:3bQB674GPa0g7tG1AiCFMU"
     },
     {
-      "timestamp": "2026-07-31T17:05:00.877452+02:00",
-      "artist": "Red Carpet",
-      "title": "Alright",
+      "timestamp": "2026-07-31T18:59:07.378985+02:00",
+      "artist": "Kid Cudi & me n ü",
+      "title": "Deep Diving (me n ü Remix)",
       "result": "primary_match",
-      "uri": "spotify:track:4jOQUOxagdmjfaLl9pdM8V"
+      "uri": "spotify:track:5yCk69NYHq9CcrZPuKM5fT"
     },
     {
-      "timestamp": "2026-07-31T17:05:01.781031+02:00",
-      "artist": "DERON & DJ Delicious",
-      "title": "Same Man (DERON Rework) [Extended Mix]",
-      "result": "fallback_match",
-      "uri": "spotify:track:1zxKcztpxSMMZcNu8rcZZp"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:02.391231+02:00",
-      "artist": "ARTBAT & Sailor & I",
-      "title": "Best of Me",
+      "timestamp": "2026-07-31T18:59:07.978584+02:00",
+      "artist": "Roachford",
+      "title": "Ride the storm",
       "result": "primary_match",
-      "uri": "spotify:track:4bJ7hDIjOucR0hGDEaVBOr"
+      "uri": "spotify:track:5YTJqGVz4FkFmGhgxvHIbO"
     },
     {
-      "timestamp": "2026-07-31T17:05:03.274713+02:00",
-      "artist": "Faul & Wad Ad & Nico & Vinz & ALTEGO",
-      "title": "How I Feel (Am I Wrong)",
-      "result": "fallback_match",
-      "uri": "spotify:track:3QAAnrgDyRsdBEYNLcJg6Q"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:03.854882+02:00",
-      "artist": "Eelke Kleijn",
-      "title": "Transmission (Joris Voorn Remix)",
+      "timestamp": "2026-07-31T18:59:08.626678+02:00",
+      "artist": "Felipe Allenn & Fabi Hernandez & NCO & Call Me Juana",
+      "title": "Bulanga",
       "result": "primary_match",
-      "uri": "spotify:track:6ziqWx82jgkQYhyIALoraH"
+      "uri": "spotify:track:68nPFqITBRDCSNiOhpINmS"
     },
     {
-      "timestamp": "2026-07-31T17:05:04.449693+02:00",
-      "artist": "Major League & Jorja Smith",
-      "title": "Come With Me",
+      "timestamp": "2026-07-31T18:59:09.178192+02:00",
+      "artist": "Julien Jabre",
+      "title": "Swimming Places",
       "result": "primary_match",
-      "uri": "spotify:track:65CwK6coaH8GnQnatXnJDH"
+      "uri": "spotify:track:4wX5FKOmHMb1mHxPQ3Z7bD"
     },
     {
-      "timestamp": "2026-07-31T17:05:04.950615+02:00",
-      "artist": "The Beloved",
-      "title": "Sweet Harmony",
+      "timestamp": "2026-07-31T18:59:09.682545+02:00",
+      "artist": "Strike",
+      "title": "U Sure Do",
       "result": "primary_match",
-      "uri": "spotify:track:2iBQoV2OnmNJKso9B7nBy7"
+      "uri": "spotify:track:3oUaDxWbRHZls0gyZZ7bDZ"
     },
     {
-      "timestamp": "2026-07-31T17:05:05.499055+02:00",
-      "artist": "Miles Carter",
-      "title": "Love Me Hard",
+      "timestamp": "2026-07-31T18:59:10.281471+02:00",
+      "artist": "Fragma",
+      "title": "Toca's Miracle",
       "result": "primary_match",
-      "uri": "spotify:track:5i46HEgMsjkueWlmqvIfXh"
+      "uri": "spotify:track:6oE5yvroDXWNYWpIFz2JJB"
     },
     {
-      "timestamp": "2026-07-31T17:05:05.989889+02:00",
-      "artist": "Axwell & Steve Edwards",
-      "title": "Watch The Sunrise",
+      "timestamp": "2026-07-31T18:59:11.123381+02:00",
+      "artist": "Mish Mash",
+      "title": "Speechless",
       "result": "primary_match",
-      "uri": "spotify:track:0gkPk0ZveKo3407ahJtsgB"
+      "uri": "spotify:track:6E1G0DDkrB5ODithltGL3O"
     },
     {
-      "timestamp": "2026-07-31T17:05:06.674543+02:00",
-      "artist": "WizTheMc",
-      "title": "Sensational",
+      "timestamp": "2026-07-31T18:59:11.680530+02:00",
+      "artist": "Hugel & Dawty & Preston Harris",
+      "title": "Loosen Up",
       "result": "primary_match",
-      "uri": "spotify:track:1m5X6akk5DNqi3qeX1qfCw"
+      "uri": "spotify:track:2jWZ9NZotZb2hN5obKx2FA"
     },
     {
-      "timestamp": "2026-07-31T17:05:07.246345+02:00",
-      "artist": "Raffa Guido",
-      "title": "Famax",
+      "timestamp": "2026-07-31T18:59:12.517966+02:00",
+      "artist": "Kygo & Parson James",
+      "title": "Stole the Show",
       "result": "primary_match",
-      "uri": "spotify:track:2xpeEb2moFy7dRinc7tUnz"
+      "uri": "spotify:track:5masKPHeAOVNgxdLebIcK7"
     },
     {
-      "timestamp": "2026-07-31T17:05:07.883875+02:00",
-      "artist": "SHOUSE",
-      "title": "Call My Name",
+      "timestamp": "2026-07-31T18:59:13.051734+02:00",
+      "artist": "BLOND:ISH",
+      "title": "Self Love",
       "result": "primary_match",
-      "uri": "spotify:track:4XU5HAqSMwrwzemLYJQOSB"
+      "uri": "spotify:track:51t4KpMubQMCQXV8T4lK3F"
     },
     {
-      "timestamp": "2026-07-31T17:05:08.419527+02:00",
-      "artist": "Angie Stone",
-      "title": "Wish I Didn't Miss You (Pound Boys Stoneface Bootleg Mix)",
+      "timestamp": "2026-07-31T18:59:13.628401+02:00",
+      "artist": "Layo & Bushwacka",
+      "title": "Love Story",
       "result": "primary_match",
-      "uri": "spotify:track:2lrNboQC01W4scqK5F8bMN"
+      "uri": "spotify:track:5uiSORQVySTbbtuuJETfre"
     },
     {
-      "timestamp": "2026-07-31T17:05:08.953505+02:00",
-      "artist": "oskar med k",
-      "title": "Sweet Nothings",
+      "timestamp": "2026-07-31T18:59:14.136147+02:00",
+      "artist": "Tasty Or Not & Cees & Steve Monite",
+      "title": "Only You",
       "result": "primary_match",
-      "uri": "spotify:track:7JEoTCshuQE5kGPti4YLS0"
+      "uri": "spotify:track:2FGXZznZ2xSBw4UkgX8ILo"
     },
     {
-      "timestamp": "2026-07-31T17:05:10.076516+02:00",
-      "artist": "Ritmo Dynamic",
-      "title": "Calinda",
-      "result": "fallback_match",
-      "uri": "spotify:track:4U8dtxchyixHRrQkKVKBpx"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:11.377949+02:00",
-      "artist": "Da Fresh",
-      "title": "Broken Dreams",
-      "result": "fallback_match",
-      "uri": "spotify:track:2PxJ55SkUv1GWu2zegPdnm"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:12.230894+02:00",
-      "artist": "ALAN BRAXE",
-      "title": "Intro",
+      "timestamp": "2026-07-31T18:59:14.930640+02:00",
+      "artist": "Teddy Pendergrass",
+      "title": "Life Is A Song Worth Singing (Jamie Jones Remix)",
       "result": "primary_match",
-      "uri": "spotify:track:60hb5H9yL4P4SPz7lrTvUw"
+      "uri": "spotify:track:3MN8hmy8vFs0GcZhVxWLlh"
     },
     {
-      "timestamp": "2026-07-31T17:05:13.429503+02:00",
-      "artist": "HUGEL & Niconé & Sascha Braemer & Tony Romera",
-      "title": "Caje (feat. Mydoz)",
-      "result": "fallback_match",
-      "uri": "spotify:track:0k4YvMqfvzNgwSFdnuOIDE"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:13.973740+02:00",
-      "artist": "Planet Funk",
-      "title": "Chase The Sun",
+      "timestamp": "2026-07-31T18:59:15.489283+02:00",
+      "artist": "Alex D'Rosso & Fred Michael & ZHIKO",
+      "title": "On My Way",
       "result": "primary_match",
-      "uri": "spotify:track:59NiB53LKACMEXxcynTdwO"
+      "uri": "spotify:track:7lF7iTxy7SWgW1NcMUGR0K"
     },
     {
-      "timestamp": "2026-07-31T17:05:14.581118+02:00",
-      "artist": "ANOTR & Emily Warren",
-      "title": "Silver Lines",
+      "timestamp": "2026-07-31T18:59:16.085778+02:00",
+      "artist": "The Avener",
+      "title": "Fade Out Lines",
       "result": "primary_match",
-      "uri": "spotify:track:2qpkcHxt9Kc5RLf4f7HokU"
+      "uri": "spotify:track:1ubVPccf8Vb9mL0XYpVpCV"
     },
     {
-      "timestamp": "2026-07-31T17:05:15.182687+02:00",
-      "artist": "Alok & Bruno Martini & Zeeba",
-      "title": "Hear Me Now",
+      "timestamp": "2026-07-31T18:59:17.111860+02:00",
+      "artist": "Dennis Ferrer",
+      "title": "Church Lady",
       "result": "primary_match",
-      "uri": "spotify:track:39cmB3ZoTOLwOTq7tMNqKa"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:15.700752+02:00",
-      "artist": "Walk on Water",
-      "title": "Lighter",
-      "result": "primary_match",
-      "uri": "spotify:track:5GV1V8gGI7fPXN8JONGKeG"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:16.271927+02:00",
-      "artist": "M.A.N.D.Y. vs Booka Shade",
-      "title": "Body Language",
-      "result": "primary_match",
-      "uri": "spotify:track:1Y53joqkVAiFla2n2tS1wT"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:16.825980+02:00",
-      "artist": "Naarly & THIERRY VON DER WARTH & Lucas Estrada & Oceanside",
-      "title": "Morning Sun (feat. Pawl)",
-      "result": "primary_match",
-      "uri": "spotify:track:3e2anvEqdHCR6ivQMB50lZ"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:17.429971+02:00",
-      "artist": "Gorgon City",
-      "title": "Real",
-      "result": "primary_match",
-      "uri": "spotify:track:5xXBSCVsIjplHo5z0tRHv3"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:18.103247+02:00",
-      "artist": "Amine Edge & Dance & Blaze",
-      "title": "Lovelee Dae",
-      "result": "primary_match",
-      "uri": "spotify:track:4UVg81quFYDRTikOakqV2G"
+      "uri": "spotify:track:1qWHn1ryKKQQZk4Z9DGurI"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T17:04:57.039100+02:00",
-      "time": "12:36",
-      "artist": "Alon",
-      "title": "Feeling Low",
-      "uri": "spotify:track:3uhAgsPsYM6ZQxQ7fGOidu"
+      "timestamp": "2026-07-31T18:59:04.023968+02:00",
+      "time": "15:04",
+      "artist": "Franky Rizardo",
+      "title": "Shinjuku",
+      "uri": "spotify:track:0niU8VMrQzSNhrmsiLlmeS"
     },
     {
-      "timestamp": "2026-07-31T17:04:57.694510+02:00",
-      "time": "12:42",
-      "artist": "Karim Naas & Kuala",
-      "title": "Bayahiya",
-      "uri": "spotify:track:6aItU0u6aXpgHozlrqv06j"
+      "timestamp": "2026-07-31T18:59:04.610809+02:00",
+      "time": "15:07",
+      "artist": "Disciples",
+      "title": "They Don't Know",
+      "uri": "spotify:track:61BelHHS1kfXAmMMchw43o"
     },
     {
-      "timestamp": "2026-07-31T17:04:58.545530+02:00",
-      "time": "12:48",
-      "artist": "Maesic & Marshall Jefferson",
-      "title": "Life Is Simple (feat. Salomé Das)",
-      "uri": "spotify:track:2FBUIDONRzGjqDS8sxBsbh"
+      "timestamp": "2026-07-31T18:59:05.158051+02:00",
+      "time": "15:10",
+      "artist": "Lost Frequencies & The Temper Trap",
+      "title": "Sweet Disposition (A Moment A Love)",
+      "uri": "spotify:track:0D57lQnn110jGaup4NguSI"
     },
     {
-      "timestamp": "2026-07-31T17:04:59.033527+02:00",
-      "time": "12:54",
-      "artist": "Purple Disco Machine & Benjamin Ingrosso & Nile Rodgers",
-      "title": "Honey Boy",
-      "uri": "spotify:track:1NpIUD4KqHaMT91kw0YV40"
+      "timestamp": "2026-07-31T18:59:05.775411+02:00",
+      "time": "15:17",
+      "artist": "Felix Jaehn & Jasmine Thompson",
+      "title": "Ain't Nobody (Loves Me Better)",
+      "uri": "spotify:track:3vbqb78xzvD3CJl7ZeW83c"
     },
     {
-      "timestamp": "2026-07-31T17:04:59.652851+02:00",
-      "time": "12:58",
-      "artist": "Roman Müller",
-      "title": "Fall in Love",
-      "uri": "spotify:track:271JR1KloSIQQC19EGOGia"
+      "timestamp": "2026-07-31T18:59:06.460197+02:00",
+      "time": "15:29",
+      "artist": "Vanco & AYA",
+      "title": "Ma Tnsani (Yalla Habibi)",
+      "uri": "spotify:track:01WFjqzUwrD4nfSQsHMVNm"
     },
     {
-      "timestamp": "2026-07-31T17:05:00.464067+02:00",
-      "time": "13:03",
-      "artist": "Rafael",
-      "title": "Gotta Be Cool",
-      "uri": "spotify:track:0BYTKcBcRU9w9S8QqbTIUR"
+      "timestamp": "2026-07-31T18:59:06.992058+02:00",
+      "time": "15:33",
+      "artist": "Mathieu Koss",
+      "title": "The Beach",
+      "uri": "spotify:track:3bQB674GPa0g7tG1AiCFMU"
     },
     {
-      "timestamp": "2026-07-31T17:05:01.042575+02:00",
-      "time": "13:07",
-      "artist": "Red Carpet",
-      "title": "Alright",
-      "uri": "spotify:track:4jOQUOxagdmjfaLl9pdM8V"
+      "timestamp": "2026-07-31T18:59:07.548627+02:00",
+      "time": "15:36",
+      "artist": "Kid Cudi & me n ü",
+      "title": "Deep Diving (me n ü Remix)",
+      "uri": "spotify:track:5yCk69NYHq9CcrZPuKM5fT"
     },
     {
-      "timestamp": "2026-07-31T17:05:01.972246+02:00",
-      "time": "13:11",
-      "artist": "DERON & DJ Delicious",
-      "title": "Same Man (DERON Rework) [Extended Mix]",
-      "uri": "spotify:track:1zxKcztpxSMMZcNu8rcZZp"
+      "timestamp": "2026-07-31T18:59:08.130531+02:00",
+      "time": "15:39",
+      "artist": "Roachford",
+      "title": "Ride the storm",
+      "uri": "spotify:track:5YTJqGVz4FkFmGhgxvHIbO"
     },
     {
-      "timestamp": "2026-07-31T17:05:02.563918+02:00",
-      "time": "13:20",
-      "artist": "ARTBAT & Sailor & I",
-      "title": "Best of Me",
-      "uri": "spotify:track:4bJ7hDIjOucR0hGDEaVBOr"
+      "timestamp": "2026-07-31T18:59:08.774624+02:00",
+      "time": "15:44",
+      "artist": "Felipe Allenn & Fabi Hernandez & NCO & Call Me Juana",
+      "title": "Bulanga",
+      "uri": "spotify:track:68nPFqITBRDCSNiOhpINmS"
     },
     {
-      "timestamp": "2026-07-31T17:05:03.458509+02:00",
-      "time": "13:24",
-      "artist": "Faul & Wad Ad & Nico & Vinz & ALTEGO",
-      "title": "How I Feel (Am I Wrong)",
-      "uri": "spotify:track:3QAAnrgDyRsdBEYNLcJg6Q"
+      "timestamp": "2026-07-31T18:59:09.342969+02:00",
+      "time": "15:46",
+      "artist": "Julien Jabre",
+      "title": "Swimming Places",
+      "uri": "spotify:track:4wX5FKOmHMb1mHxPQ3Z7bD"
     },
     {
-      "timestamp": "2026-07-31T17:05:04.036740+02:00",
-      "time": "13:27",
-      "artist": "Eelke Kleijn",
-      "title": "Transmission (Joris Voorn Remix)",
-      "uri": "spotify:track:6ziqWx82jgkQYhyIALoraH"
+      "timestamp": "2026-07-31T18:59:09.932073+02:00",
+      "time": "15:56",
+      "artist": "Strike",
+      "title": "U Sure Do",
+      "uri": "spotify:track:3oUaDxWbRHZls0gyZZ7bDZ"
     },
     {
-      "timestamp": "2026-07-31T17:05:04.594919+02:00",
-      "time": "13:30",
-      "artist": "Major League & Jorja Smith",
-      "title": "Come With Me",
-      "uri": "spotify:track:65CwK6coaH8GnQnatXnJDH"
+      "timestamp": "2026-07-31T18:59:10.730794+02:00",
+      "time": "16:00",
+      "artist": "Fragma",
+      "title": "Toca's Miracle",
+      "uri": "spotify:track:6oE5yvroDXWNYWpIFz2JJB"
     },
     {
-      "timestamp": "2026-07-31T17:05:05.114008+02:00",
-      "time": "13:33",
-      "artist": "The Beloved",
-      "title": "Sweet Harmony",
-      "uri": "spotify:track:2iBQoV2OnmNJKso9B7nBy7"
+      "timestamp": "2026-07-31T18:59:11.308392+02:00",
+      "time": "16:06",
+      "artist": "Mish Mash",
+      "title": "Speechless",
+      "uri": "spotify:track:6E1G0DDkrB5ODithltGL3O"
     },
     {
-      "timestamp": "2026-07-31T17:05:05.644649+02:00",
-      "time": "13:44",
-      "artist": "Miles Carter",
-      "title": "Love Me Hard",
-      "uri": "spotify:track:5i46HEgMsjkueWlmqvIfXh"
+      "timestamp": "2026-07-31T18:59:11.922755+02:00",
+      "time": "16:09",
+      "artist": "Hugel & Dawty & Preston Harris",
+      "title": "Loosen Up",
+      "uri": "spotify:track:2jWZ9NZotZb2hN5obKx2FA"
     },
     {
-      "timestamp": "2026-07-31T17:05:06.148089+02:00",
-      "time": "13:47",
-      "artist": "Axwell & Steve Edwards",
-      "title": "Watch The Sunrise",
-      "uri": "spotify:track:0gkPk0ZveKo3407ahJtsgB"
+      "timestamp": "2026-07-31T18:59:12.716045+02:00",
+      "time": "16:16",
+      "artist": "Kygo & Parson James",
+      "title": "Stole the Show",
+      "uri": "spotify:track:5masKPHeAOVNgxdLebIcK7"
     },
     {
-      "timestamp": "2026-07-31T17:05:06.854412+02:00",
-      "time": "13:50",
-      "artist": "WizTheMc",
-      "title": "Sensational",
-      "uri": "spotify:track:1m5X6akk5DNqi3qeX1qfCw"
+      "timestamp": "2026-07-31T18:59:13.205207+02:00",
+      "time": "16:19",
+      "artist": "BLOND:ISH",
+      "title": "Self Love",
+      "uri": "spotify:track:51t4KpMubQMCQXV8T4lK3F"
     },
     {
-      "timestamp": "2026-07-31T17:05:07.393226+02:00",
-      "time": "13:53",
-      "artist": "Raffa Guido",
-      "title": "Famax",
-      "uri": "spotify:track:2xpeEb2moFy7dRinc7tUnz"
+      "timestamp": "2026-07-31T18:59:13.833201+02:00",
+      "time": "16:22",
+      "artist": "Layo & Bushwacka",
+      "title": "Love Story",
+      "uri": "spotify:track:5uiSORQVySTbbtuuJETfre"
     },
     {
-      "timestamp": "2026-07-31T17:05:08.043863+02:00",
-      "time": "13:57",
-      "artist": "SHOUSE",
-      "title": "Call My Name",
-      "uri": "spotify:track:4XU5HAqSMwrwzemLYJQOSB"
+      "timestamp": "2026-07-31T18:59:14.412039+02:00",
+      "time": "16:36",
+      "artist": "Tasty Or Not & Cees & Steve Monite",
+      "title": "Only You",
+      "uri": "spotify:track:2FGXZznZ2xSBw4UkgX8ILo"
     },
     {
-      "timestamp": "2026-07-31T17:05:08.594908+02:00",
-      "time": "14:00",
-      "artist": "Angie Stone",
-      "title": "Wish I Didn't Miss You (Pound Boys Stoneface Bootleg Mix)",
-      "uri": "spotify:track:2lrNboQC01W4scqK5F8bMN"
+      "timestamp": "2026-07-31T18:59:15.112418+02:00",
+      "time": "16:39",
+      "artist": "Teddy Pendergrass",
+      "title": "Life Is A Song Worth Singing (Jamie Jones Remix)",
+      "uri": "spotify:track:3MN8hmy8vFs0GcZhVxWLlh"
     },
     {
-      "timestamp": "2026-07-31T17:05:09.137905+02:00",
-      "time": "14:06",
-      "artist": "oskar med k",
-      "title": "Sweet Nothings",
-      "uri": "spotify:track:7JEoTCshuQE5kGPti4YLS0"
+      "timestamp": "2026-07-31T18:59:15.672969+02:00",
+      "time": "16:42",
+      "artist": "Alex D'Rosso & Fred Michael & ZHIKO",
+      "title": "On My Way",
+      "uri": "spotify:track:7lF7iTxy7SWgW1NcMUGR0K"
     },
     {
-      "timestamp": "2026-07-31T17:05:10.431059+02:00",
-      "time": "14:09",
-      "artist": "Ritmo Dynamic",
-      "title": "Calinda",
-      "uri": "spotify:track:4U8dtxchyixHRrQkKVKBpx"
+      "timestamp": "2026-07-31T18:59:16.601443+02:00",
+      "time": "16:45",
+      "artist": "The Avener",
+      "title": "Fade Out Lines",
+      "uri": "spotify:track:1ubVPccf8Vb9mL0XYpVpCV"
     },
     {
-      "timestamp": "2026-07-31T17:05:11.795457+02:00",
-      "time": "14:16",
-      "artist": "Da Fresh",
-      "title": "Broken Dreams",
-      "uri": "spotify:track:2PxJ55SkUv1GWu2zegPdnm"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:12.611386+02:00",
-      "time": "14:21",
-      "artist": "ALAN BRAXE",
-      "title": "Intro",
-      "uri": "spotify:track:60hb5H9yL4P4SPz7lrTvUw"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:13.612605+02:00",
-      "time": "14:30",
-      "artist": "HUGEL & Niconé & Sascha Braemer & Tony Romera",
-      "title": "Caje (feat. Mydoz)",
-      "uri": "spotify:track:0k4YvMqfvzNgwSFdnuOIDE"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:14.249013+02:00",
-      "time": "14:32",
-      "artist": "Planet Funk",
-      "title": "Chase The Sun",
-      "uri": "spotify:track:59NiB53LKACMEXxcynTdwO"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:14.817299+02:00",
-      "time": "14:36",
-      "artist": "ANOTR & Emily Warren",
-      "title": "Silver Lines",
-      "uri": "spotify:track:2qpkcHxt9Kc5RLf4f7HokU"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:15.348492+02:00",
-      "time": "14:39",
-      "artist": "Alok & Bruno Martini & Zeeba",
-      "title": "Hear Me Now",
-      "uri": "spotify:track:39cmB3ZoTOLwOTq7tMNqKa"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:15.940486+02:00",
-      "time": "14:43",
-      "artist": "Walk on Water",
-      "title": "Lighter",
-      "uri": "spotify:track:5GV1V8gGI7fPXN8JONGKeG"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:16.452207+02:00",
-      "time": "14:46",
-      "artist": "M.A.N.D.Y. vs Booka Shade",
-      "title": "Body Language",
-      "uri": "spotify:track:1Y53joqkVAiFla2n2tS1wT"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:16.987399+02:00",
-      "time": "14:50",
-      "artist": "Naarly & THIERRY VON DER WARTH & Lucas Estrada & Oceanside",
-      "title": "Morning Sun (feat. Pawl)",
-      "uri": "spotify:track:3e2anvEqdHCR6ivQMB50lZ"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:17.654256+02:00",
-      "time": "14:53",
-      "artist": "Gorgon City",
-      "title": "Real",
-      "uri": "spotify:track:5xXBSCVsIjplHo5z0tRHv3"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:18.304944+02:00",
-      "time": "15:00",
-      "artist": "Amine Edge & Dance & Blaze",
-      "title": "Lovelee Dae",
-      "uri": "spotify:track:4UVg81quFYDRTikOakqV2G"
+      "timestamp": "2026-07-31T18:59:17.334304+02:00",
+      "time": "16:52",
+      "artist": "Dennis Ferrer",
+      "title": "Church Lady",
+      "uri": "spotify:track:1qWHn1ryKKQQZk4Z9DGurI"
     }
   ],
   "skipped_tracks": [],

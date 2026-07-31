@@ -1,291 +1,52 @@
 {
-  "timestamp": "2026-07-31T17:05:33.606470+02:00",
+  "timestamp": "2026-07-31T18:59:20.692987+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T17:05:19.798582+02:00",
-      "artist": "Toneking",
-      "title": "Pneu",
-      "result": "primary_match",
-      "uri": "spotify:track:1QclOOCDTSBhSj7CLe8GUr"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:20.429095+02:00",
-      "artist": "Jaydee",
-      "title": "Plastic Dreams",
-      "result": "primary_match",
-      "uri": "spotify:track:5mES4lfufA5pVgj9JAHbUI"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:21.345701+02:00",
-      "artist": "Paul Van Dyk",
-      "title": "For An Angel 98 (Pvd E Werk Club Mix)",
-      "result": "fallback_match",
-      "uri": "spotify:track:2g2ObG4CPkpOSKLqffImGn"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:21.917732+02:00",
-      "artist": "Poogie Bear",
-      "title": "This Is Los Angeles",
-      "result": "primary_match",
-      "uri": "spotify:track:4mF4vUGSrJeObwbhyNmjZK"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:22.564764+02:00",
-      "artist": "Darkman",
-      "title": "Illegale",
-      "result": "primary_match",
-      "uri": "spotify:track:7eZoJhCuBPzltubTSissXB"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:23.503733+02:00",
-      "artist": "Just A Man",
-      "title": "I'm Sorry (MD Remix)",
-      "result": "fallback_match",
-      "uri": "spotify:track:3txxp1cp2jSoBQebwq2pTv"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:24.201318+02:00",
-      "artist": "Octave One",
-      "title": "Black Water",
-      "result": "primary_match",
-      "uri": "spotify:track:3etLHAzGr30F9G4bnUpdxw"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:24.763372+02:00",
-      "artist": "Insider",
-      "title": "Boots On The Run",
-      "result": "primary_match",
-      "uri": "spotify:track:1eoIyKrR0PaULmaCKumojb"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:25.391054+02:00",
-      "artist": "Thunderball",
-      "title": "It's Your DJ",
-      "result": "primary_match",
-      "uri": "spotify:track:2dCP2Qf4hOwBGP61POlwtG"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:25.988961+02:00",
-      "artist": "Rune",
-      "title": "Calabria",
-      "result": "primary_match",
-      "uri": "spotify:track:6lYdV7rTtv3dVpQ89htlRU"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:26.545663+02:00",
-      "artist": "IIO",
-      "title": "Rapture",
-      "result": "primary_match",
-      "uri": "spotify:track:0OSAJEA0ekX6pr2nuiPzX7"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:27.185956+02:00",
-      "artist": "Daft Punk",
-      "title": "Rock n' Roll",
-      "result": "primary_match",
-      "uri": "spotify:track:1nluqUxDKnwWyScYVeQHXa"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:27.886446+02:00",
-      "artist": "Oxia",
-      "title": "Domino",
-      "result": "primary_match",
-      "uri": "spotify:track:0XZYS57wx4hk8FAzc9MxfQ"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:28.445956+02:00",
-      "artist": "Honey C",
-      "title": "Stop The Disease",
-      "result": "primary_match",
-      "uri": "spotify:track:6FmkN8KtW6PqwzFTnaya07"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:29.098705+02:00",
-      "artist": "Born In The 70s",
-      "title": "Feeling Sorry",
-      "result": "primary_match",
-      "uri": "spotify:track:7DjPVwQPFfmlNy22onkzIw"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:29.785619+02:00",
-      "artist": "Steve W.",
-      "title": "12 The Best Of The Best",
-      "result": "primary_match",
-      "uri": "spotify:track:7yadVLii5G5eXaKrGV9tIj"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:30.543756+02:00",
-      "artist": "Steve W.",
-      "title": "11 The Best Of The Best",
-      "result": "primary_match",
-      "uri": "spotify:track:5P9E5zJrMRucvRRl4ZOHhS"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:31.177625+02:00",
-      "artist": "Steve W.",
-      "title": "10 The Best Of The Best",
-      "result": "primary_match",
-      "uri": "spotify:track:6VJQkNBgXwPFTjRx1CQvsl"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:32.265597+02:00",
-      "artist": "Steve W.",
-      "title": "09 The Best Of The Best",
-      "result": "fallback_match",
-      "uri": "spotify:track:2DgCXdsjJzuqxGggiYLroW"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:33.351242+02:00",
+      "timestamp": "2026-07-31T18:59:18.869086+02:00",
       "artist": "DJ Jymmi",
-      "title": "DJ Jymmi in the mix 91.1",
+      "title": "DJ Jymmi in the mix 91.2",
       "result": "fallback_match",
       "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
+    },
+    {
+      "timestamp": "2026-07-31T18:59:19.787504+02:00",
+      "artist": "Mr.JB",
+      "title": "Mr.JB in the mix 87.1",
+      "result": "fallback_match",
+      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
+    },
+    {
+      "timestamp": "2026-07-31T18:59:20.590894+02:00",
+      "artist": "Mr.JB",
+      "title": "Mr.JB in the mix 87.2",
+      "result": "no_match"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T17:05:19.962844+02:00",
-      "time": "12:33",
-      "artist": "Toneking",
-      "title": "Pneu",
-      "uri": "spotify:track:1QclOOCDTSBhSj7CLe8GUr"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:20.661233+02:00",
-      "time": "12:45",
-      "artist": "Jaydee",
-      "title": "Plastic Dreams",
-      "uri": "spotify:track:5mES4lfufA5pVgj9JAHbUI"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:21.492265+02:00",
-      "time": "12:49",
-      "artist": "Paul Van Dyk",
-      "title": "For An Angel 98 (Pvd E Werk Club Mix)",
-      "uri": "spotify:track:2g2ObG4CPkpOSKLqffImGn"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:22.111616+02:00",
-      "time": "12:52",
-      "artist": "Poogie Bear",
-      "title": "This Is Los Angeles",
-      "uri": "spotify:track:4mF4vUGSrJeObwbhyNmjZK"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:22.766388+02:00",
-      "time": "13:00",
-      "artist": "Darkman",
-      "title": "Illegale",
-      "uri": "spotify:track:7eZoJhCuBPzltubTSissXB"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:23.793208+02:00",
-      "time": "13:03",
-      "artist": "Just A Man",
-      "title": "I'm Sorry (MD Remix)",
-      "uri": "spotify:track:3txxp1cp2jSoBQebwq2pTv"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:24.394118+02:00",
-      "time": "13:12",
-      "artist": "Octave One",
-      "title": "Black Water",
-      "uri": "spotify:track:3etLHAzGr30F9G4bnUpdxw"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:24.916326+02:00",
-      "time": "13:15",
-      "artist": "Insider",
-      "title": "Boots On The Run",
-      "uri": "spotify:track:1eoIyKrR0PaULmaCKumojb"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:25.620762+02:00",
-      "time": "13:19",
-      "artist": "Thunderball",
-      "title": "It's Your DJ",
-      "uri": "spotify:track:2dCP2Qf4hOwBGP61POlwtG"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:26.150797+02:00",
-      "time": "13:27",
-      "artist": "Rune",
-      "title": "Calabria",
-      "uri": "spotify:track:6lYdV7rTtv3dVpQ89htlRU"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:26.733450+02:00",
-      "time": "13:37",
-      "artist": "IIO",
-      "title": "Rapture",
-      "uri": "spotify:track:0OSAJEA0ekX6pr2nuiPzX7"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:27.331036+02:00",
-      "time": "13:44",
-      "artist": "Daft Punk",
-      "title": "Rock n' Roll",
-      "uri": "spotify:track:1nluqUxDKnwWyScYVeQHXa"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:28.036506+02:00",
-      "time": "13:47",
-      "artist": "Oxia",
-      "title": "Domino",
-      "uri": "spotify:track:0XZYS57wx4hk8FAzc9MxfQ"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:28.601233+02:00",
-      "time": "13:51",
-      "artist": "Honey C",
-      "title": "Stop The Disease",
-      "uri": "spotify:track:6FmkN8KtW6PqwzFTnaya07"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:29.323858+02:00",
-      "time": "13:56",
-      "artist": "Born In The 70s",
-      "title": "Feeling Sorry",
-      "uri": "spotify:track:7DjPVwQPFfmlNy22onkzIw"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:30.013321+02:00",
-      "time": "14:00",
-      "artist": "Steve W.",
-      "title": "12 The Best Of The Best",
-      "uri": "spotify:track:7yadVLii5G5eXaKrGV9tIj"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:30.746595+02:00",
-      "time": "14:15",
-      "artist": "Steve W.",
-      "title": "11 The Best Of The Best",
-      "uri": "spotify:track:5P9E5zJrMRucvRRl4ZOHhS"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:31.327851+02:00",
-      "time": "14:30",
-      "artist": "Steve W.",
-      "title": "10 The Best Of The Best",
-      "uri": "spotify:track:6VJQkNBgXwPFTjRx1CQvsl"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:32.551573+02:00",
-      "time": "14:45",
-      "artist": "Steve W.",
-      "title": "09 The Best Of The Best",
-      "uri": "spotify:track:2DgCXdsjJzuqxGggiYLroW"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:33.505240+02:00",
-      "time": "15:00",
+      "timestamp": "2026-07-31T18:59:19.057406+02:00",
+      "time": "15:30",
       "artist": "DJ Jymmi",
-      "title": "DJ Jymmi in the mix 91.1",
+      "title": "DJ Jymmi in the mix 91.2",
       "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
+    },
+    {
+      "timestamp": "2026-07-31T18:59:19.956822+02:00",
+      "time": "16:00",
+      "artist": "Mr.JB",
+      "title": "Mr.JB in the mix 87.1",
+      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
     }
   ],
-  "skipped_tracks": [],
+  "skipped_tracks": [
+    {
+      "timestamp": "2026-07-31T18:59:20.591837+02:00",
+      "artist": "Mr.JB",
+      "title": "Mr.JB in the mix 87.2",
+      "reason": "spotify_not_found"
+    }
+  ],
   "errors": []
 }

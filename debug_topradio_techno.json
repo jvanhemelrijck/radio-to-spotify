@@ -1,260 +1,148 @@
 {
-  "timestamp": "2026-07-31T17:05:48.969989+02:00",
+  "timestamp": "2026-07-31T18:59:29.825549+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T17:05:34.791064+02:00",
-      "artist": "Tao Andra",
-      "title": "Brain Train",
+      "timestamp": "2026-07-31T18:59:22.438551+02:00",
+      "artist": "Eli Brown & Bart Skils",
+      "title": "Fading To Black (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:3TuITweXB29YB1Uo9O4KEZ"
+    },
+    {
+      "timestamp": "2026-07-31T18:59:23.062263+02:00",
+      "artist": "Marlon Hoffstadt & KI/KI",
+      "title": "Losing Control",
       "result": "primary_match",
-      "uri": "spotify:track:5jA6W1bb3pQMNHi0wHiJKl"
+      "uri": "spotify:track:3gJ16QEGGhLFPNLvbXgB1u"
     },
     {
-      "timestamp": "2026-07-31T17:05:35.673412+02:00",
-      "artist": "Monika Kruse",
-      "title": "Flashback 98 (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:2jfIBEjBw8aaWKXbouaMeV"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:36.277622+02:00",
-      "artist": "Uberjakd",
-      "title": "Henry Hoover (feat. MC ShOrty B.)",
-      "result": "primary_match",
-      "uri": "spotify:track:7fl7eOOllzqgN8FJhxSTxA"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:37.133776+02:00",
-      "artist": "Reinier Zonneveld & Miro",
-      "title": "Shining (Reinier Zonneveld Filth On Acid Remix) (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:4Sq8VGSGRbkAHxpkMKId6B"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:38.087963+02:00",
-      "artist": "UMEK",
-      "title": "Amnesiac (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:2FCCHeJ2db6sqJqWkSwIDC"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:38.958333+02:00",
-      "artist": "VanNood & OVY",
-      "title": "Sonar (edit)",
+      "timestamp": "2026-07-31T18:59:23.854019+02:00",
+      "artist": "VanNood & Dew & Ashes",
+      "title": "Arrival (edit)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T17:05:39.704229+02:00",
-      "artist": "ANNA",
-      "title": "Dimensions (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:0LRSjrfUQaq0d1Mcg3RqvN"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:40.313967+02:00",
-      "artist": "MBKI & Love MOM",
-      "title": "Cosmic (N.O.B.A Remix)",
+      "timestamp": "2026-07-31T18:59:24.594083+02:00",
+      "artist": "Marco Leckbert",
+      "title": "Worldwired",
       "result": "primary_match",
-      "uri": "spotify:track:7JYTt9ZRotnDYsPGTLlJFd"
+      "uri": "spotify:track:4ZOr8ICLwrvTNRQI0h8T2u"
     },
     {
-      "timestamp": "2026-07-31T17:05:41.379396+02:00",
-      "artist": "Belocca & A*S*Y*S",
-      "title": "Under Pressure (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:0M07XMvl0ylY9VVt69LsJu"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:41.936165+02:00",
-      "artist": "Samoh",
-      "title": "Step It Up",
+      "timestamp": "2026-07-31T18:59:25.147169+02:00",
+      "artist": "Lilly Palmer",
+      "title": "Surrender the Night",
       "result": "primary_match",
-      "uri": "spotify:track:4yOK0nhlk7ywK4usuNaRrP"
+      "uri": "spotify:track:4emNFEWcRtaIC9IClE1HmW"
     },
     {
-      "timestamp": "2026-07-31T17:05:42.833731+02:00",
+      "timestamp": "2026-07-31T18:59:25.653311+02:00",
+      "artist": "Maddix & Space 92",
+      "title": "Rolling",
+      "result": "primary_match",
+      "uri": "spotify:track:2EvLRh3pgB0ScEnNWD92Yc"
+    },
+    {
+      "timestamp": "2026-07-31T18:59:26.698800+02:00",
+      "artist": "Thomas Schumacher",
+      "title": "Feist (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:44prubbjabFZcwpWxwZmE7"
+    },
+    {
+      "timestamp": "2026-07-31T18:59:27.676458+02:00",
       "artist": "Enrico Sangiuliano",
-      "title": "Astral Projection (Edit)",
+      "title": "Hidden T (edit)",
       "result": "fallback_match",
-      "uri": "spotify:track:16jT7ghxB7HfUw9OM72xOv"
+      "uri": "spotify:track:5rF0vS8heSwpbTiPkjBbUQ"
     },
     {
-      "timestamp": "2026-07-31T17:05:43.930111+02:00",
-      "artist": "Liquid Soul & Victor Ruiz",
-      "title": "Crazy People (Victor Ruiz Remix) (edit)",
+      "timestamp": "2026-07-31T18:59:28.575383+02:00",
+      "artist": "Amelie Lens",
+      "title": "In Silence (edit)",
       "result": "fallback_match",
-      "uri": "spotify:track:3amcv0aAbe57YRevwUxjVw"
+      "uri": "spotify:track:7sovMMhuknCR0PHianjiEq"
     },
     {
-      "timestamp": "2026-07-31T17:05:44.737842+02:00",
-      "artist": "T-78",
-      "title": "Megator (edit)",
+      "timestamp": "2026-07-31T18:59:29.507130+02:00",
+      "artist": "Space 92",
+      "title": "Gravity (Edit)",
       "result": "fallback_match",
-      "uri": "spotify:track:7yyNaKHvH76G4tohz4cM7u"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:45.642402+02:00",
-      "artist": "Sam Paganini",
-      "title": "Rave (Adam Beyer & Layton Giordani Remix)  (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:5ShBzn6RcIiDw8Ju26Nfj9"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:46.179107+02:00",
-      "artist": "The Rocketman & Shvdz",
-      "title": "All Night",
-      "result": "primary_match",
-      "uri": "spotify:track:4p6Fbtqerwt7OGo93DWwBv"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:46.769852+02:00",
-      "artist": "Hinborq",
-      "title": "Glider",
-      "result": "primary_match",
-      "uri": "spotify:track:3qjdEv80pwQ5QBv91HlqHs"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:47.772176+02:00",
-      "artist": "Julian Jewell",
-      "title": "Mars (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:4pwv8mZwBMfWE0rt377Tic"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:48.707354+02:00",
-      "artist": "Adam Beyer & Green Velvet & Layton Giordani",
-      "title": "Data Point (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:50QK70lhSjbf1kbNz9Z3ok"
+      "uri": "spotify:track:0VTnsXnW2kuMFlwdKSTSBy"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T17:05:35.041095+02:00",
-      "time": "12:33",
-      "artist": "Tao Andra",
-      "title": "Brain Train",
-      "uri": "spotify:track:5jA6W1bb3pQMNHi0wHiJKl"
+      "timestamp": "2026-07-31T18:59:22.636804+02:00",
+      "time": "15:04",
+      "artist": "Eli Brown & Bart Skils",
+      "title": "Fading To Black (edit)",
+      "uri": "spotify:track:3TuITweXB29YB1Uo9O4KEZ"
     },
     {
-      "timestamp": "2026-07-31T17:05:35.889744+02:00",
-      "time": "12:43",
-      "artist": "Monika Kruse",
-      "title": "Flashback 98 (edit)",
-      "uri": "spotify:track:2jfIBEjBw8aaWKXbouaMeV"
+      "timestamp": "2026-07-31T18:59:23.205383+02:00",
+      "time": "15:08",
+      "artist": "Marlon Hoffstadt & KI/KI",
+      "title": "Losing Control",
+      "uri": "spotify:track:3gJ16QEGGhLFPNLvbXgB1u"
     },
     {
-      "timestamp": "2026-07-31T17:05:36.443453+02:00",
-      "time": "12:48",
-      "artist": "Uberjakd",
-      "title": "Henry Hoover (feat. MC ShOrty B.)",
-      "uri": "spotify:track:7fl7eOOllzqgN8FJhxSTxA"
+      "timestamp": "2026-07-31T18:59:24.810143+02:00",
+      "time": "15:20",
+      "artist": "Marco Leckbert",
+      "title": "Worldwired",
+      "uri": "spotify:track:4ZOr8ICLwrvTNRQI0h8T2u"
     },
     {
-      "timestamp": "2026-07-31T17:05:37.387531+02:00",
-      "time": "12:51",
-      "artist": "Reinier Zonneveld & Miro",
-      "title": "Shining (Reinier Zonneveld Filth On Acid Remix) (edit)",
-      "uri": "spotify:track:4Sq8VGSGRbkAHxpkMKId6B"
+      "timestamp": "2026-07-31T18:59:25.290099+02:00",
+      "time": "15:34",
+      "artist": "Lilly Palmer",
+      "title": "Surrender the Night",
+      "uri": "spotify:track:4emNFEWcRtaIC9IClE1HmW"
     },
     {
-      "timestamp": "2026-07-31T17:05:38.267265+02:00",
-      "time": "12:55",
-      "artist": "UMEK",
-      "title": "Amnesiac (edit)",
-      "uri": "spotify:track:2FCCHeJ2db6sqJqWkSwIDC"
+      "timestamp": "2026-07-31T18:59:25.817198+02:00",
+      "time": "15:44",
+      "artist": "Maddix & Space 92",
+      "title": "Rolling",
+      "uri": "spotify:track:2EvLRh3pgB0ScEnNWD92Yc"
     },
     {
-      "timestamp": "2026-07-31T17:05:39.960090+02:00",
-      "time": "13:17",
-      "artist": "ANNA",
-      "title": "Dimensions (edit)",
-      "uri": "spotify:track:0LRSjrfUQaq0d1Mcg3RqvN"
+      "timestamp": "2026-07-31T18:59:26.858533+02:00",
+      "time": "15:51",
+      "artist": "Thomas Schumacher",
+      "title": "Feist (edit)",
+      "uri": "spotify:track:44prubbjabFZcwpWxwZmE7"
     },
     {
-      "timestamp": "2026-07-31T17:05:40.496651+02:00",
-      "time": "13:21",
-      "artist": "MBKI & Love MOM",
-      "title": "Cosmic (N.O.B.A Remix)",
-      "uri": "spotify:track:7JYTt9ZRotnDYsPGTLlJFd"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:41.552131+02:00",
-      "time": "13:32",
-      "artist": "Belocca & A*S*Y*S",
-      "title": "Under Pressure (edit)",
-      "uri": "spotify:track:0M07XMvl0ylY9VVt69LsJu"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:42.110542+02:00",
-      "time": "13:37",
-      "artist": "Samoh",
-      "title": "Step It Up",
-      "uri": "spotify:track:4yOK0nhlk7ywK4usuNaRrP"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:43.250415+02:00",
-      "time": "13:48",
+      "timestamp": "2026-07-31T18:59:27.831051+02:00",
+      "time": "16:00",
       "artist": "Enrico Sangiuliano",
-      "title": "Astral Projection (Edit)",
-      "uri": "spotify:track:16jT7ghxB7HfUw9OM72xOv"
+      "title": "Hidden T (edit)",
+      "uri": "spotify:track:5rF0vS8heSwpbTiPkjBbUQ"
     },
     {
-      "timestamp": "2026-07-31T17:05:44.103179+02:00",
-      "time": "13:55",
-      "artist": "Liquid Soul & Victor Ruiz",
-      "title": "Crazy People (Victor Ruiz Remix) (edit)",
-      "uri": "spotify:track:3amcv0aAbe57YRevwUxjVw"
+      "timestamp": "2026-07-31T18:59:28.855017+02:00",
+      "time": "16:04",
+      "artist": "Amelie Lens",
+      "title": "In Silence (edit)",
+      "uri": "spotify:track:7sovMMhuknCR0PHianjiEq"
     },
     {
-      "timestamp": "2026-07-31T17:05:44.896824+02:00",
-      "time": "14:03",
-      "artist": "T-78",
-      "title": "Megator (edit)",
-      "uri": "spotify:track:7yyNaKHvH76G4tohz4cM7u"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:45.795624+02:00",
-      "time": "14:15",
-      "artist": "Sam Paganini",
-      "title": "Rave (Adam Beyer & Layton Giordani Remix)  (edit)",
-      "uri": "spotify:track:5ShBzn6RcIiDw8Ju26Nfj9"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:46.360196+02:00",
-      "time": "14:19",
-      "artist": "The Rocketman & Shvdz",
-      "title": "All Night",
-      "uri": "spotify:track:4p6Fbtqerwt7OGo93DWwBv"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:47.075092+02:00",
-      "time": "14:26",
-      "artist": "Hinborq",
-      "title": "Glider",
-      "uri": "spotify:track:3qjdEv80pwQ5QBv91HlqHs"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:47.954174+02:00",
-      "time": "14:43",
-      "artist": "Julian Jewell",
-      "title": "Mars (edit)",
-      "uri": "spotify:track:4pwv8mZwBMfWE0rt377Tic"
-    },
-    {
-      "timestamp": "2026-07-31T17:05:48.868824+02:00",
-      "time": "15:00",
-      "artist": "Adam Beyer & Green Velvet & Layton Giordani",
-      "title": "Data Point (edit)",
-      "uri": "spotify:track:50QK70lhSjbf1kbNz9Z3ok"
+      "timestamp": "2026-07-31T18:59:29.724378+02:00",
+      "time": "16:46",
+      "artist": "Space 92",
+      "title": "Gravity (Edit)",
+      "uri": "spotify:track:0VTnsXnW2kuMFlwdKSTSBy"
     }
   ],
   "skipped_tracks": [
     {
-      "timestamp": "2026-07-31T17:05:38.959178+02:00",
-      "artist": "VanNood & OVY",
-      "title": "Sonar (edit)",
+      "timestamp": "2026-07-31T18:59:23.854973+02:00",
+      "artist": "VanNood & Dew & Ashes",
+      "title": "Arrival (edit)",
       "reason": "spotify_not_found"
     }
   ],

@@ -1,122 +1,95 @@
 {
-  "timestamp": "2026-07-31T17:04:55.363821+02:00",
+  "timestamp": "2026-07-31T18:59:02.571954+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T17:04:50.870124+02:00",
-      "artist": "Avicii & Sebastien Drums",
-      "title": "My Feelings for You",
-      "result": "primary_match",
-      "uri": "spotify:track:5VnxnkmYGnwcj7xhtfFbR2"
+      "timestamp": "2026-07-31T18:58:58.840947+02:00",
+      "artist": "Maite Dedecker invites LYSA THORNE",
+      "title": "Friday Mixday Summer Mix",
+      "result": "fallback_match",
+      "uri": "spotify:track:6nmJ328kOWlAKOC8C3VHA6"
     },
     {
-      "timestamp": "2026-07-31T17:04:51.413786+02:00",
-      "artist": "Hot Natured",
-      "title": "Benediction",
+      "timestamp": "2026-07-31T18:58:59.364457+02:00",
+      "artist": "Tiësto & AFROJACK & MC Ambush",
+      "title": "Light It Up",
       "result": "primary_match",
-      "uri": "spotify:track:2yOHiRuunzKKVJP07cItnc"
+      "uri": "spotify:track:2nwmp06W0pxsQltnsW4ElE"
     },
     {
-      "timestamp": "2026-07-31T17:04:51.973827+02:00",
-      "artist": "Anyma & LISA",
-      "title": "Bad Angel",
+      "timestamp": "2026-07-31T18:58:59.936118+02:00",
+      "artist": "Roberto Surace",
+      "title": "Joys",
       "result": "primary_match",
-      "uri": "spotify:track:4QR40LqFAbMdabh4AoZJGZ"
+      "uri": "spotify:track:02K2PUeZ9raPh3V8BhQuQC"
     },
     {
-      "timestamp": "2026-07-31T17:04:52.576997+02:00",
-      "artist": "FISHER & Jennifer Lopez",
-      "title": "Waiting For Tonight",
+      "timestamp": "2026-07-31T18:59:00.568003+02:00",
+      "artist": "Eric Prydz",
+      "title": "Opus",
       "result": "primary_match",
-      "uri": "spotify:track:5uz3XmT2mbY8eCl1IXDzMF"
+      "uri": "spotify:track:3v2oAQomhOcYCPPHafS3KV"
     },
     {
-      "timestamp": "2026-07-31T17:04:53.192153+02:00",
-      "artist": "Kollektiv Turmstrasse",
-      "title": "Sorry I Am Late",
+      "timestamp": "2026-07-31T18:59:01.300260+02:00",
+      "artist": "Sidekick",
+      "title": "Deep Fear",
       "result": "primary_match",
-      "uri": "spotify:track:4HubaPJdFWVTWzgHCeeW2f"
+      "uri": "spotify:track:1ltUCO9rSXPYDaNvqkm8PS"
     },
     {
-      "timestamp": "2026-07-31T17:04:53.818484+02:00",
-      "artist": "Jazzy & Chris Lorenzo",
-      "title": "Invisible",
-      "result": "primary_match",
-      "uri": "spotify:track:2dt5AmiiAA7dOhE1xws9qY"
-    },
-    {
-      "timestamp": "2026-07-31T17:04:54.339407+02:00",
-      "artist": "Jaydee",
-      "title": "Plastic Dreams",
-      "result": "primary_match",
-      "uri": "spotify:track:5mES4lfufA5pVgj9JAHbUI"
-    },
-    {
-      "timestamp": "2026-07-31T17:04:55.261732+02:00",
-      "artist": "Koen Van der Sloten",
-      "title": "Global Dance Chart",
-      "result": "no_match"
+      "timestamp": "2026-07-31T18:59:02.253621+02:00",
+      "artist": "Feist",
+      "title": "My Moon My Man (Boyz Noise Classic Mix)",
+      "result": "fallback_match",
+      "uri": "spotify:track:1LuleRLbUVfPppdCJSafXt"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T17:04:51.027217+02:00",
-      "time": "12:34",
-      "artist": "Avicii & Sebastien Drums",
-      "title": "My Feelings for You",
-      "uri": "spotify:track:5VnxnkmYGnwcj7xhtfFbR2"
+      "timestamp": "2026-07-31T18:58:59.006965+02:00",
+      "time": "15:03",
+      "artist": "Maite Dedecker invites LYSA THORNE",
+      "title": "Friday Mixday Summer Mix",
+      "uri": "spotify:track:6nmJ328kOWlAKOC8C3VHA6"
     },
     {
-      "timestamp": "2026-07-31T17:04:51.596998+02:00",
-      "time": "12:38",
-      "artist": "Hot Natured",
-      "title": "Benediction",
-      "uri": "spotify:track:2yOHiRuunzKKVJP07cItnc"
+      "timestamp": "2026-07-31T18:58:59.542011+02:00",
+      "time": "16:11",
+      "artist": "Tiësto & AFROJACK & MC Ambush",
+      "title": "Light It Up",
+      "uri": "spotify:track:2nwmp06W0pxsQltnsW4ElE"
     },
     {
-      "timestamp": "2026-07-31T17:04:52.180704+02:00",
-      "time": "12:45",
-      "artist": "Anyma & LISA",
-      "title": "Bad Angel",
-      "uri": "spotify:track:4QR40LqFAbMdabh4AoZJGZ"
+      "timestamp": "2026-07-31T18:59:00.084845+02:00",
+      "time": "16:18",
+      "artist": "Roberto Surace",
+      "title": "Joys",
+      "uri": "spotify:track:02K2PUeZ9raPh3V8BhQuQC"
     },
     {
-      "timestamp": "2026-07-31T17:04:52.727743+02:00",
-      "time": "12:47",
-      "artist": "FISHER & Jennifer Lopez",
-      "title": "Waiting For Tonight",
-      "uri": "spotify:track:5uz3XmT2mbY8eCl1IXDzMF"
+      "timestamp": "2026-07-31T18:59:00.867543+02:00",
+      "time": "16:25",
+      "artist": "Eric Prydz",
+      "title": "Opus",
+      "uri": "spotify:track:3v2oAQomhOcYCPPHafS3KV"
     },
     {
-      "timestamp": "2026-07-31T17:04:53.415398+02:00",
-      "time": "12:50",
-      "artist": "Kollektiv Turmstrasse",
-      "title": "Sorry I Am Late",
-      "uri": "spotify:track:4HubaPJdFWVTWzgHCeeW2f"
+      "timestamp": "2026-07-31T18:59:01.514942+02:00",
+      "time": "16:41",
+      "artist": "Sidekick",
+      "title": "Deep Fear",
+      "uri": "spotify:track:1ltUCO9rSXPYDaNvqkm8PS"
     },
     {
-      "timestamp": "2026-07-31T17:04:53.961415+02:00",
-      "time": "12:54",
-      "artist": "Jazzy & Chris Lorenzo",
-      "title": "Invisible",
-      "uri": "spotify:track:2dt5AmiiAA7dOhE1xws9qY"
-    },
-    {
-      "timestamp": "2026-07-31T17:04:54.503170+02:00",
-      "time": "12:57",
-      "artist": "Jaydee",
-      "title": "Plastic Dreams",
-      "uri": "spotify:track:5mES4lfufA5pVgj9JAHbUI"
+      "timestamp": "2026-07-31T18:59:02.470663+02:00",
+      "time": "16:45",
+      "artist": "Feist",
+      "title": "My Moon My Man (Boyz Noise Classic Mix)",
+      "uri": "spotify:track:1LuleRLbUVfPppdCJSafXt"
     }
   ],
-  "skipped_tracks": [
-    {
-      "timestamp": "2026-07-31T17:04:55.262665+02:00",
-      "artist": "Koen Van der Sloten",
-      "title": "Global Dance Chart",
-      "reason": "spotify_not_found"
-    }
-  ],
+  "skipped_tracks": [],
   "errors": []
 }
