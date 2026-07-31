@@ -1,15 +1,39 @@
 {
-  "timestamp": "2026-07-31T09:49:16.532633+02:00",
+  "timestamp": "2026-07-31T09:54:17.707919+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
-  "search_attempts": [],
-  "added_tracks": [],
-  "skipped_tracks": [],
-  "errors": [
+  "search_attempts": [
     {
-      "timestamp": "2026-07-31T09:49:16.532270+02:00",
-      "stage": "gather_tracks_for_station",
-      "error": "No module named 'scrapers.topradio'"
+      "timestamp": "2026-07-31T09:54:17.024328+02:00",
+      "artist": "Diffrent",
+      "title": "A Little Closer",
+      "result": "primary_match",
+      "uri": "spotify:track:2wCgQVCF0jhDWiNTFjti7b"
+    },
+    {
+      "timestamp": "2026-07-31T09:54:17.434569+02:00",
+      "artist": "Barry Can't Swim",
+      "title": "Return To Bhibo",
+      "result": "primary_match",
+      "uri": "spotify:track:0b04O4aNqXhiUtHJcb6bcm"
     }
-  ]
+  ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-07-31T09:54:17.156085+02:00",
+      "time": "07:50",
+      "artist": "Diffrent",
+      "title": "A Little Closer",
+      "uri": "spotify:track:2wCgQVCF0jhDWiNTFjti7b"
+    },
+    {
+      "timestamp": "2026-07-31T09:54:17.606853+02:00",
+      "time": "07:53",
+      "artist": "Barry Can't Swim",
+      "title": "Return To Bhibo",
+      "uri": "spotify:track:0b04O4aNqXhiUtHJcb6bcm"
+    }
+  ],
+  "skipped_tracks": [],
+  "errors": []
 }

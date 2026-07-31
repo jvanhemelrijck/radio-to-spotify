@@ -1,15 +1,25 @@
 {
-  "timestamp": "2026-07-31T09:49:16.532009+02:00",
+  "timestamp": "2026-07-31T09:54:15.952293+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
-  "search_attempts": [],
-  "added_tracks": [],
-  "skipped_tracks": [],
-  "errors": [
+  "search_attempts": [
     {
-      "timestamp": "2026-07-31T09:49:16.531649+02:00",
-      "stage": "gather_tracks_for_station",
-      "error": "No module named 'scrapers.topradio'"
+      "timestamp": "2026-07-31T09:54:15.684755+02:00",
+      "artist": "Roger Sanchez",
+      "title": "Lost",
+      "result": "primary_match",
+      "uri": "spotify:track:4i4lTWA4IZ2kTdmHZWAgcV"
     }
-  ]
+  ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-07-31T09:54:15.851567+02:00",
+      "time": "07:51",
+      "artist": "Roger Sanchez",
+      "title": "Lost",
+      "uri": "spotify:track:4i4lTWA4IZ2kTdmHZWAgcV"
+    }
+  ],
+  "skipped_tracks": [],
+  "errors": []
 }

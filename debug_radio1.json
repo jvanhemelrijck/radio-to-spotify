@@ -1,37 +1,23 @@
 {
-  "timestamp": "2026-07-31T09:49:13.703944+02:00",
+  "timestamp": "2026-07-31T09:54:12.663282+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T09:49:12.878545+02:00",
-      "artist": "Merol",
-      "title": "Vol",
+      "timestamp": "2026-07-31T09:54:12.322490+02:00",
+      "artist": "Bruce Springsteen",
+      "title": "Born To Run",
       "result": "primary_match",
-      "uri": "spotify:track:53j1GUISbzNBYlcjD5mw55"
-    },
-    {
-      "timestamp": "2026-07-31T09:49:13.431953+02:00",
-      "artist": "Radiohead",
-      "title": "High And Dry",
-      "result": "primary_match",
-      "uri": "spotify:track:2a1iMaoWQ5MnvLFBDv4qkf"
+      "uri": "spotify:track:6hTcuIQa0sxrrByu9wTD7s"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T09:49:13.038471+02:00",
-      "time": "09:44",
-      "artist": "Merol",
-      "title": "Vol",
-      "uri": "spotify:track:53j1GUISbzNBYlcjD5mw55"
-    },
-    {
-      "timestamp": "2026-07-31T09:49:13.602066+02:00",
-      "time": "09:47",
-      "artist": "Radiohead",
-      "title": "High And Dry",
-      "uri": "spotify:track:2a1iMaoWQ5MnvLFBDv4qkf"
+      "timestamp": "2026-07-31T09:54:12.561659+02:00",
+      "time": "09:51",
+      "artist": "Bruce Springsteen",
+      "title": "Born To Run",
+      "uri": "spotify:track:6hTcuIQa0sxrrByu9wTD7s"
     }
   ],
   "skipped_tracks": [],

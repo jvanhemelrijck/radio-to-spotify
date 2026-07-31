@@ -1,15 +1,25 @@
 {
-  "timestamp": "2026-07-31T09:49:16.536312+02:00",
+  "timestamp": "2026-07-31T09:54:19.879718+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
-  "search_attempts": [],
-  "added_tracks": [],
-  "skipped_tracks": [],
-  "errors": [
+  "search_attempts": [
     {
-      "timestamp": "2026-07-31T09:49:16.533503+02:00",
-      "stage": "gather_tracks_for_station",
-      "error": "No module named 'scrapers.topradio'"
+      "timestamp": "2026-07-31T09:54:19.631449+02:00",
+      "artist": "Jessy & The Mackenzie",
+      "title": "Trance Waves",
+      "result": "primary_match",
+      "uri": "spotify:track:5qipdvlNOvcEvhYhMidnZF"
     }
-  ]
+  ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-07-31T09:54:19.779047+02:00",
+      "time": "07:51",
+      "artist": "Jessy & The Mackenzie",
+      "title": "Trance Waves",
+      "uri": "spotify:track:5qipdvlNOvcEvhYhMidnZF"
+    }
+  ],
+  "skipped_tracks": [],
+  "errors": []
 }

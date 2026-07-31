@@ -1,39 +1,9 @@
 {
-  "timestamp": "2026-07-31T09:49:16.529956+02:00",
+  "timestamp": "2026-07-31T09:54:14.501541+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
-  "search_attempts": [
-    {
-      "timestamp": "2026-07-31T09:49:15.685520+02:00",
-      "artist": "Sabrina Carpenter",
-      "title": "Taste",
-      "result": "primary_match",
-      "uri": "spotify:track:1d7Ptw3qYcfpdLNL5REhtJ"
-    },
-    {
-      "timestamp": "2026-07-31T09:49:16.233421+02:00",
-      "artist": "Edward Maya & Vika Jigulina",
-      "title": "Stereo Love",
-      "result": "primary_match",
-      "uri": "spotify:track:0gBfLS4aqbrr1ZvVv8dqWB"
-    }
-  ],
-  "added_tracks": [
-    {
-      "timestamp": "2026-07-31T09:49:15.866431+02:00",
-      "time": "09:44",
-      "artist": "Sabrina Carpenter",
-      "title": "Taste",
-      "uri": "spotify:track:1d7Ptw3qYcfpdLNL5REhtJ"
-    },
-    {
-      "timestamp": "2026-07-31T09:49:16.428069+02:00",
-      "time": "09:47",
-      "artist": "Edward Maya & Vika Jigulina",
-      "title": "Stereo Love",
-      "uri": "spotify:track:0gBfLS4aqbrr1ZvVv8dqWB"
-    }
-  ],
+  "search_attempts": [],
+  "added_tracks": [],
   "skipped_tracks": [],
   "errors": []
 }

@@ -1,15 +1,9 @@
 {
-  "timestamp": "2026-07-31T09:49:16.533232+02:00",
+  "timestamp": "2026-07-31T09:54:18.386793+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [],
   "added_tracks": [],
   "skipped_tracks": [],
-  "errors": [
-    {
-      "timestamp": "2026-07-31T09:49:16.532955+02:00",
-      "stage": "gather_tracks_for_station",
-      "error": "No module named 'scrapers.topradio'"
-    }
-  ]
+  "errors": []
 }

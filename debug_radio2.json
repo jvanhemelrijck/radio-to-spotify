@@ -1,23 +1,37 @@
 {
-  "timestamp": "2026-07-31T09:49:14.868148+02:00",
+  "timestamp": "2026-07-31T09:54:14.170245+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T09:49:14.581173+02:00",
-      "artist": "Creedence Clearwater Revival",
-      "title": "Bad Moon Rising",
+      "timestamp": "2026-07-31T09:54:13.366982+02:00",
+      "artist": "Lady Gaga",
+      "title": "Paparazzi",
       "result": "primary_match",
-      "uri": "spotify:track:2ZFxZ4QNiciMhvJV2GjKWL"
+      "uri": "spotify:track:02XnQdf7sipaKBBHixz3Zp"
+    },
+    {
+      "timestamp": "2026-07-31T09:54:13.910761+02:00",
+      "artist": "Mark Ambor",
+      "title": "Belong Together",
+      "result": "primary_match",
+      "uri": "spotify:track:5uQ7de4EWjb3rkcFxyEOpu"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T09:49:14.766433+02:00",
-      "time": "09:42",
-      "artist": "Creedence Clearwater Revival",
-      "title": "Bad Moon Rising",
-      "uri": "spotify:track:2ZFxZ4QNiciMhvJV2GjKWL"
+      "timestamp": "2026-07-31T09:54:13.536705+02:00",
+      "time": "09:49",
+      "artist": "Lady Gaga",
+      "title": "Paparazzi",
+      "uri": "spotify:track:02XnQdf7sipaKBBHixz3Zp"
+    },
+    {
+      "timestamp": "2026-07-31T09:54:14.068312+02:00",
+      "time": "09:53",
+      "artist": "Mark Ambor",
+      "title": "Belong Together",
+      "uri": "spotify:track:5uQ7de4EWjb3rkcFxyEOpu"
     }
   ],
   "skipped_tracks": [],

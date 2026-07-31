@@ -1,15 +1,39 @@
 {
-  "timestamp": "2026-07-31T09:49:16.536950+02:00",
+  "timestamp": "2026-07-31T09:54:22.177106+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
-  "search_attempts": [],
-  "added_tracks": [],
-  "skipped_tracks": [],
-  "errors": [
+  "search_attempts": [
     {
-      "timestamp": "2026-07-31T09:49:16.536620+02:00",
-      "stage": "gather_tracks_for_station",
-      "error": "No module named 'scrapers.topradio'"
+      "timestamp": "2026-07-31T09:54:20.988702+02:00",
+      "artist": "Hardwell & DJs from Mars & Tomcraft",
+      "title": "Loneliness",
+      "result": "primary_match",
+      "uri": "spotify:track:0iFxSf5RjiybnVSjofFEBg"
+    },
+    {
+      "timestamp": "2026-07-31T09:54:21.895787+02:00",
+      "artist": "Crossbow",
+      "title": "Delusion (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:6lOZas9k7ck8VTKQbhsX02"
     }
-  ]
+  ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-07-31T09:54:21.199657+02:00",
+      "time": "07:49",
+      "artist": "Hardwell & DJs from Mars & Tomcraft",
+      "title": "Loneliness",
+      "uri": "spotify:track:0iFxSf5RjiybnVSjofFEBg"
+    },
+    {
+      "timestamp": "2026-07-31T09:54:22.076066+02:00",
+      "time": "07:52",
+      "artist": "Crossbow",
+      "title": "Delusion (edit)",
+      "uri": "spotify:track:6lOZas9k7ck8VTKQbhsX02"
+    }
+  ],
+  "skipped_tracks": [],
+  "errors": []
 }
