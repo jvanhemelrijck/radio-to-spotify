@@ -1,39 +1,167 @@
 {
-  "timestamp": "2026-07-31T09:54:22.177106+02:00",
+  "timestamp": "2026-07-31T12:20:45.737829+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T09:54:20.988702+02:00",
-      "artist": "Hardwell & DJs from Mars & Tomcraft",
-      "title": "Loneliness",
-      "result": "primary_match",
-      "uri": "spotify:track:0iFxSf5RjiybnVSjofFEBg"
+      "timestamp": "2026-07-31T12:20:40.939307+02:00",
+      "artist": "VanNood & Dew & Ashes",
+      "title": "Arrival (edit)",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T09:54:21.895787+02:00",
-      "artist": "Crossbow",
-      "title": "Delusion (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:6lOZas9k7ck8VTKQbhsX02"
-    }
-  ],
-  "added_tracks": [
-    {
-      "timestamp": "2026-07-31T09:54:21.199657+02:00",
-      "time": "07:49",
-      "artist": "Hardwell & DJs from Mars & Tomcraft",
-      "title": "Loneliness",
-      "uri": "spotify:track:0iFxSf5RjiybnVSjofFEBg"
+      "timestamp": "2026-07-31T12:20:41.208987+02:00",
+      "artist": "Julian Jewell",
+      "title": "Mars (edit)",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T09:54:22.076066+02:00",
-      "time": "07:52",
-      "artist": "Crossbow",
-      "title": "Delusion (edit)",
-      "uri": "spotify:track:6lOZas9k7ck8VTKQbhsX02"
+      "timestamp": "2026-07-31T12:20:41.473694+02:00",
+      "artist": "Mauro Picotto & Lilly Palmer",
+      "title": "Komodo",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:41.738375+02:00",
+      "artist": "Adam Beyer & Bart Skils",
+      "title": "Your Mind (edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:42.017961+02:00",
+      "artist": "Space 92",
+      "title": "Offbeat (Edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:42.281287+02:00",
+      "artist": "Svenson & Gielen, Nifra & Johan Gielen",
+      "title": "The Beauty of Silence",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:42.552448+02:00",
+      "artist": "Thomas Schumacher",
+      "title": "Feist (edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:44.303450+02:00",
+      "artist": "VE/RA",
+      "title": "Hypnotized",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:44.576863+02:00",
+      "artist": "Joyhauser",
+      "title": "Elements (edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:44.837793+02:00",
+      "artist": "Balthazar & JackRock",
+      "title": "Synchronize Your Love",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:45.100498+02:00",
+      "artist": "Layton Giordani",
+      "title": "System Majority",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:45.376330+02:00",
+      "artist": "Frankyeffe",
+      "title": "Move Your Feet",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:45.635763+02:00",
+      "artist": "Charlotte de Witte",
+      "title": "Selected (edit)",
+      "result": "no_match"
     }
   ],
-  "skipped_tracks": [],
+  "added_tracks": [],
+  "skipped_tracks": [
+    {
+      "timestamp": "2026-07-31T12:20:40.940185+02:00",
+      "artist": "VanNood & Dew & Ashes",
+      "title": "Arrival (edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:41.209845+02:00",
+      "artist": "Julian Jewell",
+      "title": "Mars (edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:41.474566+02:00",
+      "artist": "Mauro Picotto & Lilly Palmer",
+      "title": "Komodo",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:41.739280+02:00",
+      "artist": "Adam Beyer & Bart Skils",
+      "title": "Your Mind (edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:42.018948+02:00",
+      "artist": "Space 92",
+      "title": "Offbeat (Edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:42.282173+02:00",
+      "artist": "Svenson & Gielen, Nifra & Johan Gielen",
+      "title": "The Beauty of Silence",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:42.553303+02:00",
+      "artist": "Thomas Schumacher",
+      "title": "Feist (edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:44.304311+02:00",
+      "artist": "VE/RA",
+      "title": "Hypnotized",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:44.577687+02:00",
+      "artist": "Joyhauser",
+      "title": "Elements (edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:44.838613+02:00",
+      "artist": "Balthazar & JackRock",
+      "title": "Synchronize Your Love",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:45.101524+02:00",
+      "artist": "Layton Giordani",
+      "title": "System Majority",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:45.377258+02:00",
+      "artist": "Frankyeffe",
+      "title": "Move Your Feet",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:45.636611+02:00",
+      "artist": "Charlotte de Witte",
+      "title": "Selected (edit)",
+      "reason": "spotify_not_found"
+    }
+  ],
   "errors": []
 }

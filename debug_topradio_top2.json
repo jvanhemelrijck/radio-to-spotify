@@ -1,39 +1,287 @@
 {
-  "timestamp": "2026-07-31T09:54:17.707919+02:00",
+  "timestamp": "2026-07-31T12:20:22.268083+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T09:54:17.024328+02:00",
-      "artist": "Diffrent",
-      "title": "A Little Closer",
-      "result": "primary_match",
-      "uri": "spotify:track:2wCgQVCF0jhDWiNTFjti7b"
+      "timestamp": "2026-07-31T12:20:16.309060+02:00",
+      "artist": "Michael Calfan",
+      "title": "Resurrection (Axwell's Recut Radio Edit)",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T09:54:17.434569+02:00",
-      "artist": "Barry Can't Swim",
-      "title": "Return To Bhibo",
-      "result": "primary_match",
-      "uri": "spotify:track:0b04O4aNqXhiUtHJcb6bcm"
-    }
-  ],
-  "added_tracks": [
-    {
-      "timestamp": "2026-07-31T09:54:17.156085+02:00",
-      "time": "07:50",
-      "artist": "Diffrent",
-      "title": "A Little Closer",
-      "uri": "spotify:track:2wCgQVCF0jhDWiNTFjti7b"
+      "timestamp": "2026-07-31T12:20:16.570211+02:00",
+      "artist": "Malugi",
+      "title": "Hold It Close",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T09:54:17.606853+02:00",
-      "time": "07:53",
-      "artist": "Barry Can't Swim",
-      "title": "Return To Bhibo",
-      "uri": "spotify:track:0b04O4aNqXhiUtHJcb6bcm"
+      "timestamp": "2026-07-31T12:20:16.840364+02:00",
+      "artist": "Maddix & Leila K",
+      "title": "Open Sesame (Abracadabra)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:17.105283+02:00",
+      "artist": "John Summit",
+      "title": "Shadows",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:17.369784+02:00",
+      "artist": "Matt Guy",
+      "title": "Set My Mind Free",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:17.635867+02:00",
+      "artist": "Amelie Lens",
+      "title": "Whatever You Do",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:17.893636+02:00",
+      "artist": "Weiss",
+      "title": "Feel My Needs (Turn Around)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:18.158120+02:00",
+      "artist": "Tinlicker & Helsloot",
+      "title": "Because You Move Me",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:18.431787+02:00",
+      "artist": "HUGEL & Alleh & Yorghaki",
+      "title": "una noche con hugel",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:18.700462+02:00",
+      "artist": "Above And Beyond",
+      "title": "We're All We Need",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:18.966637+02:00",
+      "artist": "Bicep",
+      "title": "Water",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:19.230363+02:00",
+      "artist": "James Hype",
+      "title": "Don't Wake Me Up",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:19.487304+02:00",
+      "artist": "CamelPhat",
+      "title": "Cola",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:19.749355+02:00",
+      "artist": "Tiesto & Mathame",
+      "title": "Everlight",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:20.017813+02:00",
+      "artist": "Pryda",
+      "title": "Rakfunk",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:20.286384+02:00",
+      "artist": "Shouse",
+      "title": "Won't Forget You (Kungs Remix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:20.553348+02:00",
+      "artist": "Young Marco",
+      "title": "What You Say?",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:20.824222+02:00",
+      "artist": "Blackstrobe",
+      "title": "Italian Fireflies",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:21.088835+02:00",
+      "artist": "GUI BORATTO",
+      "title": "No Turning Back",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:21.360386+02:00",
+      "artist": "MORTEN & David Guetta",
+      "title": "Night In Detroit",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:21.623777+02:00",
+      "artist": "Storm Queen",
+      "title": "Look Right Through (MK Vocal Edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:21.888888+02:00",
+      "artist": "Fallon",
+      "title": "Diet Coke",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:22.166427+02:00",
+      "artist": "Jean Jacques Smoothie",
+      "title": "2 People",
+      "result": "no_match"
     }
   ],
-  "skipped_tracks": [],
+  "added_tracks": [],
+  "skipped_tracks": [
+    {
+      "timestamp": "2026-07-31T12:20:16.309994+02:00",
+      "artist": "Michael Calfan",
+      "title": "Resurrection (Axwell's Recut Radio Edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:16.571066+02:00",
+      "artist": "Malugi",
+      "title": "Hold It Close",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:16.841283+02:00",
+      "artist": "Maddix & Leila K",
+      "title": "Open Sesame (Abracadabra)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:17.106139+02:00",
+      "artist": "John Summit",
+      "title": "Shadows",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:17.370679+02:00",
+      "artist": "Matt Guy",
+      "title": "Set My Mind Free",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:17.636687+02:00",
+      "artist": "Amelie Lens",
+      "title": "Whatever You Do",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:17.894631+02:00",
+      "artist": "Weiss",
+      "title": "Feel My Needs (Turn Around)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:18.158992+02:00",
+      "artist": "Tinlicker & Helsloot",
+      "title": "Because You Move Me",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:18.432657+02:00",
+      "artist": "HUGEL & Alleh & Yorghaki",
+      "title": "una noche con hugel",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:18.701174+02:00",
+      "artist": "Above And Beyond",
+      "title": "We're All We Need",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:18.967482+02:00",
+      "artist": "Bicep",
+      "title": "Water",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:19.231297+02:00",
+      "artist": "James Hype",
+      "title": "Don't Wake Me Up",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:19.488152+02:00",
+      "artist": "CamelPhat",
+      "title": "Cola",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:19.750568+02:00",
+      "artist": "Tiesto & Mathame",
+      "title": "Everlight",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:20.018582+02:00",
+      "artist": "Pryda",
+      "title": "Rakfunk",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:20.287238+02:00",
+      "artist": "Shouse",
+      "title": "Won't Forget You (Kungs Remix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:20.554242+02:00",
+      "artist": "Young Marco",
+      "title": "What You Say?",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:20.825113+02:00",
+      "artist": "Blackstrobe",
+      "title": "Italian Fireflies",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:21.089645+02:00",
+      "artist": "GUI BORATTO",
+      "title": "No Turning Back",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:21.361187+02:00",
+      "artist": "MORTEN & David Guetta",
+      "title": "Night In Detroit",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:21.624607+02:00",
+      "artist": "Storm Queen",
+      "title": "Look Right Through (MK Vocal Edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:21.889782+02:00",
+      "artist": "Fallon",
+      "title": "Diet Coke",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:22.167219+02:00",
+      "artist": "Jean Jacques Smoothie",
+      "title": "2 People",
+      "reason": "spotify_not_found"
+    }
+  ],
   "errors": []
 }

@@ -1,9 +1,203 @@
 {
-  "timestamp": "2026-07-31T09:54:18.386793+02:00",
+  "timestamp": "2026-07-31T12:20:27.731577+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
-  "search_attempts": [],
+  "search_attempts": [
+    {
+      "timestamp": "2026-07-31T12:20:23.610211+02:00",
+      "artist": "Felix Jaehn",
+      "title": "Without You (feat. Jasmine Thompson)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:23.893679+02:00",
+      "artist": "Kungs",
+      "title": "Never Going Home",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:24.171587+02:00",
+      "artist": "Sophie Ellis-Bextor & PNAU",
+      "title": "Murder On The Dancefloor (PNAU Remix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:24.434404+02:00",
+      "artist": "Superfunk & Ron Carroll",
+      "title": "Lucky Star",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:24.699863+02:00",
+      "artist": "Ben Evers & najeh",
+      "title": "Chica",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:24.975316+02:00",
+      "artist": "Tyron Dixon & Viva La Panda & Her Majesty",
+      "title": "Walking On A Dream",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:25.238332+02:00",
+      "artist": "Dennis Ferrer",
+      "title": "Sinfonia Della Notte (Original Mix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:25.501900+02:00",
+      "artist": "Mr. Belt & Wezol & RUZE",
+      "title": "Ain't Nobody",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:25.771672+02:00",
+      "artist": "Bob Sinclar & Shine TTW",
+      "title": "I Go",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:26.034838+02:00",
+      "artist": "Lindstrom & Christabelle",
+      "title": "Lovesick",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:26.298494+02:00",
+      "artist": "Horizon Blue",
+      "title": "Summer Nights",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:26.563516+02:00",
+      "artist": "Arno Cost",
+      "title": "Magenta",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:26.825414+02:00",
+      "artist": "Rules & Bandit",
+      "title": "Could Have Been So Good",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:27.097392+02:00",
+      "artist": "Emanuele Esposito & Gianni Romano",
+      "title": "It's Not Right (feat. Helen Tesfazghi)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:27.359990+02:00",
+      "artist": "Alok & Ella Eyre & Kenny Dope & Never Dull",
+      "title": "Deep Down",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:27.629521+02:00",
+      "artist": "Paul Kalkbrenner",
+      "title": "Feed Your Head",
+      "result": "no_match"
+    }
+  ],
   "added_tracks": [],
-  "skipped_tracks": [],
+  "skipped_tracks": [
+    {
+      "timestamp": "2026-07-31T12:20:23.611078+02:00",
+      "artist": "Felix Jaehn",
+      "title": "Without You (feat. Jasmine Thompson)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:23.894525+02:00",
+      "artist": "Kungs",
+      "title": "Never Going Home",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:24.172313+02:00",
+      "artist": "Sophie Ellis-Bextor & PNAU",
+      "title": "Murder On The Dancefloor (PNAU Remix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:24.435228+02:00",
+      "artist": "Superfunk & Ron Carroll",
+      "title": "Lucky Star",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:24.700683+02:00",
+      "artist": "Ben Evers & najeh",
+      "title": "Chica",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:24.976183+02:00",
+      "artist": "Tyron Dixon & Viva La Panda & Her Majesty",
+      "title": "Walking On A Dream",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:25.239029+02:00",
+      "artist": "Dennis Ferrer",
+      "title": "Sinfonia Della Notte (Original Mix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:25.502523+02:00",
+      "artist": "Mr. Belt & Wezol & RUZE",
+      "title": "Ain't Nobody",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:25.772436+02:00",
+      "artist": "Bob Sinclar & Shine TTW",
+      "title": "I Go",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:26.035799+02:00",
+      "artist": "Lindstrom & Christabelle",
+      "title": "Lovesick",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:26.299270+02:00",
+      "artist": "Horizon Blue",
+      "title": "Summer Nights",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:26.564468+02:00",
+      "artist": "Arno Cost",
+      "title": "Magenta",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:26.826112+02:00",
+      "artist": "Rules & Bandit",
+      "title": "Could Have Been So Good",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:27.098263+02:00",
+      "artist": "Emanuele Esposito & Gianni Romano",
+      "title": "It's Not Right (feat. Helen Tesfazghi)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:27.360919+02:00",
+      "artist": "Alok & Ella Eyre & Kenny Dope & Never Dull",
+      "title": "Deep Down",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:27.630347+02:00",
+      "artist": "Paul Kalkbrenner",
+      "title": "Feed Your Head",
+      "reason": "spotify_not_found"
+    }
+  ],
   "errors": []
 }

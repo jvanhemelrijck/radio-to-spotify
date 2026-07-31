@@ -1,23 +1,520 @@
 {
-  "timestamp": "2026-07-31T09:54:12.663282+02:00",
+  "timestamp": "2026-07-31T12:19:40.726992+02:00",
   "parsed_tracks": [],
-  "duplicates_removed": [],
-  "search_attempts": [
+  "duplicates_removed": [
     {
-      "timestamp": "2026-07-31T09:54:12.322490+02:00",
+      "timestamp": "2026-07-31T12:19:28.731970+02:00",
       "artist": "Bruce Springsteen",
       "title": "Born To Run",
+      "time": "09:51"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.731989+02:00",
+      "artist": "R.e.m.",
+      "title": "The One I Love",
+      "time": "09:55"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.731993+02:00",
+      "artist": "Maurits Pauwels",
+      "title": "Klojo Uit De Regio",
+      "time": "10:03"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.731996+02:00",
+      "artist": "Don Williams",
+      "title": "Look Around You",
+      "time": "10:13"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.731998+02:00",
+      "artist": "Manfred Manns Earth Band",
+      "title": "Davy's On The Road Again",
+      "time": "10:19"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732000+02:00",
+      "artist": "Chris Rea",
+      "title": "Driving Home For Christmas",
+      "time": "10:27"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732002+02:00",
+      "artist": "Yeah Yeah Yeahs & Perfume Genius",
+      "title": "Spitting Off The Edge Of The World",
+      "time": "10:34"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732017+02:00",
+      "artist": "Manfred Manns Earth Band",
+      "title": "Davy's On The Road Again",
+      "time": "10:19"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732020+02:00",
+      "artist": "Chris Rea",
+      "title": "Driving Home For Christmas",
+      "time": "10:27"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732023+02:00",
+      "artist": "Yeah Yeah Yeahs & Perfume Genius",
+      "title": "Spitting Off The Edge Of The World",
+      "time": "10:34"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732025+02:00",
+      "artist": "Tom Waits",
+      "title": "Singapore",
+      "time": "10:49"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732027+02:00",
+      "artist": "Charles Trenet",
+      "title": "Route Nationale 7",
+      "time": "10:55"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732028+02:00",
+      "artist": "Buurman",
+      "title": "Middellandse Zee",
+      "time": "11:03"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732030+02:00",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Road Trippin",
+      "time": "11:10"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732032+02:00",
+      "artist": "Hildegard Knef",
+      "title": "Ich Hab' Noch Einen Koffer In Berlin",
+      "time": "11:19"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732034+02:00",
+      "artist": "R.e.m.",
+      "title": "Find The River",
+      "time": "11:28"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732038+02:00",
+      "artist": "Chris Rea",
+      "title": "Driving Home For Christmas",
+      "time": "10:27"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732040+02:00",
+      "artist": "Yeah Yeah Yeahs & Perfume Genius",
+      "title": "Spitting Off The Edge Of The World",
+      "time": "10:34"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732041+02:00",
+      "artist": "Tom Waits",
+      "title": "Singapore",
+      "time": "10:49"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732043+02:00",
+      "artist": "Charles Trenet",
+      "title": "Route Nationale 7",
+      "time": "10:55"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732045+02:00",
+      "artist": "Buurman",
+      "title": "Middellandse Zee",
+      "time": "11:03"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732047+02:00",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Road Trippin",
+      "time": "11:10"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732049+02:00",
+      "artist": "Hildegard Knef",
+      "title": "Ich Hab' Noch Einen Koffer In Berlin",
+      "time": "11:19"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732051+02:00",
+      "artist": "R.e.m.",
+      "title": "Find The River",
+      "time": "11:28"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732053+02:00",
+      "artist": "Lana Del Rey",
+      "title": "Ride",
+      "time": "11:35"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732055+02:00",
+      "artist": "Frank Sinatra",
+      "title": "New York, New York",
+      "time": "11:44"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732057+02:00",
+      "artist": "Willie Nelson",
+      "title": "On The Road Again",
+      "time": "11:49"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732058+02:00",
+      "artist": "Louis Neefs",
+      "title": "Mijn Vriend Benjamin",
+      "time": "11:52"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732060+02:00",
+      "artist": "Bobbie Gentry",
+      "title": "Benjamin",
+      "time": "11:56"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732107+02:00",
+      "artist": "Chris Rea",
+      "title": "Driving Home For Christmas",
+      "time": "10:27"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732111+02:00",
+      "artist": "Yeah Yeah Yeahs & Perfume Genius",
+      "title": "Spitting Off The Edge Of The World",
+      "time": "10:34"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732114+02:00",
+      "artist": "Tom Waits",
+      "title": "Singapore",
+      "time": "10:49"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732116+02:00",
+      "artist": "Charles Trenet",
+      "title": "Route Nationale 7",
+      "time": "10:55"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732119+02:00",
+      "artist": "Buurman",
+      "title": "Middellandse Zee",
+      "time": "11:03"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732121+02:00",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Road Trippin",
+      "time": "11:10"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732124+02:00",
+      "artist": "Hildegard Knef",
+      "title": "Ich Hab' Noch Einen Koffer In Berlin",
+      "time": "11:19"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732126+02:00",
+      "artist": "R.e.m.",
+      "title": "Find The River",
+      "time": "11:28"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732129+02:00",
+      "artist": "Lana Del Rey",
+      "title": "Ride",
+      "time": "11:35"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732131+02:00",
+      "artist": "Frank Sinatra",
+      "title": "New York, New York",
+      "time": "11:44"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732134+02:00",
+      "artist": "Willie Nelson",
+      "title": "On The Road Again",
+      "time": "11:49"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732136+02:00",
+      "artist": "Louis Neefs",
+      "title": "Mijn Vriend Benjamin",
+      "time": "11:52"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732139+02:00",
+      "artist": "Bobbie Gentry",
+      "title": "Benjamin",
+      "time": "11:56"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:28.732141+02:00",
+      "artist": "I'm From Barcelona",
+      "title": "We're From Barcelona",
+      "time": "12:08"
+    }
+  ],
+  "search_attempts": [
+    {
+      "timestamp": "2026-07-31T12:19:29.342946+02:00",
+      "artist": "Chris Rea",
+      "title": "Driving Home For Christmas",
       "result": "primary_match",
-      "uri": "spotify:track:6hTcuIQa0sxrrByu9wTD7s"
+      "uri": "spotify:track:3Z3QhZAZpqwZa1phsbQ3JZ"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:29.954997+02:00",
+      "artist": "Yeah Yeah Yeahs & Perfume Genius",
+      "title": "Spitting Off The Edge Of The World",
+      "result": "primary_match",
+      "uri": "spotify:track:0JX23XA8E7aN1Chj32kgVn"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:30.582633+02:00",
+      "artist": "Tom Waits",
+      "title": "Singapore",
+      "result": "primary_match",
+      "uri": "spotify:track:2VY2MJQRFYu0szU1QHNjSu"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:31.212516+02:00",
+      "artist": "Charles Trenet",
+      "title": "Route Nationale 7",
+      "result": "primary_match",
+      "uri": "spotify:track:48SHkTNWvN3TY00N8MuGeS"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:31.816315+02:00",
+      "artist": "Buurman",
+      "title": "Middellandse Zee",
+      "result": "primary_match",
+      "uri": "spotify:track:1CnDPzet8F05jmlGrjTLh2"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:32.454531+02:00",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Road Trippin",
+      "result": "primary_match",
+      "uri": "spotify:track:7Gpr3kKk4BMgItz6UbI73q"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:33.200271+02:00",
+      "artist": "Hildegard Knef",
+      "title": "Ich Hab' Noch Einen Koffer In Berlin",
+      "result": "primary_match",
+      "uri": "spotify:track:6HSUJRSefJtDWykE5aAwie"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:33.904844+02:00",
+      "artist": "R.e.m.",
+      "title": "Find The River",
+      "result": "primary_match",
+      "uri": "spotify:track:1e3Q7gE5TRUklXOlZFKIrv"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:34.513825+02:00",
+      "artist": "Lana Del Rey",
+      "title": "Ride",
+      "result": "primary_match",
+      "uri": "spotify:track:0ZyfiFudK9Si2n2G9RkiWj"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:35.189315+02:00",
+      "artist": "Frank Sinatra",
+      "title": "New York, New York",
+      "result": "primary_match",
+      "uri": "spotify:track:4NdzFKsviXMxchKjzPhnKW"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:35.795949+02:00",
+      "artist": "Willie Nelson",
+      "title": "On The Road Again",
+      "result": "primary_match",
+      "uri": "spotify:track:2GyH5rvdnfkjzsTFaWrrov"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:36.381442+02:00",
+      "artist": "Louis Neefs",
+      "title": "Mijn Vriend Benjamin",
+      "result": "primary_match",
+      "uri": "spotify:track:1CfHW2VebHxYqj4gGOx32f"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:37.023369+02:00",
+      "artist": "Bobbie Gentry",
+      "title": "Benjamin",
+      "result": "primary_match",
+      "uri": "spotify:track:41udvbkRm733pLReZGQhRv"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:37.821822+02:00",
+      "artist": "I'm From Barcelona",
+      "title": "We're From Barcelona",
+      "result": "primary_match",
+      "uri": "spotify:track:6gobLJ63a1TNrSrU53tSj5"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:38.442860+02:00",
+      "artist": "R.e.m.",
+      "title": "The One I Love",
+      "result": "primary_match",
+      "uri": "spotify:track:7707eDBpR4qtNFoQ6nQyeR"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:39.146391+02:00",
+      "artist": "Maurits Pauwels",
+      "title": "Klojo Uit De Regio",
+      "result": "primary_match",
+      "uri": "spotify:track:0WIV4IXv1OzHsSsmzedtfp"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:39.697276+02:00",
+      "artist": "Don Williams",
+      "title": "Look Around You",
+      "result": "primary_match",
+      "uri": "spotify:track:1kYo3UH2yJ4JlAFKO51uUA"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:40.301202+02:00",
+      "artist": "Manfred Manns Earth Band",
+      "title": "Davy's On The Road Again",
+      "result": "primary_match",
+      "uri": "spotify:track:4OjXUDHOkuicoyU4PN8OOg"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T09:54:12.561659+02:00",
-      "time": "09:51",
-      "artist": "Bruce Springsteen",
-      "title": "Born To Run",
-      "uri": "spotify:track:6hTcuIQa0sxrrByu9wTD7s"
+      "timestamp": "2026-07-31T12:19:29.581080+02:00",
+      "time": "10:27",
+      "artist": "Chris Rea",
+      "title": "Driving Home For Christmas",
+      "uri": "spotify:track:3Z3QhZAZpqwZa1phsbQ3JZ"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:30.176657+02:00",
+      "time": "10:34",
+      "artist": "Yeah Yeah Yeahs & Perfume Genius",
+      "title": "Spitting Off The Edge Of The World",
+      "uri": "spotify:track:0JX23XA8E7aN1Chj32kgVn"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:30.775121+02:00",
+      "time": "10:49",
+      "artist": "Tom Waits",
+      "title": "Singapore",
+      "uri": "spotify:track:2VY2MJQRFYu0szU1QHNjSu"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:31.407449+02:00",
+      "time": "10:55",
+      "artist": "Charles Trenet",
+      "title": "Route Nationale 7",
+      "uri": "spotify:track:48SHkTNWvN3TY00N8MuGeS"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:32.027335+02:00",
+      "time": "11:03",
+      "artist": "Buurman",
+      "title": "Middellandse Zee",
+      "uri": "spotify:track:1CnDPzet8F05jmlGrjTLh2"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:32.746761+02:00",
+      "time": "11:10",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Road Trippin",
+      "uri": "spotify:track:7Gpr3kKk4BMgItz6UbI73q"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:33.434269+02:00",
+      "time": "11:19",
+      "artist": "Hildegard Knef",
+      "title": "Ich Hab' Noch Einen Koffer In Berlin",
+      "uri": "spotify:track:6HSUJRSefJtDWykE5aAwie"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:34.075092+02:00",
+      "time": "11:28",
+      "artist": "R.e.m.",
+      "title": "Find The River",
+      "uri": "spotify:track:1e3Q7gE5TRUklXOlZFKIrv"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:34.726066+02:00",
+      "time": "11:35",
+      "artist": "Lana Del Rey",
+      "title": "Ride",
+      "uri": "spotify:track:0ZyfiFudK9Si2n2G9RkiWj"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:35.405525+02:00",
+      "time": "11:44",
+      "artist": "Frank Sinatra",
+      "title": "New York, New York",
+      "uri": "spotify:track:4NdzFKsviXMxchKjzPhnKW"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:36.020413+02:00",
+      "time": "11:49",
+      "artist": "Willie Nelson",
+      "title": "On The Road Again",
+      "uri": "spotify:track:2GyH5rvdnfkjzsTFaWrrov"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:36.581856+02:00",
+      "time": "11:52",
+      "artist": "Louis Neefs",
+      "title": "Mijn Vriend Benjamin",
+      "uri": "spotify:track:1CfHW2VebHxYqj4gGOx32f"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:37.429468+02:00",
+      "time": "11:56",
+      "artist": "Bobbie Gentry",
+      "title": "Benjamin",
+      "uri": "spotify:track:41udvbkRm733pLReZGQhRv"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:38.025685+02:00",
+      "time": "12:08",
+      "artist": "I'm From Barcelona",
+      "title": "We're From Barcelona",
+      "uri": "spotify:track:6gobLJ63a1TNrSrU53tSj5"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:38.776773+02:00",
+      "time": "09:55",
+      "artist": "R.e.m.",
+      "title": "The One I Love",
+      "uri": "spotify:track:7707eDBpR4qtNFoQ6nQyeR"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:39.330750+02:00",
+      "time": "10:03",
+      "artist": "Maurits Pauwels",
+      "title": "Klojo Uit De Regio",
+      "uri": "spotify:track:0WIV4IXv1OzHsSsmzedtfp"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:39.893439+02:00",
+      "time": "10:13",
+      "artist": "Don Williams",
+      "title": "Look Around You",
+      "uri": "spotify:track:1kYo3UH2yJ4JlAFKO51uUA"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:40.625397+02:00",
+      "time": "10:19",
+      "artist": "Manfred Manns Earth Band",
+      "title": "Davy's On The Road Again",
+      "uri": "spotify:track:4OjXUDHOkuicoyU4PN8OOg"
     }
   ],
   "skipped_tracks": [],

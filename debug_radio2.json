@@ -1,37 +1,508 @@
 {
-  "timestamp": "2026-07-31T09:54:14.170245+02:00",
+  "timestamp": "2026-07-31T12:19:56.658543+02:00",
   "parsed_tracks": [],
-  "duplicates_removed": [],
-  "search_attempts": [
+  "duplicates_removed": [
     {
-      "timestamp": "2026-07-31T09:54:13.366982+02:00",
-      "artist": "Lady Gaga",
-      "title": "Paparazzi",
-      "result": "primary_match",
-      "uri": "spotify:track:02XnQdf7sipaKBBHixz3Zp"
+      "timestamp": "2026-07-31T12:19:42.824427+02:00",
+      "artist": "Train",
+      "title": "Hey, Soul Sister",
+      "time": "10:03"
     },
     {
-      "timestamp": "2026-07-31T09:54:13.910761+02:00",
-      "artist": "Mark Ambor",
-      "title": "Belong Together",
+      "timestamp": "2026-07-31T12:19:42.824447+02:00",
+      "artist": "Maksim & Babet",
+      "title": "Hoe Dan Ook",
+      "time": "10:07"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824451+02:00",
+      "artist": "Jennifer Paige",
+      "title": "Crush",
+      "time": "10:11"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824453+02:00",
+      "artist": "Sabrina Carpenter",
+      "title": "Tears",
+      "time": "10:14"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824455+02:00",
+      "artist": "Jermaine Stewart",
+      "title": "We Don't Have To Take Our Clothes Off",
+      "time": "10:18"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824477+02:00",
+      "artist": "Bronski Beat",
+      "title": "Smalltown Boy",
+      "time": "10:42"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824479+02:00",
+      "artist": "Lissa Lewis",
+      "title": "Zon, Zee, Strand",
+      "time": "10:48"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824482+02:00",
+      "artist": "The Four Seasons",
+      "title": "December '63",
+      "time": "10:51"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824484+02:00",
+      "artist": "The Cardigans",
+      "title": "Lovefool",
+      "time": "10:55"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824486+02:00",
+      "artist": "The Bee Gees",
+      "title": "Paying The Price Of Love",
+      "time": "11:03"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824492+02:00",
+      "artist": "Davina Michelle",
+      "title": "Would I Be Friends With Me?",
+      "time": "11:07"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824494+02:00",
+      "artist": "Frank Boeijen Groep",
+      "title": "Linda",
+      "time": "11:11"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824496+02:00",
+      "artist": "Modjo",
+      "title": "Lady (hear Me Tonight)",
+      "time": "11:15"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824498+02:00",
+      "artist": "Laura Branigan",
+      "title": "Self Control",
+      "time": "11:20"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824500+02:00",
+      "artist": "Dasha",
+      "title": "Austin",
+      "time": "11:26"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824501+02:00",
+      "artist": "Mama's Jasje",
+      "title": "Paradijs Op Aarde",
+      "time": "11:30"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824503+02:00",
+      "artist": "Abba",
+      "title": "S.o.s.",
+      "time": "11:33"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824505+02:00",
+      "artist": "Enrique Iglesias Feat. Wisin",
+      "title": "Duele El Corazon",
+      "time": "11:38"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824507+02:00",
+      "artist": "Vaya Con Dios",
+      "title": "Nah Neh Nah",
+      "time": "11:41"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824562+02:00",
+      "artist": "Davina Michelle",
+      "title": "Would I Be Friends With Me?",
+      "time": "11:07"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824567+02:00",
+      "artist": "Frank Boeijen Groep",
+      "title": "Linda",
+      "time": "11:11"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824569+02:00",
+      "artist": "Modjo",
+      "title": "Lady (hear Me Tonight)",
+      "time": "11:15"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824571+02:00",
+      "artist": "Laura Branigan",
+      "title": "Self Control",
+      "time": "11:20"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824574+02:00",
+      "artist": "Dasha",
+      "title": "Austin",
+      "time": "11:26"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824576+02:00",
+      "artist": "Mama's Jasje",
+      "title": "Paradijs Op Aarde",
+      "time": "11:30"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824579+02:00",
+      "artist": "Abba",
+      "title": "S.o.s.",
+      "time": "11:33"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824582+02:00",
+      "artist": "Enrique Iglesias Feat. Wisin",
+      "title": "Duele El Corazon",
+      "time": "11:38"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824584+02:00",
+      "artist": "Vaya Con Dios",
+      "title": "Nah Neh Nah",
+      "time": "11:41"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824587+02:00",
+      "artist": "Suzan & Freek",
+      "title": "Halverwege",
+      "time": "11:47"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824589+02:00",
+      "artist": "Chris Rea",
+      "title": "I Can Hear Your Heart Beat",
+      "time": "11:50"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824591+02:00",
+      "artist": "Emma Bale",
+      "title": "Cut Loose",
+      "time": "11:55"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824594+02:00",
+      "artist": "Alex Warren",
+      "title": "Passenger",
+      "time": "12:07"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824596+02:00",
+      "artist": "Ed Sheeran",
+      "title": "Shape Of You",
+      "time": "12:10"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:42.824599+02:00",
+      "artist": "Bruce Springsteen",
+      "title": "Born In The Usa",
+      "time": "12:18"
+    }
+  ],
+  "search_attempts": [
+    {
+      "timestamp": "2026-07-31T12:19:43.889108+02:00",
+      "artist": "Modjo",
+      "title": "Lady (hear Me Tonight)",
       "result": "primary_match",
-      "uri": "spotify:track:5uQ7de4EWjb3rkcFxyEOpu"
+      "uri": "spotify:track:49X0LAl6faAusYq02PRAY6"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:44.482090+02:00",
+      "artist": "Laura Branigan",
+      "title": "Self Control",
+      "result": "primary_match",
+      "uri": "spotify:track:4JsQkSOE4taeyhH3pv1een"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:45.058353+02:00",
+      "artist": "Mama's Jasje",
+      "title": "Paradijs Op Aarde",
+      "result": "primary_match",
+      "uri": "spotify:track:7bkiu6XYau9sY2tI687YeM"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:45.731232+02:00",
+      "artist": "Abba",
+      "title": "S.o.s.",
+      "result": "primary_match",
+      "uri": "spotify:track:6yZv0Nl6BXABbXoPVpfF5y"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:46.325004+02:00",
+      "artist": "Enrique Iglesias Feat. Wisin",
+      "title": "Duele El Corazon",
+      "result": "primary_match",
+      "uri": "spotify:track:6YZdkObH88npeKrrkb8Ggf"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:46.955682+02:00",
+      "artist": "Vaya Con Dios",
+      "title": "Nah Neh Nah",
+      "result": "primary_match",
+      "uri": "spotify:track:1fX0h6SaZBXwmr4haRvirQ"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:47.585138+02:00",
+      "artist": "Chris Rea",
+      "title": "I Can Hear Your Heart Beat",
+      "result": "primary_match",
+      "uri": "spotify:track:7n0lp1r1yHYXN2jZvqzbAI"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:48.141029+02:00",
+      "artist": "Emma Bale",
+      "title": "Cut Loose",
+      "result": "primary_match",
+      "uri": "spotify:track:3khBTuJV9nXiNqKY1k9AXZ"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:48.747134+02:00",
+      "artist": "Ed Sheeran",
+      "title": "Shape Of You",
+      "result": "primary_match",
+      "uri": "spotify:track:7qiZfU4dY1lWllzX7mPBI3"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:49.414120+02:00",
+      "artist": "Bruce Springsteen",
+      "title": "Born In The Usa",
+      "result": "primary_match",
+      "uri": "spotify:track:0dOg1ySSI7NkpAe89Zo0b9"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:50.063085+02:00",
+      "artist": "Sheila E.",
+      "title": "The Glamorous Life",
+      "result": "primary_match",
+      "uri": "spotify:track:179SfVFJ0ZN41toTxnpgRD"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:50.632598+02:00",
+      "artist": "Train",
+      "title": "Hey, Soul Sister",
+      "result": "primary_match",
+      "uri": "spotify:track:5SFJRXA0zX2xFIZHBXcnI5"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:51.394604+02:00",
+      "artist": "Jennifer Paige",
+      "title": "Crush",
+      "result": "primary_match",
+      "uri": "spotify:track:7aOGFnnVDivtRO1PrYhx64"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:52.176075+02:00",
+      "artist": "Sabrina Carpenter",
+      "title": "Tears",
+      "result": "primary_match",
+      "uri": "spotify:track:42VUCXerQ5qTr4Qp6PhKo4"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:52.713387+02:00",
+      "artist": "Jermaine Stewart",
+      "title": "We Don't Have To Take Our Clothes Off",
+      "result": "primary_match",
+      "uri": "spotify:track:7o9KG7iQY8KACz7PZXYpyv"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:53.312958+02:00",
+      "artist": "Zucchero & Randy Crawford",
+      "title": "Diamante",
+      "result": "primary_match",
+      "uri": "spotify:track:5IGKxPggn0lRNgWGVviSOT"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:53.974753+02:00",
+      "artist": "Hans De Booij",
+      "title": "Annabel",
+      "result": "primary_match",
+      "uri": "spotify:track:41Wklq87430ovCkiHchbN2"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:54.571044+02:00",
+      "artist": "Bronski Beat",
+      "title": "Smalltown Boy",
+      "result": "primary_match",
+      "uri": "spotify:track:5vmRQ3zELMLUQPo2FLQ76x"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:55.202496+02:00",
+      "artist": "The Four Seasons",
+      "title": "December '63",
+      "result": "primary_match",
+      "uri": "spotify:track:1hQFF33xi8ruavZNyovtUN"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:55.799457+02:00",
+      "artist": "The Cardigans",
+      "title": "Lovefool",
+      "result": "primary_match",
+      "uri": "spotify:track:09DtGJwcV5eiNxdqmtpu9g"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:56.380250+02:00",
+      "artist": "The Bee Gees",
+      "title": "Paying The Price Of Love",
+      "result": "primary_match",
+      "uri": "spotify:track:33Z1BRngcyzyEYo3lRQY8H"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T09:54:13.536705+02:00",
-      "time": "09:49",
-      "artist": "Lady Gaga",
-      "title": "Paparazzi",
-      "uri": "spotify:track:02XnQdf7sipaKBBHixz3Zp"
+      "timestamp": "2026-07-31T12:19:44.080081+02:00",
+      "time": "11:15",
+      "artist": "Modjo",
+      "title": "Lady (hear Me Tonight)",
+      "uri": "spotify:track:49X0LAl6faAusYq02PRAY6"
     },
     {
-      "timestamp": "2026-07-31T09:54:14.068312+02:00",
-      "time": "09:53",
-      "artist": "Mark Ambor",
-      "title": "Belong Together",
-      "uri": "spotify:track:5uQ7de4EWjb3rkcFxyEOpu"
+      "timestamp": "2026-07-31T12:19:44.662642+02:00",
+      "time": "11:20",
+      "artist": "Laura Branigan",
+      "title": "Self Control",
+      "uri": "spotify:track:4JsQkSOE4taeyhH3pv1een"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:45.276190+02:00",
+      "time": "11:30",
+      "artist": "Mama's Jasje",
+      "title": "Paradijs Op Aarde",
+      "uri": "spotify:track:7bkiu6XYau9sY2tI687YeM"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:45.914022+02:00",
+      "time": "11:33",
+      "artist": "Abba",
+      "title": "S.o.s.",
+      "uri": "spotify:track:6yZv0Nl6BXABbXoPVpfF5y"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:46.533595+02:00",
+      "time": "11:38",
+      "artist": "Enrique Iglesias Feat. Wisin",
+      "title": "Duele El Corazon",
+      "uri": "spotify:track:6YZdkObH88npeKrrkb8Ggf"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:47.195863+02:00",
+      "time": "11:41",
+      "artist": "Vaya Con Dios",
+      "title": "Nah Neh Nah",
+      "uri": "spotify:track:1fX0h6SaZBXwmr4haRvirQ"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:47.812214+02:00",
+      "time": "11:50",
+      "artist": "Chris Rea",
+      "title": "I Can Hear Your Heart Beat",
+      "uri": "spotify:track:7n0lp1r1yHYXN2jZvqzbAI"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:48.315170+02:00",
+      "time": "11:55",
+      "artist": "Emma Bale",
+      "title": "Cut Loose",
+      "uri": "spotify:track:3khBTuJV9nXiNqKY1k9AXZ"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:48.962251+02:00",
+      "time": "12:10",
+      "artist": "Ed Sheeran",
+      "title": "Shape Of You",
+      "uri": "spotify:track:7qiZfU4dY1lWllzX7mPBI3"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:49.675686+02:00",
+      "time": "12:18",
+      "artist": "Bruce Springsteen",
+      "title": "Born In The Usa",
+      "uri": "spotify:track:0dOg1ySSI7NkpAe89Zo0b9"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:50.243261+02:00",
+      "time": "09:55",
+      "artist": "Sheila E.",
+      "title": "The Glamorous Life",
+      "uri": "spotify:track:179SfVFJ0ZN41toTxnpgRD"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:50.972032+02:00",
+      "time": "10:03",
+      "artist": "Train",
+      "title": "Hey, Soul Sister",
+      "uri": "spotify:track:5SFJRXA0zX2xFIZHBXcnI5"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:51.615407+02:00",
+      "time": "10:11",
+      "artist": "Jennifer Paige",
+      "title": "Crush",
+      "uri": "spotify:track:7aOGFnnVDivtRO1PrYhx64"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:52.352022+02:00",
+      "time": "10:14",
+      "artist": "Sabrina Carpenter",
+      "title": "Tears",
+      "uri": "spotify:track:42VUCXerQ5qTr4Qp6PhKo4"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:52.893834+02:00",
+      "time": "10:18",
+      "artist": "Jermaine Stewart",
+      "title": "We Don't Have To Take Our Clothes Off",
+      "uri": "spotify:track:7o9KG7iQY8KACz7PZXYpyv"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:53.550647+02:00",
+      "time": "10:29",
+      "artist": "Zucchero & Randy Crawford",
+      "title": "Diamante",
+      "uri": "spotify:track:5IGKxPggn0lRNgWGVviSOT"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:54.202673+02:00",
+      "time": "10:34",
+      "artist": "Hans De Booij",
+      "title": "Annabel",
+      "uri": "spotify:track:41Wklq87430ovCkiHchbN2"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:54.785832+02:00",
+      "time": "10:42",
+      "artist": "Bronski Beat",
+      "title": "Smalltown Boy",
+      "uri": "spotify:track:5vmRQ3zELMLUQPo2FLQ76x"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:55.387248+02:00",
+      "time": "10:51",
+      "artist": "The Four Seasons",
+      "title": "December '63",
+      "uri": "spotify:track:1hQFF33xi8ruavZNyovtUN"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:55.991617+02:00",
+      "time": "10:55",
+      "artist": "The Cardigans",
+      "title": "Lovefool",
+      "uri": "spotify:track:09DtGJwcV5eiNxdqmtpu9g"
+    },
+    {
+      "timestamp": "2026-07-31T12:19:56.556972+02:00",
+      "time": "11:03",
+      "artist": "The Bee Gees",
+      "title": "Paying The Price Of Love",
+      "uri": "spotify:track:33Z1BRngcyzyEYo3lRQY8H"
     }
   ],
   "skipped_tracks": [],

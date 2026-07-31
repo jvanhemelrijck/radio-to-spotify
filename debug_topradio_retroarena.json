@@ -1,25 +1,335 @@
 {
-  "timestamp": "2026-07-31T09:54:19.879718+02:00",
+  "timestamp": "2026-07-31T12:20:39.768866+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T09:54:19.631449+02:00",
-      "artist": "Jessy & The Mackenzie",
-      "title": "Trance Waves",
-      "result": "primary_match",
-      "uri": "spotify:track:5qipdvlNOvcEvhYhMidnZF"
-    }
-  ],
-  "added_tracks": [
+      "timestamp": "2026-07-31T12:20:29.264215+02:00",
+      "artist": "Dyewitness",
+      "title": "7 Beats (Mellow Remix)",
+      "result": "no_match"
+    },
     {
-      "timestamp": "2026-07-31T09:54:19.779047+02:00",
-      "time": "07:51",
-      "artist": "Jessy & The Mackenzie",
-      "title": "Trance Waves",
-      "uri": "spotify:track:5qipdvlNOvcEvhYhMidnZF"
+      "timestamp": "2026-07-31T12:20:29.531306+02:00",
+      "artist": "DJ Dex",
+      "title": "Inhale/Exhale",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:29.798953+02:00",
+      "artist": "Mory Klein",
+      "title": "Kick That Bass (Edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:30.090173+02:00",
+      "artist": "Carlos Perón",
+      "title": "The Silmarillia (Marino Stephano Mix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:30.366417+02:00",
+      "artist": "DJ MD",
+      "title": "Rio",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:30.628158+02:00",
+      "artist": "DJ Isaac",
+      "title": "Face Down, Ass Up (1998 Original",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:30.895835+02:00",
+      "artist": "Ixxel",
+      "title": "Drop That Beat",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:31.158498+02:00",
+      "artist": "The People Movers",
+      "title": "C-lime Woman",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:31.429165+02:00",
+      "artist": "U.S.U.R.A.",
+      "title": "Open Your Mind",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:31.699827+02:00",
+      "artist": "B.B.E.",
+      "title": "Seven Days and One Week",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:31.971159+02:00",
+      "artist": "DJ Puff & DJ Deeon",
+      "title": "Work This M.F.",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:32.232245+02:00",
+      "artist": "Junk Project",
+      "title": "Control",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:32.495282+02:00",
+      "artist": "Dream Your Dream",
+      "title": "Belgium Rave",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:32.759250+02:00",
+      "artist": "Groovezone",
+      "title": "Eisbaer",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:33.020372+02:00",
+      "artist": "Funny F.",
+      "title": "Creator (DJ Gert Mix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:33.279422+02:00",
+      "artist": "Carat Trax II By Zolex",
+      "title": "The Message",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:33.568124+02:00",
+      "artist": "Fiocco",
+      "title": "The Spirit",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:33.829885+02:00",
+      "artist": "Afro Medusa",
+      "title": "Pasilda (Knee Deep Mix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:34.090494+02:00",
+      "artist": "Trance Setters",
+      "title": "Secrets Of Meditation",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:34.351190+02:00",
+      "artist": "Cherry Moon Trax",
+      "title": "Acid Dream",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:34.612600+02:00",
+      "artist": "The Supermen Lovers",
+      "title": "Starlight (12inch Version)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:34.872227+02:00",
+      "artist": "Sharpside",
+      "title": "I Love Techno",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:35.170892+02:00",
+      "artist": "DJ F.R.A.N.K.",
+      "title": "Fuckin' Serious",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:35.435025+02:00",
+      "artist": "The Moon",
+      "title": "Blow The Speakers",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:39.123248+02:00",
+      "artist": "Ralphi Rosario Ft Donna Blakely",
+      "title": "Take Me Up",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:39.394137+02:00",
+      "artist": "C.Y.B.",
+      "title": "Now",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:39.666843+02:00",
+      "artist": "Olivier Gosseries",
+      "title": "Clap Your Hands",
+      "result": "no_match"
     }
   ],
-  "skipped_tracks": [],
+  "added_tracks": [],
+  "skipped_tracks": [
+    {
+      "timestamp": "2026-07-31T12:20:29.265080+02:00",
+      "artist": "Dyewitness",
+      "title": "7 Beats (Mellow Remix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:29.532139+02:00",
+      "artist": "DJ Dex",
+      "title": "Inhale/Exhale",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:29.799801+02:00",
+      "artist": "Mory Klein",
+      "title": "Kick That Bass (Edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:30.091237+02:00",
+      "artist": "Carlos Perón",
+      "title": "The Silmarillia (Marino Stephano Mix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:30.367294+02:00",
+      "artist": "DJ MD",
+      "title": "Rio",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:30.629237+02:00",
+      "artist": "DJ Isaac",
+      "title": "Face Down, Ass Up (1998 Original",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:30.896678+02:00",
+      "artist": "Ixxel",
+      "title": "Drop That Beat",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:31.159909+02:00",
+      "artist": "The People Movers",
+      "title": "C-lime Woman",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:31.430075+02:00",
+      "artist": "U.S.U.R.A.",
+      "title": "Open Your Mind",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:31.700628+02:00",
+      "artist": "B.B.E.",
+      "title": "Seven Days and One Week",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:31.972009+02:00",
+      "artist": "DJ Puff & DJ Deeon",
+      "title": "Work This M.F.",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:32.233109+02:00",
+      "artist": "Junk Project",
+      "title": "Control",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:32.496101+02:00",
+      "artist": "Dream Your Dream",
+      "title": "Belgium Rave",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:32.760110+02:00",
+      "artist": "Groovezone",
+      "title": "Eisbaer",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:33.021216+02:00",
+      "artist": "Funny F.",
+      "title": "Creator (DJ Gert Mix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:33.280296+02:00",
+      "artist": "Carat Trax II By Zolex",
+      "title": "The Message",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:33.568992+02:00",
+      "artist": "Fiocco",
+      "title": "The Spirit",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:33.830884+02:00",
+      "artist": "Afro Medusa",
+      "title": "Pasilda (Knee Deep Mix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:34.091350+02:00",
+      "artist": "Trance Setters",
+      "title": "Secrets Of Meditation",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:34.352072+02:00",
+      "artist": "Cherry Moon Trax",
+      "title": "Acid Dream",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:34.613506+02:00",
+      "artist": "The Supermen Lovers",
+      "title": "Starlight (12inch Version)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:34.873115+02:00",
+      "artist": "Sharpside",
+      "title": "I Love Techno",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:35.171775+02:00",
+      "artist": "DJ F.R.A.N.K.",
+      "title": "Fuckin' Serious",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:35.435903+02:00",
+      "artist": "The Moon",
+      "title": "Blow The Speakers",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:39.124282+02:00",
+      "artist": "Ralphi Rosario Ft Donna Blakely",
+      "title": "Take Me Up",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:39.394997+02:00",
+      "artist": "C.Y.B.",
+      "title": "Now",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T12:20:39.668086+02:00",
+      "artist": "Olivier Gosseries",
+      "title": "Clap Your Hands",
+      "reason": "spotify_not_found"
+    }
+  ],
   "errors": []
 }
