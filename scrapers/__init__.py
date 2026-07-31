@@ -1,13 +1,12 @@
 """
-Scrapers module voor verschillende radiozenders.
-Elke scraper implementeert functies om tracks op te halen van een specifieke bron.
-"""
-from .nuopderadio import fetch_recent, fetch_archive, parse_track_lines
-from .topradio import fetch_tracks as fetch_topradio_tracks
+Scrapers-package voor de verschillende radiozenders.
 
-__all__ = [
-    'fetch_recent',
-    'fetch_archive',
-    'parse_track_lines',
-    'fetch_topradio_tracks',
-]
+Bewust leeg: elke aanroeper in radio_to_spotify.py importeert rechtstreeks uit
+de specifieke submodule (bv. 'from scrapers.nuopderadio import fetch_recent',
+'from scrapers.topradio import fetch_tracks'), nooit via dit package zelf.
+
+Eerder importeerde dit bestand beide scrapers meteen bij het laden van het
+package. Daardoor kon een probleem met het vinden/laden van één scraper de
+initialisatie van het hele package blokkeren — ook voor zenders die die
+scraper niet eens gebruiken. Vandaar: geen eager imports meer hier.
+"""
