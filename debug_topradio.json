@@ -1,37 +1,177 @@
 {
-  "timestamp": "2026-07-31T20:27:28.435456+02:00",
+  "timestamp": "2026-07-31T22:05:50.267348+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T20:27:27.278658+02:00",
-      "artist": "Cassian & AR-CO",
-      "title": "Come To Life",
+      "timestamp": "2026-07-31T22:05:42.989352+02:00",
+      "artist": "Tiesto & Charli Xcx",
+      "title": "Hot In It",
       "result": "primary_match",
-      "uri": "spotify:track:0CBRDrO5BuFxmfIjOSYUaW"
+      "uri": "spotify:track:3Vp3N70WX6bKdZpIFwj1ga"
     },
     {
-      "timestamp": "2026-07-31T20:27:28.135531+02:00",
-      "artist": "Koen Van der Sloten",
-      "title": "Global Dance Chart",
+      "timestamp": "2026-07-31T22:05:43.543267+02:00",
+      "artist": "Freestylers",
+      "title": "Push Up",
+      "result": "primary_match",
+      "uri": "spotify:track:2PJq8Fr5i2S0OkcmFsTC1P"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:44.181330+02:00",
+      "artist": "Kungs",
+      "title": "Galaxy",
+      "result": "primary_match",
+      "uri": "spotify:track:2h5Nvt8nCnpaX4xrwmcMnV"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:44.982090+02:00",
+      "artist": "Kris Kross Amsterdam & Luísa Sonza & Willy William",
+      "title": "My Oh My",
       "result": "fallback_match",
-      "uri": "spotify:track:3TuITweXB29YB1Uo9O4KEZ"
+      "uri": "spotify:track:5GmoIA9yhjMTpZ0J08Nyqk"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:45.768430+02:00",
+      "artist": "Tate Mcrae",
+      "title": "Greedy (Casso Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:4MhxagNeAqtTdy9ht8tQo5"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:46.388618+02:00",
+      "artist": "Justin Bieber",
+      "title": "What Do You Mean",
+      "result": "primary_match",
+      "uri": "spotify:track:00mK6HE0uupSi65oIYIUqR"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:46.942205+02:00",
+      "artist": "Jaden Bojsen & David Guetta",
+      "title": "Upside Down",
+      "result": "primary_match",
+      "uri": "spotify:track:1nof4vrrB0SxrOwTfTchDO"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:47.526626+02:00",
+      "artist": "Madison Avenue",
+      "title": "Don't Call Me Baby",
+      "result": "primary_match",
+      "uri": "spotify:track:4VlbWRmrfit1wfU1ZOK4yY"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:48.025402+02:00",
+      "artist": "PAWSA & The Adventures of Stevie V",
+      "title": "Dirty Cash (Money Talks)",
+      "result": "primary_match",
+      "uri": "spotify:track:2VyvDGdcVY04cNYou9MFVX"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:48.740444+02:00",
+      "artist": "Icona Pop & Charli Xcx",
+      "title": "I Love It",
+      "result": "primary_match",
+      "uri": "spotify:track:2U8NXPTXZWG2O0ye2sYRiH"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:49.374908+02:00",
+      "artist": "The Magician & Julian Perretta",
+      "title": "Tied Up",
+      "result": "primary_match",
+      "uri": "spotify:track:4MbrdTZFLCP2LLQEL42KIH"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:49.939708+02:00",
+      "artist": "Fedde Le Grand",
+      "title": "Put Your Hands Up For Detroit",
+      "result": "primary_match",
+      "uri": "spotify:track:2tyMOrVliF1wRnumVdcEwP"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T20:27:27.465940+02:00",
-      "time": "16:57",
-      "artist": "Cassian & AR-CO",
-      "title": "Come To Life",
-      "uri": "spotify:track:0CBRDrO5BuFxmfIjOSYUaW"
+      "timestamp": "2026-07-31T22:05:43.157694+02:00",
+      "time": "18:58",
+      "artist": "Tiesto & Charli Xcx",
+      "title": "Hot In It",
+      "uri": "spotify:track:3Vp3N70WX6bKdZpIFwj1ga"
     },
     {
-      "timestamp": "2026-07-31T20:27:28.334997+02:00",
-      "time": "17:03",
-      "artist": "Koen Van der Sloten",
-      "title": "Global Dance Chart",
-      "uri": "spotify:track:3TuITweXB29YB1Uo9O4KEZ"
+      "timestamp": "2026-07-31T22:05:43.767077+02:00",
+      "time": "19:04",
+      "artist": "Freestylers",
+      "title": "Push Up",
+      "uri": "spotify:track:2PJq8Fr5i2S0OkcmFsTC1P"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:44.334684+02:00",
+      "time": "19:18",
+      "artist": "Kungs",
+      "title": "Galaxy",
+      "uri": "spotify:track:2h5Nvt8nCnpaX4xrwmcMnV"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:45.155937+02:00",
+      "time": "19:21",
+      "artist": "Kris Kross Amsterdam & Luísa Sonza & Willy William",
+      "title": "My Oh My",
+      "uri": "spotify:track:5GmoIA9yhjMTpZ0J08Nyqk"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:45.944207+02:00",
+      "time": "19:30",
+      "artist": "Tate Mcrae",
+      "title": "Greedy (Casso Remix)",
+      "uri": "spotify:track:4MhxagNeAqtTdy9ht8tQo5"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:46.550321+02:00",
+      "time": "19:32",
+      "artist": "Justin Bieber",
+      "title": "What Do You Mean",
+      "uri": "spotify:track:00mK6HE0uupSi65oIYIUqR"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:47.095261+02:00",
+      "time": "19:36",
+      "artist": "Jaden Bojsen & David Guetta",
+      "title": "Upside Down",
+      "uri": "spotify:track:1nof4vrrB0SxrOwTfTchDO"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:47.693982+02:00",
+      "time": "19:40",
+      "artist": "Madison Avenue",
+      "title": "Don't Call Me Baby",
+      "uri": "spotify:track:4VlbWRmrfit1wfU1ZOK4yY"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:48.207913+02:00",
+      "time": "19:44",
+      "artist": "PAWSA & The Adventures of Stevie V",
+      "title": "Dirty Cash (Money Talks)",
+      "uri": "spotify:track:2VyvDGdcVY04cNYou9MFVX"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:48.955356+02:00",
+      "time": "19:50",
+      "artist": "Icona Pop & Charli Xcx",
+      "title": "I Love It",
+      "uri": "spotify:track:2U8NXPTXZWG2O0ye2sYRiH"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:49.554659+02:00",
+      "time": "19:56",
+      "artist": "The Magician & Julian Perretta",
+      "title": "Tied Up",
+      "uri": "spotify:track:4MbrdTZFLCP2LLQEL42KIH"
+    },
+    {
+      "timestamp": "2026-07-31T22:05:50.166280+02:00",
+      "time": "20:02",
+      "artist": "Fedde Le Grand",
+      "title": "Put Your Hands Up For Detroit",
+      "uri": "spotify:track:2tyMOrVliF1wRnumVdcEwP"
     }
   ],
   "skipped_tracks": [],
