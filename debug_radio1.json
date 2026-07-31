@@ -1,522 +1,486 @@
 {
-  "timestamp": "2026-07-31T12:19:40.726992+02:00",
+  "timestamp": "2026-07-31T14:28:33.995405+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-07-31T12:19:28.731970+02:00",
-      "artist": "Bruce Springsteen",
-      "title": "Born To Run",
-      "time": "09:51"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.731989+02:00",
-      "artist": "R.e.m.",
-      "title": "The One I Love",
-      "time": "09:55"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.731993+02:00",
-      "artist": "Maurits Pauwels",
-      "title": "Klojo Uit De Regio",
-      "time": "10:03"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.731996+02:00",
-      "artist": "Don Williams",
-      "title": "Look Around You",
-      "time": "10:13"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.731998+02:00",
-      "artist": "Manfred Manns Earth Band",
-      "title": "Davy's On The Road Again",
-      "time": "10:19"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732000+02:00",
-      "artist": "Chris Rea",
-      "title": "Driving Home For Christmas",
-      "time": "10:27"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732002+02:00",
-      "artist": "Yeah Yeah Yeahs & Perfume Genius",
-      "title": "Spitting Off The Edge Of The World",
-      "time": "10:34"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732017+02:00",
-      "artist": "Manfred Manns Earth Band",
-      "title": "Davy's On The Road Again",
-      "time": "10:19"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732020+02:00",
-      "artist": "Chris Rea",
-      "title": "Driving Home For Christmas",
-      "time": "10:27"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732023+02:00",
-      "artist": "Yeah Yeah Yeahs & Perfume Genius",
-      "title": "Spitting Off The Edge Of The World",
-      "time": "10:34"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732025+02:00",
-      "artist": "Tom Waits",
-      "title": "Singapore",
-      "time": "10:49"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732027+02:00",
-      "artist": "Charles Trenet",
-      "title": "Route Nationale 7",
-      "time": "10:55"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732028+02:00",
-      "artist": "Buurman",
-      "title": "Middellandse Zee",
-      "time": "11:03"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732030+02:00",
-      "artist": "Red Hot Chili Peppers",
-      "title": "Road Trippin",
-      "time": "11:10"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732032+02:00",
-      "artist": "Hildegard Knef",
-      "title": "Ich Hab' Noch Einen Koffer In Berlin",
-      "time": "11:19"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732034+02:00",
-      "artist": "R.e.m.",
-      "title": "Find The River",
-      "time": "11:28"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732038+02:00",
-      "artist": "Chris Rea",
-      "title": "Driving Home For Christmas",
-      "time": "10:27"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732040+02:00",
-      "artist": "Yeah Yeah Yeahs & Perfume Genius",
-      "title": "Spitting Off The Edge Of The World",
-      "time": "10:34"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732041+02:00",
-      "artist": "Tom Waits",
-      "title": "Singapore",
-      "time": "10:49"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732043+02:00",
-      "artist": "Charles Trenet",
-      "title": "Route Nationale 7",
-      "time": "10:55"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732045+02:00",
-      "artist": "Buurman",
-      "title": "Middellandse Zee",
-      "time": "11:03"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732047+02:00",
-      "artist": "Red Hot Chili Peppers",
-      "title": "Road Trippin",
-      "time": "11:10"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732049+02:00",
-      "artist": "Hildegard Knef",
-      "title": "Ich Hab' Noch Einen Koffer In Berlin",
-      "time": "11:19"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732051+02:00",
-      "artist": "R.e.m.",
-      "title": "Find The River",
-      "time": "11:28"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732053+02:00",
-      "artist": "Lana Del Rey",
-      "title": "Ride",
-      "time": "11:35"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732055+02:00",
-      "artist": "Frank Sinatra",
-      "title": "New York, New York",
-      "time": "11:44"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732057+02:00",
-      "artist": "Willie Nelson",
-      "title": "On The Road Again",
-      "time": "11:49"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732058+02:00",
-      "artist": "Louis Neefs",
-      "title": "Mijn Vriend Benjamin",
-      "time": "11:52"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732060+02:00",
+      "timestamp": "2026-07-31T14:28:29.588619+02:00",
       "artist": "Bobbie Gentry",
       "title": "Benjamin",
       "time": "11:56"
     },
     {
-      "timestamp": "2026-07-31T12:19:28.732107+02:00",
-      "artist": "Chris Rea",
-      "title": "Driving Home For Christmas",
-      "time": "10:27"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732111+02:00",
-      "artist": "Yeah Yeah Yeahs & Perfume Genius",
-      "title": "Spitting Off The Edge Of The World",
-      "time": "10:34"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732114+02:00",
-      "artist": "Tom Waits",
-      "title": "Singapore",
-      "time": "10:49"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732116+02:00",
-      "artist": "Charles Trenet",
-      "title": "Route Nationale 7",
-      "time": "10:55"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732119+02:00",
-      "artist": "Buurman",
-      "title": "Middellandse Zee",
-      "time": "11:03"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732121+02:00",
-      "artist": "Red Hot Chili Peppers",
-      "title": "Road Trippin",
-      "time": "11:10"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732124+02:00",
-      "artist": "Hildegard Knef",
-      "title": "Ich Hab' Noch Einen Koffer In Berlin",
-      "time": "11:19"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732126+02:00",
-      "artist": "R.e.m.",
-      "title": "Find The River",
-      "time": "11:28"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732129+02:00",
-      "artist": "Lana Del Rey",
-      "title": "Ride",
-      "time": "11:35"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732131+02:00",
-      "artist": "Frank Sinatra",
-      "title": "New York, New York",
-      "time": "11:44"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732134+02:00",
-      "artist": "Willie Nelson",
-      "title": "On The Road Again",
-      "time": "11:49"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732136+02:00",
-      "artist": "Louis Neefs",
-      "title": "Mijn Vriend Benjamin",
-      "time": "11:52"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732139+02:00",
-      "artist": "Bobbie Gentry",
-      "title": "Benjamin",
-      "time": "11:56"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:28.732141+02:00",
+      "timestamp": "2026-07-31T14:28:29.588637+02:00",
       "artist": "I'm From Barcelona",
       "title": "We're From Barcelona",
       "time": "12:08"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588641+02:00",
+      "artist": "Kae Tempest",
+      "title": "Statue In The Square",
+      "time": "12:21"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588644+02:00",
+      "artist": "Francis Lai (algemene Uitvoerder)",
+      "title": "Promedae",
+      "time": "12:25"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588646+02:00",
+      "artist": "Diana Ross",
+      "title": "Love Hangover",
+      "time": "12:29"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588648+02:00",
+      "artist": "Gene Kelly",
+      "title": "Singing In The Rain",
+      "time": "12:44"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588651+02:00",
+      "artist": "Skee-lo",
+      "title": "I Wish",
+      "time": "12:55"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588653+02:00",
+      "artist": "Cmat",
+      "title": "When A Good Man Cries",
+      "time": "13:06"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588655+02:00",
+      "artist": "The Buggles",
+      "title": "Video Killed The Radio Star",
+      "time": "13:10"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588660+02:00",
+      "artist": "Cmat",
+      "title": "When A Good Man Cries",
+      "time": "13:06"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588663+02:00",
+      "artist": "The Buggles",
+      "title": "Video Killed The Radio Star",
+      "time": "13:10"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588666+02:00",
+      "artist": "Thee Marloes",
+      "title": "Through The Changes",
+      "time": "13:14"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588668+02:00",
+      "artist": "Simply Red",
+      "title": "Money's Too Tight To Mention",
+      "time": "13:18"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588670+02:00",
+      "artist": "Paolo Conte",
+      "title": "Via Con Me",
+      "time": "13:22"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588673+02:00",
+      "artist": "Zaz",
+      "title": "Je Veux",
+      "time": "13:25"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588923+02:00",
+      "artist": "Zwangere Guy",
+      "title": "Loin D'ici",
+      "time": "13:29"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588928+02:00",
+      "artist": "The Streets",
+      "title": "Weak Become Heroes",
+      "time": "13:32"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588930+02:00",
+      "artist": "Fine Young Cannibals",
+      "title": "Johnny Come Home",
+      "time": "13:38"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588933+02:00",
+      "artist": "Charli Xcx",
+      "title": "Ss26",
+      "time": "13:41"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588935+02:00",
+      "artist": "Kaiser Chiefs",
+      "title": "Love's Not A Competition (but I'm Winning)",
+      "time": "13:44"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588938+02:00",
+      "artist": "Working Week",
+      "title": "I Thought I'd Never See You Again",
+      "time": "13:47"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588941+02:00",
+      "artist": "Taylor Swift",
+      "title": "Elizabeth Taylor",
+      "time": "13:52"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588944+02:00",
+      "artist": "Amy Winehouse",
+      "title": "Love Is A Losing Game",
+      "time": "13:55"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.588946+02:00",
+      "artist": "Mika",
+      "title": "Grace Kelly",
+      "time": "14:03"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.589020+02:00",
+      "artist": "Zwangere Guy",
+      "title": "Loin D'ici",
+      "time": "13:29"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.589028+02:00",
+      "artist": "The Streets",
+      "title": "Weak Become Heroes",
+      "time": "13:32"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.589033+02:00",
+      "artist": "Fine Young Cannibals",
+      "title": "Johnny Come Home",
+      "time": "13:38"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.589037+02:00",
+      "artist": "Charli Xcx",
+      "title": "Ss26",
+      "time": "13:41"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.589041+02:00",
+      "artist": "Kaiser Chiefs",
+      "title": "Love's Not A Competition (but I'm Winning)",
+      "time": "13:44"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.589045+02:00",
+      "artist": "Working Week",
+      "title": "I Thought I'd Never See You Again",
+      "time": "13:47"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.589049+02:00",
+      "artist": "Taylor Swift",
+      "title": "Elizabeth Taylor",
+      "time": "13:52"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.589054+02:00",
+      "artist": "Amy Winehouse",
+      "title": "Love Is A Losing Game",
+      "time": "13:55"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.589058+02:00",
+      "artist": "Mika",
+      "title": "Grace Kelly",
+      "time": "14:03"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.589062+02:00",
+      "artist": "Rhye",
+      "title": "Fatal",
+      "time": "14:06"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.589066+02:00",
+      "artist": "Romy",
+      "title": "The Sea",
+      "time": "14:09"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.589070+02:00",
+      "artist": "Magnus",
+      "title": "Summer's Here",
+      "time": "14:13"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.589074+02:00",
+      "artist": "Carole King",
+      "title": "I Feel The Earth Move",
+      "time": "14:17"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.589078+02:00",
+      "artist": "Heather Nova",
+      "title": "The Orchard",
+      "time": "14:20"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:29.589081+02:00",
+      "artist": "Frank Zappa",
+      "title": "Bobby Brown Goes Down",
+      "time": "14:25"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T12:19:29.342946+02:00",
-      "artist": "Chris Rea",
-      "title": "Driving Home For Christmas",
-      "result": "primary_match",
-      "uri": "spotify:track:3Z3QhZAZpqwZa1phsbQ3JZ"
+      "timestamp": "2026-07-31T14:28:29.863436+02:00",
+      "artist": "Zwangere Guy",
+      "title": "Loin D'ici",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:19:29.954997+02:00",
-      "artist": "Yeah Yeah Yeahs & Perfume Genius",
-      "title": "Spitting Off The Edge Of The World",
-      "result": "primary_match",
-      "uri": "spotify:track:0JX23XA8E7aN1Chj32kgVn"
+      "timestamp": "2026-07-31T14:28:30.081185+02:00",
+      "artist": "The Streets",
+      "title": "Weak Become Heroes",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:19:30.582633+02:00",
-      "artist": "Tom Waits",
-      "title": "Singapore",
-      "result": "primary_match",
-      "uri": "spotify:track:2VY2MJQRFYu0szU1QHNjSu"
+      "timestamp": "2026-07-31T14:28:30.286098+02:00",
+      "artist": "Fine Young Cannibals",
+      "title": "Johnny Come Home",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:19:31.212516+02:00",
-      "artist": "Charles Trenet",
-      "title": "Route Nationale 7",
-      "result": "primary_match",
-      "uri": "spotify:track:48SHkTNWvN3TY00N8MuGeS"
+      "timestamp": "2026-07-31T14:28:30.493777+02:00",
+      "artist": "Kaiser Chiefs",
+      "title": "Love's Not A Competition (but I'm Winning)",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:19:31.816315+02:00",
-      "artist": "Buurman",
-      "title": "Middellandse Zee",
-      "result": "primary_match",
-      "uri": "spotify:track:1CnDPzet8F05jmlGrjTLh2"
+      "timestamp": "2026-07-31T14:28:30.701940+02:00",
+      "artist": "Working Week",
+      "title": "I Thought I'd Never See You Again",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:19:32.454531+02:00",
-      "artist": "Red Hot Chili Peppers",
-      "title": "Road Trippin",
-      "result": "primary_match",
-      "uri": "spotify:track:7Gpr3kKk4BMgItz6UbI73q"
+      "timestamp": "2026-07-31T14:28:30.918710+02:00",
+      "artist": "Amy Winehouse",
+      "title": "Love Is A Losing Game",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:19:33.200271+02:00",
-      "artist": "Hildegard Knef",
-      "title": "Ich Hab' Noch Einen Koffer In Berlin",
-      "result": "primary_match",
-      "uri": "spotify:track:6HSUJRSefJtDWykE5aAwie"
+      "timestamp": "2026-07-31T14:28:31.129817+02:00",
+      "artist": "Mika",
+      "title": "Grace Kelly",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:19:33.904844+02:00",
-      "artist": "R.e.m.",
-      "title": "Find The River",
-      "result": "primary_match",
-      "uri": "spotify:track:1e3Q7gE5TRUklXOlZFKIrv"
+      "timestamp": "2026-07-31T14:28:31.343492+02:00",
+      "artist": "Romy",
+      "title": "The Sea",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:19:34.513825+02:00",
-      "artist": "Lana Del Rey",
-      "title": "Ride",
-      "result": "primary_match",
-      "uri": "spotify:track:0ZyfiFudK9Si2n2G9RkiWj"
+      "timestamp": "2026-07-31T14:28:31.551376+02:00",
+      "artist": "Magnus",
+      "title": "Summer's Here",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:19:35.189315+02:00",
-      "artist": "Frank Sinatra",
-      "title": "New York, New York",
-      "result": "primary_match",
-      "uri": "spotify:track:4NdzFKsviXMxchKjzPhnKW"
+      "timestamp": "2026-07-31T14:28:31.803299+02:00",
+      "artist": "Carole King",
+      "title": "I Feel The Earth Move",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:19:35.795949+02:00",
-      "artist": "Willie Nelson",
-      "title": "On The Road Again",
-      "result": "primary_match",
-      "uri": "spotify:track:2GyH5rvdnfkjzsTFaWrrov"
+      "timestamp": "2026-07-31T14:28:32.009377+02:00",
+      "artist": "Frank Zappa",
+      "title": "Bobby Brown Goes Down",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:19:36.381442+02:00",
-      "artist": "Louis Neefs",
-      "title": "Mijn Vriend Benjamin",
-      "result": "primary_match",
-      "uri": "spotify:track:1CfHW2VebHxYqj4gGOx32f"
+      "timestamp": "2026-07-31T14:28:32.216995+02:00",
+      "artist": "Kae Tempest",
+      "title": "Statue In The Square",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:19:37.023369+02:00",
-      "artist": "Bobbie Gentry",
-      "title": "Benjamin",
-      "result": "primary_match",
-      "uri": "spotify:track:41udvbkRm733pLReZGQhRv"
+      "timestamp": "2026-07-31T14:28:32.421590+02:00",
+      "artist": "Francis Lai (algemene Uitvoerder)",
+      "title": "Promedae",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:19:37.821822+02:00",
-      "artist": "I'm From Barcelona",
-      "title": "We're From Barcelona",
-      "result": "primary_match",
-      "uri": "spotify:track:6gobLJ63a1TNrSrU53tSj5"
+      "timestamp": "2026-07-31T14:28:32.629648+02:00",
+      "artist": "Diana Ross",
+      "title": "Love Hangover",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:19:38.442860+02:00",
-      "artist": "R.e.m.",
-      "title": "The One I Love",
-      "result": "primary_match",
-      "uri": "spotify:track:7707eDBpR4qtNFoQ6nQyeR"
+      "timestamp": "2026-07-31T14:28:32.838114+02:00",
+      "artist": "Gene Kelly",
+      "title": "Singing In The Rain",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:19:39.146391+02:00",
-      "artist": "Maurits Pauwels",
-      "title": "Klojo Uit De Regio",
-      "result": "primary_match",
-      "uri": "spotify:track:0WIV4IXv1OzHsSsmzedtfp"
+      "timestamp": "2026-07-31T14:28:33.049248+02:00",
+      "artist": "Skee-lo",
+      "title": "I Wish",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:19:39.697276+02:00",
-      "artist": "Don Williams",
-      "title": "Look Around You",
-      "result": "primary_match",
-      "uri": "spotify:track:1kYo3UH2yJ4JlAFKO51uUA"
+      "timestamp": "2026-07-31T14:28:33.264105+02:00",
+      "artist": "The Buggles",
+      "title": "Video Killed The Radio Star",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:19:40.301202+02:00",
-      "artist": "Manfred Manns Earth Band",
-      "title": "Davy's On The Road Again",
-      "result": "primary_match",
-      "uri": "spotify:track:4OjXUDHOkuicoyU4PN8OOg"
+      "timestamp": "2026-07-31T14:28:33.469689+02:00",
+      "artist": "Thee Marloes",
+      "title": "Through The Changes",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:33.682332+02:00",
+      "artist": "Simply Red",
+      "title": "Money's Too Tight To Mention",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:33.892714+02:00",
+      "artist": "Paolo Conte",
+      "title": "Via Con Me",
+      "result": "no_match"
     }
   ],
-  "added_tracks": [
+  "added_tracks": [],
+  "skipped_tracks": [
     {
-      "timestamp": "2026-07-31T12:19:29.581080+02:00",
-      "time": "10:27",
-      "artist": "Chris Rea",
-      "title": "Driving Home For Christmas",
-      "uri": "spotify:track:3Z3QhZAZpqwZa1phsbQ3JZ"
+      "timestamp": "2026-07-31T14:28:29.864285+02:00",
+      "artist": "Zwangere Guy",
+      "title": "Loin D'ici",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:19:30.176657+02:00",
-      "time": "10:34",
-      "artist": "Yeah Yeah Yeahs & Perfume Genius",
-      "title": "Spitting Off The Edge Of The World",
-      "uri": "spotify:track:0JX23XA8E7aN1Chj32kgVn"
+      "timestamp": "2026-07-31T14:28:30.082208+02:00",
+      "artist": "The Streets",
+      "title": "Weak Become Heroes",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:19:30.775121+02:00",
-      "time": "10:49",
-      "artist": "Tom Waits",
-      "title": "Singapore",
-      "uri": "spotify:track:2VY2MJQRFYu0szU1QHNjSu"
+      "timestamp": "2026-07-31T14:28:30.287580+02:00",
+      "artist": "Fine Young Cannibals",
+      "title": "Johnny Come Home",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:19:31.407449+02:00",
-      "time": "10:55",
-      "artist": "Charles Trenet",
-      "title": "Route Nationale 7",
-      "uri": "spotify:track:48SHkTNWvN3TY00N8MuGeS"
+      "timestamp": "2026-07-31T14:28:30.494674+02:00",
+      "artist": "Kaiser Chiefs",
+      "title": "Love's Not A Competition (but I'm Winning)",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:19:32.027335+02:00",
-      "time": "11:03",
-      "artist": "Buurman",
-      "title": "Middellandse Zee",
-      "uri": "spotify:track:1CnDPzet8F05jmlGrjTLh2"
+      "timestamp": "2026-07-31T14:28:30.703185+02:00",
+      "artist": "Working Week",
+      "title": "I Thought I'd Never See You Again",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:19:32.746761+02:00",
-      "time": "11:10",
-      "artist": "Red Hot Chili Peppers",
-      "title": "Road Trippin",
-      "uri": "spotify:track:7Gpr3kKk4BMgItz6UbI73q"
+      "timestamp": "2026-07-31T14:28:30.919955+02:00",
+      "artist": "Amy Winehouse",
+      "title": "Love Is A Losing Game",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:19:33.434269+02:00",
-      "time": "11:19",
-      "artist": "Hildegard Knef",
-      "title": "Ich Hab' Noch Einen Koffer In Berlin",
-      "uri": "spotify:track:6HSUJRSefJtDWykE5aAwie"
+      "timestamp": "2026-07-31T14:28:31.131108+02:00",
+      "artist": "Mika",
+      "title": "Grace Kelly",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:19:34.075092+02:00",
-      "time": "11:28",
-      "artist": "R.e.m.",
-      "title": "Find The River",
-      "uri": "spotify:track:1e3Q7gE5TRUklXOlZFKIrv"
+      "timestamp": "2026-07-31T14:28:31.345308+02:00",
+      "artist": "Romy",
+      "title": "The Sea",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:19:34.726066+02:00",
-      "time": "11:35",
-      "artist": "Lana Del Rey",
-      "title": "Ride",
-      "uri": "spotify:track:0ZyfiFudK9Si2n2G9RkiWj"
+      "timestamp": "2026-07-31T14:28:31.552295+02:00",
+      "artist": "Magnus",
+      "title": "Summer's Here",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:19:35.405525+02:00",
-      "time": "11:44",
-      "artist": "Frank Sinatra",
-      "title": "New York, New York",
-      "uri": "spotify:track:4NdzFKsviXMxchKjzPhnKW"
+      "timestamp": "2026-07-31T14:28:31.804682+02:00",
+      "artist": "Carole King",
+      "title": "I Feel The Earth Move",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:19:36.020413+02:00",
-      "time": "11:49",
-      "artist": "Willie Nelson",
-      "title": "On The Road Again",
-      "uri": "spotify:track:2GyH5rvdnfkjzsTFaWrrov"
+      "timestamp": "2026-07-31T14:28:32.010699+02:00",
+      "artist": "Frank Zappa",
+      "title": "Bobby Brown Goes Down",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:19:36.581856+02:00",
-      "time": "11:52",
-      "artist": "Louis Neefs",
-      "title": "Mijn Vriend Benjamin",
-      "uri": "spotify:track:1CfHW2VebHxYqj4gGOx32f"
+      "timestamp": "2026-07-31T14:28:32.217889+02:00",
+      "artist": "Kae Tempest",
+      "title": "Statue In The Square",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:19:37.429468+02:00",
-      "time": "11:56",
-      "artist": "Bobbie Gentry",
-      "title": "Benjamin",
-      "uri": "spotify:track:41udvbkRm733pLReZGQhRv"
+      "timestamp": "2026-07-31T14:28:32.422498+02:00",
+      "artist": "Francis Lai (algemene Uitvoerder)",
+      "title": "Promedae",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:19:38.025685+02:00",
-      "time": "12:08",
-      "artist": "I'm From Barcelona",
-      "title": "We're From Barcelona",
-      "uri": "spotify:track:6gobLJ63a1TNrSrU53tSj5"
+      "timestamp": "2026-07-31T14:28:32.630561+02:00",
+      "artist": "Diana Ross",
+      "title": "Love Hangover",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:19:38.776773+02:00",
-      "time": "09:55",
-      "artist": "R.e.m.",
-      "title": "The One I Love",
-      "uri": "spotify:track:7707eDBpR4qtNFoQ6nQyeR"
+      "timestamp": "2026-07-31T14:28:32.839043+02:00",
+      "artist": "Gene Kelly",
+      "title": "Singing In The Rain",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:19:39.330750+02:00",
-      "time": "10:03",
-      "artist": "Maurits Pauwels",
-      "title": "Klojo Uit De Regio",
-      "uri": "spotify:track:0WIV4IXv1OzHsSsmzedtfp"
+      "timestamp": "2026-07-31T14:28:33.050654+02:00",
+      "artist": "Skee-lo",
+      "title": "I Wish",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:19:39.893439+02:00",
-      "time": "10:13",
-      "artist": "Don Williams",
-      "title": "Look Around You",
-      "uri": "spotify:track:1kYo3UH2yJ4JlAFKO51uUA"
+      "timestamp": "2026-07-31T14:28:33.265028+02:00",
+      "artist": "The Buggles",
+      "title": "Video Killed The Radio Star",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:19:40.625397+02:00",
-      "time": "10:19",
-      "artist": "Manfred Manns Earth Band",
-      "title": "Davy's On The Road Again",
-      "uri": "spotify:track:4OjXUDHOkuicoyU4PN8OOg"
+      "timestamp": "2026-07-31T14:28:33.470515+02:00",
+      "artist": "Thee Marloes",
+      "title": "Through The Changes",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:33.683255+02:00",
+      "artist": "Simply Red",
+      "title": "Money's Too Tight To Mention",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:33.893851+02:00",
+      "artist": "Paolo Conte",
+      "title": "Via Con Me",
+      "reason": "spotify_not_found"
     }
   ],
-  "skipped_tracks": [],
   "errors": []
 }

@@ -1,365 +1,310 @@
 {
-  "timestamp": "2026-07-31T12:20:06.983239+02:00",
+  "timestamp": "2026-07-31T14:28:44.612271+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-07-31T12:19:58.419564+02:00",
-      "artist": "Katy Perry",
-      "title": "Roar",
-      "time": "10:08"
+      "timestamp": "2026-07-31T14:28:42.088963+02:00",
+      "artist": "Justin Bieber",
+      "title": "Daisies",
+      "time": "12:29"
     },
     {
-      "timestamp": "2026-07-31T12:19:58.419583+02:00",
+      "timestamp": "2026-07-31T14:28:42.088980+02:00",
+      "artist": "Nina Black Feat. Laud",
+      "title": "I Don't Know",
+      "time": "12:32"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.088983+02:00",
+      "artist": "Manu Chao",
+      "title": "Me Gustas Tu",
+      "time": "12:35"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.088986+02:00",
+      "artist": "Jonas Blue & Malive",
+      "title": "Edge Of Desire",
+      "time": "12:40"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089261+02:00",
+      "artist": "Gotye Feat. Kimbra",
+      "title": "Somebody That I Used To Know",
+      "time": "13:09"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089268+02:00",
+      "artist": "Jelly Roll",
+      "title": "I'm Good",
+      "time": "13:13"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089272+02:00",
+      "artist": "Lost Frequencies & Bastille",
+      "title": "Head Down",
+      "time": "13:17"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089282+02:00",
+      "artist": "Olivia Dean",
+      "title": "So Easy (to Fall In Love)",
+      "time": "13:40"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089285+02:00",
+      "artist": "Purple Disco Machine & The Magician",
+      "title": "All My Life",
+      "time": "13:42"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089288+02:00",
+      "artist": "Black Eyed Peas",
+      "title": "Let's Get It Started",
+      "time": "13:46"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089290+02:00",
+      "artist": "Olivia Rodrigo",
+      "title": "Drop Dead",
+      "time": "13:49"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089292+02:00",
+      "artist": "Bakermat",
+      "title": "Baiana",
+      "time": "13:53"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089294+02:00",
+      "artist": "Sienna Spiro",
+      "title": "Material Lover",
+      "time": "13:56"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089367+02:00",
+      "artist": "Olivia Dean",
+      "title": "So Easy (to Fall In Love)",
+      "time": "13:40"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089374+02:00",
+      "artist": "Purple Disco Machine & The Magician",
+      "title": "All My Life",
+      "time": "13:42"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089379+02:00",
+      "artist": "Black Eyed Peas",
+      "title": "Let's Get It Started",
+      "time": "13:46"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089382+02:00",
+      "artist": "Olivia Rodrigo",
+      "title": "Drop Dead",
+      "time": "13:49"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089386+02:00",
+      "artist": "Bakermat",
+      "title": "Baiana",
+      "time": "13:53"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089391+02:00",
+      "artist": "Sienna Spiro",
+      "title": "Material Lover",
+      "time": "13:56"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089395+02:00",
+      "artist": "Alesso & Zara Larsson",
+      "title": "Words",
+      "time": "14:02"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089398+02:00",
+      "artist": "Alex Warren",
+      "title": "Fever Dream",
+      "time": "14:05"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089402+02:00",
+      "artist": "Alicia Keys",
+      "title": "Fallin'",
+      "time": "14:07"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089408+02:00",
+      "artist": "Kris Kross Amsterdam, Luísa Sonza & Willy William",
+      "title": "Big Hit - My Oh My",
+      "time": "14:10"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089412+02:00",
+      "artist": "Myles Smith",
+      "title": "Nice To Meet You",
+      "time": "14:14"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089415+02:00",
+      "artist": "Teddy Swims",
+      "title": "Mr. Know It All",
+      "time": "14:17"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089419+02:00",
+      "artist": "Angèle",
+      "title": "Balance Ton Quoi",
+      "time": "14:21"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:42.089423+02:00",
       "artist": "Milk Inc.",
-      "title": "Medicine",
-      "time": "10:11"
+      "title": "Unstoppable",
+      "time": "14:24"
     },
     {
-      "timestamp": "2026-07-31T12:19:58.419783+02:00",
-      "artist": "Line De Dauw",
-      "title": "Plankgas",
-      "time": "10:49"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419787+02:00",
-      "artist": "Meduza Feat. Goodboys",
-      "title": "Piece Of Your Heart",
-      "time": "10:52"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419790+02:00",
-      "artist": "Leony",
-      "title": "Faded Love",
-      "time": "10:55"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419798+02:00",
-      "artist": "Vance Joy",
-      "title": "Riptide",
-      "time": "11:21"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419800+02:00",
-      "artist": "Pommelien Thijs",
-      "title": "Ik Moet Gaan",
-      "time": "11:24"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419802+02:00",
-      "artist": "Cyndi Lauper",
-      "title": "Girls Just Want To Have Fun",
-      "time": "11:27"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419804+02:00",
-      "artist": "Marshmello & Kelsea Ballerini",
-      "title": "Another Drink",
-      "time": "11:32"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419806+02:00",
-      "artist": "Gusttavo Lima",
-      "title": "Balada",
-      "time": "11:34"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419868+02:00",
-      "artist": "Vance Joy",
-      "title": "Riptide",
-      "time": "11:21"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419872+02:00",
-      "artist": "Pommelien Thijs",
-      "title": "Ik Moet Gaan",
-      "time": "11:24"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419874+02:00",
-      "artist": "Cyndi Lauper",
-      "title": "Girls Just Want To Have Fun",
-      "time": "11:27"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419877+02:00",
-      "artist": "Marshmello & Kelsea Ballerini",
-      "title": "Another Drink",
-      "time": "11:32"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419880+02:00",
-      "artist": "Gusttavo Lima",
-      "title": "Balada",
-      "time": "11:34"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419882+02:00",
-      "artist": "Sombr",
-      "title": "My Body Isn't Ready",
-      "time": "11:39"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419884+02:00",
-      "artist": "Disco Lines & Tinashe",
-      "title": "No Broke Boys",
-      "time": "11:43"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419887+02:00",
-      "artist": "Laura Tesoro",
-      "title": "What's The Pressure",
-      "time": "11:46"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419889+02:00",
-      "artist": "Bazart",
-      "title": "Ooit Komt Er Een Dag",
-      "time": "11:49"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419892+02:00",
-      "artist": "Train",
-      "title": "Drops Of Jupiter (tell Me)",
-      "time": "11:51"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419894+02:00",
-      "artist": "Benson Boone",
-      "title": "Sorry I'm Here For Someone Else",
-      "time": "11:56"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419896+02:00",
-      "artist": "Anotr Feat. 54 Ultra",
-      "title": "Talk To You",
-      "time": "12:03"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419899+02:00",
-      "artist": "Mark Ambor",
-      "title": "Belong Together",
-      "time": "12:06"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419902+02:00",
-      "artist": "Martin Garrix & U2",
-      "title": "Fireflies",
-      "time": "12:09"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:58.419904+02:00",
-      "artist": "Pitbull Feat. Ne-yo, Afrojack & Nayer",
-      "title": "Give Me Everything",
-      "time": "12:14"
+      "timestamp": "2026-07-31T14:28:42.089426+02:00",
+      "artist": "Maksim & Babet",
+      "title": "Hoe Dan Ook",
+      "time": "14:27"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T12:19:58.961381+02:00",
-      "artist": "Gusttavo Lima",
-      "title": "Balada",
-      "result": "primary_match",
-      "uri": "spotify:track:5OGvJ2uterCLNfO1z8WeTn"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:59.658308+02:00",
-      "artist": "Disco Lines & Tinashe",
-      "title": "No Broke Boys",
-      "result": "primary_match",
-      "uri": "spotify:track:3cZajhyr8LmtPfHZ9296tj"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:00.215739+02:00",
-      "artist": "Laura Tesoro",
-      "title": "What's The Pressure",
-      "result": "primary_match",
-      "uri": "spotify:track:4d3fHHVvWpwrKK727XE3b1"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:00.826971+02:00",
-      "artist": "Train",
-      "title": "Drops Of Jupiter (tell Me)",
-      "result": "primary_match",
-      "uri": "spotify:track:5zJJjbFWPqjIdTg8v2tcMb"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:01.506531+02:00",
-      "artist": "Benson Boone",
-      "title": "Sorry I'm Here For Someone Else",
-      "result": "primary_match",
-      "uri": "spotify:track:15zJeVUmKFnbrxm9dxcxYD"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:02.146084+02:00",
-      "artist": "Pitbull Feat. Ne-yo, Afrojack & Nayer",
-      "title": "Give Me Everything",
-      "result": "primary_match",
-      "uri": "spotify:track:4QNpBfC0zvjKqPJcyqBy9W"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:02.783356+02:00",
-      "artist": "Maksim & Emma Heesters",
-      "title": "Dat Hadden Wij Moeten Zijn",
-      "result": "primary_match",
-      "uri": "spotify:track:1YdavvpHweXYPkKuxg40Ha"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:03.411543+02:00",
-      "artist": "Katy Perry",
-      "title": "Roar",
-      "result": "primary_match",
-      "uri": "spotify:track:3sAIY2jtHpUHKfwDSSVgMM"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:04.010202+02:00",
-      "artist": "Justin Timberlake",
-      "title": "Sexyback",
-      "result": "primary_match",
-      "uri": "spotify:track:0O45fw2L5vsWpdsOdXwNAR"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:04.697561+02:00",
-      "artist": "Ariana Grande",
-      "title": "We Can't Be Friends (wait For Your Love)",
-      "result": "primary_match",
-      "uri": "spotify:track:46kspZSY3aKmwQe7O77fCC"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:05.264330+02:00",
-      "artist": "Omi",
-      "title": "Cheerleader (felix Jaehn Remix)",
-      "result": "primary_match",
-      "uri": "spotify:track:7vFoFDWqTX0mHzLfrF1Cfy"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:05.872148+02:00",
-      "artist": "Mark Ronson Feat. Amy Winehouse",
-      "title": "Valerie",
-      "result": "primary_match",
-      "uri": "spotify:track:6kopmMZiyLmw7h66uXcXR7"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:06.357913+02:00",
-      "artist": "Meduza Feat. Goodboys",
-      "title": "Piece Of Your Heart",
+      "timestamp": "2026-07-31T14:28:42.382943+02:00",
+      "artist": "Black Eyed Peas",
+      "title": "Let's Get It Started",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:20:06.616111+02:00",
-      "artist": "Leony",
-      "title": "Faded Love",
+      "timestamp": "2026-07-31T14:28:42.600577+02:00",
+      "artist": "Bakermat",
+      "title": "Baiana",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-07-31T12:20:06.880520+02:00",
-      "artist": "U2",
-      "title": "City Of Blinding Lights",
+      "timestamp": "2026-07-31T14:28:42.829857+02:00",
+      "artist": "Alicia Keys",
+      "title": "Fallin'",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:43.046255+02:00",
+      "artist": "Milk Inc.",
+      "title": "Unstoppable",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:43.255339+02:00",
+      "artist": "Oscar And The Wolf",
+      "title": "Somebody Without U",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:43.462090+02:00",
+      "artist": "Modjo",
+      "title": "Lady (hear Me Tonight)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:43.677675+02:00",
+      "artist": "Manu Chao",
+      "title": "Me Gustas Tu",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:43.885207+02:00",
+      "artist": "Lost Frequencies & Bastille",
+      "title": "Head Down",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:44.097546+02:00",
+      "artist": "Kings Of Leon",
+      "title": "Sex On Fire",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:44.300789+02:00",
+      "artist": "Coldplay Feat. Little Simz, Burna Boy, Elyanna & Tini",
+      "title": "We Pray",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:44.509396+02:00",
+      "artist": "Jonas Brothers",
+      "title": "Sucker",
       "result": "no_match"
     }
   ],
-  "added_tracks": [
-    {
-      "timestamp": "2026-07-31T12:19:59.215655+02:00",
-      "time": "11:34",
-      "artist": "Gusttavo Lima",
-      "title": "Balada",
-      "uri": "spotify:track:5OGvJ2uterCLNfO1z8WeTn"
-    },
-    {
-      "timestamp": "2026-07-31T12:19:59.836081+02:00",
-      "time": "11:43",
-      "artist": "Disco Lines & Tinashe",
-      "title": "No Broke Boys",
-      "uri": "spotify:track:3cZajhyr8LmtPfHZ9296tj"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:00.431779+02:00",
-      "time": "11:46",
-      "artist": "Laura Tesoro",
-      "title": "What's The Pressure",
-      "uri": "spotify:track:4d3fHHVvWpwrKK727XE3b1"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:01.026303+02:00",
-      "time": "11:51",
-      "artist": "Train",
-      "title": "Drops Of Jupiter (tell Me)",
-      "uri": "spotify:track:5zJJjbFWPqjIdTg8v2tcMb"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:01.694022+02:00",
-      "time": "11:56",
-      "artist": "Benson Boone",
-      "title": "Sorry I'm Here For Someone Else",
-      "uri": "spotify:track:15zJeVUmKFnbrxm9dxcxYD"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:02.356973+02:00",
-      "time": "12:14",
-      "artist": "Pitbull Feat. Ne-yo, Afrojack & Nayer",
-      "title": "Give Me Everything",
-      "uri": "spotify:track:4QNpBfC0zvjKqPJcyqBy9W"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:02.990131+02:00",
-      "time": "09:56",
-      "artist": "Maksim & Emma Heesters",
-      "title": "Dat Hadden Wij Moeten Zijn",
-      "uri": "spotify:track:1YdavvpHweXYPkKuxg40Ha"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:03.622997+02:00",
-      "time": "10:08",
-      "artist": "Katy Perry",
-      "title": "Roar",
-      "uri": "spotify:track:3sAIY2jtHpUHKfwDSSVgMM"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:04.261670+02:00",
-      "time": "10:22",
-      "artist": "Justin Timberlake",
-      "title": "Sexyback",
-      "uri": "spotify:track:0O45fw2L5vsWpdsOdXwNAR"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:04.883345+02:00",
-      "time": "10:29",
-      "artist": "Ariana Grande",
-      "title": "We Can't Be Friends (wait For Your Love)",
-      "uri": "spotify:track:46kspZSY3aKmwQe7O77fCC"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:05.473369+02:00",
-      "time": "10:36",
-      "artist": "Omi",
-      "title": "Cheerleader (felix Jaehn Remix)",
-      "uri": "spotify:track:7vFoFDWqTX0mHzLfrF1Cfy"
-    },
-    {
-      "timestamp": "2026-07-31T12:20:06.094574+02:00",
-      "time": "10:46",
-      "artist": "Mark Ronson Feat. Amy Winehouse",
-      "title": "Valerie",
-      "uri": "spotify:track:6kopmMZiyLmw7h66uXcXR7"
-    }
-  ],
+  "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-07-31T12:20:06.358747+02:00",
-      "artist": "Meduza Feat. Goodboys",
-      "title": "Piece Of Your Heart",
+      "timestamp": "2026-07-31T14:28:42.384118+02:00",
+      "artist": "Black Eyed Peas",
+      "title": "Let's Get It Started",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:20:06.617080+02:00",
-      "artist": "Leony",
-      "title": "Faded Love",
+      "timestamp": "2026-07-31T14:28:42.601672+02:00",
+      "artist": "Bakermat",
+      "title": "Baiana",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-07-31T12:20:06.881180+02:00",
-      "artist": "U2",
-      "title": "City Of Blinding Lights",
+      "timestamp": "2026-07-31T14:28:42.831041+02:00",
+      "artist": "Alicia Keys",
+      "title": "Fallin'",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:43.047436+02:00",
+      "artist": "Milk Inc.",
+      "title": "Unstoppable",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:43.256702+02:00",
+      "artist": "Oscar And The Wolf",
+      "title": "Somebody Without U",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:43.463017+02:00",
+      "artist": "Modjo",
+      "title": "Lady (hear Me Tonight)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:43.678994+02:00",
+      "artist": "Manu Chao",
+      "title": "Me Gustas Tu",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:43.886161+02:00",
+      "artist": "Lost Frequencies & Bastille",
+      "title": "Head Down",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:44.098387+02:00",
+      "artist": "Kings Of Leon",
+      "title": "Sex On Fire",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:44.301609+02:00",
+      "artist": "Coldplay Feat. Little Simz, Burna Boy, Elyanna & Tini",
+      "title": "We Pray",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-07-31T14:28:44.510583+02:00",
+      "artist": "Jonas Brothers",
+      "title": "Sucker",
       "reason": "spotify_not_found"
     }
   ],
