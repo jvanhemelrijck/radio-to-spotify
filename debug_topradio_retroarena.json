@@ -1,65 +1,37 @@
 {
-  "timestamp": "2026-07-31T22:06:14.044184+02:00",
+  "timestamp": "2026-07-31T23:30:51.177701+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T22:06:11.013028+02:00",
-      "artist": "DJ Stef M.",
-      "title": "DJ Stef M in the mix 81.2",
-      "result": "fallback_match",
-      "uri": "spotify:track:6C0ZI2qN9fFqf7j24aIDYH"
-    },
-    {
-      "timestamp": "2026-07-31T22:06:11.864850+02:00",
-      "artist": "Pascal Lacroixx",
-      "title": "Pascal Lacroixx in the mix 114.1",
-      "result": "fallback_match",
-      "uri": "spotify:track:57NxLyJ0AUA9K7AlT9P3m1"
-    },
-    {
-      "timestamp": "2026-07-31T22:06:12.843829+02:00",
-      "artist": "Pascal Lacroixx",
-      "title": "Pascal Lacroixx in the mix 114.2",
-      "result": "fallback_match",
-      "uri": "spotify:track:57NxLyJ0AUA9K7AlT9P3m1"
-    },
-    {
-      "timestamp": "2026-07-31T22:06:13.728635+02:00",
+      "timestamp": "2026-07-31T23:30:49.775619+02:00",
       "artist": "DJ V-nyl",
-      "title": "DJ V-nyl in the mix 88.1",
+      "title": "DJ V-nyl in the mix 88.2",
       "result": "fallback_match",
-      "uri": "spotify:track:2Yv9Z8KV0Z8PUErfhMvDp1"
+      "uri": "spotify:track:1Jq7VmkrvMxGphj0YUgOoR"
+    },
+    {
+      "timestamp": "2026-07-31T23:30:50.786668+02:00",
+      "artist": "DJ Jason",
+      "title": "DJ Jason in the mix 74.1",
+      "result": "fallback_match",
+      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T22:06:11.181049+02:00",
-      "time": "18:31",
-      "artist": "DJ Stef M.",
-      "title": "DJ Stef M in the mix 81.2",
-      "uri": "spotify:track:6C0ZI2qN9fFqf7j24aIDYH"
-    },
-    {
-      "timestamp": "2026-07-31T22:06:12.070292+02:00",
-      "time": "19:00",
-      "artist": "Pascal Lacroixx",
-      "title": "Pascal Lacroixx in the mix 114.1",
-      "uri": "spotify:track:57NxLyJ0AUA9K7AlT9P3m1"
-    },
-    {
-      "timestamp": "2026-07-31T22:06:12.992239+02:00",
-      "time": "19:30",
-      "artist": "Pascal Lacroixx",
-      "title": "Pascal Lacroixx in the mix 114.2",
-      "uri": "spotify:track:57NxLyJ0AUA9K7AlT9P3m1"
-    },
-    {
-      "timestamp": "2026-07-31T22:06:13.942980+02:00",
-      "time": "20:00",
+      "timestamp": "2026-07-31T23:30:49.994794+02:00",
+      "time": "20:30",
       "artist": "DJ V-nyl",
-      "title": "DJ V-nyl in the mix 88.1",
-      "uri": "spotify:track:2Yv9Z8KV0Z8PUErfhMvDp1"
+      "title": "DJ V-nyl in the mix 88.2",
+      "uri": "spotify:track:1Jq7VmkrvMxGphj0YUgOoR"
+    },
+    {
+      "timestamp": "2026-07-31T23:30:51.077020+02:00",
+      "time": "21:00",
+      "artist": "DJ Jason",
+      "title": "DJ Jason in the mix 74.1",
+      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
     }
   ],
   "skipped_tracks": [],
