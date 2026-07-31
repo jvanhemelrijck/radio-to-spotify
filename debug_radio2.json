@@ -1,336 +1,388 @@
 {
-  "timestamp": "2026-07-31T18:58:34.603865+02:00",
+  "timestamp": "2026-07-31T20:27:18.318265+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-07-31T18:58:25.877101+02:00",
-      "artist": "Anouk",
-      "title": "Nobody's Wife",
-      "time": "17:06"
+      "timestamp": "2026-07-31T20:27:08.318545+02:00",
+      "artist": "Prince",
+      "title": "1999",
+      "time": "19:03"
     },
     {
-      "timestamp": "2026-07-31T18:58:25.877120+02:00",
-      "artist": "Camille",
-      "title": "Nu Dat Je Weg Bent",
-      "time": "17:09"
+      "timestamp": "2026-07-31T20:27:08.318553+02:00",
+      "artist": "Alex Warren",
+      "title": "Fever Dream",
+      "time": "19:06"
     },
     {
-      "timestamp": "2026-07-31T18:58:25.877124+02:00",
-      "artist": "Frankie Goes To Hollywood",
-      "title": "Relax",
-      "time": "17:13"
+      "timestamp": "2026-07-31T20:27:08.318555+02:00",
+      "artist": "Stan Van Samang",
+      "title": "Meer Dan Ooit",
+      "time": "19:13"
     },
     {
-      "timestamp": "2026-07-31T18:58:25.877127+02:00",
-      "artist": "Miley Cyrus",
-      "title": "Flowers",
-      "time": "17:19"
+      "timestamp": "2026-07-31T20:27:08.318557+02:00",
+      "artist": "Michael Jackson",
+      "title": "Don't Stop 'til You Get Enough",
+      "time": "19:17"
     },
     {
-      "timestamp": "2026-07-31T18:58:25.877130+02:00",
-      "artist": "Yasmine",
-      "title": "Porselein",
-      "time": "17:26"
+      "timestamp": "2026-07-31T20:27:08.318558+02:00",
+      "artist": "Sara Bareilles",
+      "title": "Love Song",
+      "time": "19:21"
     },
     {
-      "timestamp": "2026-07-31T18:58:25.877133+02:00",
-      "artist": "Plastic Bertrand",
-      "title": "Ca Plane Pour Moi",
-      "time": "17:33"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:25.877135+02:00",
-      "artist": "Udo",
-      "title": "Als De Wereld Morgen Eindigt",
-      "time": "17:40"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:25.877304+02:00",
-      "artist": "Bas Serra",
-      "title": "All Because Of You",
-      "time": "17:49"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:25.877308+02:00",
-      "artist": "Gabriella Cilmi",
-      "title": "Sweet About Me",
-      "time": "17:52"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:25.877310+02:00",
-      "artist": "Luna",
-      "title": "Pauze",
-      "time": "17:55"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:25.877312+02:00",
-      "artist": "Don Henley",
-      "title": "The Boys Of Summer",
-      "time": "18:06"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:25.877314+02:00",
+      "timestamp": "2026-07-31T20:27:08.318569+02:00",
       "artist": "David Vandyck",
       "title": "Ik Kan Het Niet Geloven",
-      "time": "18:11"
+      "time": "19:31"
     },
     {
-      "timestamp": "2026-07-31T18:58:25.877396+02:00",
+      "timestamp": "2026-07-31T20:27:08.318571+02:00",
+      "artist": "France Gall",
+      "title": "Babacar",
+      "time": "19:32"
+    },
+    {
+      "timestamp": "2026-07-31T20:27:08.318572+02:00",
+      "artist": "Berre",
+      "title": "Say My Name",
+      "time": "19:36"
+    },
+    {
+      "timestamp": "2026-07-31T20:27:08.318574+02:00",
+      "artist": "De Kreuners",
+      "title": "Radio",
+      "time": "19:43"
+    },
+    {
+      "timestamp": "2026-07-31T20:27:08.318575+02:00",
+      "artist": "Labelle",
+      "title": "Lady Marmalade (voulez-vous Coucher Avec Moi)",
+      "time": "19:46"
+    },
+    {
+      "timestamp": "2026-07-31T20:27:08.318576+02:00",
+      "artist": "Gert & James",
+      "title": "Madiwodo",
+      "time": "19:50"
+    },
+    {
+      "timestamp": "2026-07-31T20:27:08.318578+02:00",
+      "artist": "Tracey Ullman",
+      "title": "Breakaway",
+      "time": "19:53"
+    },
+    {
+      "timestamp": "2026-07-31T20:27:08.318579+02:00",
+      "artist": "Keane",
+      "title": "Crystal Ball",
+      "time": "19:55"
+    },
+    {
+      "timestamp": "2026-07-31T20:27:08.318615+02:00",
       "artist": "David Vandyck",
       "title": "Ik Kan Het Niet Geloven",
-      "time": "16:29"
+      "time": "19:31"
     },
     {
-      "timestamp": "2026-07-31T18:58:25.877410+02:00",
-      "artist": "Don Henley",
-      "title": "The Boys Of Summer",
-      "time": "18:06"
+      "timestamp": "2026-07-31T20:27:08.318618+02:00",
+      "artist": "France Gall",
+      "title": "Babacar",
+      "time": "19:32"
     },
     {
-      "timestamp": "2026-07-31T18:58:25.877412+02:00",
-      "artist": "David Vandyck",
-      "title": "Ik Kan Het Niet Geloven",
-      "time": "18:11"
+      "timestamp": "2026-07-31T20:27:08.318619+02:00",
+      "artist": "Berre",
+      "title": "Say My Name",
+      "time": "19:36"
     },
     {
-      "timestamp": "2026-07-31T18:58:25.877414+02:00",
-      "artist": "Robbie Williams",
-      "title": "Let Me Entertain You",
-      "time": "18:11"
+      "timestamp": "2026-07-31T20:27:08.318621+02:00",
+      "artist": "De Kreuners",
+      "title": "Radio",
+      "time": "19:43"
     },
     {
-      "timestamp": "2026-07-31T18:58:25.877416+02:00",
-      "artist": "Liliane Saint-pierre",
-      "title": "Soldiers Of Love",
-      "time": "18:20"
+      "timestamp": "2026-07-31T20:27:08.318623+02:00",
+      "artist": "Labelle",
+      "title": "Lady Marmalade (voulez-vous Coucher Avec Moi)",
+      "time": "19:46"
     },
     {
-      "timestamp": "2026-07-31T18:58:25.877419+02:00",
-      "artist": "Sombr",
-      "title": "Homewrecker",
-      "time": "18:25"
+      "timestamp": "2026-07-31T20:27:08.318625+02:00",
+      "artist": "Gert & James",
+      "title": "Madiwodo",
+      "time": "19:50"
     },
     {
-      "timestamp": "2026-07-31T18:58:25.877421+02:00",
-      "artist": "The Bangles",
-      "title": "Manic Monday",
-      "time": "18:34"
+      "timestamp": "2026-07-31T20:27:08.318627+02:00",
+      "artist": "Tracey Ullman",
+      "title": "Breakaway",
+      "time": "19:53"
     },
     {
-      "timestamp": "2026-07-31T18:58:25.877423+02:00",
-      "artist": "Jo Vally",
-      "title": "Genieten",
-      "time": "18:37"
+      "timestamp": "2026-07-31T20:27:08.318628+02:00",
+      "artist": "Keane",
+      "title": "Crystal Ball",
+      "time": "19:55"
     },
     {
-      "timestamp": "2026-07-31T18:58:25.877425+02:00",
-      "artist": "Christine And The Queens",
-      "title": "Christine",
-      "time": "18:41"
+      "timestamp": "2026-07-31T20:27:08.318630+02:00",
+      "artist": "Calvin Harris & Dua Lipa",
+      "title": "One Kiss",
+      "time": "20:03"
     },
     {
-      "timestamp": "2026-07-31T18:58:25.877427+02:00",
-      "artist": "Laura Tesoro",
-      "title": "Plastic Paradise",
-      "time": "18:45"
+      "timestamp": "2026-07-31T20:27:08.318632+02:00",
+      "artist": "Bruno Mars",
+      "title": "Just The Way You Are",
+      "time": "20:07"
     },
     {
-      "timestamp": "2026-07-31T18:58:25.877429+02:00",
-      "artist": "Antoon",
-      "title": "De Enige",
-      "time": "18:45"
+      "timestamp": "2026-07-31T20:27:08.318634+02:00",
+      "artist": "Shakira X Burna Boy",
+      "title": "Dai Dai",
+      "time": "20:10"
     },
     {
-      "timestamp": "2026-07-31T18:58:25.877431+02:00",
-      "artist": "K3",
-      "title": "De Zomer Van Oya Lélé",
-      "time": "18:46"
+      "timestamp": "2026-07-31T20:27:08.318635+02:00",
+      "artist": "Noordkaap",
+      "title": "Satelliet Suzy",
+      "time": "20:14"
+    },
+    {
+      "timestamp": "2026-07-31T20:27:08.318637+02:00",
+      "artist": "The Dinky Toys",
+      "title": "My Day Will Come",
+      "time": "20:16"
+    },
+    {
+      "timestamp": "2026-07-31T20:27:08.318639+02:00",
+      "artist": "Kylie Minogue",
+      "title": "Slow",
+      "time": "20:20"
+    },
+    {
+      "timestamp": "2026-07-31T20:27:08.318641+02:00",
+      "artist": "Maksim & Babet",
+      "title": "Hoe Dan Ook",
+      "time": "20:23"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T18:58:26.674756+02:00",
-      "artist": "Don Henley",
-      "title": "The Boys Of Summer",
+      "timestamp": "2026-07-31T20:27:09.173621+02:00",
+      "artist": "France Gall",
+      "title": "Babacar",
       "result": "primary_match",
-      "uri": "spotify:track:4TIZrHkVMOnEb0L3Vj8zUc"
+      "uri": "spotify:track:0xCWuxvVaWKl15vFrCMFkG"
     },
     {
-      "timestamp": "2026-07-31T18:58:27.261580+02:00",
-      "artist": "Robbie Williams",
-      "title": "Let Me Entertain You",
+      "timestamp": "2026-07-31T20:27:09.784059+02:00",
+      "artist": "Berre",
+      "title": "Say My Name",
       "result": "primary_match",
-      "uri": "spotify:track:0SLtqCrXBRrnkxSOMA3X4W"
+      "uri": "spotify:track:5VOBsfdn1wlCwuuw7pKgU3"
     },
     {
-      "timestamp": "2026-07-31T18:58:27.916553+02:00",
-      "artist": "Liliane Saint-pierre",
-      "title": "Soldiers Of Love",
+      "timestamp": "2026-07-31T20:27:10.415340+02:00",
+      "artist": "De Kreuners",
+      "title": "Radio",
       "result": "primary_match",
-      "uri": "spotify:track:1zSHqL9JceRCE1tk8A6NQp"
+      "uri": "spotify:track:2qGVcpekA4Y79GMOMnWLI4"
     },
     {
-      "timestamp": "2026-07-31T18:58:28.617510+02:00",
-      "artist": "The Bangles",
-      "title": "Manic Monday",
-      "result": "primary_match",
-      "uri": "spotify:track:7Di7t9yGoxdZRLAt5a4pi0"
+      "timestamp": "2026-07-31T20:27:11.363170+02:00",
+      "artist": "Labelle",
+      "title": "Lady Marmalade (voulez-vous Coucher Avec Moi)",
+      "result": "fallback_match",
+      "uri": "spotify:track:17VWTx7LD7liGlpnlGhUbn"
     },
     {
-      "timestamp": "2026-07-31T18:58:29.221076+02:00",
-      "artist": "Christine And The Queens",
-      "title": "Christine",
+      "timestamp": "2026-07-31T20:27:11.936826+02:00",
+      "artist": "Tracey Ullman",
+      "title": "Breakaway",
       "result": "primary_match",
-      "uri": "spotify:track:6tNDVXXaYWsBd3Mqhfelvl"
+      "uri": "spotify:track:6fU89TGvcpEzJ2rGKvk9Wx"
     },
     {
-      "timestamp": "2026-07-31T18:58:29.904715+02:00",
-      "artist": "Genesis",
-      "title": "Jesus He Knows Me",
+      "timestamp": "2026-07-31T20:27:12.537322+02:00",
+      "artist": "Keane",
+      "title": "Crystal Ball",
       "result": "primary_match",
-      "uri": "spotify:track:0YN4BbP8czMk6QiL62qnWT"
+      "uri": "spotify:track:2Wfv6K9DjTN0de0BDjui80"
     },
     {
-      "timestamp": "2026-07-31T18:58:30.596559+02:00",
-      "artist": "Billy Ocean",
-      "title": "When The Going Gets Tough, The Tough Get Going",
+      "timestamp": "2026-07-31T20:27:13.179592+02:00",
+      "artist": "Calvin Harris & Dua Lipa",
+      "title": "One Kiss",
       "result": "primary_match",
-      "uri": "spotify:track:5UU5FbITNm5OunvHQdsKME"
+      "uri": "spotify:track:7ef4DlsgrMEH11cDZd32M6"
     },
     {
-      "timestamp": "2026-07-31T18:58:31.147139+02:00",
-      "artist": "Frankie Goes To Hollywood",
-      "title": "Relax",
+      "timestamp": "2026-07-31T20:27:13.822142+02:00",
+      "artist": "Bruno Mars",
+      "title": "Just The Way You Are",
       "result": "primary_match",
-      "uri": "spotify:track:5WJ92b9eMC0xZ7BaukU1E4"
+      "uri": "spotify:track:47Slg6LuqLaX0VodpSCvPt"
     },
     {
-      "timestamp": "2026-07-31T18:58:31.811699+02:00",
-      "artist": "Miley Cyrus",
-      "title": "Flowers",
+      "timestamp": "2026-07-31T20:27:14.363295+02:00",
+      "artist": "Noordkaap",
+      "title": "Satelliet Suzy",
       "result": "primary_match",
-      "uri": "spotify:track:7DSAEUvxU8FajXtRloy8M0"
+      "uri": "spotify:track:1ZBvXQcPrgBdAr2k8Ta2ih"
     },
     {
-      "timestamp": "2026-07-31T18:58:32.446666+02:00",
-      "artist": "Yasmine",
-      "title": "Porselein",
+      "timestamp": "2026-07-31T20:27:14.908898+02:00",
+      "artist": "The Dinky Toys",
+      "title": "My Day Will Come",
       "result": "primary_match",
-      "uri": "spotify:track:6dFGrTyF4yaKNLpyp9FihJ"
+      "uri": "spotify:track:6NswOqxb9JNaHvYLWHASJl"
     },
     {
-      "timestamp": "2026-07-31T18:58:33.105297+02:00",
-      "artist": "Plastic Bertrand",
-      "title": "Ca Plane Pour Moi",
+      "timestamp": "2026-07-31T20:27:15.542231+02:00",
+      "artist": "Kylie Minogue",
+      "title": "Slow",
       "result": "primary_match",
-      "uri": "spotify:track:4sf4Lq52b2iCoAgpge7a9g"
+      "uri": "spotify:track:3Q88P7QB30k4iT4kty7nyZ"
     },
     {
-      "timestamp": "2026-07-31T18:58:33.742115+02:00",
-      "artist": "Rockwell",
-      "title": "Somebody's Watching Me",
+      "timestamp": "2026-07-31T20:27:16.170192+02:00",
+      "artist": "Prince",
+      "title": "1999",
       "result": "primary_match",
-      "uri": "spotify:track:7jwQlYGpOml9ETGre1HqGA"
+      "uri": "spotify:track:2H7PHVdQ3mXqEHXcvclTB0"
     },
     {
-      "timestamp": "2026-07-31T18:58:34.288477+02:00",
-      "artist": "Gabriella Cilmi",
-      "title": "Sweet About Me",
+      "timestamp": "2026-07-31T20:27:16.732817+02:00",
+      "artist": "Michael Jackson",
+      "title": "Don't Stop 'til You Get Enough",
       "result": "primary_match",
-      "uri": "spotify:track:5wznxkB792LjSRdbZ1J1zo"
+      "uri": "spotify:track:46eu3SBuFCXWsPT39Yg3tJ"
+    },
+    {
+      "timestamp": "2026-07-31T20:27:17.316390+02:00",
+      "artist": "Sara Bareilles",
+      "title": "Love Song",
+      "result": "primary_match",
+      "uri": "spotify:track:4E6cwWJWZw2zWf7VFbH7wf"
+    },
+    {
+      "timestamp": "2026-07-31T20:27:18.030460+02:00",
+      "artist": "The Pretenders",
+      "title": "Don't Get Me Wrong",
+      "result": "primary_match",
+      "uri": "spotify:track:7dyzZ1pOznrXBXwzunv2si"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T18:58:26.924100+02:00",
-      "time": "18:06",
-      "artist": "Don Henley",
-      "title": "The Boys Of Summer",
-      "uri": "spotify:track:4TIZrHkVMOnEb0L3Vj8zUc"
+      "timestamp": "2026-07-31T20:27:09.386618+02:00",
+      "time": "19:32",
+      "artist": "France Gall",
+      "title": "Babacar",
+      "uri": "spotify:track:0xCWuxvVaWKl15vFrCMFkG"
     },
     {
-      "timestamp": "2026-07-31T18:58:27.521484+02:00",
-      "time": "18:11",
-      "artist": "Robbie Williams",
-      "title": "Let Me Entertain You",
-      "uri": "spotify:track:0SLtqCrXBRrnkxSOMA3X4W"
+      "timestamp": "2026-07-31T20:27:10.006603+02:00",
+      "time": "19:36",
+      "artist": "Berre",
+      "title": "Say My Name",
+      "uri": "spotify:track:5VOBsfdn1wlCwuuw7pKgU3"
     },
     {
-      "timestamp": "2026-07-31T18:58:28.173140+02:00",
-      "time": "18:20",
-      "artist": "Liliane Saint-pierre",
-      "title": "Soldiers Of Love",
-      "uri": "spotify:track:1zSHqL9JceRCE1tk8A6NQp"
+      "timestamp": "2026-07-31T20:27:10.655051+02:00",
+      "time": "19:43",
+      "artist": "De Kreuners",
+      "title": "Radio",
+      "uri": "spotify:track:2qGVcpekA4Y79GMOMnWLI4"
     },
     {
-      "timestamp": "2026-07-31T18:58:28.812036+02:00",
-      "time": "18:34",
-      "artist": "The Bangles",
-      "title": "Manic Monday",
-      "uri": "spotify:track:7Di7t9yGoxdZRLAt5a4pi0"
+      "timestamp": "2026-07-31T20:27:11.545457+02:00",
+      "time": "19:46",
+      "artist": "Labelle",
+      "title": "Lady Marmalade (voulez-vous Coucher Avec Moi)",
+      "uri": "spotify:track:17VWTx7LD7liGlpnlGhUbn"
     },
     {
-      "timestamp": "2026-07-31T18:58:29.383577+02:00",
-      "time": "18:41",
-      "artist": "Christine And The Queens",
-      "title": "Christine",
-      "uri": "spotify:track:6tNDVXXaYWsBd3Mqhfelvl"
+      "timestamp": "2026-07-31T20:27:12.181097+02:00",
+      "time": "19:53",
+      "artist": "Tracey Ullman",
+      "title": "Breakaway",
+      "uri": "spotify:track:6fU89TGvcpEzJ2rGKvk9Wx"
     },
     {
-      "timestamp": "2026-07-31T18:58:30.154734+02:00",
-      "time": "18:49",
-      "artist": "Genesis",
-      "title": "Jesus He Knows Me",
-      "uri": "spotify:track:0YN4BbP8czMk6QiL62qnWT"
+      "timestamp": "2026-07-31T20:27:12.761085+02:00",
+      "time": "19:55",
+      "artist": "Keane",
+      "title": "Crystal Ball",
+      "uri": "spotify:track:2Wfv6K9DjTN0de0BDjui80"
     },
     {
-      "timestamp": "2026-07-31T18:58:30.779832+02:00",
-      "time": "18:53",
-      "artist": "Billy Ocean",
-      "title": "When The Going Gets Tough, The Tough Get Going",
-      "uri": "spotify:track:5UU5FbITNm5OunvHQdsKME"
+      "timestamp": "2026-07-31T20:27:13.419757+02:00",
+      "time": "20:03",
+      "artist": "Calvin Harris & Dua Lipa",
+      "title": "One Kiss",
+      "uri": "spotify:track:7ef4DlsgrMEH11cDZd32M6"
     },
     {
-      "timestamp": "2026-07-31T18:58:31.400494+02:00",
-      "time": "17:13",
-      "artist": "Frankie Goes To Hollywood",
-      "title": "Relax",
-      "uri": "spotify:track:5WJ92b9eMC0xZ7BaukU1E4"
+      "timestamp": "2026-07-31T20:27:13.995151+02:00",
+      "time": "20:07",
+      "artist": "Bruno Mars",
+      "title": "Just The Way You Are",
+      "uri": "spotify:track:47Slg6LuqLaX0VodpSCvPt"
     },
     {
-      "timestamp": "2026-07-31T18:58:32.024281+02:00",
-      "time": "17:19",
-      "artist": "Miley Cyrus",
-      "title": "Flowers",
-      "uri": "spotify:track:7DSAEUvxU8FajXtRloy8M0"
+      "timestamp": "2026-07-31T20:27:14.529333+02:00",
+      "time": "20:14",
+      "artist": "Noordkaap",
+      "title": "Satelliet Suzy",
+      "uri": "spotify:track:1ZBvXQcPrgBdAr2k8Ta2ih"
     },
     {
-      "timestamp": "2026-07-31T18:58:32.703537+02:00",
-      "time": "17:26",
-      "artist": "Yasmine",
-      "title": "Porselein",
-      "uri": "spotify:track:6dFGrTyF4yaKNLpyp9FihJ"
+      "timestamp": "2026-07-31T20:27:15.102378+02:00",
+      "time": "20:16",
+      "artist": "The Dinky Toys",
+      "title": "My Day Will Come",
+      "uri": "spotify:track:6NswOqxb9JNaHvYLWHASJl"
     },
     {
-      "timestamp": "2026-07-31T18:58:33.322528+02:00",
-      "time": "17:33",
-      "artist": "Plastic Bertrand",
-      "title": "Ca Plane Pour Moi",
-      "uri": "spotify:track:4sf4Lq52b2iCoAgpge7a9g"
+      "timestamp": "2026-07-31T20:27:15.748583+02:00",
+      "time": "20:20",
+      "artist": "Kylie Minogue",
+      "title": "Slow",
+      "uri": "spotify:track:3Q88P7QB30k4iT4kty7nyZ"
     },
     {
-      "timestamp": "2026-07-31T18:58:33.907860+02:00",
-      "time": "17:45",
-      "artist": "Rockwell",
-      "title": "Somebody's Watching Me",
-      "uri": "spotify:track:7jwQlYGpOml9ETGre1HqGA"
+      "timestamp": "2026-07-31T20:27:16.341578+02:00",
+      "time": "19:03",
+      "artist": "Prince",
+      "title": "1999",
+      "uri": "spotify:track:2H7PHVdQ3mXqEHXcvclTB0"
     },
     {
-      "timestamp": "2026-07-31T18:58:34.502107+02:00",
-      "time": "17:52",
-      "artist": "Gabriella Cilmi",
-      "title": "Sweet About Me",
-      "uri": "spotify:track:5wznxkB792LjSRdbZ1J1zo"
+      "timestamp": "2026-07-31T20:27:16.910268+02:00",
+      "time": "19:17",
+      "artist": "Michael Jackson",
+      "title": "Don't Stop 'til You Get Enough",
+      "uri": "spotify:track:46eu3SBuFCXWsPT39Yg3tJ"
+    },
+    {
+      "timestamp": "2026-07-31T20:27:17.579117+02:00",
+      "time": "19:21",
+      "artist": "Sara Bareilles",
+      "title": "Love Song",
+      "uri": "spotify:track:4E6cwWJWZw2zWf7VFbH7wf"
+    },
+    {
+      "timestamp": "2026-07-31T20:27:18.217416+02:00",
+      "time": "19:28",
+      "artist": "The Pretenders",
+      "title": "Don't Get Me Wrong",
+      "uri": "spotify:track:7dyzZ1pOznrXBXwzunv2si"
     }
   ],
   "skipped_tracks": [],

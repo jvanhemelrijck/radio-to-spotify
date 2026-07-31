@@ -1,289 +1,37 @@
 {
-  "timestamp": "2026-07-31T18:58:57.153004+02:00",
+  "timestamp": "2026-07-31T20:27:28.435456+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T18:58:43.886643+02:00",
-      "artist": "Bomfunk Mc's",
-      "title": "Freestyler",
+      "timestamp": "2026-07-31T20:27:27.278658+02:00",
+      "artist": "Cassian & AR-CO",
+      "title": "Come To Life",
       "result": "primary_match",
-      "uri": "spotify:track:4eZO97RGFo7IN6gm24Nv0S"
+      "uri": "spotify:track:0CBRDrO5BuFxmfIjOSYUaW"
     },
     {
-      "timestamp": "2026-07-31T18:58:44.414674+02:00",
-      "artist": "Calvin Harris & Kasabian",
-      "title": "Release The Pressure",
-      "result": "primary_match",
-      "uri": "spotify:track:7Dev2VJdJKwIIUdj3lcQl9"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:45.106040+02:00",
-      "artist": "Farruko",
-      "title": "Pepas",
-      "result": "primary_match",
-      "uri": "spotify:track:5fwSHlTEWpluwOM0Sxnh5k"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:45.959227+02:00",
-      "artist": "Sylver",
-      "title": "I Hate You Now",
+      "timestamp": "2026-07-31T20:27:28.135531+02:00",
+      "artist": "Koen Van der Sloten",
+      "title": "Global Dance Chart",
       "result": "fallback_match",
-      "uri": "spotify:track:20jbSiX29FDX4oQxBXyUEi"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:46.633025+02:00",
-      "artist": "Lady Gaga",
-      "title": "Abracadabra",
-      "result": "primary_match",
-      "uri": "spotify:track:2LHNTC9QZxsL3nWpt8iaSR"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:47.229229+02:00",
-      "artist": "Swedish House Mafia",
-      "title": "Wait So Long",
-      "result": "primary_match",
-      "uri": "spotify:track:1UlkpIKiVchDMB03AN6LmT"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:48.202341+02:00",
-      "artist": "Kernkraft 400",
-      "title": "Zombie Nation",
-      "result": "fallback_match",
-      "uri": "spotify:track:6PUzxtIHkv346yP89NzP9X"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:48.785518+02:00",
-      "artist": "Mason & Princess Superstar",
-      "title": "Perfect (Exceeder)",
-      "result": "primary_match",
-      "uri": "spotify:track:0whmIaItqkT8e5PVuPyhvT"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:49.415238+02:00",
-      "artist": "Topic & A7S",
-      "title": "Breaking Me",
-      "result": "primary_match",
-      "uri": "spotify:track:3H7ihDc1dqLriiWXwsc2po"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:49.932394+02:00",
-      "artist": "Jonas Blue",
-      "title": "Girl",
-      "result": "primary_match",
-      "uri": "spotify:track:6ASmcWqTjvZROxoj97zzdo"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:50.451961+02:00",
-      "artist": "Eiffel 65",
-      "title": "Blue (Da Ba Dee)",
-      "result": "primary_match",
-      "uri": "spotify:track:7lMIJ4EFWRVoAIPDpeGyM3"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:51.032184+02:00",
-      "artist": "Phats & Small",
-      "title": "Feel Good",
-      "result": "primary_match",
-      "uri": "spotify:track:09FJEa2qcXKD5EUkd9o06n"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:51.685630+02:00",
-      "artist": "Paul Kalkbrenner & Norma Jean Martine",
-      "title": "Time To Dance",
-      "result": "primary_match",
-      "uri": "spotify:track:5JGkfDGOiixEZu74rlWApN"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:52.397384+02:00",
-      "artist": "Marshmello & Jelly Roll",
-      "title": "Holy Water",
-      "result": "primary_match",
-      "uri": "spotify:track:5Xnkr4b6swk6BA5IinCIlU"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:52.949985+02:00",
-      "artist": "Martin Garrix & Lauv",
-      "title": "MAD",
-      "result": "primary_match",
-      "uri": "spotify:track:6vM1GSndPtQk7AmqEmNAPH"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:53.623865+02:00",
-      "artist": "The Chainsmokers & Coldplay",
-      "title": "Something Just Like This",
-      "result": "primary_match",
-      "uri": "spotify:track:1dNIEtp7AY3oDAKCGg2XkH"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:54.243807+02:00",
-      "artist": "Kygo & Max McNown",
-      "title": "Take Me Back",
-      "result": "primary_match",
-      "uri": "spotify:track:1ydTfAU0AXrRnbPpfyWYQm"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:55.201825+02:00",
-      "artist": "Ida Engberg",
-      "title": "Disco Volante (Sébastien Léger Radio Mix)",
-      "result": "fallback_match",
-      "uri": "spotify:track:15bHCbfvKztQN4yUtmgao1"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:56.113483+02:00",
-      "artist": "Pitbull & Ke$ha",
-      "title": "Timber",
-      "result": "primary_match",
-      "uri": "spotify:track:3cHyrEgdyYRjgJKSOiOtcS"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:56.787294+02:00",
-      "artist": "Bruno Mars",
-      "title": "24K Magic",
-      "result": "primary_match",
-      "uri": "spotify:track:6b8Be6ljOzmkOmFslEb23P"
+      "uri": "spotify:track:3TuITweXB29YB1Uo9O4KEZ"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T18:58:44.036165+02:00",
-      "time": "15:03",
-      "artist": "Bomfunk Mc's",
-      "title": "Freestyler",
-      "uri": "spotify:track:4eZO97RGFo7IN6gm24Nv0S"
+      "timestamp": "2026-07-31T20:27:27.465940+02:00",
+      "time": "16:57",
+      "artist": "Cassian & AR-CO",
+      "title": "Come To Life",
+      "uri": "spotify:track:0CBRDrO5BuFxmfIjOSYUaW"
     },
     {
-      "timestamp": "2026-07-31T18:58:44.590105+02:00",
-      "time": "15:06",
-      "artist": "Calvin Harris & Kasabian",
-      "title": "Release The Pressure",
-      "uri": "spotify:track:7Dev2VJdJKwIIUdj3lcQl9"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:45.254390+02:00",
-      "time": "15:11",
-      "artist": "Farruko",
-      "title": "Pepas",
-      "uri": "spotify:track:5fwSHlTEWpluwOM0Sxnh5k"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:46.180012+02:00",
-      "time": "15:15",
-      "artist": "Sylver",
-      "title": "I Hate You Now",
-      "uri": "spotify:track:20jbSiX29FDX4oQxBXyUEi"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:46.794142+02:00",
-      "time": "15:20",
-      "artist": "Lady Gaga",
-      "title": "Abracadabra",
-      "uri": "spotify:track:2LHNTC9QZxsL3nWpt8iaSR"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:47.416542+02:00",
-      "time": "15:25",
-      "artist": "Swedish House Mafia",
-      "title": "Wait So Long",
-      "uri": "spotify:track:1UlkpIKiVchDMB03AN6LmT"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:48.379271+02:00",
-      "time": "15:29",
-      "artist": "Kernkraft 400",
-      "title": "Zombie Nation",
-      "uri": "spotify:track:6PUzxtIHkv346yP89NzP9X"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:48.959440+02:00",
-      "time": "15:32",
-      "artist": "Mason & Princess Superstar",
-      "title": "Perfect (Exceeder)",
-      "uri": "spotify:track:0whmIaItqkT8e5PVuPyhvT"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:49.579866+02:00",
-      "time": "15:37",
-      "artist": "Topic & A7S",
-      "title": "Breaking Me",
-      "uri": "spotify:track:3H7ihDc1dqLriiWXwsc2po"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:50.082081+02:00",
-      "time": "15:41",
-      "artist": "Jonas Blue",
-      "title": "Girl",
-      "uri": "spotify:track:6ASmcWqTjvZROxoj97zzdo"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:50.661645+02:00",
-      "time": "15:53",
-      "artist": "Eiffel 65",
-      "title": "Blue (Da Ba Dee)",
-      "uri": "spotify:track:7lMIJ4EFWRVoAIPDpeGyM3"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:51.247474+02:00",
-      "time": "15:57",
-      "artist": "Phats & Small",
-      "title": "Feel Good",
-      "uri": "spotify:track:09FJEa2qcXKD5EUkd9o06n"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:51.977566+02:00",
-      "time": "16:07",
-      "artist": "Paul Kalkbrenner & Norma Jean Martine",
-      "title": "Time To Dance",
-      "uri": "spotify:track:5JGkfDGOiixEZu74rlWApN"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:52.554108+02:00",
-      "time": "16:24",
-      "artist": "Marshmello & Jelly Roll",
-      "title": "Holy Water",
-      "uri": "spotify:track:5Xnkr4b6swk6BA5IinCIlU"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:53.112581+02:00",
-      "time": "16:27",
-      "artist": "Martin Garrix & Lauv",
-      "title": "MAD",
-      "uri": "spotify:track:6vM1GSndPtQk7AmqEmNAPH"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:53.809349+02:00",
-      "time": "16:30",
-      "artist": "The Chainsmokers & Coldplay",
-      "title": "Something Just Like This",
-      "uri": "spotify:track:1dNIEtp7AY3oDAKCGg2XkH"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:54.420288+02:00",
-      "time": "16:37",
-      "artist": "Kygo & Max McNown",
-      "title": "Take Me Back",
-      "uri": "spotify:track:1ydTfAU0AXrRnbPpfyWYQm"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:55.699092+02:00",
-      "time": "16:41",
-      "artist": "Ida Engberg",
-      "title": "Disco Volante (Sébastien Léger Radio Mix)",
-      "uri": "spotify:track:15bHCbfvKztQN4yUtmgao1"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:56.312773+02:00",
-      "time": "16:50",
-      "artist": "Pitbull & Ke$ha",
-      "title": "Timber",
-      "uri": "spotify:track:3cHyrEgdyYRjgJKSOiOtcS"
-    },
-    {
-      "timestamp": "2026-07-31T18:58:57.051927+02:00",
-      "time": "16:54",
-      "artist": "Bruno Mars",
-      "title": "24K Magic",
-      "uri": "spotify:track:6b8Be6ljOzmkOmFslEb23P"
+      "timestamp": "2026-07-31T20:27:28.334997+02:00",
+      "time": "17:03",
+      "artist": "Koen Van der Sloten",
+      "title": "Global Dance Chart",
+      "uri": "spotify:track:3TuITweXB29YB1Uo9O4KEZ"
     }
   ],
   "skipped_tracks": [],

@@ -1,52 +1,53 @@
 {
-  "timestamp": "2026-07-31T18:59:20.692987+02:00",
+  "timestamp": "2026-07-31T20:27:56.619120+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T18:59:18.869086+02:00",
-      "artist": "DJ Jymmi",
-      "title": "DJ Jymmi in the mix 91.2",
+      "timestamp": "2026-07-31T20:27:54.705964+02:00",
+      "artist": "DJ Pascal",
+      "title": "DJ Pascal in the mix 161.1",
       "result": "fallback_match",
       "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
     },
     {
-      "timestamp": "2026-07-31T18:59:19.787504+02:00",
-      "artist": "Mr.JB",
-      "title": "Mr.JB in the mix 87.1",
+      "timestamp": "2026-07-31T20:27:55.505867+02:00",
+      "artist": "DJ Pascal",
+      "title": "DJ Pascal in the mix 161.2",
       "result": "fallback_match",
-      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
+      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
     },
     {
-      "timestamp": "2026-07-31T18:59:20.590894+02:00",
-      "artist": "Mr.JB",
-      "title": "Mr.JB in the mix 87.2",
-      "result": "no_match"
+      "timestamp": "2026-07-31T20:27:56.345308+02:00",
+      "artist": "DJ Stef M.",
+      "title": "DJ Stef M in the mix 81.1",
+      "result": "fallback_match",
+      "uri": "spotify:track:6C0ZI2qN9fFqf7j24aIDYH"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T18:59:19.057406+02:00",
-      "time": "15:30",
-      "artist": "DJ Jymmi",
-      "title": "DJ Jymmi in the mix 91.2",
+      "timestamp": "2026-07-31T20:27:54.889118+02:00",
+      "time": "17:00",
+      "artist": "DJ Pascal",
+      "title": "DJ Pascal in the mix 161.1",
       "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
     },
     {
-      "timestamp": "2026-07-31T18:59:19.956822+02:00",
-      "time": "16:00",
-      "artist": "Mr.JB",
-      "title": "Mr.JB in the mix 87.1",
-      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
-    }
-  ],
-  "skipped_tracks": [
+      "timestamp": "2026-07-31T20:27:55.682485+02:00",
+      "time": "17:30",
+      "artist": "DJ Pascal",
+      "title": "DJ Pascal in the mix 161.2",
+      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
+    },
     {
-      "timestamp": "2026-07-31T18:59:20.591837+02:00",
-      "artist": "Mr.JB",
-      "title": "Mr.JB in the mix 87.2",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T20:27:56.518717+02:00",
+      "time": "18:00",
+      "artist": "DJ Stef M.",
+      "title": "DJ Stef M in the mix 81.1",
+      "uri": "spotify:track:6C0ZI2qN9fFqf7j24aIDYH"
     }
   ],
+  "skipped_tracks": [],
   "errors": []
 }

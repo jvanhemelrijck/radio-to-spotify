@@ -1,150 +1,193 @@
 {
-  "timestamp": "2026-07-31T18:59:29.825549+02:00",
+  "timestamp": "2026-07-31T20:28:06.348818+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T18:59:22.438551+02:00",
-      "artist": "Eli Brown & Bart Skils",
-      "title": "Fading To Black (edit)",
+      "timestamp": "2026-07-31T20:27:57.802130+02:00",
+      "artist": "Ramon Tapia",
+      "title": "Last Step",
+      "result": "primary_match",
+      "uri": "spotify:track:2LJFyZegquP5reY4Qi0egR"
+    },
+    {
+      "timestamp": "2026-07-31T20:27:58.452336+02:00",
+      "artist": "A*S*Y*S",
+      "title": "The Acid",
+      "result": "primary_match",
+      "uri": "spotify:track:5EK4UC92m4WqdSHYMFwQ2B"
+    },
+    {
+      "timestamp": "2026-07-31T20:27:59.061346+02:00",
+      "artist": "Scoop",
+      "title": "Drop It (Charlotte de Witte Rework)",
+      "result": "primary_match",
+      "uri": "spotify:track:1HLn3hITdl2Zo33y0v6mf3"
+    },
+    {
+      "timestamp": "2026-07-31T20:27:59.882589+02:00",
+      "artist": "Alex Stein",
+      "title": "Bonfire",
+      "result": "primary_match",
+      "uri": "spotify:track:5SJgwEwJf8NjOTcEQunq4G"
+    },
+    {
+      "timestamp": "2026-07-31T20:28:00.703546+02:00",
+      "artist": "T-78 & ROBPM",
+      "title": "Acid Lick (Original Mix)",
       "result": "fallback_match",
-      "uri": "spotify:track:3TuITweXB29YB1Uo9O4KEZ"
+      "uri": "spotify:track:1wKvdhEdWatU04C5yM7trX"
     },
     {
-      "timestamp": "2026-07-31T18:59:23.062263+02:00",
-      "artist": "Marlon Hoffstadt & KI/KI",
-      "title": "Losing Control",
+      "timestamp": "2026-07-31T20:28:01.296125+02:00",
+      "artist": "Stuarty Baillie",
+      "title": "Music Is My Extasy",
       "result": "primary_match",
-      "uri": "spotify:track:3gJ16QEGGhLFPNLvbXgB1u"
+      "uri": "spotify:track:32jfFzMnDpOSZbJC0VI4Sf"
     },
     {
-      "timestamp": "2026-07-31T18:59:23.854019+02:00",
-      "artist": "VanNood & Dew & Ashes",
-      "title": "Arrival (edit)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-07-31T18:59:24.594083+02:00",
-      "artist": "Marco Leckbert",
-      "title": "Worldwired",
+      "timestamp": "2026-07-31T20:28:01.909732+02:00",
+      "artist": "Adam Beyer & Green Velvet & Layton Giordani",
+      "title": "Data Point",
       "result": "primary_match",
-      "uri": "spotify:track:4ZOr8ICLwrvTNRQI0h8T2u"
+      "uri": "spotify:track:50QK70lhSjbf1kbNz9Z3ok"
     },
     {
-      "timestamp": "2026-07-31T18:59:25.147169+02:00",
-      "artist": "Lilly Palmer",
-      "title": "Surrender the Night",
-      "result": "primary_match",
-      "uri": "spotify:track:4emNFEWcRtaIC9IClE1HmW"
-    },
-    {
-      "timestamp": "2026-07-31T18:59:25.653311+02:00",
-      "artist": "Maddix & Space 92",
-      "title": "Rolling",
-      "result": "primary_match",
-      "uri": "spotify:track:2EvLRh3pgB0ScEnNWD92Yc"
-    },
-    {
-      "timestamp": "2026-07-31T18:59:26.698800+02:00",
-      "artist": "Thomas Schumacher",
-      "title": "Feist (edit)",
+      "timestamp": "2026-07-31T20:28:02.813430+02:00",
+      "artist": "Miss Monique",
+      "title": "Concorde (Original Version)",
       "result": "fallback_match",
-      "uri": "spotify:track:44prubbjabFZcwpWxwZmE7"
+      "uri": "spotify:track:2IUG5pEgIyvevQI92WB6Vh"
     },
     {
-      "timestamp": "2026-07-31T18:59:27.676458+02:00",
-      "artist": "Enrico Sangiuliano",
-      "title": "Hidden T (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:5rF0vS8heSwpbTiPkjBbUQ"
+      "timestamp": "2026-07-31T20:28:03.368416+02:00",
+      "artist": "Lizz V",
+      "title": "Voicemail (Neila Edel Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:2oihaxQ3FptuyZ4psNepx5"
     },
     {
-      "timestamp": "2026-07-31T18:59:28.575383+02:00",
+      "timestamp": "2026-07-31T20:28:03.956371+02:00",
+      "artist": "Joyhauser",
+      "title": "Galaxy Phase",
+      "result": "primary_match",
+      "uri": "spotify:track:7MS4h8K9BFnWV1tKCLQ85g"
+    },
+    {
+      "timestamp": "2026-07-31T20:28:04.498454+02:00",
       "artist": "Amelie Lens",
-      "title": "In Silence (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:7sovMMhuknCR0PHianjiEq"
+      "title": "Hypnotized (Joyhauser Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:5tAibs5r7Gidd8jlLEPa2T"
     },
     {
-      "timestamp": "2026-07-31T18:59:29.507130+02:00",
-      "artist": "Space 92",
-      "title": "Gravity (Edit)",
+      "timestamp": "2026-07-31T20:28:05.418256+02:00",
+      "artist": "Carl Cox & Reinier Zonneveld & Christopher Coe",
+      "title": "Inferno (Original Mix)",
       "result": "fallback_match",
-      "uri": "spotify:track:0VTnsXnW2kuMFlwdKSTSBy"
+      "uri": "spotify:track:5TLCWDk3OqCe9mTPEJFbgU"
+    },
+    {
+      "timestamp": "2026-07-31T20:28:06.073718+02:00",
+      "artist": "Zimmz",
+      "title": "Reverie",
+      "result": "primary_match",
+      "uri": "spotify:track:1pX41ZKuA5gVLIJ0CSQ9G0"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T18:59:22.636804+02:00",
-      "time": "15:04",
-      "artist": "Eli Brown & Bart Skils",
-      "title": "Fading To Black (edit)",
-      "uri": "spotify:track:3TuITweXB29YB1Uo9O4KEZ"
+      "timestamp": "2026-07-31T20:27:57.991513+02:00",
+      "time": "17:00",
+      "artist": "Ramon Tapia",
+      "title": "Last Step",
+      "uri": "spotify:track:2LJFyZegquP5reY4Qi0egR"
     },
     {
-      "timestamp": "2026-07-31T18:59:23.205383+02:00",
-      "time": "15:08",
-      "artist": "Marlon Hoffstadt & KI/KI",
-      "title": "Losing Control",
-      "uri": "spotify:track:3gJ16QEGGhLFPNLvbXgB1u"
+      "timestamp": "2026-07-31T20:27:58.631175+02:00",
+      "time": "17:07",
+      "artist": "A*S*Y*S",
+      "title": "The Acid",
+      "uri": "spotify:track:5EK4UC92m4WqdSHYMFwQ2B"
     },
     {
-      "timestamp": "2026-07-31T18:59:24.810143+02:00",
-      "time": "15:20",
-      "artist": "Marco Leckbert",
-      "title": "Worldwired",
-      "uri": "spotify:track:4ZOr8ICLwrvTNRQI0h8T2u"
+      "timestamp": "2026-07-31T20:27:59.427339+02:00",
+      "time": "17:14",
+      "artist": "Scoop",
+      "title": "Drop It (Charlotte de Witte Rework)",
+      "uri": "spotify:track:1HLn3hITdl2Zo33y0v6mf3"
     },
     {
-      "timestamp": "2026-07-31T18:59:25.290099+02:00",
-      "time": "15:34",
-      "artist": "Lilly Palmer",
-      "title": "Surrender the Night",
-      "uri": "spotify:track:4emNFEWcRtaIC9IClE1HmW"
+      "timestamp": "2026-07-31T20:28:00.084025+02:00",
+      "time": "17:20",
+      "artist": "Alex Stein",
+      "title": "Bonfire",
+      "uri": "spotify:track:5SJgwEwJf8NjOTcEQunq4G"
     },
     {
-      "timestamp": "2026-07-31T18:59:25.817198+02:00",
-      "time": "15:44",
-      "artist": "Maddix & Space 92",
-      "title": "Rolling",
-      "uri": "spotify:track:2EvLRh3pgB0ScEnNWD92Yc"
+      "timestamp": "2026-07-31T20:28:00.928179+02:00",
+      "time": "17:26",
+      "artist": "T-78 & ROBPM",
+      "title": "Acid Lick (Original Mix)",
+      "uri": "spotify:track:1wKvdhEdWatU04C5yM7trX"
     },
     {
-      "timestamp": "2026-07-31T18:59:26.858533+02:00",
-      "time": "15:51",
-      "artist": "Thomas Schumacher",
-      "title": "Feist (edit)",
-      "uri": "spotify:track:44prubbjabFZcwpWxwZmE7"
+      "timestamp": "2026-07-31T20:28:01.538709+02:00",
+      "time": "17:32",
+      "artist": "Stuarty Baillie",
+      "title": "Music Is My Extasy",
+      "uri": "spotify:track:32jfFzMnDpOSZbJC0VI4Sf"
     },
     {
-      "timestamp": "2026-07-31T18:59:27.831051+02:00",
-      "time": "16:00",
-      "artist": "Enrico Sangiuliano",
-      "title": "Hidden T (edit)",
-      "uri": "spotify:track:5rF0vS8heSwpbTiPkjBbUQ"
+      "timestamp": "2026-07-31T20:28:02.091410+02:00",
+      "time": "17:36",
+      "artist": "Adam Beyer & Green Velvet & Layton Giordani",
+      "title": "Data Point",
+      "uri": "spotify:track:50QK70lhSjbf1kbNz9Z3ok"
     },
     {
-      "timestamp": "2026-07-31T18:59:28.855017+02:00",
-      "time": "16:04",
+      "timestamp": "2026-07-31T20:28:02.984840+02:00",
+      "time": "17:43",
+      "artist": "Miss Monique",
+      "title": "Concorde (Original Version)",
+      "uri": "spotify:track:2IUG5pEgIyvevQI92WB6Vh"
+    },
+    {
+      "timestamp": "2026-07-31T20:28:03.570504+02:00",
+      "time": "17:50",
+      "artist": "Lizz V",
+      "title": "Voicemail (Neila Edel Remix)",
+      "uri": "spotify:track:2oihaxQ3FptuyZ4psNepx5"
+    },
+    {
+      "timestamp": "2026-07-31T20:28:04.132518+02:00",
+      "time": "17:56",
+      "artist": "Joyhauser",
+      "title": "Galaxy Phase",
+      "uri": "spotify:track:7MS4h8K9BFnWV1tKCLQ85g"
+    },
+    {
+      "timestamp": "2026-07-31T20:28:04.741111+02:00",
+      "time": "18:03",
       "artist": "Amelie Lens",
-      "title": "In Silence (edit)",
-      "uri": "spotify:track:7sovMMhuknCR0PHianjiEq"
+      "title": "Hypnotized (Joyhauser Remix)",
+      "uri": "spotify:track:5tAibs5r7Gidd8jlLEPa2T"
     },
     {
-      "timestamp": "2026-07-31T18:59:29.724378+02:00",
-      "time": "16:46",
-      "artist": "Space 92",
-      "title": "Gravity (Edit)",
-      "uri": "spotify:track:0VTnsXnW2kuMFlwdKSTSBy"
-    }
-  ],
-  "skipped_tracks": [
+      "timestamp": "2026-07-31T20:28:05.638106+02:00",
+      "time": "18:10",
+      "artist": "Carl Cox & Reinier Zonneveld & Christopher Coe",
+      "title": "Inferno (Original Mix)",
+      "uri": "spotify:track:5TLCWDk3OqCe9mTPEJFbgU"
+    },
     {
-      "timestamp": "2026-07-31T18:59:23.854973+02:00",
-      "artist": "VanNood & Dew & Ashes",
-      "title": "Arrival (edit)",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-07-31T20:28:06.248435+02:00",
+      "time": "18:23",
+      "artist": "Zimmz",
+      "title": "Reverie",
+      "uri": "spotify:track:1pX41ZKuA5gVLIJ0CSQ9G0"
     }
   ],
+  "skipped_tracks": [],
   "errors": []
 }
