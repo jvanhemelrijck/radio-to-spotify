@@ -1,15 +1,165 @@
 {
-  "timestamp": "2026-07-31T09:38:20.704461+02:00",
+  "timestamp": "2026-07-31T09:42:44.517939+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
-  "search_attempts": [],
-  "added_tracks": [],
-  "skipped_tracks": [],
-  "errors": [
+  "search_attempts": [
     {
-      "timestamp": "2026-07-31T09:38:20.703906+02:00",
-      "stage": "gather_tracks_for_station",
-      "error": "No module named 'scrapers.topradio'"
+      "timestamp": "2026-07-31T09:42:38.016565+02:00",
+      "artist": "Linkin Park",
+      "title": "The Emptiness Machine",
+      "result": "primary_match",
+      "uri": "spotify:track:3AA50LilsWIK5HstsdUa0I"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:38.691541+02:00",
+      "artist": "The Smiths",
+      "title": "There Is A Light That Never Goes Out",
+      "result": "primary_match",
+      "uri": "spotify:track:0WQiDwKJclirSYG9v5tayI"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:39.276312+02:00",
+      "artist": "Tame Impala",
+      "title": "Loser",
+      "result": "primary_match",
+      "uri": "spotify:track:3RmFPuTTAjSQ2pbEd2j9oA"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:39.712495+02:00",
+      "artist": "Placebo",
+      "title": "Song To Say Goodbye",
+      "result": "primary_match",
+      "uri": "spotify:track:6Vkn98iI3sfATzdacZ307z"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:40.247172+02:00",
+      "artist": "Coldplay",
+      "title": "Clocks",
+      "result": "primary_match",
+      "uri": "spotify:track:2Ygs64z9ywJGakuKU8tr6o"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:40.822462+02:00",
+      "artist": "Florence + The Machine",
+      "title": "Moderation",
+      "result": "primary_match",
+      "uri": "spotify:track:6V0PPYLaQ5fCAPftwIgpuN"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:41.332584+02:00",
+      "artist": "Pixies",
+      "title": "Where Is My Mind",
+      "result": "primary_match",
+      "uri": "spotify:track:0KzAbK6nItSqNh8q70tb0K"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:42.004227+02:00",
+      "artist": "Daft Punk Feat Pharrell Williams & Nile Rodgers",
+      "title": "Get Lucky",
+      "result": "primary_match",
+      "uri": "spotify:track:69kOkLUCkxIZYexIgSG8rq"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:42.546235+02:00",
+      "artist": "Black Box Revelation",
+      "title": "I Think I Like You (live)",
+      "result": "primary_match",
+      "uri": "spotify:track:4uhgfBnTFcgASL51cRRrHu"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:43.101270+02:00",
+      "artist": "Bazart Feat Sef & Faisal",
+      "title": "Ooit Komt Er Een Dag",
+      "result": "primary_match",
+      "uri": "spotify:track:3cez8sHyWd547tMC35BHLt"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:44.280153+02:00",
+      "artist": "Arctic Monkeys",
+      "title": "Snap Out Of It",
+      "result": "primary_match",
+      "uri": "spotify:track:0NdTUS4UiNYCNn5FgVqKQY"
     }
-  ]
+  ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-07-31T09:42:38.308485+02:00",
+      "time": "08:39",
+      "artist": "Linkin Park",
+      "title": "The Emptiness Machine",
+      "uri": "spotify:track:3AA50LilsWIK5HstsdUa0I"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:38.870389+02:00",
+      "time": "08:45",
+      "artist": "The Smiths",
+      "title": "There Is A Light That Never Goes Out",
+      "uri": "spotify:track:0WQiDwKJclirSYG9v5tayI"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:39.412255+02:00",
+      "time": "08:49",
+      "artist": "Tame Impala",
+      "title": "Loser",
+      "uri": "spotify:track:3RmFPuTTAjSQ2pbEd2j9oA"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:39.849069+02:00",
+      "time": "08:55",
+      "artist": "Placebo",
+      "title": "Song To Say Goodbye",
+      "uri": "spotify:track:6Vkn98iI3sfATzdacZ307z"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:40.464215+02:00",
+      "time": "09:02",
+      "artist": "Coldplay",
+      "title": "Clocks",
+      "uri": "spotify:track:2Ygs64z9ywJGakuKU8tr6o"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:40.959082+02:00",
+      "time": "09:11",
+      "artist": "Florence + The Machine",
+      "title": "Moderation",
+      "uri": "spotify:track:6V0PPYLaQ5fCAPftwIgpuN"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:41.682499+02:00",
+      "time": "09:14",
+      "artist": "Pixies",
+      "title": "Where Is My Mind",
+      "uri": "spotify:track:0KzAbK6nItSqNh8q70tb0K"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:42.206194+02:00",
+      "time": "09:22",
+      "artist": "Daft Punk Feat Pharrell Williams & Nile Rodgers",
+      "title": "Get Lucky",
+      "uri": "spotify:track:69kOkLUCkxIZYexIgSG8rq"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:42.693146+02:00",
+      "time": "09:29",
+      "artist": "Black Box Revelation",
+      "title": "I Think I Like You (live)",
+      "uri": "spotify:track:4uhgfBnTFcgASL51cRRrHu"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:43.775385+02:00",
+      "time": "09:37",
+      "artist": "Bazart Feat Sef & Faisal",
+      "title": "Ooit Komt Er Een Dag",
+      "uri": "spotify:track:3cez8sHyWd547tMC35BHLt"
+    },
+    {
+      "timestamp": "2026-07-31T09:42:44.416667+02:00",
+      "time": "09:41",
+      "artist": "Arctic Monkeys",
+      "title": "Snap Out Of It",
+      "uri": "spotify:track:0NdTUS4UiNYCNn5FgVqKQY"
+    }
+  ],
+  "skipped_tracks": [],
+  "errors": []
 }
