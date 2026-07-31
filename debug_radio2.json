@@ -1,9 +1,25 @@
 {
-  "timestamp": "2026-07-31T09:42:45.790348+02:00",
+  "timestamp": "2026-07-31T09:49:14.868148+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
-  "search_attempts": [],
-  "added_tracks": [],
+  "search_attempts": [
+    {
+      "timestamp": "2026-07-31T09:49:14.581173+02:00",
+      "artist": "Creedence Clearwater Revival",
+      "title": "Bad Moon Rising",
+      "result": "primary_match",
+      "uri": "spotify:track:2ZFxZ4QNiciMhvJV2GjKWL"
+    }
+  ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-07-31T09:49:14.766433+02:00",
+      "time": "09:42",
+      "artist": "Creedence Clearwater Revival",
+      "title": "Bad Moon Rising",
+      "uri": "spotify:track:2ZFxZ4QNiciMhvJV2GjKWL"
+    }
+  ],
   "skipped_tracks": [],
   "errors": []
 }

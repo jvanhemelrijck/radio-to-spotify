@@ -1,23 +1,37 @@
 {
-  "timestamp": "2026-07-31T09:42:45.484301+02:00",
+  "timestamp": "2026-07-31T09:49:13.703944+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-07-31T09:42:45.178409+02:00",
-      "artist": "Jamie Lidell",
-      "title": "Multiply",
+      "timestamp": "2026-07-31T09:49:12.878545+02:00",
+      "artist": "Merol",
+      "title": "Vol",
       "result": "primary_match",
-      "uri": "spotify:track:1UH5ctIcXElgMutii86EWF"
+      "uri": "spotify:track:53j1GUISbzNBYlcjD5mw55"
+    },
+    {
+      "timestamp": "2026-07-31T09:49:13.431953+02:00",
+      "artist": "Radiohead",
+      "title": "High And Dry",
+      "result": "primary_match",
+      "uri": "spotify:track:2a1iMaoWQ5MnvLFBDv4qkf"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-07-31T09:42:45.382920+02:00",
-      "time": "09:40",
-      "artist": "Jamie Lidell",
-      "title": "Multiply",
-      "uri": "spotify:track:1UH5ctIcXElgMutii86EWF"
+      "timestamp": "2026-07-31T09:49:13.038471+02:00",
+      "time": "09:44",
+      "artist": "Merol",
+      "title": "Vol",
+      "uri": "spotify:track:53j1GUISbzNBYlcjD5mw55"
+    },
+    {
+      "timestamp": "2026-07-31T09:49:13.602066+02:00",
+      "time": "09:47",
+      "artist": "Radiohead",
+      "title": "High And Dry",
+      "uri": "spotify:track:2a1iMaoWQ5MnvLFBDv4qkf"
     }
   ],
   "skipped_tracks": [],
