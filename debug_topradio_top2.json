@@ -1,153 +1,165 @@
 {
-  "timestamp": "2026-08-01T00:38:16.826385+02:00",
+  "timestamp": "2026-08-01T01:44:30.526065+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T00:38:13.262736+02:00",
-      "artist": "Fairmont",
-      "title": "Gazebo",
+      "timestamp": "2026-08-01T01:44:27.878522+02:00",
+      "artist": "Sharam",
+      "title": "PATT (Party All The Time) (Adam Beyer, Layton Giordani & Green Velvet Remix)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:13.576033+02:00",
-      "artist": "Wamdue Project",
-      "title": "King Of My Castle",
+      "timestamp": "2026-08-01T01:44:28.086717+02:00",
+      "artist": "Cassian & YOTTO & Da Hool",
+      "title": "Love Parade",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:13.883594+02:00",
-      "artist": "FISHER & AATIG",
-      "title": "Take It Off",
+      "timestamp": "2026-08-01T01:44:28.302096+02:00",
+      "artist": "Erick E",
+      "title": "The Beat Is Rockin",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:14.205144+02:00",
-      "artist": "Oxia",
-      "title": "Domino",
+      "timestamp": "2026-08-01T01:44:28.509953+02:00",
+      "artist": "Driver Seed",
+      "title": "You Don't Really Matter",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:14.574857+02:00",
-      "artist": "Harry Hayes",
-      "title": "I Did You Wrong",
+      "timestamp": "2026-08-01T01:44:28.723700+02:00",
+      "artist": "Dombresky",
+      "title": "IRLY (I Really Love You)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:14.873779+02:00",
-      "artist": "KC Lights",
-      "title": "Girl",
+      "timestamp": "2026-08-01T01:44:28.946956+02:00",
+      "artist": "ONE-T",
+      "title": "Waiting",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:15.188302+02:00",
-      "artist": "Prince",
-      "title": "When Doves Cry (Freemasons Remix)",
+      "timestamp": "2026-08-01T01:44:29.156646+02:00",
+      "artist": "Charlotte de Witte",
+      "title": "Pria",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:15.486788+02:00",
-      "artist": "DJ Hyperactive",
-      "title": "Wide Open",
+      "timestamp": "2026-08-01T01:44:29.360540+02:00",
+      "artist": "Netsky",
+      "title": "Iron Heart",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:15.811611+02:00",
-      "artist": "The Chainsmokers & Kim Petras",
-      "title": "Don't Lie",
+      "timestamp": "2026-08-01T01:44:29.570081+02:00",
+      "artist": "TV Rock",
+      "title": "In The Air",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:16.112855+02:00",
-      "artist": "Alan Braxe & Fred Falke",
-      "title": "Intro",
+      "timestamp": "2026-08-01T01:44:29.782954+02:00",
+      "artist": "The Shapeshifters",
+      "title": "Lola's Theme (Tripolism Club Edit)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:16.410602+02:00",
-      "artist": "Pete Heller",
-      "title": "Big Love",
+      "timestamp": "2026-08-01T01:44:29.999907+02:00",
+      "artist": "Slam",
+      "title": "Lifetimes",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:16.723886+02:00",
-      "artist": "Zerb & Sofiya Nzau",
-      "title": "Mwaki (Tiesto's VIP Mix)",
+      "timestamp": "2026-08-01T01:44:30.216412+02:00",
+      "artist": "Ben Pearce & Black Orange Juice",
+      "title": "Predictable",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T01:44:30.423963+02:00",
+      "artist": "Drove",
+      "title": "All Along",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T00:38:13.264181+02:00",
-      "artist": "Fairmont",
-      "title": "Gazebo",
+      "timestamp": "2026-08-01T01:44:27.879351+02:00",
+      "artist": "Sharam",
+      "title": "PATT (Party All The Time) (Adam Beyer, Layton Giordani & Green Velvet Remix)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:13.577198+02:00",
-      "artist": "Wamdue Project",
-      "title": "King Of My Castle",
+      "timestamp": "2026-08-01T01:44:28.087817+02:00",
+      "artist": "Cassian & YOTTO & Da Hool",
+      "title": "Love Parade",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:13.884743+02:00",
-      "artist": "FISHER & AATIG",
-      "title": "Take It Off",
+      "timestamp": "2026-08-01T01:44:28.303094+02:00",
+      "artist": "Erick E",
+      "title": "The Beat Is Rockin",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:14.206015+02:00",
-      "artist": "Oxia",
-      "title": "Domino",
+      "timestamp": "2026-08-01T01:44:28.510962+02:00",
+      "artist": "Driver Seed",
+      "title": "You Don't Really Matter",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:14.575706+02:00",
-      "artist": "Harry Hayes",
-      "title": "I Did You Wrong",
+      "timestamp": "2026-08-01T01:44:28.724779+02:00",
+      "artist": "Dombresky",
+      "title": "IRLY (I Really Love You)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:14.874639+02:00",
-      "artist": "KC Lights",
-      "title": "Girl",
+      "timestamp": "2026-08-01T01:44:28.947945+02:00",
+      "artist": "ONE-T",
+      "title": "Waiting",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:15.189720+02:00",
-      "artist": "Prince",
-      "title": "When Doves Cry (Freemasons Remix)",
+      "timestamp": "2026-08-01T01:44:29.157709+02:00",
+      "artist": "Charlotte de Witte",
+      "title": "Pria",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:15.488259+02:00",
-      "artist": "DJ Hyperactive",
-      "title": "Wide Open",
+      "timestamp": "2026-08-01T01:44:29.361784+02:00",
+      "artist": "Netsky",
+      "title": "Iron Heart",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:15.812825+02:00",
-      "artist": "The Chainsmokers & Kim Petras",
-      "title": "Don't Lie",
+      "timestamp": "2026-08-01T01:44:29.571113+02:00",
+      "artist": "TV Rock",
+      "title": "In The Air",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:16.113693+02:00",
-      "artist": "Alan Braxe & Fred Falke",
-      "title": "Intro",
+      "timestamp": "2026-08-01T01:44:29.784112+02:00",
+      "artist": "The Shapeshifters",
+      "title": "Lola's Theme (Tripolism Club Edit)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:16.411724+02:00",
-      "artist": "Pete Heller",
-      "title": "Big Love",
+      "timestamp": "2026-08-01T01:44:30.000926+02:00",
+      "artist": "Slam",
+      "title": "Lifetimes",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:16.725106+02:00",
-      "artist": "Zerb & Sofiya Nzau",
-      "title": "Mwaki (Tiesto's VIP Mix)",
+      "timestamp": "2026-08-01T01:44:30.217454+02:00",
+      "artist": "Ben Pearce & Black Orange Juice",
+      "title": "Predictable",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T01:44:30.424995+02:00",
+      "artist": "Drove",
+      "title": "All Along",
       "reason": "spotify_not_found"
     }
   ],

@@ -1,105 +1,129 @@
 {
-  "timestamp": "2026-08-01T00:38:21.660834+02:00",
+  "timestamp": "2026-08-01T01:44:33.782350+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T00:38:19.027911+02:00",
-      "artist": "Afro Medusa",
-      "title": "Pasilda (Knee Deep Mix)",
+      "timestamp": "2026-08-01T01:44:31.753258+02:00",
+      "artist": "Thierry von der Warth & MCN2",
+      "title": "Lost In The Night",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:19.352638+02:00",
-      "artist": "The Bausa",
-      "title": "Magnetic",
+      "timestamp": "2026-08-01T01:44:32.004495+02:00",
+      "artist": "Lindstrom & Christabelle",
+      "title": "Lovesick",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:19.661002+02:00",
-      "artist": "Karim Naas & R.A.E",
-      "title": "LUV IT (edit)",
+      "timestamp": "2026-08-01T01:44:32.217206+02:00",
+      "artist": "millforlife & MUSHROOMZ",
+      "title": "Inkunzi",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:19.977588+02:00",
-      "artist": "Alok & me n ü & Ten Fé",
-      "title": "Superrich",
+      "timestamp": "2026-08-01T01:44:32.423574+02:00",
+      "artist": "Kungs",
+      "title": "Never Going Home",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:20.516257+02:00",
-      "artist": "Shimza & AR/CO & Kasango",
-      "title": "Fire Fire",
+      "timestamp": "2026-08-01T01:44:32.630963+02:00",
+      "artist": "Ankhoï & Luch",
+      "title": "THE FUTURE",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:20.814713+02:00",
-      "artist": "Kings Of Tomorrow",
-      "title": "Finally",
+      "timestamp": "2026-08-01T01:44:32.844523+02:00",
+      "artist": "Dennis Lloyd",
+      "title": "Nevermind (Wankelmut Remix)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:21.260417+02:00",
-      "artist": "Tech It Deep",
-      "title": "Maria Maria",
+      "timestamp": "2026-08-01T01:44:33.053017+02:00",
+      "artist": "Rosbeh",
+      "title": "Gaze Up (feat. Antonio Blakstad)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:21.558362+02:00",
-      "artist": "Arno Cost",
-      "title": "Magenta",
+      "timestamp": "2026-08-01T01:44:33.260443+02:00",
+      "artist": "Calvin Harris & Clementine Douglas",
+      "title": "Blessings (THEMBA Remix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T01:44:33.468140+02:00",
+      "artist": "LOWEN & Alon & Danzel Chain",
+      "title": "That's Alright",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T01:44:33.679962+02:00",
+      "artist": "C-Mos",
+      "title": "2 Million Ways (Axwell Remix)",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T00:38:19.029240+02:00",
-      "artist": "Afro Medusa",
-      "title": "Pasilda (Knee Deep Mix)",
+      "timestamp": "2026-08-01T01:44:31.754184+02:00",
+      "artist": "Thierry von der Warth & MCN2",
+      "title": "Lost In The Night",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:19.353566+02:00",
-      "artist": "The Bausa",
-      "title": "Magnetic",
+      "timestamp": "2026-08-01T01:44:32.005395+02:00",
+      "artist": "Lindstrom & Christabelle",
+      "title": "Lovesick",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:19.662308+02:00",
-      "artist": "Karim Naas & R.A.E",
-      "title": "LUV IT (edit)",
+      "timestamp": "2026-08-01T01:44:32.218930+02:00",
+      "artist": "millforlife & MUSHROOMZ",
+      "title": "Inkunzi",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:19.978829+02:00",
-      "artist": "Alok & me n ü & Ten Fé",
-      "title": "Superrich",
+      "timestamp": "2026-08-01T01:44:32.424523+02:00",
+      "artist": "Kungs",
+      "title": "Never Going Home",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:20.518042+02:00",
-      "artist": "Shimza & AR/CO & Kasango",
-      "title": "Fire Fire",
+      "timestamp": "2026-08-01T01:44:32.632035+02:00",
+      "artist": "Ankhoï & Luch",
+      "title": "THE FUTURE",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:20.815885+02:00",
-      "artist": "Kings Of Tomorrow",
-      "title": "Finally",
+      "timestamp": "2026-08-01T01:44:32.845471+02:00",
+      "artist": "Dennis Lloyd",
+      "title": "Nevermind (Wankelmut Remix)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:21.261461+02:00",
-      "artist": "Tech It Deep",
-      "title": "Maria Maria",
+      "timestamp": "2026-08-01T01:44:33.054238+02:00",
+      "artist": "Rosbeh",
+      "title": "Gaze Up (feat. Antonio Blakstad)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:21.559499+02:00",
-      "artist": "Arno Cost",
-      "title": "Magenta",
+      "timestamp": "2026-08-01T01:44:33.261618+02:00",
+      "artist": "Calvin Harris & Clementine Douglas",
+      "title": "Blessings (THEMBA Remix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T01:44:33.469251+02:00",
+      "artist": "LOWEN & Alon & Danzel Chain",
+      "title": "That's Alright",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T01:44:33.681014+02:00",
+      "artist": "C-Mos",
+      "title": "2 Million Ways (Axwell Remix)",
       "reason": "spotify_not_found"
     }
   ],

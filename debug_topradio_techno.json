@@ -1,153 +1,129 @@
 {
-  "timestamp": "2026-08-01T00:38:32.948800+02:00",
+  "timestamp": "2026-08-01T01:44:41.171437+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T00:38:29.376202+02:00",
-      "artist": "Astrix",
-      "title": "Coolio (Darwish Remix)",
+      "timestamp": "2026-08-01T01:44:39.160259+02:00",
+      "artist": "Eli Brown",
+      "title": "Fading To Black (Bart Skils Remix)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:29.751780+02:00",
-      "artist": "VanNood & Dew & Ashes",
-      "title": "Arrival",
+      "timestamp": "2026-08-01T01:44:39.374573+02:00",
+      "artist": "Sam Paganini",
+      "title": "Rave (Adam Beyer & Layton Giordani Remix)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:30.046719+02:00",
-      "artist": "Pan-Pot",
-      "title": "Funke",
+      "timestamp": "2026-08-01T01:44:39.585352+02:00",
+      "artist": "Moguai & Kai Tracid",
+      "title": "Dt64 (Original Mix)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:30.356270+02:00",
-      "artist": "Nikolauss",
-      "title": "Follow the Path",
+      "timestamp": "2026-08-01T01:44:39.809963+02:00",
+      "artist": "The YellowHeads & Space 92",
+      "title": "Planet X",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:30.650809+02:00",
-      "artist": "Spektre & Juliet Fox",
-      "title": "Spektre & Juliet Fox - Thinking About You",
+      "timestamp": "2026-08-01T01:44:40.022451+02:00",
+      "artist": "Layton Giordani",
+      "title": "Hyper World",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:30.962059+02:00",
-      "artist": "Beico & Beico & Mt93",
-      "title": "Let There Be Dark",
+      "timestamp": "2026-08-01T01:44:40.230595+02:00",
+      "artist": "Enrico Sangiuliano & Charlotte de Witte",
+      "title": "Reflection (Edit)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:31.280360+02:00",
-      "artist": "dubspeeka",
-      "title": "Mod 3 (Hardspace Mix)",
+      "timestamp": "2026-08-01T01:44:40.438970+02:00",
+      "artist": "Lilly Palmer",
+      "title": "Listen To Me",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:31.613010+02:00",
-      "artist": "Charlotte de Witte & Amelie Lens",
-      "title": "One Mind",
+      "timestamp": "2026-08-01T01:44:40.644862+02:00",
+      "artist": "Nicole Moudaber",
+      "title": "Reasons To Love You (Space 92 Remix)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:31.921513+02:00",
-      "artist": "Rdlf",
-      "title": "Venom (Original Mix)",
+      "timestamp": "2026-08-01T01:44:40.854907+02:00",
+      "artist": "Joyhauser",
+      "title": "C166W (Edit)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T00:38:32.233537+02:00",
-      "artist": "Twins Project",
-      "title": "Bass in Your Face (Space 92 Remix)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T00:38:32.540574+02:00",
-      "artist": "VENTUR",
-      "title": "Let It Kick",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T00:38:32.846286+02:00",
-      "artist": "Liquid Soul",
-      "title": "Crazy People (Victor Ruiz Remix)",
+      "timestamp": "2026-08-01T01:44:41.069020+02:00",
+      "artist": "Thomas Schumacher",
+      "title": "Feist",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T00:38:29.377458+02:00",
-      "artist": "Astrix",
-      "title": "Coolio (Darwish Remix)",
+      "timestamp": "2026-08-01T01:44:39.161126+02:00",
+      "artist": "Eli Brown",
+      "title": "Fading To Black (Bart Skils Remix)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:29.752906+02:00",
-      "artist": "VanNood & Dew & Ashes",
-      "title": "Arrival",
+      "timestamp": "2026-08-01T01:44:39.375482+02:00",
+      "artist": "Sam Paganini",
+      "title": "Rave (Adam Beyer & Layton Giordani Remix)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:30.047881+02:00",
-      "artist": "Pan-Pot",
-      "title": "Funke",
+      "timestamp": "2026-08-01T01:44:39.586245+02:00",
+      "artist": "Moguai & Kai Tracid",
+      "title": "Dt64 (Original Mix)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:30.357497+02:00",
-      "artist": "Nikolauss",
-      "title": "Follow the Path",
+      "timestamp": "2026-08-01T01:44:39.810871+02:00",
+      "artist": "The YellowHeads & Space 92",
+      "title": "Planet X",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:30.652100+02:00",
-      "artist": "Spektre & Juliet Fox",
-      "title": "Spektre & Juliet Fox - Thinking About You",
+      "timestamp": "2026-08-01T01:44:40.023366+02:00",
+      "artist": "Layton Giordani",
+      "title": "Hyper World",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:30.963301+02:00",
-      "artist": "Beico & Beico & Mt93",
-      "title": "Let There Be Dark",
+      "timestamp": "2026-08-01T01:44:40.231523+02:00",
+      "artist": "Enrico Sangiuliano & Charlotte de Witte",
+      "title": "Reflection (Edit)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:31.281439+02:00",
-      "artist": "dubspeeka",
-      "title": "Mod 3 (Hardspace Mix)",
+      "timestamp": "2026-08-01T01:44:40.439905+02:00",
+      "artist": "Lilly Palmer",
+      "title": "Listen To Me",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:31.614617+02:00",
-      "artist": "Charlotte de Witte & Amelie Lens",
-      "title": "One Mind",
+      "timestamp": "2026-08-01T01:44:40.645812+02:00",
+      "artist": "Nicole Moudaber",
+      "title": "Reasons To Love You (Space 92 Remix)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:31.922710+02:00",
-      "artist": "Rdlf",
-      "title": "Venom (Original Mix)",
+      "timestamp": "2026-08-01T01:44:40.855800+02:00",
+      "artist": "Joyhauser",
+      "title": "C166W (Edit)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T00:38:32.234966+02:00",
-      "artist": "Twins Project",
-      "title": "Bass in Your Face (Space 92 Remix)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T00:38:32.541869+02:00",
-      "artist": "VENTUR",
-      "title": "Let It Kick",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T00:38:32.847521+02:00",
-      "artist": "Liquid Soul",
-      "title": "Crazy People (Victor Ruiz Remix)",
+      "timestamp": "2026-08-01T01:44:41.069885+02:00",
+      "artist": "Thomas Schumacher",
+      "title": "Feist",
       "reason": "spotify_not_found"
     }
   ],
