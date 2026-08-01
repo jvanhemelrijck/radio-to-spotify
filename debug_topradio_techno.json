@@ -1,137 +1,108 @@
 {
-  "timestamp": "2026-08-01T22:01:12.560163+02:00",
+  "timestamp": "2026-08-01T23:06:44.396929+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T22:01:05.448230+02:00",
-      "artist": "CJ Bolland & The Advent",
-      "title": "Camargue 2019 (Enrico Sangiuliano Remix) [feat. Enrico Sangiuliano]",
+      "timestamp": "2026-08-01T23:06:39.573374+02:00",
+      "artist": "Charlotte De Witte",
+      "title": "Formula (Edit)",
       "result": "fallback_match",
-      "uri": "spotify:track:0isJGzkaJPqZqrbonohNXw"
+      "uri": "spotify:track:2r026RG46AioE6ze45oOd9"
     },
     {
-      "timestamp": "2026-08-01T22:01:06.162710+02:00",
-      "artist": "Airod & Amelie Lens",
-      "title": "Adrenaline",
+      "timestamp": "2026-08-01T23:06:40.267500+02:00",
+      "artist": "Thomas Schumacher",
+      "title": "Feist",
       "result": "primary_match",
-      "uri": "spotify:track:5xbzKTayrK9VmxS7gTh855"
+      "uri": "spotify:track:44prubbjabFZcwpWxwZmE7"
     },
     {
-      "timestamp": "2026-08-01T22:01:06.914441+02:00",
-      "artist": "Belocca",
-      "title": "Chemical Substance",
+      "timestamp": "2026-08-01T23:06:40.954722+02:00",
+      "artist": "Adam Beyer & Green Velvet & Layton Giordani",
+      "title": "Space Date (Remixes) (Pleasurekraft Remix)",
       "result": "primary_match",
-      "uri": "spotify:track:1XpK1wF7Ae0AOCsoGe4uPo"
+      "uri": "spotify:track:6Z7g4cGUd0qpAdaY1jadz4"
     },
     {
-      "timestamp": "2026-08-01T22:01:07.905461+02:00",
-      "artist": "Spektre",
-      "title": "Carnival of Souls",
+      "timestamp": "2026-08-01T23:06:41.697968+02:00",
+      "artist": "Eats Everything",
+      "title": "Space Raiders (Charlotte De Witte Remix)",
       "result": "primary_match",
-      "uri": "spotify:track:0hu8jHiCsQgCRdwy17r6jQ"
+      "uri": "spotify:track:2myB33H85ywlZasCnWPNds"
     },
     {
-      "timestamp": "2026-08-01T22:01:09.262141+02:00",
-      "artist": "Rdlf",
-      "title": "Venom (Original Mix)",
-      "result": "fallback_match",
-      "uri": "spotify:track:00Vl7arTUXakzp945ICJSl"
-    },
-    {
-      "timestamp": "2026-08-01T22:01:09.937626+02:00",
-      "artist": "Nicole Moudaber",
-      "title": "Reasons To Love You (Space 92 Remix)",
+      "timestamp": "2026-08-01T23:06:42.569086+02:00",
+      "artist": "Inox Traxx",
+      "title": "Difference",
       "result": "primary_match",
-      "uri": "spotify:track:4fT39zh4M3QTYTppfoZXDT"
+      "uri": "spotify:track:641DUZgl9NLHjgBSXHIl5y"
     },
     {
-      "timestamp": "2026-08-01T22:01:10.707973+02:00",
-      "artist": "Eli Brown",
-      "title": "Fading To Black (Bart Skils Remix)",
+      "timestamp": "2026-08-01T23:06:43.346423+02:00",
+      "artist": "Amelie Lens",
+      "title": "Breathe",
       "result": "primary_match",
-      "uri": "spotify:track:4iJf345WG3JpkJH7LsfTDW"
+      "uri": "spotify:track:5S703nKfFEUgXKwSYDo3h3"
     },
     {
-      "timestamp": "2026-08-01T22:01:11.475500+02:00",
-      "artist": "Gesaffelstein",
-      "title": "Control Movement",
-      "result": "primary_match",
-      "uri": "spotify:track:7pz85TDgSWcaZg0Buue9Rn"
-    },
-    {
-      "timestamp": "2026-08-01T22:01:12.196547+02:00",
-      "artist": "VanNood & Condenz",
-      "title": "Permission to Launch",
-      "result": "primary_match",
-      "uri": "spotify:track:1g6n9BuA19b39IaArAK3tt"
+      "timestamp": "2026-08-01T23:06:44.294690+02:00",
+      "artist": "Moguai & Kai Tracid",
+      "title": "Dt64 (Original Mix)",
+      "result": "no_match"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T22:01:05.773547+02:00",
-      "time": "18:51",
-      "artist": "CJ Bolland & The Advent",
-      "title": "Camargue 2019 (Enrico Sangiuliano Remix) [feat. Enrico Sangiuliano]",
-      "uri": "spotify:track:0isJGzkaJPqZqrbonohNXw"
+      "timestamp": "2026-08-01T23:06:39.816469+02:00",
+      "time": "20:00",
+      "artist": "Charlotte De Witte",
+      "title": "Formula (Edit)",
+      "uri": "spotify:track:2r026RG46AioE6ze45oOd9"
     },
     {
-      "timestamp": "2026-08-01T22:01:06.497630+02:00",
-      "time": "19:00",
-      "artist": "Airod & Amelie Lens",
-      "title": "Adrenaline",
-      "uri": "spotify:track:5xbzKTayrK9VmxS7gTh855"
+      "timestamp": "2026-08-01T23:06:40.473379+02:00",
+      "time": "20:03",
+      "artist": "Thomas Schumacher",
+      "title": "Feist",
+      "uri": "spotify:track:44prubbjabFZcwpWxwZmE7"
     },
     {
-      "timestamp": "2026-08-01T22:01:07.175399+02:00",
-      "time": "19:06",
-      "artist": "Belocca",
-      "title": "Chemical Substance",
-      "uri": "spotify:track:1XpK1wF7Ae0AOCsoGe4uPo"
+      "timestamp": "2026-08-01T23:06:41.254992+02:00",
+      "time": "20:21",
+      "artist": "Adam Beyer & Green Velvet & Layton Giordani",
+      "title": "Space Date (Remixes) (Pleasurekraft Remix)",
+      "uri": "spotify:track:6Z7g4cGUd0qpAdaY1jadz4"
     },
     {
-      "timestamp": "2026-08-01T22:01:08.301062+02:00",
-      "time": "19:22",
-      "artist": "Spektre",
-      "title": "Carnival of Souls",
-      "uri": "spotify:track:0hu8jHiCsQgCRdwy17r6jQ"
+      "timestamp": "2026-08-01T23:06:41.960571+02:00",
+      "time": "20:40",
+      "artist": "Eats Everything",
+      "title": "Space Raiders (Charlotte De Witte Remix)",
+      "uri": "spotify:track:2myB33H85ywlZasCnWPNds"
     },
     {
-      "timestamp": "2026-08-01T22:01:09.507858+02:00",
-      "time": "19:30",
-      "artist": "Rdlf",
-      "title": "Venom (Original Mix)",
-      "uri": "spotify:track:00Vl7arTUXakzp945ICJSl"
+      "timestamp": "2026-08-01T23:06:42.788107+02:00",
+      "time": "20:47",
+      "artist": "Inox Traxx",
+      "title": "Difference",
+      "uri": "spotify:track:641DUZgl9NLHjgBSXHIl5y"
     },
     {
-      "timestamp": "2026-08-01T22:01:10.236649+02:00",
-      "time": "19:34",
-      "artist": "Nicole Moudaber",
-      "title": "Reasons To Love You (Space 92 Remix)",
-      "uri": "spotify:track:4fT39zh4M3QTYTppfoZXDT"
-    },
-    {
-      "timestamp": "2026-08-01T22:01:11.040623+02:00",
-      "time": "19:44",
-      "artist": "Eli Brown",
-      "title": "Fading To Black (Bart Skils Remix)",
-      "uri": "spotify:track:4iJf345WG3JpkJH7LsfTDW"
-    },
-    {
-      "timestamp": "2026-08-01T22:01:11.759154+02:00",
-      "time": "19:50",
-      "artist": "Gesaffelstein",
-      "title": "Control Movement",
-      "uri": "spotify:track:7pz85TDgSWcaZg0Buue9Rn"
-    },
-    {
-      "timestamp": "2026-08-01T22:01:12.458758+02:00",
-      "time": "19:56",
-      "artist": "VanNood & Condenz",
-      "title": "Permission to Launch",
-      "uri": "spotify:track:1g6n9BuA19b39IaArAK3tt"
+      "timestamp": "2026-08-01T23:06:43.559317+02:00",
+      "time": "21:00",
+      "artist": "Amelie Lens",
+      "title": "Breathe",
+      "uri": "spotify:track:5S703nKfFEUgXKwSYDo3h3"
     }
   ],
-  "skipped_tracks": [],
+  "skipped_tracks": [
+    {
+      "timestamp": "2026-08-01T23:06:44.295686+02:00",
+      "artist": "Moguai & Kai Tracid",
+      "title": "Dt64 (Original Mix)",
+      "reason": "spotify_not_found"
+    }
+  ],
   "errors": []
 }

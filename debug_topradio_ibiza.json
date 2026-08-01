@@ -1,79 +1,93 @@
 {
-  "timestamp": "2026-08-01T22:01:00.329631+02:00",
+  "timestamp": "2026-08-01T23:06:32.462497+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T22:00:55.833394+02:00",
-      "artist": "Luis Coren",
-      "title": "Peace And Love",
+      "timestamp": "2026-08-01T23:06:27.926789+02:00",
+      "artist": "Michel Cleis & Toto La Momposina",
+      "title": "La Mezcla",
       "result": "primary_match",
-      "uri": "spotify:track:57IjEiMjFRKIiYJ5riLsXp"
+      "uri": "spotify:track:3XETVG4YPmWS9Fk7q6aLlQ"
     },
     {
-      "timestamp": "2026-08-01T22:00:56.605416+02:00",
-      "artist": "&ME & Black Coffee",
-      "title": "Rapture pt. III",
+      "timestamp": "2026-08-01T23:06:28.710344+02:00",
+      "artist": "Jazzy & Kilimanjaro",
+      "title": "No Bad Vibes",
       "result": "primary_match",
-      "uri": "spotify:track:200DiJQhDi69nkGXOrrJgn"
+      "uri": "spotify:track:0dgdDB39uUoC8WICmTE2U8"
     },
     {
-      "timestamp": "2026-08-01T22:00:58.096757+02:00",
-      "artist": "Lykke Li & The Magician",
-      "title": "I Follow Rivers",
-      "result": "fallback_match",
-      "uri": "spotify:track:3zNNXjjjeLrzIXSJZKalDi"
-    },
-    {
-      "timestamp": "2026-08-01T22:00:58.728901+02:00",
-      "artist": "Ginton & Valentino Rose",
-      "title": "Awilo",
+      "timestamp": "2026-08-01T23:06:29.479372+02:00",
+      "artist": "Adam Port & Stryv",
+      "title": "Move",
       "result": "primary_match",
-      "uri": "spotify:track:3y70WwKNIvELShRtXn3n08"
+      "uri": "spotify:track:1BJJbSX6muJVF2AK7uH1x4"
     },
     {
-      "timestamp": "2026-08-01T22:00:59.970112+02:00",
-      "artist": "Pete Heller",
-      "title": "Big Love",
-      "result": "fallback_match",
-      "uri": "spotify:track:0xbgKLrvKKCPrYJuAKVnas"
+      "timestamp": "2026-08-01T23:06:30.271043+02:00",
+      "artist": "Ten Walls",
+      "title": "Walking With Elephants",
+      "result": "primary_match",
+      "uri": "spotify:track:0k7z2AgvfqnKr240HrPs0T"
+    },
+    {
+      "timestamp": "2026-08-01T23:06:31.264174+02:00",
+      "artist": "ZHIKO & Alex D'Rosso",
+      "title": "A Place With You",
+      "result": "primary_match",
+      "uri": "spotify:track:54FhCy3Ai3W6kjFHVg7gPa"
+    },
+    {
+      "timestamp": "2026-08-01T23:06:32.020611+02:00",
+      "artist": "Sophie Ellis-Bextor & PNAU",
+      "title": "Murder On The Dancefloor (PNAU Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:2Rhh3ZhukJfTKoBVzIYTaf"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T22:00:56.138642+02:00",
-      "time": "18:47",
-      "artist": "Luis Coren",
-      "title": "Peace And Love",
-      "uri": "spotify:track:57IjEiMjFRKIiYJ5riLsXp"
+      "timestamp": "2026-08-01T23:06:28.224365+02:00",
+      "time": "20:17",
+      "artist": "Michel Cleis & Toto La Momposina",
+      "title": "La Mezcla",
+      "uri": "spotify:track:3XETVG4YPmWS9Fk7q6aLlQ"
     },
     {
-      "timestamp": "2026-08-01T22:00:56.850760+02:00",
-      "time": "18:58",
-      "artist": "&ME & Black Coffee",
-      "title": "Rapture pt. III",
-      "uri": "spotify:track:200DiJQhDi69nkGXOrrJgn"
+      "timestamp": "2026-08-01T23:06:29.013648+02:00",
+      "time": "20:24",
+      "artist": "Jazzy & Kilimanjaro",
+      "title": "No Bad Vibes",
+      "uri": "spotify:track:0dgdDB39uUoC8WICmTE2U8"
     },
     {
-      "timestamp": "2026-08-01T22:00:58.360879+02:00",
-      "time": "19:24",
-      "artist": "Lykke Li & The Magician",
-      "title": "I Follow Rivers",
-      "uri": "spotify:track:3zNNXjjjeLrzIXSJZKalDi"
+      "timestamp": "2026-08-01T23:06:29.832746+02:00",
+      "time": "20:33",
+      "artist": "Adam Port & Stryv",
+      "title": "Move",
+      "uri": "spotify:track:1BJJbSX6muJVF2AK7uH1x4"
     },
     {
-      "timestamp": "2026-08-01T22:00:58.959336+02:00",
-      "time": "19:28",
-      "artist": "Ginton & Valentino Rose",
-      "title": "Awilo",
-      "uri": "spotify:track:3y70WwKNIvELShRtXn3n08"
+      "timestamp": "2026-08-01T23:06:30.667678+02:00",
+      "time": "20:36",
+      "artist": "Ten Walls",
+      "title": "Walking With Elephants",
+      "uri": "spotify:track:0k7z2AgvfqnKr240HrPs0T"
     },
     {
-      "timestamp": "2026-08-01T22:01:00.228083+02:00",
-      "time": "19:59",
-      "artist": "Pete Heller",
-      "title": "Big Love",
-      "uri": "spotify:track:0xbgKLrvKKCPrYJuAKVnas"
+      "timestamp": "2026-08-01T23:06:31.462574+02:00",
+      "time": "20:45",
+      "artist": "ZHIKO & Alex D'Rosso",
+      "title": "A Place With You",
+      "uri": "spotify:track:54FhCy3Ai3W6kjFHVg7gPa"
+    },
+    {
+      "timestamp": "2026-08-01T23:06:32.361103+02:00",
+      "time": "20:53",
+      "artist": "Sophie Ellis-Bextor & PNAU",
+      "title": "Murder On The Dancefloor (PNAU Remix)",
+      "uri": "spotify:track:2Rhh3ZhukJfTKoBVzIYTaf"
     }
   ],
   "skipped_tracks": [],

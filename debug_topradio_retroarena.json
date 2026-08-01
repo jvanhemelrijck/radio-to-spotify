@@ -1,37 +1,51 @@
 {
-  "timestamp": "2026-08-01T22:01:03.469725+02:00",
+  "timestamp": "2026-08-01T23:06:37.708833+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T22:01:01.969392+02:00",
-      "artist": "Pascal Lacroixx",
-      "title": "Pascal Lacroixx in the mix 113.1",
+      "timestamp": "2026-08-01T23:06:34.814740+02:00",
+      "artist": "Steve & Raff",
+      "title": "Steve & Raff in the mix 94.1",
       "result": "fallback_match",
-      "uri": "spotify:track:5SobvSAHOiN96u9ciTiGid"
+      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
     },
     {
-      "timestamp": "2026-08-01T22:01:03.134211+02:00",
-      "artist": "Pascal Lacroixx",
-      "title": "Pascal Lacroixx in the mix 113.2",
+      "timestamp": "2026-08-01T23:06:35.945674+02:00",
+      "artist": "Steve & Raff",
+      "title": "Steve & Raff in the mix 94.2",
       "result": "fallback_match",
-      "uri": "spotify:track:5SobvSAHOiN96u9ciTiGid"
+      "uri": "spotify:track:3hUSTeZvKBhIq52JC35j4Y"
+    },
+    {
+      "timestamp": "2026-08-01T23:06:37.303730+02:00",
+      "artist": "DJ Jason",
+      "title": "DJ Jason in the mix 73.1",
+      "result": "fallback_match",
+      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T22:01:02.260411+02:00",
-      "time": "19:00",
-      "artist": "Pascal Lacroixx",
-      "title": "Pascal Lacroixx in the mix 113.1",
-      "uri": "spotify:track:5SobvSAHOiN96u9ciTiGid"
+      "timestamp": "2026-08-01T23:06:35.029065+02:00",
+      "time": "20:00",
+      "artist": "Steve & Raff",
+      "title": "Steve & Raff in the mix 94.1",
+      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
     },
     {
-      "timestamp": "2026-08-01T22:01:03.368465+02:00",
-      "time": "19:30",
-      "artist": "Pascal Lacroixx",
-      "title": "Pascal Lacroixx in the mix 113.2",
-      "uri": "spotify:track:5SobvSAHOiN96u9ciTiGid"
+      "timestamp": "2026-08-01T23:06:36.162094+02:00",
+      "time": "20:30",
+      "artist": "Steve & Raff",
+      "title": "Steve & Raff in the mix 94.2",
+      "uri": "spotify:track:3hUSTeZvKBhIq52JC35j4Y"
+    },
+    {
+      "timestamp": "2026-08-01T23:06:37.607698+02:00",
+      "time": "21:00",
+      "artist": "DJ Jason",
+      "title": "DJ Jason in the mix 73.1",
+      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
     }
   ],
   "skipped_tracks": [],
