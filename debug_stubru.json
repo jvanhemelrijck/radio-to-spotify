@@ -1,46 +1,120 @@
 {
-  "timestamp": "2026-08-01T01:44:08.007496+02:00",
+  "timestamp": "2026-08-01T03:19:15.242895+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-08-01T01:44:08.006222+02:00",
-      "artist": "Black Box Revelation",
-      "title": "Stronger",
-      "time": "20:03"
+      "timestamp": "2026-08-01T03:19:13.697880+02:00",
+      "artist": "Dua Lipa",
+      "title": "Training Season",
+      "time": "03:03"
     },
     {
-      "timestamp": "2026-08-01T01:44:08.006238+02:00",
+      "timestamp": "2026-08-01T03:19:13.697897+02:00",
       "artist": "Yong Yello",
-      "title": "20260702 Yong Yello Live @ Rw 26 Volledig",
-      "time": "20:08"
+      "title": "Koppigaard",
+      "time": "03:06"
     },
     {
-      "timestamp": "2026-08-01T01:44:08.006242+02:00",
-      "artist": "Rüfüs Du Sol",
-      "title": "Innerbloom",
-      "time": "20:51"
+      "timestamp": "2026-08-01T03:19:13.697901+02:00",
+      "artist": "The War On Drugs",
+      "title": "Under The Pressure",
+      "time": "03:09"
     },
     {
-      "timestamp": "2026-08-01T01:44:08.006284+02:00",
-      "artist": "Black Box Revelation",
-      "title": "Stronger",
-      "time": "20:03"
+      "timestamp": "2026-08-01T03:19:13.697908+02:00",
+      "artist": "Florence + The Machine",
+      "title": "Dog Days Are Over",
+      "time": "03:13"
     },
     {
-      "timestamp": "2026-08-01T01:44:08.006291+02:00",
+      "timestamp": "2026-08-01T03:19:13.697912+02:00",
+      "artist": "Dua Lipa",
+      "title": "Training Season",
+      "time": "03:03"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:13.697915+02:00",
       "artist": "Yong Yello",
-      "title": "20260702 Yong Yello Live @ Rw 26 Volledig",
-      "time": "20:08"
+      "title": "Koppigaard",
+      "time": "03:06"
     },
     {
-      "timestamp": "2026-08-01T01:44:08.006296+02:00",
-      "artist": "Rüfüs Du Sol",
-      "title": "Innerbloom",
-      "time": "20:51"
+      "timestamp": "2026-08-01T03:19:13.697918+02:00",
+      "artist": "The War On Drugs",
+      "title": "Under The Pressure",
+      "time": "03:09"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:13.697922+02:00",
+      "artist": "Florence + The Machine",
+      "title": "Dog Days Are Over",
+      "time": "03:13"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:13.697925+02:00",
+      "artist": "Prospa & Cloonee",
+      "title": "Free Your Mind",
+      "time": "03:17"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:13.697970+02:00",
+      "artist": "Dua Lipa",
+      "title": "Training Season",
+      "time": "03:03"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:13.697976+02:00",
+      "artist": "Yong Yello",
+      "title": "Koppigaard",
+      "time": "03:06"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:13.697986+02:00",
+      "artist": "The War On Drugs",
+      "title": "Under The Pressure",
+      "time": "03:09"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:13.697991+02:00",
+      "artist": "Florence + The Machine",
+      "title": "Dog Days Are Over",
+      "time": "03:13"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:13.697995+02:00",
+      "artist": "Prospa & Cloonee",
+      "title": "Free Your Mind",
+      "time": "03:17"
     }
   ],
-  "search_attempts": [],
+  "search_attempts": [
+    {
+      "timestamp": "2026-08-01T03:19:14.822260+02:00",
+      "artist": "Dua Lipa",
+      "title": "Training Season",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:15.140272+02:00",
+      "artist": "Florence + The Machine",
+      "title": "Dog Days Are Over",
+      "result": "no_match"
+    }
+  ],
   "added_tracks": [],
-  "skipped_tracks": [],
+  "skipped_tracks": [
+    {
+      "timestamp": "2026-08-01T03:19:14.823481+02:00",
+      "artist": "Dua Lipa",
+      "title": "Training Season",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:15.141617+02:00",
+      "artist": "Florence + The Machine",
+      "title": "Dog Days Are Over",
+      "reason": "spotify_not_found"
+    }
+  ],
   "errors": []
 }

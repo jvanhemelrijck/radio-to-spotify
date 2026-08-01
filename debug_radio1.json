@@ -1,313 +1,514 @@
 {
-  "timestamp": "2026-08-01T01:44:14.228301+02:00",
+  "timestamp": "2026-08-01T03:19:27.052960+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-08-01T01:44:09.601106+02:00",
-      "artist": "Lady Antebellum",
-      "title": "Need You Now",
-      "time": "00:48"
+      "timestamp": "2026-08-01T03:19:16.610745+02:00",
+      "artist": "Few Bits",
+      "title": "Bubble Trouble",
+      "time": "01:58"
     },
     {
-      "timestamp": "2026-08-01T01:44:09.601124+02:00",
-      "artist": "Deee-lite",
-      "title": "Groove Is In The Heart",
-      "time": "00:52"
+      "timestamp": "2026-08-01T03:19:16.610762+02:00",
+      "artist": "Gladys Knight And The Pips",
+      "title": "Who Is She (and What Is She To You)",
+      "time": "02:02"
     },
     {
-      "timestamp": "2026-08-01T01:44:09.601128+02:00",
-      "artist": "De La Soul",
-      "title": "Eye Know",
-      "time": "00:56"
+      "timestamp": "2026-08-01T03:19:16.610937+02:00",
+      "artist": "Froukje & S10",
+      "title": "Misschien",
+      "time": "02:27"
     },
     {
-      "timestamp": "2026-08-01T01:44:09.601355+02:00",
-      "artist": "Deee-lite",
-      "title": "Groove Is In The Heart",
-      "time": "00:52"
+      "timestamp": "2026-08-01T03:19:16.610941+02:00",
+      "artist": "Norah Jones",
+      "title": "Happy Pills",
+      "time": "02:30"
     },
     {
-      "timestamp": "2026-08-01T01:44:09.601363+02:00",
-      "artist": "De La Soul",
-      "title": "Eye Know",
-      "time": "00:56"
+      "timestamp": "2026-08-01T03:19:16.610943+02:00",
+      "artist": "Debbie",
+      "title": "Weight On Me",
+      "time": "02:34"
     },
     {
-      "timestamp": "2026-08-01T01:44:09.601369+02:00",
-      "artist": "Marshall Crenshaw",
-      "title": "I'm Sorry (but So Is Brenda Lee)",
-      "time": "01:03"
+      "timestamp": "2026-08-01T03:19:16.610945+02:00",
+      "artist": "Clouseau",
+      "title": "Brandweer",
+      "time": "02:36"
     },
     {
-      "timestamp": "2026-08-01T01:44:09.601374+02:00",
-      "artist": "Jungle",
-      "title": "The Wave",
-      "time": "01:06"
+      "timestamp": "2026-08-01T03:19:16.610948+02:00",
+      "artist": "K.c. And The Sunshine Band",
+      "title": "Shake Your Booty",
+      "time": "02:39"
     },
     {
-      "timestamp": "2026-08-01T01:44:09.601378+02:00",
-      "artist": "The Animals",
-      "title": "Don't Let Me Be Misunderstood",
-      "time": "01:09"
+      "timestamp": "2026-08-01T03:19:16.610951+02:00",
+      "artist": "Ben Harper",
+      "title": "Diamonds On The Inside",
+      "time": "02:43"
     },
     {
-      "timestamp": "2026-08-01T01:44:09.601382+02:00",
-      "artist": "Tröckener Kecks",
-      "title": "Nu Of Nooit",
-      "time": "01:11"
+      "timestamp": "2026-08-01T03:19:16.610953+02:00",
+      "artist": "G. Love And Special Sauce",
+      "title": "Baby's Got Sauce",
+      "time": "02:47"
     },
     {
-      "timestamp": "2026-08-01T01:44:09.601386+02:00",
-      "artist": "Nathaniel Rateliff & The Night Sweats",
-      "title": "S.o.b.",
-      "time": "01:15"
+      "timestamp": "2026-08-01T03:19:16.611015+02:00",
+      "artist": "Froukje & S10",
+      "title": "Misschien",
+      "time": "02:27"
     },
     {
-      "timestamp": "2026-08-01T01:44:09.601390+02:00",
-      "artist": "Bee Gees",
-      "title": "How Deep Is Your Love",
-      "time": "01:19"
+      "timestamp": "2026-08-01T03:19:16.611021+02:00",
+      "artist": "Norah Jones",
+      "title": "Happy Pills",
+      "time": "02:30"
     },
     {
-      "timestamp": "2026-08-01T01:44:09.601394+02:00",
-      "artist": "The Scene",
-      "title": "Rij Rij Rij",
-      "time": "01:23"
+      "timestamp": "2026-08-01T03:19:16.611025+02:00",
+      "artist": "Debbie",
+      "title": "Weight On Me",
+      "time": "02:34"
     },
     {
-      "timestamp": "2026-08-01T01:44:09.601398+02:00",
-      "artist": "De Mens",
-      "title": "Liefde Maal 7",
-      "time": "01:26"
+      "timestamp": "2026-08-01T03:19:16.611029+02:00",
+      "artist": "Clouseau",
+      "title": "Brandweer",
+      "time": "02:36"
     },
     {
-      "timestamp": "2026-08-01T01:44:09.601402+02:00",
-      "artist": "Ibibio Sound Machine",
-      "title": "Concept Of Love",
-      "time": "01:30"
+      "timestamp": "2026-08-01T03:19:16.611033+02:00",
+      "artist": "K.c. And The Sunshine Band",
+      "title": "Shake Your Booty",
+      "time": "02:39"
     },
     {
-      "timestamp": "2026-08-01T01:44:09.601406+02:00",
-      "artist": "Tracy Chapman",
-      "title": "Talkin' About A Revolution",
-      "time": "01:33"
+      "timestamp": "2026-08-01T03:19:16.611037+02:00",
+      "artist": "Ben Harper",
+      "title": "Diamonds On The Inside",
+      "time": "02:43"
     },
     {
-      "timestamp": "2026-08-01T01:44:09.601409+02:00",
-      "artist": "Portishead",
-      "title": "Numb",
-      "time": "01:36"
+      "timestamp": "2026-08-01T03:19:16.611041+02:00",
+      "artist": "G. Love And Special Sauce",
+      "title": "Baby's Got Sauce",
+      "time": "02:47"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:16.611046+02:00",
+      "artist": "Jonathan Jeremiah",
+      "title": "Kolkata Bear",
+      "time": "02:51"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:16.611049+02:00",
+      "artist": "Senne Guns",
+      "title": "De Goudvis",
+      "time": "02:53"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:16.611053+02:00",
+      "artist": "Stealers Wheel",
+      "title": "Late Again",
+      "time": "02:57"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:16.611058+02:00",
+      "artist": "Gregory Porter",
+      "title": "Mister Holland",
+      "time": "03:03"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:16.611061+02:00",
+      "artist": "Arrested Development",
+      "title": "Ease My Mind",
+      "time": "03:06"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:16.611065+02:00",
+      "artist": "Cmat",
+      "title": "When A Good Man Cries",
+      "time": "03:09"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:16.611068+02:00",
+      "artist": "Darryl Hall",
+      "title": "Dreamtime",
+      "time": "03:14"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:16.611072+02:00",
+      "artist": "Elton John",
+      "title": "Goodbye Yellow Brick Road",
+      "time": "03:18"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T01:44:10.551553+02:00",
-      "artist": "Deee-lite",
-      "title": "Groove Is In The Heart",
-      "result": "primary_match",
-      "uri": "spotify:track:2He3NOyqtLNE3RQPpeDdSb"
-    },
-    {
-      "timestamp": "2026-08-01T01:44:10.951989+02:00",
-      "artist": "De La Soul",
-      "title": "Eye Know",
+      "timestamp": "2026-08-01T03:19:17.553096+02:00",
+      "artist": "Froukje & S10",
+      "title": "Misschien",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T01:44:11.164863+02:00",
-      "artist": "Marshall Crenshaw",
-      "title": "I'm Sorry (but So Is Brenda Lee)",
+      "timestamp": "2026-08-01T03:19:17.873740+02:00",
+      "artist": "Norah Jones",
+      "title": "Happy Pills",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T01:44:11.376740+02:00",
-      "artist": "The Animals",
-      "title": "Don't Let Me Be Misunderstood",
+      "timestamp": "2026-08-01T03:19:18.191079+02:00",
+      "artist": "Debbie",
+      "title": "Weight On Me",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T01:44:11.581095+02:00",
-      "artist": "Tröckener Kecks",
-      "title": "Nu Of Nooit",
+      "timestamp": "2026-08-01T03:19:18.507763+02:00",
+      "artist": "Clouseau",
+      "title": "Brandweer",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T01:44:11.794227+02:00",
+      "timestamp": "2026-08-01T03:19:18.832130+02:00",
+      "artist": "K.c. And The Sunshine Band",
+      "title": "Shake Your Booty",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:19.157435+02:00",
+      "artist": "Ben Harper",
+      "title": "Diamonds On The Inside",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:19.486594+02:00",
+      "artist": "G. Love And Special Sauce",
+      "title": "Baby's Got Sauce",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:19.823731+02:00",
+      "artist": "Jonathan Jeremiah",
+      "title": "Kolkata Bear",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:20.188803+02:00",
+      "artist": "Senne Guns",
+      "title": "De Goudvis",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:20.518518+02:00",
+      "artist": "Stealers Wheel",
+      "title": "Late Again",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:20.836111+02:00",
+      "artist": "Gregory Porter",
+      "title": "Mister Holland",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:21.153012+02:00",
+      "artist": "Arrested Development",
+      "title": "Ease My Mind",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:21.466711+02:00",
+      "artist": "Darryl Hall",
+      "title": "Dreamtime",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:21.777850+02:00",
+      "artist": "Elton John",
+      "title": "Goodbye Yellow Brick Road",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:22.092705+02:00",
       "artist": "Nathaniel Rateliff & The Night Sweats",
       "title": "S.o.b.",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T01:44:12.000544+02:00",
+      "timestamp": "2026-08-01T03:19:22.411595+02:00",
       "artist": "Bee Gees",
       "title": "How Deep Is Your Love",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T01:44:12.206498+02:00",
+      "timestamp": "2026-08-01T03:19:22.732239+02:00",
       "artist": "The Scene",
       "title": "Rij Rij Rij",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T01:44:12.423403+02:00",
+      "timestamp": "2026-08-01T03:19:23.047796+02:00",
       "artist": "De Mens",
       "title": "Liefde Maal 7",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T01:44:12.631638+02:00",
+      "timestamp": "2026-08-01T03:19:23.360807+02:00",
       "artist": "Ibibio Sound Machine",
       "title": "Concept Of Love",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T01:44:12.855309+02:00",
+      "timestamp": "2026-08-01T03:19:23.679967+02:00",
       "artist": "Tracy Chapman",
       "title": "Talkin' About A Revolution",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T01:44:13.064044+02:00",
+      "timestamp": "2026-08-01T03:19:23.992852+02:00",
       "artist": "Portishead",
       "title": "Numb",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T01:44:13.276364+02:00",
+      "timestamp": "2026-08-01T03:19:24.306602+02:00",
       "artist": "Mumford & Sons",
       "title": "The Cave",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T01:44:13.498170+02:00",
-      "artist": "Eefje De Visser",
-      "title": "Onomkeerbaar",
+      "timestamp": "2026-08-01T03:19:24.631187+02:00",
+      "artist": "Gabriel Rios",
+      "title": "Pedacito De Papel",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T01:44:13.708684+02:00",
-      "artist": "Johnny Cash",
-      "title": "A Boy Named Sue (live At San Quentin)",
+      "timestamp": "2026-08-01T03:19:24.969075+02:00",
+      "artist": "Fleetwood Mac",
+      "title": "You Make Lovin' Fun",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T01:44:13.914594+02:00",
-      "artist": "Tove Lo Feat. Stromae",
-      "title": "Des Fleurs",
+      "timestamp": "2026-08-01T03:19:25.290510+02:00",
+      "artist": "The Specials",
+      "title": "Ghost Town",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T01:44:14.125423+02:00",
-      "artist": "Lady Antebellum",
-      "title": "Need You Now",
+      "timestamp": "2026-08-01T03:19:25.606650+02:00",
+      "artist": "Gladys Knight And The Pips",
+      "title": "Who Is She (and What Is She To You)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:25.928890+02:00",
+      "artist": "Sufjan Stevens",
+      "title": "With My Whole Heart",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:26.271560+02:00",
+      "artist": "John Hiatt",
+      "title": "Cry Love",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:26.588481+02:00",
+      "artist": "Ryan Adams",
+      "title": "Let Us Down Easy",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:26.949338+02:00",
+      "artist": "Robert Plant",
+      "title": "Big Log",
       "result": "no_match"
     }
   ],
-  "added_tracks": [
-    {
-      "timestamp": "2026-08-01T01:44:10.725886+02:00",
-      "time": "00:52",
-      "artist": "Deee-lite",
-      "title": "Groove Is In The Heart",
-      "uri": "spotify:track:2He3NOyqtLNE3RQPpeDdSb"
-    }
-  ],
+  "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T01:44:10.952847+02:00",
-      "artist": "De La Soul",
-      "title": "Eye Know",
+      "timestamp": "2026-08-01T03:19:17.554234+02:00",
+      "artist": "Froukje & S10",
+      "title": "Misschien",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T01:44:11.165579+02:00",
-      "artist": "Marshall Crenshaw",
-      "title": "I'm Sorry (but So Is Brenda Lee)",
+      "timestamp": "2026-08-01T03:19:17.875027+02:00",
+      "artist": "Norah Jones",
+      "title": "Happy Pills",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T01:44:11.377848+02:00",
-      "artist": "The Animals",
-      "title": "Don't Let Me Be Misunderstood",
+      "timestamp": "2026-08-01T03:19:18.192308+02:00",
+      "artist": "Debbie",
+      "title": "Weight On Me",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T01:44:11.581979+02:00",
-      "artist": "Tröckener Kecks",
-      "title": "Nu Of Nooit",
+      "timestamp": "2026-08-01T03:19:18.509004+02:00",
+      "artist": "Clouseau",
+      "title": "Brandweer",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T01:44:11.794969+02:00",
+      "timestamp": "2026-08-01T03:19:18.833265+02:00",
+      "artist": "K.c. And The Sunshine Band",
+      "title": "Shake Your Booty",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:19.158595+02:00",
+      "artist": "Ben Harper",
+      "title": "Diamonds On The Inside",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:19.487746+02:00",
+      "artist": "G. Love And Special Sauce",
+      "title": "Baby's Got Sauce",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:19.825186+02:00",
+      "artist": "Jonathan Jeremiah",
+      "title": "Kolkata Bear",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:20.189783+02:00",
+      "artist": "Senne Guns",
+      "title": "De Goudvis",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:20.519637+02:00",
+      "artist": "Stealers Wheel",
+      "title": "Late Again",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:20.837221+02:00",
+      "artist": "Gregory Porter",
+      "title": "Mister Holland",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:21.154165+02:00",
+      "artist": "Arrested Development",
+      "title": "Ease My Mind",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:21.467825+02:00",
+      "artist": "Darryl Hall",
+      "title": "Dreamtime",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:21.778950+02:00",
+      "artist": "Elton John",
+      "title": "Goodbye Yellow Brick Road",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:22.093783+02:00",
       "artist": "Nathaniel Rateliff & The Night Sweats",
       "title": "S.o.b.",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T01:44:12.001545+02:00",
+      "timestamp": "2026-08-01T03:19:22.412760+02:00",
       "artist": "Bee Gees",
       "title": "How Deep Is Your Love",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T01:44:12.207292+02:00",
+      "timestamp": "2026-08-01T03:19:22.733435+02:00",
       "artist": "The Scene",
       "title": "Rij Rij Rij",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T01:44:12.424260+02:00",
+      "timestamp": "2026-08-01T03:19:23.049108+02:00",
       "artist": "De Mens",
       "title": "Liefde Maal 7",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T01:44:12.632509+02:00",
+      "timestamp": "2026-08-01T03:19:23.361925+02:00",
       "artist": "Ibibio Sound Machine",
       "title": "Concept Of Love",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T01:44:12.856172+02:00",
+      "timestamp": "2026-08-01T03:19:23.681068+02:00",
       "artist": "Tracy Chapman",
       "title": "Talkin' About A Revolution",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T01:44:13.064961+02:00",
+      "timestamp": "2026-08-01T03:19:23.993895+02:00",
       "artist": "Portishead",
       "title": "Numb",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T01:44:13.277184+02:00",
+      "timestamp": "2026-08-01T03:19:24.307826+02:00",
       "artist": "Mumford & Sons",
       "title": "The Cave",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T01:44:13.499029+02:00",
-      "artist": "Eefje De Visser",
-      "title": "Onomkeerbaar",
+      "timestamp": "2026-08-01T03:19:24.632456+02:00",
+      "artist": "Gabriel Rios",
+      "title": "Pedacito De Papel",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T01:44:13.709616+02:00",
-      "artist": "Johnny Cash",
-      "title": "A Boy Named Sue (live At San Quentin)",
+      "timestamp": "2026-08-01T03:19:24.970334+02:00",
+      "artist": "Fleetwood Mac",
+      "title": "You Make Lovin' Fun",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T01:44:13.915489+02:00",
-      "artist": "Tove Lo Feat. Stromae",
-      "title": "Des Fleurs",
+      "timestamp": "2026-08-01T03:19:25.292007+02:00",
+      "artist": "The Specials",
+      "title": "Ghost Town",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T01:44:14.126149+02:00",
-      "artist": "Lady Antebellum",
-      "title": "Need You Now",
+      "timestamp": "2026-08-01T03:19:25.607773+02:00",
+      "artist": "Gladys Knight And The Pips",
+      "title": "Who Is She (and What Is She To You)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:25.929989+02:00",
+      "artist": "Sufjan Stevens",
+      "title": "With My Whole Heart",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:26.272639+02:00",
+      "artist": "John Hiatt",
+      "title": "Cry Love",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:26.589794+02:00",
+      "artist": "Ryan Adams",
+      "title": "Let Us Down Easy",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T03:19:26.951051+02:00",
+      "artist": "Robert Plant",
+      "title": "Big Log",
       "reason": "spotify_not_found"
     }
   ],
