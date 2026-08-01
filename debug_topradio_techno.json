@@ -1,37 +1,51 @@
 {
-  "timestamp": "2026-08-02T00:12:56.262887+02:00",
+  "timestamp": "2026-08-02T01:14:44.242739+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T00:12:55.205482+02:00",
-      "artist": "Frankyeffe",
-      "title": "Move Your Feet",
+      "timestamp": "2026-08-02T01:14:42.879322+02:00",
+      "artist": "Layton Giordani",
+      "title": "System Majority",
       "result": "primary_match",
-      "uri": "spotify:track:5q0CH8qAsZL6Rknh5r0Xb9"
+      "uri": "spotify:track:56EXLmH4cdum3tfm9OTvSd"
     },
     {
-      "timestamp": "2026-08-02T00:12:56.029099+02:00",
-      "artist": "Victor Ruiz",
-      "title": "Energy (Original Mix)",
-      "result": "fallback_match",
-      "uri": "spotify:track:4EMEqHr2OoobVApJlz4sV2"
+      "timestamp": "2026-08-02T01:14:43.455263+02:00",
+      "artist": "Charlotte de Witte",
+      "title": "The Heads That Know (feat. Comma Dee)",
+      "result": "primary_match",
+      "uri": "spotify:track:34yR53qn56KlYXmhbuwjaa"
+    },
+    {
+      "timestamp": "2026-08-02T01:14:43.986482+02:00",
+      "artist": "Amelie Lens",
+      "title": "Drift",
+      "result": "primary_match",
+      "uri": "spotify:track:1SvtbtUuLErmX73EeS8nhC"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T00:12:55.420515+02:00",
-      "time": "21:24",
-      "artist": "Frankyeffe",
-      "title": "Move Your Feet",
-      "uri": "spotify:track:5q0CH8qAsZL6Rknh5r0Xb9"
+      "timestamp": "2026-08-02T01:14:43.089968+02:00",
+      "time": "22:12",
+      "artist": "Layton Giordani",
+      "title": "System Majority",
+      "uri": "spotify:track:56EXLmH4cdum3tfm9OTvSd"
     },
     {
-      "timestamp": "2026-08-02T00:12:56.161733+02:00",
-      "time": "21:50",
-      "artist": "Victor Ruiz",
-      "title": "Energy (Original Mix)",
-      "uri": "spotify:track:4EMEqHr2OoobVApJlz4sV2"
+      "timestamp": "2026-08-02T01:14:43.633310+02:00",
+      "time": "22:53",
+      "artist": "Charlotte de Witte",
+      "title": "The Heads That Know (feat. Comma Dee)",
+      "uri": "spotify:track:34yR53qn56KlYXmhbuwjaa"
+    },
+    {
+      "timestamp": "2026-08-02T01:14:44.141484+02:00",
+      "time": "23:00",
+      "artist": "Amelie Lens",
+      "title": "Drift",
+      "uri": "spotify:track:1SvtbtUuLErmX73EeS8nhC"
     }
   ],
   "skipped_tracks": [],

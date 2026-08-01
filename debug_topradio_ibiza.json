@@ -1,65 +1,79 @@
 {
-  "timestamp": "2026-08-02T00:12:49.122010+02:00",
+  "timestamp": "2026-08-02T01:14:31.448406+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T00:12:47.175075+02:00",
-      "artist": "AVAION",
-      "title": "ABOUT YOU",
+      "timestamp": "2026-08-02T01:14:28.782450+02:00",
+      "artist": "BLOND-ISH & Francis Mercier & Amadou & Mariam",
+      "title": "Sete",
       "result": "primary_match",
-      "uri": "spotify:track:3WtsCUlsCUhmhHRY7gh97V"
+      "uri": "spotify:track:6YvEIuaWAkuLZMI1a2Qy9x"
     },
     {
-      "timestamp": "2026-08-02T00:12:47.817055+02:00",
-      "artist": "Paul Kalkbrenner",
-      "title": "Feed Your Head",
+      "timestamp": "2026-08-02T01:14:29.474512+02:00",
+      "artist": "Lost Frequencies",
+      "title": "Love Is The Only Thing",
       "result": "primary_match",
-      "uri": "spotify:track:7pgFHs8K5OgB9PGDY3sysE"
+      "uri": "spotify:track:4r6c2ClnuYLwNv4lEM7XlW"
     },
     {
-      "timestamp": "2026-08-02T00:12:48.303286+02:00",
-      "artist": "Les Bisous",
-      "title": "Heavy Cross",
+      "timestamp": "2026-08-02T01:14:30.196231+02:00",
+      "artist": "CamelPhat",
+      "title": "Cola",
       "result": "primary_match",
-      "uri": "spotify:track:3oBiYIssbRzcHeIWYUl0LB"
+      "uri": "spotify:track:0aL5jEWqfIwNDB3tdzyzH4"
     },
     {
-      "timestamp": "2026-08-02T00:12:48.849313+02:00",
-      "artist": "Peggy Gou",
-      "title": "Starry Night",
+      "timestamp": "2026-08-02T01:14:30.717435+02:00",
+      "artist": "why u so",
+      "title": "Hold On",
       "result": "primary_match",
-      "uri": "spotify:track:46KG2wmw38sYm1GoRHIsOW"
+      "uri": "spotify:track:43FNnp0KnanReB8KCTl97p"
+    },
+    {
+      "timestamp": "2026-08-02T01:14:31.213788+02:00",
+      "artist": "Claptone & Chicane & Moya Brennan",
+      "title": "Saltwater",
+      "result": "primary_match",
+      "uri": "spotify:track:6mYbG65qmFebuFrKkVXGnx"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T00:12:47.454482+02:00",
-      "time": "21:24",
-      "artist": "AVAION",
-      "title": "ABOUT YOU",
-      "uri": "spotify:track:3WtsCUlsCUhmhHRY7gh97V"
+      "timestamp": "2026-08-02T01:14:28.995690+02:00",
+      "time": "22:13",
+      "artist": "BLOND-ISH & Francis Mercier & Amadou & Mariam",
+      "title": "Sete",
+      "uri": "spotify:track:6YvEIuaWAkuLZMI1a2Qy9x"
     },
     {
-      "timestamp": "2026-08-02T00:12:47.954772+02:00",
-      "time": "21:40",
-      "artist": "Paul Kalkbrenner",
-      "title": "Feed Your Head",
-      "uri": "spotify:track:7pgFHs8K5OgB9PGDY3sysE"
+      "timestamp": "2026-08-02T01:14:29.685572+02:00",
+      "time": "22:20",
+      "artist": "Lost Frequencies",
+      "title": "Love Is The Only Thing",
+      "uri": "spotify:track:4r6c2ClnuYLwNv4lEM7XlW"
     },
     {
-      "timestamp": "2026-08-02T00:12:48.495280+02:00",
-      "time": "21:45",
-      "artist": "Les Bisous",
-      "title": "Heavy Cross",
-      "uri": "spotify:track:3oBiYIssbRzcHeIWYUl0LB"
+      "timestamp": "2026-08-02T01:14:30.377907+02:00",
+      "time": "22:30",
+      "artist": "CamelPhat",
+      "title": "Cola",
+      "uri": "spotify:track:0aL5jEWqfIwNDB3tdzyzH4"
     },
     {
-      "timestamp": "2026-08-02T00:12:49.020984+02:00",
-      "time": "21:54",
-      "artist": "Peggy Gou",
-      "title": "Starry Night",
-      "uri": "spotify:track:46KG2wmw38sYm1GoRHIsOW"
+      "timestamp": "2026-08-02T01:14:30.880031+02:00",
+      "time": "22:44",
+      "artist": "why u so",
+      "title": "Hold On",
+      "uri": "spotify:track:43FNnp0KnanReB8KCTl97p"
+    },
+    {
+      "timestamp": "2026-08-02T01:14:31.347058+02:00",
+      "time": "23:00",
+      "artist": "Claptone & Chicane & Moya Brennan",
+      "title": "Saltwater",
+      "uri": "spotify:track:6mYbG65qmFebuFrKkVXGnx"
     }
   ],
   "skipped_tracks": [],
