@@ -1,93 +1,121 @@
 {
-  "timestamp": "2026-08-01T19:45:27.066746+02:00",
+  "timestamp": "2026-08-01T20:45:13.388842+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T19:45:23.450786+02:00",
-      "artist": "Joey Risdon",
-      "title": "Acid Kicks In",
+      "timestamp": "2026-08-01T20:45:08.871665+02:00",
+      "artist": "Lilly Palmer",
+      "title": "TECHY MF",
       "result": "primary_match",
-      "uri": "spotify:track:2y5YS7OCVGtCbAGnETy1JE"
+      "uri": "spotify:track:3j17V2ltFQ6XBs9tPljYCb"
     },
     {
-      "timestamp": "2026-08-01T19:45:24.055498+02:00",
-      "artist": "Noa van Volen",
-      "title": "The Unknown",
+      "timestamp": "2026-08-01T20:45:09.425466+02:00",
+      "artist": "VanNood & OVY",
+      "title": "Sage",
       "result": "primary_match",
-      "uri": "spotify:track:1pAeCcRdDULCi0pIx15RHe"
+      "uri": "spotify:track:45P08GxNCsexsbCAf5PkNn"
     },
     {
-      "timestamp": "2026-08-01T19:45:24.617829+02:00",
-      "artist": "Charlotte de Witte & Amelie Lens",
-      "title": "One Mind",
+      "timestamp": "2026-08-01T20:45:09.954192+02:00",
+      "artist": "Layton Giordani",
+      "title": "Hyper World",
       "result": "primary_match",
-      "uri": "spotify:track:2Y2Ydnk6XPTe4IpOTNs5Xh"
+      "uri": "spotify:track:1vKivygBifYvOgzcMA85f2"
     },
     {
-      "timestamp": "2026-08-01T19:45:25.210697+02:00",
-      "artist": "Andy Farley & BK",
-      "title": "Beef Jerky",
+      "timestamp": "2026-08-01T20:45:10.661365+02:00",
+      "artist": "Twins Project",
+      "title": "Bass in Your Face (Space 92 Remix)",
       "result": "primary_match",
-      "uri": "spotify:track:6QwoQQLc9JoWz7XK7jymzQ"
+      "uri": "spotify:track:3MyPGRAE1eXKoGDnBIzYjG"
     },
     {
-      "timestamp": "2026-08-01T19:45:26.112511+02:00",
-      "artist": "Enrico Sangiuliano",
-      "title": "Glitch In Time (Edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:6tmnRTIGKDHbn7H7WOevLH"
+      "timestamp": "2026-08-01T20:45:11.237402+02:00",
+      "artist": "Adam Beyer & Bart Skils",
+      "title": "Your Mind",
+      "result": "primary_match",
+      "uri": "spotify:track:5NZdurYcFYOg3s2YyzeVgE"
     },
     {
-      "timestamp": "2026-08-01T19:45:26.779391+02:00",
-      "artist": "Liquid Soul",
-      "title": "Crazy People (Victor Ruiz Remix)",
+      "timestamp": "2026-08-01T20:45:11.861207+02:00",
+      "artist": "T-78",
+      "title": "Megator",
       "result": "primary_match",
-      "uri": "spotify:track:3amcv0aAbe57YRevwUxjVw"
+      "uri": "spotify:track:7yyNaKHvH76G4tohz4cM7u"
+    },
+    {
+      "timestamp": "2026-08-01T20:45:12.414057+02:00",
+      "artist": "Joyhauser",
+      "title": "C166W (Edit)",
+      "result": "primary_match",
+      "uri": "spotify:track:5VfNegTEmOF1ZxJTxsk9Oq"
+    },
+    {
+      "timestamp": "2026-08-01T20:45:12.972955+02:00",
+      "artist": "Beico & Beico & Mt93",
+      "title": "Let There Be Dark",
+      "result": "primary_match",
+      "uri": "spotify:track:3dG1a8sEDHMLhIbZScZ2JM"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T19:45:23.646096+02:00",
-      "time": "16:36",
-      "artist": "Joey Risdon",
-      "title": "Acid Kicks In",
-      "uri": "spotify:track:2y5YS7OCVGtCbAGnETy1JE"
+      "timestamp": "2026-08-01T20:45:09.042454+02:00",
+      "time": "17:48",
+      "artist": "Lilly Palmer",
+      "title": "TECHY MF",
+      "uri": "spotify:track:3j17V2ltFQ6XBs9tPljYCb"
     },
     {
-      "timestamp": "2026-08-01T19:45:24.239161+02:00",
-      "time": "16:45",
-      "artist": "Noa van Volen",
-      "title": "The Unknown",
-      "uri": "spotify:track:1pAeCcRdDULCi0pIx15RHe"
+      "timestamp": "2026-08-01T20:45:09.612255+02:00",
+      "time": "17:51",
+      "artist": "VanNood & OVY",
+      "title": "Sage",
+      "uri": "spotify:track:45P08GxNCsexsbCAf5PkNn"
     },
     {
-      "timestamp": "2026-08-01T19:45:24.827243+02:00",
-      "time": "17:08",
-      "artist": "Charlotte de Witte & Amelie Lens",
-      "title": "One Mind",
-      "uri": "spotify:track:2Y2Ydnk6XPTe4IpOTNs5Xh"
+      "timestamp": "2026-08-01T20:45:10.229219+02:00",
+      "time": "18:00",
+      "artist": "Layton Giordani",
+      "title": "Hyper World",
+      "uri": "spotify:track:1vKivygBifYvOgzcMA85f2"
     },
     {
-      "timestamp": "2026-08-01T19:45:25.412885+02:00",
-      "time": "17:29",
-      "artist": "Andy Farley & BK",
-      "title": "Beef Jerky",
-      "uri": "spotify:track:6QwoQQLc9JoWz7XK7jymzQ"
+      "timestamp": "2026-08-01T20:45:10.864636+02:00",
+      "time": "18:06",
+      "artist": "Twins Project",
+      "title": "Bass in Your Face (Space 92 Remix)",
+      "uri": "spotify:track:3MyPGRAE1eXKoGDnBIzYjG"
     },
     {
-      "timestamp": "2026-08-01T19:45:26.325854+02:00",
-      "time": "17:38",
-      "artist": "Enrico Sangiuliano",
-      "title": "Glitch In Time (Edit)",
-      "uri": "spotify:track:6tmnRTIGKDHbn7H7WOevLH"
+      "timestamp": "2026-08-01T20:45:11.465582+02:00",
+      "time": "18:19",
+      "artist": "Adam Beyer & Bart Skils",
+      "title": "Your Mind",
+      "uri": "spotify:track:5NZdurYcFYOg3s2YyzeVgE"
     },
     {
-      "timestamp": "2026-08-01T19:45:26.965879+02:00",
-      "time": "17:41",
-      "artist": "Liquid Soul",
-      "title": "Crazy People (Victor Ruiz Remix)",
-      "uri": "spotify:track:3amcv0aAbe57YRevwUxjVw"
+      "timestamp": "2026-08-01T20:45:12.034387+02:00",
+      "time": "18:27",
+      "artist": "T-78",
+      "title": "Megator",
+      "uri": "spotify:track:7yyNaKHvH76G4tohz4cM7u"
+    },
+    {
+      "timestamp": "2026-08-01T20:45:12.575943+02:00",
+      "time": "18:38",
+      "artist": "Joyhauser",
+      "title": "C166W (Edit)",
+      "uri": "spotify:track:5VfNegTEmOF1ZxJTxsk9Oq"
+    },
+    {
+      "timestamp": "2026-08-01T20:45:13.287906+02:00",
+      "time": "18:42",
+      "artist": "Beico & Beico & Mt93",
+      "title": "Let There Be Dark",
+      "uri": "spotify:track:3dG1a8sEDHMLhIbZScZ2JM"
     }
   ],
   "skipped_tracks": [],

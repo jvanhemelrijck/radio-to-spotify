@@ -1,39 +1,38 @@
 {
-  "timestamp": "2026-08-01T19:45:22.021002+02:00",
+  "timestamp": "2026-08-01T20:45:07.650904+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T19:45:20.576732+02:00",
-      "artist": "DJ Jymmi",
-      "title": "DJ Jymmi in the mix 78.1",
+      "timestamp": "2026-08-01T20:45:06.606520+02:00",
+      "artist": "Steve.W",
+      "title": "Steve.W in the mix 101.1",
       "result": "fallback_match",
-      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
+      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
     },
     {
-      "timestamp": "2026-08-01T19:45:21.711069+02:00",
-      "artist": "DJ Jymmi",
-      "title": "DJ Jymmi in the mix 78.2",
-      "result": "fallback_match",
-      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
+      "timestamp": "2026-08-01T20:45:07.549094+02:00",
+      "artist": "Steve.W",
+      "title": "Steve.W in the mix 101.2",
+      "result": "no_match"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T19:45:20.876114+02:00",
-      "time": "17:00",
-      "artist": "DJ Jymmi",
-      "title": "DJ Jymmi in the mix 78.1",
-      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
-    },
-    {
-      "timestamp": "2026-08-01T19:45:21.920352+02:00",
-      "time": "17:30",
-      "artist": "DJ Jymmi",
-      "title": "DJ Jymmi in the mix 78.2",
-      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
+      "timestamp": "2026-08-01T20:45:06.882423+02:00",
+      "time": "18:00",
+      "artist": "Steve.W",
+      "title": "Steve.W in the mix 101.1",
+      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
     }
   ],
-  "skipped_tracks": [],
+  "skipped_tracks": [
+    {
+      "timestamp": "2026-08-01T20:45:07.549902+02:00",
+      "artist": "Steve.W",
+      "title": "Steve.W in the mix 101.2",
+      "reason": "spotify_not_found"
+    }
+  ],
   "errors": []
 }

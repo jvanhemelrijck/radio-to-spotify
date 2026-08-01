@@ -1,177 +1,121 @@
 {
-  "timestamp": "2026-08-01T19:45:13.647056+02:00",
+  "timestamp": "2026-08-01T20:44:57.412566+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T19:45:05.801705+02:00",
-      "artist": "Didier Sinclair",
-      "title": "Lovely Flight",
+      "timestamp": "2026-08-01T20:44:52.526424+02:00",
+      "artist": "Jengi",
+      "title": "Heaven",
       "result": "primary_match",
-      "uri": "spotify:track:3G2qVecYSy3EfDgRKhHNm6"
+      "uri": "spotify:track:3MhivhKf1CEfSFwD1ZwB5I"
     },
     {
-      "timestamp": "2026-08-01T19:45:06.483539+02:00",
-      "artist": "Disclosure",
-      "title": "Tondo",
+      "timestamp": "2026-08-01T20:44:53.286232+02:00",
+      "artist": "Digitalism",
+      "title": "Zdarlight",
       "result": "primary_match",
-      "uri": "spotify:track:0csz09qS2n8Jo7LogHKu7j"
+      "uri": "spotify:track:05JHQRBFjhTTH9DGDM8Iwy"
     },
     {
-      "timestamp": "2026-08-01T19:45:07.149661+02:00",
-      "artist": "Glass Animals",
-      "title": "Heat Waves (Sonny Fodera Remix)",
+      "timestamp": "2026-08-01T20:44:53.857041+02:00",
+      "artist": "ONE-T",
+      "title": "Waiting",
       "result": "primary_match",
-      "uri": "spotify:track:4yLtGWKbjiCKbmZkGA0z3m"
+      "uri": "spotify:track:7cnELvvwkipJ26iS3dtCrb"
     },
     {
-      "timestamp": "2026-08-01T19:45:07.725172+02:00",
-      "artist": "Maddkatt Courtship",
-      "title": "My Life Muzik",
+      "timestamp": "2026-08-01T20:44:54.470298+02:00",
+      "artist": "Nifra & 2 Unlimited",
+      "title": "Control Your Body (Hardwell Edit)",
       "result": "primary_match",
-      "uri": "spotify:track:3ewmYX7ZgsZ8BuitJxQfwo"
+      "uri": "spotify:track:3P5lcXWneuYWRtRFreb4Mv"
     },
     {
-      "timestamp": "2026-08-01T19:45:08.348026+02:00",
-      "artist": "Cassian & YOTTO & Da Hool",
-      "title": "Love Parade",
+      "timestamp": "2026-08-01T20:44:55.047925+02:00",
+      "artist": "Fabo",
+      "title": "Where I Stand",
       "result": "primary_match",
-      "uri": "spotify:track:6sx8YefY3PQgfY8TpVg34w"
+      "uri": "spotify:track:649LaABb6G29NNkge0lxzg"
     },
     {
-      "timestamp": "2026-08-01T19:45:08.954945+02:00",
-      "artist": "DJ Rolando",
-      "title": "Jaguar",
+      "timestamp": "2026-08-01T20:44:55.788824+02:00",
+      "artist": "Moloko",
+      "title": "Sing It Back",
       "result": "primary_match",
-      "uri": "spotify:track:3xxARypr8NdEMesYUHSsGK"
+      "uri": "spotify:track:0JAuefEn9V3NCNKb31IF0O"
     },
     {
-      "timestamp": "2026-08-01T19:45:09.619696+02:00",
-      "artist": "Daft Punk & Pharrell Williams",
-      "title": "Lose Yourself To Dance",
+      "timestamp": "2026-08-01T20:44:56.430511+02:00",
+      "artist": "Patrick Topping",
+      "title": "Forget",
       "result": "primary_match",
-      "uri": "spotify:track:5CMjjywI0eZMixPeqNd75R"
+      "uri": "spotify:track:7aBOeUzDz8JIhBYYgKZJih"
     },
     {
-      "timestamp": "2026-08-01T19:45:10.303743+02:00",
-      "artist": "Peggy Gou",
-      "title": "(It Goes Like) Nanana",
+      "timestamp": "2026-08-01T20:44:57.156814+02:00",
+      "artist": "Sono",
+      "title": "Keep Control",
       "result": "primary_match",
-      "uri": "spotify:track:5Hijdt7rmbj9fUJdXEs6Nz"
-    },
-    {
-      "timestamp": "2026-08-01T19:45:11.008232+02:00",
-      "artist": "Ben Delay",
-      "title": "No One",
-      "result": "primary_match",
-      "uri": "spotify:track:3KRTEm0X4nyzlD7IUkOoVw"
-    },
-    {
-      "timestamp": "2026-08-01T19:45:11.645053+02:00",
-      "artist": "Armand Van Helden",
-      "title": "My My My",
-      "result": "primary_match",
-      "uri": "spotify:track:653rxW1E7V52QWh6a7oIdS"
-    },
-    {
-      "timestamp": "2026-08-01T19:45:12.187121+02:00",
-      "artist": "Jamiroquai & Don Diablo",
-      "title": "Deeper Underground",
-      "result": "primary_match",
-      "uri": "spotify:track:4wfrI5vr5YpNY23VTcoXJS"
-    },
-    {
-      "timestamp": "2026-08-01T19:45:13.363930+02:00",
-      "artist": "Fisher",
-      "title": "Losing it (Dimitri Vegas & Like Mike remix)",
-      "result": "fallback_match",
-      "uri": "spotify:track:6ho0GyrWZN3mhi9zVRW7xi"
+      "uri": "spotify:track:2MKtM6VW4tlVf91tar3pPS"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T19:45:06.030425+02:00",
-      "time": "16:36",
-      "artist": "Didier Sinclair",
-      "title": "Lovely Flight",
-      "uri": "spotify:track:3G2qVecYSy3EfDgRKhHNm6"
+      "timestamp": "2026-08-01T20:44:52.696997+02:00",
+      "time": "17:45",
+      "artist": "Jengi",
+      "title": "Heaven",
+      "uri": "spotify:track:3MhivhKf1CEfSFwD1ZwB5I"
     },
     {
-      "timestamp": "2026-08-01T19:45:06.729758+02:00",
-      "time": "16:42",
-      "artist": "Disclosure",
-      "title": "Tondo",
-      "uri": "spotify:track:0csz09qS2n8Jo7LogHKu7j"
+      "timestamp": "2026-08-01T20:44:53.455700+02:00",
+      "time": "17:48",
+      "artist": "Digitalism",
+      "title": "Zdarlight",
+      "uri": "spotify:track:05JHQRBFjhTTH9DGDM8Iwy"
     },
     {
-      "timestamp": "2026-08-01T19:45:07.333666+02:00",
-      "time": "16:45",
-      "artist": "Glass Animals",
-      "title": "Heat Waves (Sonny Fodera Remix)",
-      "uri": "spotify:track:4yLtGWKbjiCKbmZkGA0z3m"
+      "timestamp": "2026-08-01T20:44:54.040099+02:00",
+      "time": "18:05",
+      "artist": "ONE-T",
+      "title": "Waiting",
+      "uri": "spotify:track:7cnELvvwkipJ26iS3dtCrb"
     },
     {
-      "timestamp": "2026-08-01T19:45:07.895968+02:00",
-      "time": "16:49",
-      "artist": "Maddkatt Courtship",
-      "title": "My Life Muzik",
-      "uri": "spotify:track:3ewmYX7ZgsZ8BuitJxQfwo"
+      "timestamp": "2026-08-01T20:44:54.684256+02:00",
+      "time": "18:11",
+      "artist": "Nifra & 2 Unlimited",
+      "title": "Control Your Body (Hardwell Edit)",
+      "uri": "spotify:track:3P5lcXWneuYWRtRFreb4Mv"
     },
     {
-      "timestamp": "2026-08-01T19:45:08.533561+02:00",
-      "time": "16:55",
-      "artist": "Cassian & YOTTO & Da Hool",
-      "title": "Love Parade",
-      "uri": "spotify:track:6sx8YefY3PQgfY8TpVg34w"
+      "timestamp": "2026-08-01T20:44:55.264156+02:00",
+      "time": "18:18",
+      "artist": "Fabo",
+      "title": "Where I Stand",
+      "uri": "spotify:track:649LaABb6G29NNkge0lxzg"
     },
     {
-      "timestamp": "2026-08-01T19:45:09.197391+02:00",
-      "time": "16:58",
-      "artist": "DJ Rolando",
-      "title": "Jaguar",
-      "uri": "spotify:track:3xxARypr8NdEMesYUHSsGK"
+      "timestamp": "2026-08-01T20:44:55.954753+02:00",
+      "time": "18:24",
+      "artist": "Moloko",
+      "title": "Sing It Back",
+      "uri": "spotify:track:0JAuefEn9V3NCNKb31IF0O"
     },
     {
-      "timestamp": "2026-08-01T19:45:09.852461+02:00",
-      "time": "17:07",
-      "artist": "Daft Punk & Pharrell Williams",
-      "title": "Lose Yourself To Dance",
-      "uri": "spotify:track:5CMjjywI0eZMixPeqNd75R"
+      "timestamp": "2026-08-01T20:44:56.757683+02:00",
+      "time": "18:35",
+      "artist": "Patrick Topping",
+      "title": "Forget",
+      "uri": "spotify:track:7aBOeUzDz8JIhBYYgKZJih"
     },
     {
-      "timestamp": "2026-08-01T19:45:10.552443+02:00",
-      "time": "17:12",
-      "artist": "Peggy Gou",
-      "title": "(It Goes Like) Nanana",
-      "uri": "spotify:track:5Hijdt7rmbj9fUJdXEs6Nz"
-    },
-    {
-      "timestamp": "2026-08-01T19:45:11.180104+02:00",
-      "time": "17:16",
-      "artist": "Ben Delay",
-      "title": "No One",
-      "uri": "spotify:track:3KRTEm0X4nyzlD7IUkOoVw"
-    },
-    {
-      "timestamp": "2026-08-01T19:45:11.811001+02:00",
-      "time": "17:24",
-      "artist": "Armand Van Helden",
-      "title": "My My My",
-      "uri": "spotify:track:653rxW1E7V52QWh6a7oIdS"
-    },
-    {
-      "timestamp": "2026-08-01T19:45:12.378479+02:00",
-      "time": "17:29",
-      "artist": "Jamiroquai & Don Diablo",
-      "title": "Deeper Underground",
-      "uri": "spotify:track:4wfrI5vr5YpNY23VTcoXJS"
-    },
-    {
-      "timestamp": "2026-08-01T19:45:13.545706+02:00",
-      "time": "17:33",
-      "artist": "Fisher",
-      "title": "Losing it (Dimitri Vegas & Like Mike remix)",
-      "uri": "spotify:track:6ho0GyrWZN3mhi9zVRW7xi"
+      "timestamp": "2026-08-01T20:44:57.311015+02:00",
+      "time": "18:38",
+      "artist": "Sono",
+      "title": "Keep Control",
+      "uri": "spotify:track:2MKtM6VW4tlVf91tar3pPS"
     }
   ],
   "skipped_tracks": [],
