@@ -1,117 +1,189 @@
 {
-  "timestamp": "2026-08-01T03:20:12.227593+02:00",
+  "timestamp": "2026-08-01T06:56:22.681244+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T03:20:09.481265+02:00",
-      "artist": "VanNood & OVY",
-      "title": "Sonar",
+      "timestamp": "2026-08-01T06:56:19.446573+02:00",
+      "artist": "Victor Ruiz",
+      "title": "Energy (Original Mix)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:20:09.807396+02:00",
+      "timestamp": "2026-08-01T06:56:19.670053+02:00",
+      "artist": "Inox Traxx",
+      "title": "Difference",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:56:19.894344+02:00",
+      "artist": "Dusty Kid",
+      "title": "Kollera",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:56:20.115564+02:00",
       "artist": "Spektre",
-      "title": "Carnival of Souls",
+      "title": "Gates of Dawn",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:20:10.158129+02:00",
-      "artist": "UMEK",
-      "title": "Vibrancy EP (Vibrancy (Original Mix))",
+      "timestamp": "2026-08-01T06:56:20.337732+02:00",
+      "artist": "Will Atkinson",
+      "title": "Big Bada Boom",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:20:10.484959+02:00",
-      "artist": "Gonzi",
-      "title": "Turn It Up",
+      "timestamp": "2026-08-01T06:56:20.561563+02:00",
+      "artist": "Amelie Lens",
+      "title": "Falling For You",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:20:10.806021+02:00",
-      "artist": "Belocca",
-      "title": "Chemical Substance",
+      "timestamp": "2026-08-01T06:56:20.788110+02:00",
+      "artist": "Enrico Sangiuliano",
+      "title": "Moon Rocks",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:20:11.125871+02:00",
-      "artist": "A.D.H.S.",
-      "title": "In The Dark",
+      "timestamp": "2026-08-01T06:56:21.015151+02:00",
+      "artist": "Joey Risdon",
+      "title": "Acid Kicks In",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:20:11.452235+02:00",
-      "artist": "Eats Everything",
-      "title": "Space Raiders (Charlotte De Witte Remix)",
+      "timestamp": "2026-08-01T06:56:21.239879+02:00",
+      "artist": "Popof & Space 92",
+      "title": "Insomnia (edit)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:20:11.795082+02:00",
-      "artist": "Balthazar & JackRock",
-      "title": "Synchronize Your Love",
+      "timestamp": "2026-08-01T06:56:21.463070+02:00",
+      "artist": "Amber Broos & Matt Guy",
+      "title": "Can't Contain Us (Edit)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:20:12.125181+02:00",
-      "artist": "CJ Bolland & The Advent",
-      "title": "Camargue 2019 (Enrico Sangiuliano Remix) [feat. Enrico Sangiuliano]",
+      "timestamp": "2026-08-01T06:56:21.684185+02:00",
+      "artist": "Gesaffelstein",
+      "title": "Control Movement",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:56:21.910701+02:00",
+      "artist": "VanNood & Noa van Volen",
+      "title": "Forbidden Planet (edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:56:22.132133+02:00",
+      "artist": "Svenson & Gielen, Nifra & Johan Gielen",
+      "title": "The Beauty of Silence",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:56:22.357154+02:00",
+      "artist": "HYBRD & Alan Fitzpatrick & Theo Nasa",
+      "title": "This Is HYBRD",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:56:22.578971+02:00",
+      "artist": "Ignacio Arfeli & Tommahawk",
+      "title": "The Unknown (edit)",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T03:20:09.482525+02:00",
-      "artist": "VanNood & OVY",
-      "title": "Sonar",
+      "timestamp": "2026-08-01T06:56:19.447407+02:00",
+      "artist": "Victor Ruiz",
+      "title": "Energy (Original Mix)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:20:09.808707+02:00",
+      "timestamp": "2026-08-01T06:56:19.670916+02:00",
+      "artist": "Inox Traxx",
+      "title": "Difference",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:56:19.895089+02:00",
+      "artist": "Dusty Kid",
+      "title": "Kollera",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:56:20.116370+02:00",
       "artist": "Spektre",
-      "title": "Carnival of Souls",
+      "title": "Gates of Dawn",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:20:10.159402+02:00",
-      "artist": "UMEK",
-      "title": "Vibrancy EP (Vibrancy (Original Mix))",
+      "timestamp": "2026-08-01T06:56:20.338600+02:00",
+      "artist": "Will Atkinson",
+      "title": "Big Bada Boom",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:20:10.486082+02:00",
-      "artist": "Gonzi",
-      "title": "Turn It Up",
+      "timestamp": "2026-08-01T06:56:20.562273+02:00",
+      "artist": "Amelie Lens",
+      "title": "Falling For You",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:20:10.807171+02:00",
-      "artist": "Belocca",
-      "title": "Chemical Substance",
+      "timestamp": "2026-08-01T06:56:20.788874+02:00",
+      "artist": "Enrico Sangiuliano",
+      "title": "Moon Rocks",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:20:11.127021+02:00",
-      "artist": "A.D.H.S.",
-      "title": "In The Dark",
+      "timestamp": "2026-08-01T06:56:21.015937+02:00",
+      "artist": "Joey Risdon",
+      "title": "Acid Kicks In",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:20:11.453443+02:00",
-      "artist": "Eats Everything",
-      "title": "Space Raiders (Charlotte De Witte Remix)",
+      "timestamp": "2026-08-01T06:56:21.240643+02:00",
+      "artist": "Popof & Space 92",
+      "title": "Insomnia (edit)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:20:11.796344+02:00",
-      "artist": "Balthazar & JackRock",
-      "title": "Synchronize Your Love",
+      "timestamp": "2026-08-01T06:56:21.463746+02:00",
+      "artist": "Amber Broos & Matt Guy",
+      "title": "Can't Contain Us (Edit)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:20:12.126423+02:00",
-      "artist": "CJ Bolland & The Advent",
-      "title": "Camargue 2019 (Enrico Sangiuliano Remix) [feat. Enrico Sangiuliano]",
+      "timestamp": "2026-08-01T06:56:21.684976+02:00",
+      "artist": "Gesaffelstein",
+      "title": "Control Movement",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:56:21.911508+02:00",
+      "artist": "VanNood & Noa van Volen",
+      "title": "Forbidden Planet (edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:56:22.132933+02:00",
+      "artist": "Svenson & Gielen, Nifra & Johan Gielen",
+      "title": "The Beauty of Silence",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:56:22.357976+02:00",
+      "artist": "HYBRD & Alan Fitzpatrick & Theo Nasa",
+      "title": "This Is HYBRD",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:56:22.579714+02:00",
+      "artist": "Ignacio Arfeli & Tommahawk",
+      "title": "The Unknown (edit)",
       "reason": "spotify_not_found"
     }
   ],

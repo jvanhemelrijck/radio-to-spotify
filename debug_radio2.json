@@ -1,412 +1,658 @@
 {
-  "timestamp": "2026-08-01T03:19:35.318748+02:00",
+  "timestamp": "2026-08-01T06:55:30.734099+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-08-01T03:19:28.026993+02:00",
-      "artist": "Tears For Fears",
-      "title": "Everybody Wants To Rule The World",
-      "time": "02:02"
+      "timestamp": "2026-08-01T06:55:21.808738+02:00",
+      "artist": "The Bee Gees",
+      "title": "Jive Talking",
+      "time": "03:29"
     },
     {
-      "timestamp": "2026-08-01T03:19:28.027182+02:00",
-      "artist": "Snow Patrol",
-      "title": "Chasing Cars",
-      "time": "02:26"
+      "timestamp": "2026-08-01T06:55:21.808754+02:00",
+      "artist": "Toontje Lager",
+      "title": "Stiekem Gedanst",
+      "time": "03:32"
     },
     {
-      "timestamp": "2026-08-01T03:19:28.027187+02:00",
+      "timestamp": "2026-08-01T06:55:21.808758+02:00",
+      "artist": "Alex Warren",
+      "title": "Passenger",
+      "time": "03:36"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.808886+02:00",
+      "artist": "Niels Destadsbader",
+      "title": "Vuur En Vlam",
+      "time": "04:07"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.808891+02:00",
+      "artist": "Robert Palmer & Ub40",
+      "title": "I'll Be Your Baby Tonight",
+      "time": "04:10"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.808894+02:00",
+      "artist": "K3",
+      "title": "Frans Liedje",
+      "time": "04:14"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.808901+02:00",
+      "artist": "Onerepublic",
+      "title": "I Ain't Worried",
+      "time": "04:17"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.808910+02:00",
+      "artist": "Pommelien Thijs",
+      "title": "Ongewoon",
+      "time": "04:49"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.808913+02:00",
+      "artist": "Olivia Dean",
+      "title": "Man I Need",
+      "time": "04:51"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.808916+02:00",
+      "artist": "Sam Cooke",
+      "title": "Wonderful World",
+      "time": "04:55"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.808927+02:00",
+      "artist": "Raymond Van Het Groenewoud",
+      "title": "Liefde Voor Muziek",
+      "time": "05:25"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.808930+02:00",
+      "artist": "Cameron Whitcomb",
+      "title": "Kingdom Of Fear",
+      "time": "05:29"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.808932+02:00",
+      "artist": "Johan Verminnen",
+      "title": "Ik Voel Me Goed",
+      "time": "05:31"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.808934+02:00",
+      "artist": "Britney Spears",
+      "title": "Oops!...i Did It Again",
+      "time": "05:35"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.808940+02:00",
+      "artist": "Will Tura",
+      "title": "Hopeloos",
+      "time": "05:54"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.808942+02:00",
+      "artist": "Blondie",
+      "title": "Maria",
+      "time": "05:58"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.808944+02:00",
+      "artist": "Ce Ce Peniston",
+      "title": "Finally",
+      "time": "06:03"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.808946+02:00",
+      "artist": "Dana Winner",
+      "title": "De Stilte Van De Stad",
+      "time": "06:06"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.808949+02:00",
+      "artist": "Stan Van Samang",
+      "title": "Hot Shot",
+      "time": "06:11"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.808951+02:00",
+      "artist": "Daryl Hall & John Oates",
+      "title": "Maneater",
+      "time": "06:14"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.809026+02:00",
+      "artist": "Will Tura",
+      "title": "Hopeloos",
+      "time": "05:54"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.809031+02:00",
+      "artist": "Blondie",
+      "title": "Maria",
+      "time": "05:58"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.809035+02:00",
+      "artist": "Ce Ce Peniston",
+      "title": "Finally",
+      "time": "06:03"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.809039+02:00",
+      "artist": "Dana Winner",
+      "title": "De Stilte Van De Stad",
+      "time": "06:06"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.809043+02:00",
+      "artist": "Stan Van Samang",
+      "title": "Hot Shot",
+      "time": "06:11"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.809046+02:00",
+      "artist": "Daryl Hall & John Oates",
+      "title": "Maneater",
+      "time": "06:14"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.809050+02:00",
+      "artist": "Shania Twain",
+      "title": "Man! I Feel Like A Woman!",
+      "time": "06:20"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.809053+02:00",
+      "artist": "Belle Perez",
+      "title": "Ave Maria",
+      "time": "06:23"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.809057+02:00",
+      "artist": "Pommelien Thijs",
+      "title": "Ik Moet Gaan",
+      "time": "06:27"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.809060+02:00",
+      "artist": "David Bowie",
+      "title": "China Girl",
+      "time": "06:31"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.809063+02:00",
+      "artist": "Mathias Mesmans",
+      "title": "Eb & Vloed",
+      "time": "06:36"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:21.809066+02:00",
       "artist": "Rob De Nijs",
-      "title": "Zondag",
-      "time": "02:30"
+      "title": "Hou Me Vast",
+      "time": "06:39"
     },
     {
-      "timestamp": "2026-08-01T03:19:28.027190+02:00",
-      "artist": "Tommy Cash",
-      "title": "Espresso Macchiato",
-      "time": "02:33"
+      "timestamp": "2026-08-01T06:55:21.809069+02:00",
+      "artist": "The Beach Boys",
+      "title": "Good Vibrations",
+      "time": "06:47"
     },
     {
-      "timestamp": "2026-08-01T03:19:28.027192+02:00",
-      "artist": "Shakira X Burna Boy",
-      "title": "Dai Dai",
-      "time": "02:36"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027195+02:00",
-      "artist": "Isabelle A",
-      "title": "Blank Of Zwart",
-      "time": "02:39"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027197+02:00",
-      "artist": "Paul Simon",
-      "title": "You Can Call Me Al",
-      "time": "02:43"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027200+02:00",
-      "artist": "Bazart",
-      "title": "Begin Opnieuw",
-      "time": "02:48"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027270+02:00",
-      "artist": "Snow Patrol",
-      "title": "Chasing Cars",
-      "time": "02:26"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027277+02:00",
-      "artist": "Rob De Nijs",
-      "title": "Zondag",
-      "time": "02:30"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027282+02:00",
-      "artist": "Tommy Cash",
-      "title": "Espresso Macchiato",
-      "time": "02:33"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027286+02:00",
-      "artist": "Shakira X Burna Boy",
-      "title": "Dai Dai",
-      "time": "02:36"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027321+02:00",
-      "artist": "Isabelle A",
-      "title": "Blank Of Zwart",
-      "time": "02:39"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027326+02:00",
-      "artist": "Paul Simon",
-      "title": "You Can Call Me Al",
-      "time": "02:43"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027330+02:00",
-      "artist": "Bazart",
-      "title": "Begin Opnieuw",
-      "time": "02:48"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027334+02:00",
-      "artist": "Bas Serra",
-      "title": "All Because Of You",
-      "time": "02:51"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027338+02:00",
-      "artist": "Supertramp",
-      "title": "Give A Little Bit",
-      "time": "02:54"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027342+02:00",
-      "artist": "Jean Michel Jarre",
-      "title": "Equinoxe Part 5",
-      "time": "02:58"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027348+02:00",
-      "artist": "Earth Wind & Fire",
-      "title": "September",
-      "time": "03:03"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027353+02:00",
-      "artist": "Maksim & Babet",
-      "title": "Hoe Dan Ook",
-      "time": "03:06"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027358+02:00",
-      "artist": "Bart Peeters",
-      "title": "Zwemmen In De Zee",
-      "time": "03:09"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027362+02:00",
-      "artist": "Wham!",
-      "title": "Club Tropicana",
-      "time": "03:12"
-    },
-    {
-      "timestamp": "2026-08-01T03:19:28.027366+02:00",
-      "artist": "Sam Gooris",
-      "title": "Rak!!",
-      "time": "03:16"
+      "timestamp": "2026-08-01T06:55:21.809072+02:00",
+      "artist": "Laura Tesoro",
+      "title": "Plastic Paradise",
+      "time": "06:51"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T03:19:28.400585+02:00",
-      "artist": "Snow Patrol",
-      "title": "Chasing Cars",
+      "timestamp": "2026-08-01T06:55:22.463216+02:00",
+      "artist": "Will Tura",
+      "title": "Hopeloos",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:28.727204+02:00",
-      "artist": "Rob De Nijs",
-      "title": "Zondag",
+      "timestamp": "2026-08-01T06:55:22.684766+02:00",
+      "artist": "Daryl Hall & John Oates",
+      "title": "Maneater",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:29.043415+02:00",
-      "artist": "Tommy Cash",
-      "title": "Espresso Macchiato",
+      "timestamp": "2026-08-01T06:55:22.908689+02:00",
+      "artist": "Shania Twain",
+      "title": "Man! I Feel Like A Woman!",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:29.357242+02:00",
-      "artist": "Isabelle A",
-      "title": "Blank Of Zwart",
+      "timestamp": "2026-08-01T06:55:23.137066+02:00",
+      "artist": "Belle Perez",
+      "title": "Ave Maria",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:29.684766+02:00",
-      "artist": "Paul Simon",
-      "title": "You Can Call Me Al",
+      "timestamp": "2026-08-01T06:55:23.361156+02:00",
+      "artist": "Pommelien Thijs",
+      "title": "Ik Moet Gaan",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:29.999388+02:00",
+      "timestamp": "2026-08-01T06:55:23.590621+02:00",
+      "artist": "David Bowie",
+      "title": "China Girl",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:23.810561+02:00",
+      "artist": "The Beach Boys",
+      "title": "Good Vibrations",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:24.040783+02:00",
       "artist": "Supertramp",
       "title": "Give A Little Bit",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:30.318936+02:00",
+      "timestamp": "2026-08-01T06:55:24.264786+02:00",
       "artist": "Jean Michel Jarre",
       "title": "Equinoxe Part 5",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:30.647652+02:00",
+      "timestamp": "2026-08-01T06:55:24.491993+02:00",
       "artist": "Earth Wind & Fire",
       "title": "September",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:30.997257+02:00",
+      "timestamp": "2026-08-01T06:55:24.733417+02:00",
       "artist": "Wham!",
       "title": "Club Tropicana",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:31.313656+02:00",
-      "artist": "Robbie Williams",
-      "title": "She's The One",
+      "timestamp": "2026-08-01T06:55:24.958292+02:00",
+      "artist": "Berre",
+      "title": "Arrow",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:31.649653+02:00",
-      "artist": "Toast",
-      "title": "Ik Schreeuw Het Van De Daken",
+      "timestamp": "2026-08-01T06:55:25.181045+02:00",
+      "artist": "Yasmine",
+      "title": "Ik Was Zo Graag Bij Jou Gebleven",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:31.967030+02:00",
-      "artist": "Queen",
-      "title": "Somebody To Love",
+      "timestamp": "2026-08-01T06:55:25.408117+02:00",
+      "artist": "The Bee Gees",
+      "title": "Jive Talking",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:32.303076+02:00",
-      "artist": "De Kreuners",
-      "title": "Nee Oh Nee",
+      "timestamp": "2026-08-01T06:55:25.632336+02:00",
+      "artist": "Toontje Lager",
+      "title": "Stiekem Gedanst",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:32.625647+02:00",
-      "artist": "Irene Cara",
-      "title": "Flashdance...what A Feeling",
+      "timestamp": "2026-08-01T06:55:25.855045+02:00",
+      "artist": "Abc",
+      "title": "When Smokey Sings",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:32.962616+02:00",
-      "artist": "Mama's Jasje",
-      "title": "Het Is Over",
+      "timestamp": "2026-08-01T06:55:26.084697+02:00",
+      "artist": "De Mens",
+      "title": "Irene",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:33.291110+02:00",
-      "artist": "Christina Aguilera & Missy Elliott",
-      "title": "Car Wash",
+      "timestamp": "2026-08-01T06:55:26.305029+02:00",
+      "artist": "Simple Minds",
+      "title": "Don't You (forget About Me)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:33.609695+02:00",
-      "artist": "Duane Eddy",
-      "title": "Because They're Young",
+      "timestamp": "2026-08-01T06:55:26.532484+02:00",
+      "artist": "Spandau Ballet",
+      "title": "Only When You Leave",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:33.923458+02:00",
-      "artist": "Tears For Fears",
-      "title": "Everybody Wants To Rule The World",
+      "timestamp": "2026-08-01T06:55:26.782740+02:00",
+      "artist": "Robert Palmer & Ub40",
+      "title": "I'll Be Your Baby Tonight",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:34.258562+02:00",
-      "artist": "Des'ree",
-      "title": "Life",
+      "timestamp": "2026-08-01T06:55:27.025631+02:00",
+      "artist": "K3",
+      "title": "Frans Liedje",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:34.574458+02:00",
-      "artist": "Wim Soutaer",
-      "title": "Zonder Woorden",
+      "timestamp": "2026-08-01T06:55:27.245634+02:00",
+      "artist": "Onerepublic",
+      "title": "I Ain't Worried",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:34.894838+02:00",
-      "artist": "Sam Bettens",
-      "title": "5000 Miles",
+      "timestamp": "2026-08-01T06:55:27.470246+02:00",
+      "artist": "Belinda Carlisle",
+      "title": "Circle In The Sand",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T03:19:35.215121+02:00",
-      "artist": "Pet Shop Boys",
-      "title": "Suburbia",
+      "timestamp": "2026-08-01T06:55:27.692610+02:00",
+      "artist": "Kylie Minogue",
+      "title": "Padam Padam",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:27.914330+02:00",
+      "artist": "Bruce Springsteen",
+      "title": "The River",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:28.154407+02:00",
+      "artist": "Sam Cooke",
+      "title": "Wonderful World",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:28.381050+02:00",
+      "artist": "Leopold 3",
+      "title": "Zomernacht",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:28.604924+02:00",
+      "artist": "Hanson",
+      "title": "Mmmbop",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:28.833691+02:00",
+      "artist": "Glenn Frey",
+      "title": "The Heat Is On",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:29.066451+02:00",
+      "artist": "Marco Borsato",
+      "title": "Rood",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:29.295589+02:00",
+      "artist": "Eddy Grant",
+      "title": "I Don't Wanna Dance",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:29.517430+02:00",
+      "artist": "Raymond Van Het Groenewoud",
+      "title": "Liefde Voor Muziek",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:29.742851+02:00",
+      "artist": "Johan Verminnen",
+      "title": "Ik Voel Me Goed",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:29.964080+02:00",
+      "artist": "Britney Spears",
+      "title": "Oops!...i Did It Again",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:30.186225+02:00",
+      "artist": "Eurythmics",
+      "title": "Here Comes The Rain Again",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:30.408103+02:00",
+      "artist": "Andrew Gold",
+      "title": "Lonely Boy",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:30.631041+02:00",
+      "artist": "Clouseau",
+      "title": "Vage Herinnering",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T03:19:28.401677+02:00",
-      "artist": "Snow Patrol",
-      "title": "Chasing Cars",
+      "timestamp": "2026-08-01T06:55:22.464179+02:00",
+      "artist": "Will Tura",
+      "title": "Hopeloos",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:28.728377+02:00",
-      "artist": "Rob De Nijs",
-      "title": "Zondag",
+      "timestamp": "2026-08-01T06:55:22.685631+02:00",
+      "artist": "Daryl Hall & John Oates",
+      "title": "Maneater",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:29.044524+02:00",
-      "artist": "Tommy Cash",
-      "title": "Espresso Macchiato",
+      "timestamp": "2026-08-01T06:55:22.909790+02:00",
+      "artist": "Shania Twain",
+      "title": "Man! I Feel Like A Woman!",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:29.358432+02:00",
-      "artist": "Isabelle A",
-      "title": "Blank Of Zwart",
+      "timestamp": "2026-08-01T06:55:23.138058+02:00",
+      "artist": "Belle Perez",
+      "title": "Ave Maria",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:29.685885+02:00",
-      "artist": "Paul Simon",
-      "title": "You Can Call Me Al",
+      "timestamp": "2026-08-01T06:55:23.362179+02:00",
+      "artist": "Pommelien Thijs",
+      "title": "Ik Moet Gaan",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:30.000533+02:00",
+      "timestamp": "2026-08-01T06:55:23.591621+02:00",
+      "artist": "David Bowie",
+      "title": "China Girl",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:23.811549+02:00",
+      "artist": "The Beach Boys",
+      "title": "Good Vibrations",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:24.041883+02:00",
       "artist": "Supertramp",
       "title": "Give A Little Bit",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:30.320052+02:00",
+      "timestamp": "2026-08-01T06:55:24.265785+02:00",
       "artist": "Jean Michel Jarre",
       "title": "Equinoxe Part 5",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:30.648731+02:00",
+      "timestamp": "2026-08-01T06:55:24.492840+02:00",
       "artist": "Earth Wind & Fire",
       "title": "September",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:30.998468+02:00",
+      "timestamp": "2026-08-01T06:55:24.734312+02:00",
       "artist": "Wham!",
       "title": "Club Tropicana",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:31.314952+02:00",
-      "artist": "Robbie Williams",
-      "title": "She's The One",
+      "timestamp": "2026-08-01T06:55:24.959202+02:00",
+      "artist": "Berre",
+      "title": "Arrow",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:31.650951+02:00",
-      "artist": "Toast",
-      "title": "Ik Schreeuw Het Van De Daken",
+      "timestamp": "2026-08-01T06:55:25.182032+02:00",
+      "artist": "Yasmine",
+      "title": "Ik Was Zo Graag Bij Jou Gebleven",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:31.968123+02:00",
-      "artist": "Queen",
-      "title": "Somebody To Love",
+      "timestamp": "2026-08-01T06:55:25.408879+02:00",
+      "artist": "The Bee Gees",
+      "title": "Jive Talking",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:32.304404+02:00",
-      "artist": "De Kreuners",
-      "title": "Nee Oh Nee",
+      "timestamp": "2026-08-01T06:55:25.633245+02:00",
+      "artist": "Toontje Lager",
+      "title": "Stiekem Gedanst",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:32.626611+02:00",
-      "artist": "Irene Cara",
-      "title": "Flashdance...what A Feeling",
+      "timestamp": "2026-08-01T06:55:25.855700+02:00",
+      "artist": "Abc",
+      "title": "When Smokey Sings",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:32.963747+02:00",
-      "artist": "Mama's Jasje",
-      "title": "Het Is Over",
+      "timestamp": "2026-08-01T06:55:26.085541+02:00",
+      "artist": "De Mens",
+      "title": "Irene",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:33.292160+02:00",
-      "artist": "Christina Aguilera & Missy Elliott",
-      "title": "Car Wash",
+      "timestamp": "2026-08-01T06:55:26.305853+02:00",
+      "artist": "Simple Minds",
+      "title": "Don't You (forget About Me)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:33.610964+02:00",
-      "artist": "Duane Eddy",
-      "title": "Because They're Young",
+      "timestamp": "2026-08-01T06:55:26.533498+02:00",
+      "artist": "Spandau Ballet",
+      "title": "Only When You Leave",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:33.924527+02:00",
-      "artist": "Tears For Fears",
-      "title": "Everybody Wants To Rule The World",
+      "timestamp": "2026-08-01T06:55:26.783451+02:00",
+      "artist": "Robert Palmer & Ub40",
+      "title": "I'll Be Your Baby Tonight",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:34.259681+02:00",
-      "artist": "Des'ree",
-      "title": "Life",
+      "timestamp": "2026-08-01T06:55:27.026463+02:00",
+      "artist": "K3",
+      "title": "Frans Liedje",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:34.575592+02:00",
-      "artist": "Wim Soutaer",
-      "title": "Zonder Woorden",
+      "timestamp": "2026-08-01T06:55:27.246407+02:00",
+      "artist": "Onerepublic",
+      "title": "I Ain't Worried",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:34.896145+02:00",
-      "artist": "Sam Bettens",
-      "title": "5000 Miles",
+      "timestamp": "2026-08-01T06:55:27.471177+02:00",
+      "artist": "Belinda Carlisle",
+      "title": "Circle In The Sand",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T03:19:35.216496+02:00",
-      "artist": "Pet Shop Boys",
-      "title": "Suburbia",
+      "timestamp": "2026-08-01T06:55:27.693522+02:00",
+      "artist": "Kylie Minogue",
+      "title": "Padam Padam",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:27.915231+02:00",
+      "artist": "Bruce Springsteen",
+      "title": "The River",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:28.155356+02:00",
+      "artist": "Sam Cooke",
+      "title": "Wonderful World",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:28.381872+02:00",
+      "artist": "Leopold 3",
+      "title": "Zomernacht",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:28.605769+02:00",
+      "artist": "Hanson",
+      "title": "Mmmbop",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:28.834795+02:00",
+      "artist": "Glenn Frey",
+      "title": "The Heat Is On",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:29.067300+02:00",
+      "artist": "Marco Borsato",
+      "title": "Rood",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:29.296483+02:00",
+      "artist": "Eddy Grant",
+      "title": "I Don't Wanna Dance",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:29.518413+02:00",
+      "artist": "Raymond Van Het Groenewoud",
+      "title": "Liefde Voor Muziek",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:29.743632+02:00",
+      "artist": "Johan Verminnen",
+      "title": "Ik Voel Me Goed",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:29.964986+02:00",
+      "artist": "Britney Spears",
+      "title": "Oops!...i Did It Again",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:30.187203+02:00",
+      "artist": "Eurythmics",
+      "title": "Here Comes The Rain Again",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:30.408944+02:00",
+      "artist": "Andrew Gold",
+      "title": "Lonely Boy",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T06:55:30.631975+02:00",
+      "artist": "Clouseau",
+      "title": "Vage Herinnering",
       "reason": "spotify_not_found"
     }
   ],
