@@ -1,577 +1,448 @@
 {
-  "timestamp": "2026-08-01T09:30:22.584199+02:00",
+  "timestamp": "2026-08-01T11:34:31.065638+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-08-01T09:30:12.010044+02:00",
-      "artist": "The Offspring",
-      "title": "Self Esteem",
-      "time": "07:03"
+      "timestamp": "2026-08-01T11:34:26.199414+02:00",
+      "artist": "Technotronic",
+      "title": "Pump Up The Jam",
+      "time": "09:39"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010058+02:00",
-      "artist": "Diana Ross",
-      "title": "I'm Coming Out",
-      "time": "07:07"
+      "timestamp": "2026-08-01T11:34:26.199432+02:00",
+      "artist": "Xzibit & Dr. Dre",
+      "title": "X",
+      "time": "09:44"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010062+02:00",
-      "artist": "Novastar",
-      "title": "The Best Is Yet To Come",
-      "time": "07:12"
+      "timestamp": "2026-08-01T11:34:26.199436+02:00",
+      "artist": "Joy Division",
+      "title": "Love Will Tear Us Apart",
+      "time": "09:48"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010064+02:00",
-      "artist": "Faith No More",
-      "title": "Midlife Crisis",
-      "time": "07:16"
+      "timestamp": "2026-08-01T11:34:26.199439+02:00",
+      "artist": "Deus",
+      "title": "Suds And Soda",
+      "time": "09:54"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010067+02:00",
-      "artist": "Inner City",
-      "title": "Good Life",
-      "time": "07:21"
+      "timestamp": "2026-08-01T11:34:26.199442+02:00",
+      "artist": "Olivia Dean",
+      "title": "Baby Steps",
+      "time": "10:03"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010231+02:00",
-      "artist": "Beastie Boys",
-      "title": "Sabotage",
-      "time": "07:43"
+      "timestamp": "2026-08-01T11:34:26.199623+02:00",
+      "artist": "Muse",
+      "title": "Cryogen",
+      "time": "10:22"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010234+02:00",
-      "artist": "Red Hot Chili Peppers",
-      "title": "Californication",
-      "time": "07:45"
+      "timestamp": "2026-08-01T11:34:26.199628+02:00",
+      "artist": "Sylvie Kreusch & Roméo Elvis",
+      "title": "Kiss The Grass (allez Allez)",
+      "time": "10:27"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010238+02:00",
-      "artist": "Aerosmith",
-      "title": "Dream On",
-      "time": "07:51"
+      "timestamp": "2026-08-01T11:34:26.199632+02:00",
+      "artist": "Matt Berninger",
+      "title": "Martini Me Fatso",
+      "time": "10:30"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010241+02:00",
-      "artist": "Snow Patrol",
-      "title": "Shut Your Eyes",
-      "time": "07:55"
+      "timestamp": "2026-08-01T11:34:26.199636+02:00",
+      "artist": "Oscar And The Wolf & S10",
+      "title": "Safe And Sound",
+      "time": "10:36"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010248+02:00",
-      "artist": "The Clash",
-      "title": "Rock The Casbah",
-      "time": "08:10"
+      "timestamp": "2026-08-01T11:34:26.199639+02:00",
+      "artist": "Wet Leg",
+      "title": "Mangetout",
+      "time": "10:39"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010250+02:00",
-      "artist": "Madonna",
-      "title": "Like A Prayer",
-      "time": "08:13"
+      "timestamp": "2026-08-01T11:34:26.199647+02:00",
+      "artist": "Balu Brigada",
+      "title": "So Cold",
+      "time": "10:44"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010253+02:00",
-      "artist": "Channel Zero",
-      "title": "Help",
-      "time": "08:20"
+      "timestamp": "2026-08-01T11:34:26.199650+02:00",
+      "artist": "Triggerfinger",
+      "title": "Through The Beam",
+      "time": "10:47"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010255+02:00",
-      "artist": "Linkin Park",
-      "title": "In The End (live)",
-      "time": "08:28"
+      "timestamp": "2026-08-01T11:34:26.199653+02:00",
+      "artist": "Angèle",
+      "title": "Dis-le",
+      "time": "10:50"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010257+02:00",
-      "artist": "Outkast",
-      "title": "Hey Ya!",
-      "time": "08:31"
+      "timestamp": "2026-08-01T11:34:26.199655+02:00",
+      "artist": "Keo",
+      "title": "That's Me",
+      "time": "10:53"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010260+02:00",
-      "artist": "Axelle Red",
-      "title": "Sensualité",
-      "time": "08:36"
+      "timestamp": "2026-08-01T11:34:26.199658+02:00",
+      "artist": "Bazart Feat Sef & Faisal",
+      "title": "Ooit Komt Er Een Dag",
+      "time": "10:54"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010262+02:00",
-      "artist": "Bryan Adams",
-      "title": "Run To You",
-      "time": "08:39"
+      "timestamp": "2026-08-01T11:34:26.199660+02:00",
+      "artist": "Alice Mae",
+      "title": "In A Flash",
+      "time": "11:03"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010265+02:00",
-      "artist": "Rage Against The Machine",
-      "title": "Killing In The Name",
-      "time": "08:43"
+      "timestamp": "2026-08-01T11:34:26.199662+02:00",
+      "artist": "Bleech 9:3",
+      "title": "Ceiling",
+      "time": "11:07"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010627+02:00",
-      "artist": "The Clash",
-      "title": "Rock The Casbah",
-      "time": "08:10"
+      "timestamp": "2026-08-01T11:34:26.199664+02:00",
+      "artist": "Gener8ion & Yung Lean",
+      "title": "Storm Ii",
+      "time": "11:10"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010637+02:00",
-      "artist": "Madonna",
-      "title": "Like A Prayer",
-      "time": "08:13"
+      "timestamp": "2026-08-01T11:34:26.199667+02:00",
+      "artist": "Slayyyter",
+      "title": "Dance...",
+      "time": "11:13"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010642+02:00",
-      "artist": "Channel Zero",
-      "title": "Help",
-      "time": "08:20"
+      "timestamp": "2026-08-01T11:34:26.199751+02:00",
+      "artist": "Balu Brigada",
+      "title": "So Cold",
+      "time": "10:44"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010646+02:00",
-      "artist": "Linkin Park",
-      "title": "In The End (live)",
-      "time": "08:28"
+      "timestamp": "2026-08-01T11:34:26.199758+02:00",
+      "artist": "Triggerfinger",
+      "title": "Through The Beam",
+      "time": "10:47"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010651+02:00",
-      "artist": "Outkast",
-      "title": "Hey Ya!",
-      "time": "08:31"
+      "timestamp": "2026-08-01T11:34:26.199763+02:00",
+      "artist": "Angèle",
+      "title": "Dis-le",
+      "time": "10:50"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010656+02:00",
-      "artist": "Axelle Red",
-      "title": "Sensualité",
-      "time": "08:36"
+      "timestamp": "2026-08-01T11:34:26.199767+02:00",
+      "artist": "Keo",
+      "title": "That's Me",
+      "time": "10:53"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010660+02:00",
-      "artist": "Bryan Adams",
-      "title": "Run To You",
-      "time": "08:39"
+      "timestamp": "2026-08-01T11:34:26.199771+02:00",
+      "artist": "Bazart Feat Sef & Faisal",
+      "title": "Ooit Komt Er Een Dag",
+      "time": "10:54"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010664+02:00",
-      "artist": "Rage Against The Machine",
-      "title": "Killing In The Name",
-      "time": "08:43"
+      "timestamp": "2026-08-01T11:34:26.199775+02:00",
+      "artist": "Alice Mae",
+      "title": "In A Flash",
+      "time": "11:03"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010669+02:00",
-      "artist": "Soulwax & Lipps Inc.",
-      "title": "Ny Lipps",
-      "time": "08:50"
+      "timestamp": "2026-08-01T11:34:26.199780+02:00",
+      "artist": "Bleech 9:3",
+      "title": "Ceiling",
+      "time": "11:07"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010673+02:00",
-      "artist": "Rem",
-      "title": "Everybody Hurts",
-      "time": "08:54"
+      "timestamp": "2026-08-01T11:34:26.199784+02:00",
+      "artist": "Gener8ion & Yung Lean",
+      "title": "Storm Ii",
+      "time": "11:10"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010678+02:00",
-      "artist": "The Buggles",
-      "title": "Video Killed The Radio Star",
-      "time": "09:03"
+      "timestamp": "2026-08-01T11:34:26.199787+02:00",
+      "artist": "Slayyyter",
+      "title": "Dance...",
+      "time": "11:13"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010682+02:00",
-      "artist": "Dire Straits",
-      "title": "Money For Nothing",
-      "time": "09:09"
+      "timestamp": "2026-08-01T11:34:26.199791+02:00",
+      "artist": "Tove Lo Feat Stromae",
+      "title": "Des Fleurs",
+      "time": "11:17"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010686+02:00",
-      "artist": "Britney Spears",
-      "title": "I'm A Slave 4 U",
-      "time": "09:12"
+      "timestamp": "2026-08-01T11:34:26.199795+02:00",
+      "artist": "The Beaches",
+      "title": "Edge Of The Earth",
+      "time": "11:22"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010690+02:00",
-      "artist": "Suede",
-      "title": "Animal Nitrate",
-      "time": "09:18"
+      "timestamp": "2026-08-01T11:34:26.199798+02:00",
+      "artist": "Sombr",
+      "title": "My Body Isn't Ready",
+      "time": "11:24"
     },
     {
-      "timestamp": "2026-08-01T09:30:12.010694+02:00",
-      "artist": "Michael Jackson",
-      "title": "Billie Jean",
-      "time": "09:22"
+      "timestamp": "2026-08-01T11:34:26.199801+02:00",
+      "artist": "Yong Yello",
+      "title": "Koppigaard",
+      "time": "11:28"
+    },
+    {
+      "timestamp": "2026-08-01T11:34:26.199805+02:00",
+      "artist": "Olivia Rodrigo & Robert Smith",
+      "title": "What's Wrong With Me",
+      "time": "11:31"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T09:30:12.872006+02:00",
-      "artist": "The Clash",
-      "title": "Rock The Casbah",
-      "result": "primary_match",
-      "uri": "spotify:track:56KqaFSGTb7ifpt16t5Y1N"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:13.403415+02:00",
-      "artist": "Madonna",
-      "title": "Like A Prayer",
+      "timestamp": "2026-08-01T11:34:26.732761+02:00",
+      "artist": "Triggerfinger",
+      "title": "Through The Beam",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:13.719071+02:00",
-      "artist": "Linkin Park",
-      "title": "In The End (live)",
+      "timestamp": "2026-08-01T11:34:26.968039+02:00",
+      "artist": "Angèle",
+      "title": "Dis-le",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:14.033523+02:00",
-      "artist": "Outkast",
-      "title": "Hey Ya!",
+      "timestamp": "2026-08-01T11:34:27.243976+02:00",
+      "artist": "Tove Lo Feat Stromae",
+      "title": "Des Fleurs",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:14.341375+02:00",
-      "artist": "Axelle Red",
-      "title": "Sensualité",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:14.655481+02:00",
-      "artist": "Bryan Adams",
-      "title": "Run To You",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:14.968535+02:00",
-      "artist": "Soulwax & Lipps Inc.",
-      "title": "Ny Lipps",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:15.282765+02:00",
+      "timestamp": "2026-08-01T11:34:27.449742+02:00",
       "artist": "Rem",
       "title": "Everybody Hurts",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:15.591807+02:00",
+      "timestamp": "2026-08-01T11:34:27.654259+02:00",
       "artist": "Dire Straits",
       "title": "Money For Nothing",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:15.917382+02:00",
+      "timestamp": "2026-08-01T11:34:27.859588+02:00",
       "artist": "Britney Spears",
       "title": "I'm A Slave 4 U",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:16.228356+02:00",
+      "timestamp": "2026-08-01T11:34:28.067040+02:00",
       "artist": "Suede",
       "title": "Animal Nitrate",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:16.542383+02:00",
+      "timestamp": "2026-08-01T11:34:28.274335+02:00",
       "artist": "Michael Jackson",
       "title": "Billie Jean",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:16.857094+02:00",
-      "artist": "Disclosure",
-      "title": "Latch",
+      "timestamp": "2026-08-01T11:34:28.478101+02:00",
+      "artist": "Yazz And The Plastic Population",
+      "title": "The Only Way Is Up",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:17.171253+02:00",
-      "artist": "Brandon Flowers",
-      "title": "Plans",
+      "timestamp": "2026-08-01T11:34:28.686483+02:00",
+      "artist": "Nirvana",
+      "title": "Lake Of Fire (mtv Unplugged Ny)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:17.481883+02:00",
-      "artist": "Lorde",
-      "title": "Green Light",
+      "timestamp": "2026-08-01T11:34:28.892618+02:00",
+      "artist": "Technotronic",
+      "title": "Pump Up The Jam",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:17.795650+02:00",
-      "artist": "Stealers Wheel",
-      "title": "Stuck In The Middle With You",
+      "timestamp": "2026-08-01T11:34:29.099189+02:00",
+      "artist": "Xzibit & Dr. Dre",
+      "title": "X",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:18.107445+02:00",
-      "artist": "Mall Grab & Milky",
-      "title": "Just The Way You Are",
+      "timestamp": "2026-08-01T11:34:29.303671+02:00",
+      "artist": "Joy Division",
+      "title": "Love Will Tear Us Apart",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:18.419323+02:00",
-      "artist": "Sum 41",
-      "title": "In Too Deep",
+      "timestamp": "2026-08-01T11:34:29.508250+02:00",
+      "artist": "Deus",
+      "title": "Suds And Soda",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:18.732764+02:00",
-      "artist": "Ise",
-      "title": "Kid",
+      "timestamp": "2026-08-01T11:34:29.713644+02:00",
+      "artist": "Olivia Dean",
+      "title": "Baby Steps",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:19.045174+02:00",
-      "artist": "The Offspring",
-      "title": "Self Esteem",
+      "timestamp": "2026-08-01T11:34:29.924745+02:00",
+      "artist": "Kitschkrieg Feat Blumengarten & Shirin David",
+      "title": "Gut Genug",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:19.358029+02:00",
-      "artist": "Novastar",
-      "title": "The Best Is Yet To Come",
+      "timestamp": "2026-08-01T11:34:30.130359+02:00",
+      "artist": "Sienna Spiro",
+      "title": "Material Lover",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:19.676548+02:00",
-      "artist": "Faith No More",
-      "title": "Midlife Crisis",
+      "timestamp": "2026-08-01T11:34:30.341580+02:00",
+      "artist": "Lola Young",
+      "title": "From Down Here",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:19.990663+02:00",
-      "artist": "Inner City",
-      "title": "Good Life",
+      "timestamp": "2026-08-01T11:34:30.550503+02:00",
+      "artist": "Muse",
+      "title": "Cryogen",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:30:20.299512+02:00",
-      "artist": "Radiohead",
-      "title": "Paranoid Android",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:20.613943+02:00",
-      "artist": "Blur",
-      "title": "She's So High",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:20.923744+02:00",
-      "artist": "Pj Harvey",
-      "title": "Down By The Water",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:21.231801+02:00",
-      "artist": "Bob Dylan",
-      "title": "Knockin' On Heaven's Door",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:21.548042+02:00",
-      "artist": "Beastie Boys",
-      "title": "Sabotage",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:21.859009+02:00",
-      "artist": "Aerosmith",
-      "title": "Dream On",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:22.170397+02:00",
-      "artist": "Snow Patrol",
-      "title": "Shut Your Eyes",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:22.482348+02:00",
-      "artist": "Fleetwood Mac",
-      "title": "Don't Stop",
+      "timestamp": "2026-08-01T11:34:30.755117+02:00",
+      "artist": "Oscar And The Wolf & S10",
+      "title": "Safe And Sound",
       "result": "no_match"
     }
   ],
-  "added_tracks": [
-    {
-      "timestamp": "2026-08-01T09:30:13.092823+02:00",
-      "time": "08:10",
-      "artist": "The Clash",
-      "title": "Rock The Casbah",
-      "uri": "spotify:track:56KqaFSGTb7ifpt16t5Y1N"
-    }
-  ],
+  "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T09:30:13.404236+02:00",
-      "artist": "Madonna",
-      "title": "Like A Prayer",
+      "timestamp": "2026-08-01T11:34:26.733814+02:00",
+      "artist": "Triggerfinger",
+      "title": "Through The Beam",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:13.719961+02:00",
-      "artist": "Linkin Park",
-      "title": "In The End (live)",
+      "timestamp": "2026-08-01T11:34:26.969141+02:00",
+      "artist": "Angèle",
+      "title": "Dis-le",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:14.034010+02:00",
-      "artist": "Outkast",
-      "title": "Hey Ya!",
+      "timestamp": "2026-08-01T11:34:27.245013+02:00",
+      "artist": "Tove Lo Feat Stromae",
+      "title": "Des Fleurs",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:14.342161+02:00",
-      "artist": "Axelle Red",
-      "title": "Sensualité",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:14.656507+02:00",
-      "artist": "Bryan Adams",
-      "title": "Run To You",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:14.969173+02:00",
-      "artist": "Soulwax & Lipps Inc.",
-      "title": "Ny Lipps",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:15.283646+02:00",
+      "timestamp": "2026-08-01T11:34:27.450828+02:00",
       "artist": "Rem",
       "title": "Everybody Hurts",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:15.592838+02:00",
+      "timestamp": "2026-08-01T11:34:27.655283+02:00",
       "artist": "Dire Straits",
       "title": "Money For Nothing",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:15.918136+02:00",
+      "timestamp": "2026-08-01T11:34:27.860670+02:00",
       "artist": "Britney Spears",
       "title": "I'm A Slave 4 U",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:16.229157+02:00",
+      "timestamp": "2026-08-01T11:34:28.068188+02:00",
       "artist": "Suede",
       "title": "Animal Nitrate",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:16.543203+02:00",
+      "timestamp": "2026-08-01T11:34:28.275504+02:00",
       "artist": "Michael Jackson",
       "title": "Billie Jean",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:16.857827+02:00",
-      "artist": "Disclosure",
-      "title": "Latch",
+      "timestamp": "2026-08-01T11:34:28.479144+02:00",
+      "artist": "Yazz And The Plastic Population",
+      "title": "The Only Way Is Up",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:17.171962+02:00",
-      "artist": "Brandon Flowers",
-      "title": "Plans",
+      "timestamp": "2026-08-01T11:34:28.687586+02:00",
+      "artist": "Nirvana",
+      "title": "Lake Of Fire (mtv Unplugged Ny)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:17.482902+02:00",
-      "artist": "Lorde",
-      "title": "Green Light",
+      "timestamp": "2026-08-01T11:34:28.893736+02:00",
+      "artist": "Technotronic",
+      "title": "Pump Up The Jam",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:17.796619+02:00",
-      "artist": "Stealers Wheel",
-      "title": "Stuck In The Middle With You",
+      "timestamp": "2026-08-01T11:34:29.100333+02:00",
+      "artist": "Xzibit & Dr. Dre",
+      "title": "X",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:18.108084+02:00",
-      "artist": "Mall Grab & Milky",
-      "title": "Just The Way You Are",
+      "timestamp": "2026-08-01T11:34:29.304764+02:00",
+      "artist": "Joy Division",
+      "title": "Love Will Tear Us Apart",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:18.420062+02:00",
-      "artist": "Sum 41",
-      "title": "In Too Deep",
+      "timestamp": "2026-08-01T11:34:29.509341+02:00",
+      "artist": "Deus",
+      "title": "Suds And Soda",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:18.733608+02:00",
-      "artist": "Ise",
-      "title": "Kid",
+      "timestamp": "2026-08-01T11:34:29.714711+02:00",
+      "artist": "Olivia Dean",
+      "title": "Baby Steps",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:19.045912+02:00",
-      "artist": "The Offspring",
-      "title": "Self Esteem",
+      "timestamp": "2026-08-01T11:34:29.925794+02:00",
+      "artist": "Kitschkrieg Feat Blumengarten & Shirin David",
+      "title": "Gut Genug",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:19.358979+02:00",
-      "artist": "Novastar",
-      "title": "The Best Is Yet To Come",
+      "timestamp": "2026-08-01T11:34:30.131386+02:00",
+      "artist": "Sienna Spiro",
+      "title": "Material Lover",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:19.677232+02:00",
-      "artist": "Faith No More",
-      "title": "Midlife Crisis",
+      "timestamp": "2026-08-01T11:34:30.342544+02:00",
+      "artist": "Lola Young",
+      "title": "From Down Here",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:19.991456+02:00",
-      "artist": "Inner City",
-      "title": "Good Life",
+      "timestamp": "2026-08-01T11:34:30.551710+02:00",
+      "artist": "Muse",
+      "title": "Cryogen",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:30:20.300196+02:00",
-      "artist": "Radiohead",
-      "title": "Paranoid Android",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:20.614696+02:00",
-      "artist": "Blur",
-      "title": "She's So High",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:20.924529+02:00",
-      "artist": "Pj Harvey",
-      "title": "Down By The Water",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:21.233111+02:00",
-      "artist": "Bob Dylan",
-      "title": "Knockin' On Heaven's Door",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:21.548948+02:00",
-      "artist": "Beastie Boys",
-      "title": "Sabotage",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:21.859772+02:00",
-      "artist": "Aerosmith",
-      "title": "Dream On",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:22.171235+02:00",
-      "artist": "Snow Patrol",
-      "title": "Shut Your Eyes",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T09:30:22.483081+02:00",
-      "artist": "Fleetwood Mac",
-      "title": "Don't Stop",
+      "timestamp": "2026-08-01T11:34:30.756468+02:00",
+      "artist": "Oscar And The Wolf & S10",
+      "title": "Safe And Sound",
       "reason": "spotify_not_found"
     }
   ],

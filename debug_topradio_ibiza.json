@@ -1,129 +1,117 @@
 {
-  "timestamp": "2026-08-01T09:31:10.370605+02:00",
+  "timestamp": "2026-08-01T11:34:57.166454+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T09:31:07.444222+02:00",
-      "artist": "Zerb & Sofiya Nzau",
-      "title": "Mwaki",
+      "timestamp": "2026-08-01T11:34:55.417095+02:00",
+      "artist": "The Bausa",
+      "title": "Magnetic",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:31:07.753598+02:00",
-      "artist": "Tom Odell",
-      "title": "Another Love (Zwette Edit)",
+      "timestamp": "2026-08-01T11:34:55.627432+02:00",
+      "artist": "DE SOFFER",
+      "title": "Waste No Time",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:31:08.085841+02:00",
-      "artist": "Lilly Wood & The Prick & Robin Schulz",
-      "title": "Prayer In C",
+      "timestamp": "2026-08-01T11:34:55.832255+02:00",
+      "artist": "Ten Walls",
+      "title": "Walking With Elephants",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:31:08.401402+02:00",
-      "artist": "Rolipso",
-      "title": "My Fire (Maestro)",
+      "timestamp": "2026-08-01T11:34:56.035823+02:00",
+      "artist": "Caribou",
+      "title": "Can't Do Without You",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:31:08.714228+02:00",
-      "artist": "Claptone & Chicane & Moya Brennan",
-      "title": "Saltwater",
+      "timestamp": "2026-08-01T11:34:56.241178+02:00",
+      "artist": "goodlife",
+      "title": "Good Life (feat. Elderbrook)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:31:09.023676+02:00",
-      "artist": "Dennis Lloyd",
-      "title": "Mad World",
+      "timestamp": "2026-08-01T11:34:56.447588+02:00",
+      "artist": "Ankhoï & Luch",
+      "title": "THE FUTURE",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:31:09.334238+02:00",
-      "artist": "WizTheMc & bees & honey",
-      "title": "Show Me Love",
+      "timestamp": "2026-08-01T11:34:56.654216+02:00",
+      "artist": "Joe Stone & Mkaya",
+      "title": "Dance With Me",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:31:09.644043+02:00",
-      "artist": "Alon",
-      "title": "Morning Comes",
+      "timestamp": "2026-08-01T11:34:56.858599+02:00",
+      "artist": "Tchami",
+      "title": "Untrue (Edit)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T09:31:09.957698+02:00",
-      "artist": "Pete Heller",
-      "title": "Big Love",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T09:31:10.268990+02:00",
-      "artist": "Michel Cleis & Toto La Momposina",
-      "title": "La Mezcla",
+      "timestamp": "2026-08-01T11:34:57.064061+02:00",
+      "artist": "Miguel Campbell",
+      "title": "Wanting More",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T09:31:07.444829+02:00",
-      "artist": "Zerb & Sofiya Nzau",
-      "title": "Mwaki",
+      "timestamp": "2026-08-01T11:34:55.418160+02:00",
+      "artist": "The Bausa",
+      "title": "Magnetic",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:31:07.754326+02:00",
-      "artist": "Tom Odell",
-      "title": "Another Love (Zwette Edit)",
+      "timestamp": "2026-08-01T11:34:55.628432+02:00",
+      "artist": "DE SOFFER",
+      "title": "Waste No Time",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:31:08.086651+02:00",
-      "artist": "Lilly Wood & The Prick & Robin Schulz",
-      "title": "Prayer In C",
+      "timestamp": "2026-08-01T11:34:55.833545+02:00",
+      "artist": "Ten Walls",
+      "title": "Walking With Elephants",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:31:08.401937+02:00",
-      "artist": "Rolipso",
-      "title": "My Fire (Maestro)",
+      "timestamp": "2026-08-01T11:34:56.036848+02:00",
+      "artist": "Caribou",
+      "title": "Can't Do Without You",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:31:08.714727+02:00",
-      "artist": "Claptone & Chicane & Moya Brennan",
-      "title": "Saltwater",
+      "timestamp": "2026-08-01T11:34:56.242238+02:00",
+      "artist": "goodlife",
+      "title": "Good Life (feat. Elderbrook)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:31:09.024494+02:00",
-      "artist": "Dennis Lloyd",
-      "title": "Mad World",
+      "timestamp": "2026-08-01T11:34:56.448668+02:00",
+      "artist": "Ankhoï & Luch",
+      "title": "THE FUTURE",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:31:09.334735+02:00",
-      "artist": "WizTheMc & bees & honey",
-      "title": "Show Me Love",
+      "timestamp": "2026-08-01T11:34:56.655328+02:00",
+      "artist": "Joe Stone & Mkaya",
+      "title": "Dance With Me",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:31:09.644690+02:00",
-      "artist": "Alon",
-      "title": "Morning Comes",
+      "timestamp": "2026-08-01T11:34:56.859636+02:00",
+      "artist": "Tchami",
+      "title": "Untrue (Edit)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T09:31:09.958625+02:00",
-      "artist": "Pete Heller",
-      "title": "Big Love",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T09:31:10.269745+02:00",
-      "artist": "Michel Cleis & Toto La Momposina",
-      "title": "La Mezcla",
+      "timestamp": "2026-08-01T11:34:57.065109+02:00",
+      "artist": "Miguel Campbell",
+      "title": "Wanting More",
       "reason": "spotify_not_found"
     }
   ],
