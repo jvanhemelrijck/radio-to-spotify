@@ -1,122 +1,81 @@
 {
-  "timestamp": "2026-08-01T17:29:21.410861+02:00",
+  "timestamp": "2026-08-01T18:32:28.176085+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T17:29:16.058533+02:00",
-      "artist": "VanNood & Noa van Volen",
-      "title": "Forbidden Planet (edit)",
-      "result": "no_match"
+      "timestamp": "2026-08-01T18:32:24.273107+02:00",
+      "artist": "Nostrum",
+      "title": "Blow Back (Remastered) (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:39VhLXkYLowXZTafFDtWmZ"
     },
     {
-      "timestamp": "2026-08-01T17:29:16.427971+02:00",
-      "artist": "Charlotte de Witte",
-      "title": "Selected",
+      "timestamp": "2026-08-01T18:32:25.285317+02:00",
+      "artist": "Enrico Sangiuliano",
+      "title": "A Further Existence (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:16jT7ghxB7HfUw9OM72xOv"
+    },
+    {
+      "timestamp": "2026-08-01T18:32:26.534826+02:00",
+      "artist": "Adam Beyer & Layton Giordani & Green Velvet",
+      "title": "Space Date (Pleasurekraft Remix) (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:6Z7g4cGUd0qpAdaY1jadz4"
+    },
+    {
+      "timestamp": "2026-08-01T18:32:27.203241+02:00",
+      "artist": "Kaufmann (DE) & BRONCHO",
+      "title": "Broncho's Sandman",
       "result": "primary_match",
-      "uri": "spotify:track:3l6gjCdW8oJwJ4eLw6HFnT"
+      "uri": "spotify:track:089algZdACmeYGeEOYILpS"
     },
     {
-      "timestamp": "2026-08-01T17:29:17.190310+02:00",
-      "artist": "Popof & Space 92",
-      "title": "Insomnia (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:7xyrRv1YubsnomdJczrtc7"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:18.008425+02:00",
-      "artist": "Charlotte de Witte",
-      "title": "Sanctum (feat. Marion Di Napoli) (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:6R84ZlQF7gGkPB6o3GLZXB"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:18.897354+02:00",
-      "artist": "Amelie Lens",
-      "title": "Follow (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:64O5KSVugmumgCRuQRRXh8"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:19.557557+02:00",
-      "artist": "Svenson & Gielen, Nifra & Johan Gielen",
-      "title": "The Beauty of Silence",
+      "timestamp": "2026-08-01T18:32:27.867345+02:00",
+      "artist": "Nikolauss",
+      "title": "Follow the Path",
       "result": "primary_match",
-      "uri": "spotify:track:0LypgM5bxz0Vxd2a0XFoYj"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:20.377344+02:00",
-      "artist": "Joyhauser",
-      "title": "Galaxy Phase (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:7MS4h8K9BFnWV1tKCLQ85g"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:21.135721+02:00",
-      "artist": "Dusty Kid",
-      "title": "Kollera (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:0da6LlHZIPH81TFK5jkkdF"
+      "uri": "spotify:track:07tamLl7Xu0Mg0fSoRfp56"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T17:29:16.588667+02:00",
-      "time": "14:11",
-      "artist": "Charlotte de Witte",
-      "title": "Selected",
-      "uri": "spotify:track:3l6gjCdW8oJwJ4eLw6HFnT"
+      "timestamp": "2026-08-01T18:32:24.483145+02:00",
+      "time": "15:45",
+      "artist": "Nostrum",
+      "title": "Blow Back (Remastered) (edit)",
+      "uri": "spotify:track:39VhLXkYLowXZTafFDtWmZ"
     },
     {
-      "timestamp": "2026-08-01T17:29:17.437198+02:00",
-      "time": "14:36",
-      "artist": "Popof & Space 92",
-      "title": "Insomnia (edit)",
-      "uri": "spotify:track:7xyrRv1YubsnomdJczrtc7"
+      "timestamp": "2026-08-01T18:32:25.610799+02:00",
+      "time": "15:49",
+      "artist": "Enrico Sangiuliano",
+      "title": "A Further Existence (edit)",
+      "uri": "spotify:track:16jT7ghxB7HfUw9OM72xOv"
     },
     {
-      "timestamp": "2026-08-01T17:29:18.250109+02:00",
-      "time": "14:55",
-      "artist": "Charlotte de Witte",
-      "title": "Sanctum (feat. Marion Di Napoli) (edit)",
-      "uri": "spotify:track:6R84ZlQF7gGkPB6o3GLZXB"
+      "timestamp": "2026-08-01T18:32:26.771667+02:00",
+      "time": "16:05",
+      "artist": "Adam Beyer & Layton Giordani & Green Velvet",
+      "title": "Space Date (Pleasurekraft Remix) (edit)",
+      "uri": "spotify:track:6Z7g4cGUd0qpAdaY1jadz4"
     },
     {
-      "timestamp": "2026-08-01T17:29:19.101646+02:00",
-      "time": "15:00",
-      "artist": "Amelie Lens",
-      "title": "Follow (edit)",
-      "uri": "spotify:track:64O5KSVugmumgCRuQRRXh8"
+      "timestamp": "2026-08-01T18:32:27.413641+02:00",
+      "time": "16:09",
+      "artist": "Kaufmann (DE) & BRONCHO",
+      "title": "Broncho's Sandman",
+      "uri": "spotify:track:089algZdACmeYGeEOYILpS"
     },
     {
-      "timestamp": "2026-08-01T17:29:19.712008+02:00",
-      "time": "15:09",
-      "artist": "Svenson & Gielen, Nifra & Johan Gielen",
-      "title": "The Beauty of Silence",
-      "uri": "spotify:track:0LypgM5bxz0Vxd2a0XFoYj"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:20.535909+02:00",
-      "time": "15:15",
-      "artist": "Joyhauser",
-      "title": "Galaxy Phase (edit)",
-      "uri": "spotify:track:7MS4h8K9BFnWV1tKCLQ85g"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:21.309707+02:00",
-      "time": "15:22",
-      "artist": "Dusty Kid",
-      "title": "Kollera (edit)",
-      "uri": "spotify:track:0da6LlHZIPH81TFK5jkkdF"
+      "timestamp": "2026-08-01T18:32:28.074872+02:00",
+      "time": "16:24",
+      "artist": "Nikolauss",
+      "title": "Follow the Path",
+      "uri": "spotify:track:07tamLl7Xu0Mg0fSoRfp56"
     }
   ],
-  "skipped_tracks": [
-    {
-      "timestamp": "2026-08-01T17:29:16.059509+02:00",
-      "artist": "VanNood & Noa van Volen",
-      "title": "Forbidden Planet (edit)",
-      "reason": "spotify_not_found"
-    }
-  ],
+  "skipped_tracks": [],
   "errors": []
 }

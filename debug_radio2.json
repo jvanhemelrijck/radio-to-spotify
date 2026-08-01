@@ -1,484 +1,252 @@
 {
-  "timestamp": "2026-08-01T17:28:30.005321+02:00",
+  "timestamp": "2026-08-01T18:31:47.785243+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-08-01T17:28:16.589778+02:00",
-      "artist": "Birthe",
-      "title": "Everybody Wants To Fly",
-      "time": "16:14"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.589797+02:00",
-      "artist": "Katrina & The Waves",
-      "title": "Walking On Sunshine",
-      "time": "16:17"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.589800+02:00",
-      "artist": "Abba",
-      "title": "Waterloo",
-      "time": "16:21"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.589803+02:00",
-      "artist": "Gunther Neefs",
-      "title": "Bluf Bluf",
-      "time": "16:24"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.589974+02:00",
-      "artist": "Coldplay",
-      "title": "Viva La Vida",
-      "time": "16:27"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.589978+02:00",
-      "artist": "Aretha Franklin & George Michael",
-      "title": "I Knew You Were Waiting (for Me)",
-      "time": "16:31"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.589980+02:00",
-      "artist": "The Scene",
-      "title": "Blauw",
-      "time": "16:35"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.589983+02:00",
-      "artist": "Les Poppys",
-      "title": "Non, Non, Rien N'a Changé",
-      "time": "16:40"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.589986+02:00",
-      "artist": "Anna Kendrick",
-      "title": "When I'm Gone",
-      "time": "16:44"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.589988+02:00",
-      "artist": "Jelle Van Dael",
-      "title": "Kleuren In De Regen",
-      "time": "16:46"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.589991+02:00",
-      "artist": "Ace Of Base",
-      "title": "All That She Wants",
-      "time": "16:49"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.589993+02:00",
-      "artist": "Earth Wind & Fire",
-      "title": "Let's Groove",
-      "time": "16:51"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.589995+02:00",
-      "artist": "Line De Dauw",
-      "title": "Plankgas",
-      "time": "16:55"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.589997+02:00",
-      "artist": "The Rolling Stones",
-      "title": "Start Me Up",
-      "time": "17:06"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.589999+02:00",
-      "artist": "De Romeo's",
-      "title": "Ik Zag Jou Maar Even",
-      "time": "17:10"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.590058+02:00",
-      "artist": "Coldplay",
-      "title": "Viva La Vida",
-      "time": "16:27"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.590065+02:00",
-      "artist": "Aretha Franklin & George Michael",
-      "title": "I Knew You Were Waiting (for Me)",
-      "time": "16:31"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.590069+02:00",
-      "artist": "The Scene",
-      "title": "Blauw",
-      "time": "16:35"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.590074+02:00",
-      "artist": "Les Poppys",
-      "title": "Non, Non, Rien N'a Changé",
-      "time": "16:40"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.590078+02:00",
-      "artist": "Anna Kendrick",
-      "title": "When I'm Gone",
-      "time": "16:44"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.590082+02:00",
-      "artist": "Jelle Van Dael",
-      "title": "Kleuren In De Regen",
-      "time": "16:46"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.590086+02:00",
-      "artist": "Ace Of Base",
-      "title": "All That She Wants",
-      "time": "16:49"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.590090+02:00",
-      "artist": "Earth Wind & Fire",
-      "title": "Let's Groove",
-      "time": "16:51"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.590094+02:00",
-      "artist": "Line De Dauw",
-      "title": "Plankgas",
-      "time": "16:55"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.590098+02:00",
-      "artist": "The Rolling Stones",
-      "title": "Start Me Up",
-      "time": "17:06"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.590102+02:00",
-      "artist": "De Romeo's",
-      "title": "Ik Zag Jou Maar Even",
-      "time": "17:10"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.590106+02:00",
-      "artist": "Ronan Keating",
-      "title": "When You Say Nothing At All",
-      "time": "17:13"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:16.590110+02:00",
+      "timestamp": "2026-08-01T18:31:42.505689+02:00",
       "artist": "Myles Smith & Niall Horan",
       "title": "Drive Safe",
       "time": "17:18"
     },
     {
-      "timestamp": "2026-08-01T17:28:16.590114+02:00",
+      "timestamp": "2026-08-01T18:31:42.505705+02:00",
       "artist": "Boney M",
       "title": "Daddy Cool",
       "time": "17:22"
     },
     {
-      "timestamp": "2026-08-01T17:28:16.590118+02:00",
+      "timestamp": "2026-08-01T18:31:42.505708+02:00",
       "artist": "Sandra Kim",
       "title": "J'aime La Vie",
       "time": "17:26"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505711+02:00",
+      "artist": "Laura Lynn",
+      "title": "Met Gesloten Ogen",
+      "time": "17:30"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505713+02:00",
+      "artist": "Estelle & Kanye West",
+      "title": "American Boy",
+      "time": "17:33"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505715+02:00",
+      "artist": "Cleymans & Van Geel",
+      "title": "Schreeuw",
+      "time": "17:39"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505717+02:00",
+      "artist": "Des'ree",
+      "title": "Life",
+      "time": "17:45"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505720+02:00",
+      "artist": "Howard Jones",
+      "title": "What Is Love",
+      "time": "17:48"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505723+02:00",
+      "artist": "Niels Destadsbader",
+      "title": "Vuur En Vlam",
+      "time": "17:52"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505871+02:00",
+      "artist": "Myles Smith & Niall Horan",
+      "title": "Drive Safe",
+      "time": "17:18"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505880+02:00",
+      "artist": "Boney M",
+      "title": "Daddy Cool",
+      "time": "17:22"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505884+02:00",
+      "artist": "Sandra Kim",
+      "title": "J'aime La Vie",
+      "time": "17:26"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505888+02:00",
+      "artist": "Laura Lynn",
+      "title": "Met Gesloten Ogen",
+      "time": "17:30"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505892+02:00",
+      "artist": "Estelle & Kanye West",
+      "title": "American Boy",
+      "time": "17:33"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505896+02:00",
+      "artist": "Cleymans & Van Geel",
+      "title": "Schreeuw",
+      "time": "17:39"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505900+02:00",
+      "artist": "Des'ree",
+      "title": "Life",
+      "time": "17:45"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505903+02:00",
+      "artist": "Howard Jones",
+      "title": "What Is Love",
+      "time": "17:48"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505908+02:00",
+      "artist": "Niels Destadsbader",
+      "title": "Vuur En Vlam",
+      "time": "17:52"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505911+02:00",
+      "artist": "The Pebbles",
+      "title": "Seven Horses In The Sky",
+      "time": "17:55"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505915+02:00",
+      "artist": "Diana Ross",
+      "title": "Upside Down",
+      "time": "18:06"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505918+02:00",
+      "artist": "Milk Inc.",
+      "title": "Medicine",
+      "time": "18:10"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505922+02:00",
+      "artist": "Eros Ramazzotti",
+      "title": "Piu Bella Cosa",
+      "time": "18:14"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505926+02:00",
+      "artist": "Sam Gooris",
+      "title": "Rak!!",
+      "time": "18:20"
+    },
+    {
+      "timestamp": "2026-08-01T18:31:42.505929+02:00",
+      "artist": "Matia Bazar",
+      "title": "Ti Sento",
+      "time": "18:27"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T17:28:17.109059+02:00",
-      "artist": "Coldplay",
-      "title": "Viva La Vida",
+      "timestamp": "2026-08-01T18:31:43.130626+02:00",
+      "artist": "Estelle & Kanye West",
+      "title": "American Boy",
       "result": "primary_match",
-      "uri": "spotify:track:3Fcfwhm8oRrBvBZ8KGhtea"
+      "uri": "spotify:track:6etwirSInfuJrSOlogS6Sh"
     },
     {
-      "timestamp": "2026-08-01T17:28:17.778345+02:00",
-      "artist": "Aretha Franklin & George Michael",
-      "title": "I Knew You Were Waiting (for Me)",
+      "timestamp": "2026-08-01T18:31:43.870117+02:00",
+      "artist": "Des'ree",
+      "title": "Life",
       "result": "primary_match",
-      "uri": "spotify:track:2gJDyiRxxIglLXp545SPVL"
+      "uri": "spotify:track:5LGqFIVBf3ZUeFBpc87CFS"
     },
     {
-      "timestamp": "2026-08-01T17:28:18.491390+02:00",
-      "artist": "The Scene",
-      "title": "Blauw",
+      "timestamp": "2026-08-01T18:31:44.694317+02:00",
+      "artist": "Howard Jones",
+      "title": "What Is Love",
       "result": "primary_match",
-      "uri": "spotify:track:1jlphb2nyrZ76BIjSgdbcG"
+      "uri": "spotify:track:38xESlP7Zp7OAhb0aJruNS"
     },
     {
-      "timestamp": "2026-08-01T17:28:19.035751+02:00",
-      "artist": "Les Poppys",
-      "title": "Non, Non, Rien N'a Changé",
+      "timestamp": "2026-08-01T18:31:45.337837+02:00",
+      "artist": "The Pebbles",
+      "title": "Seven Horses In The Sky",
       "result": "primary_match",
-      "uri": "spotify:track:1fxoAloBlcKe3t49QwIL4m"
+      "uri": "spotify:track:5mbbTVHb8grXHGZPJr3raB"
     },
     {
-      "timestamp": "2026-08-01T17:28:19.653317+02:00",
-      "artist": "Anna Kendrick",
-      "title": "When I'm Gone",
+      "timestamp": "2026-08-01T18:31:46.045995+02:00",
+      "artist": "Diana Ross",
+      "title": "Upside Down",
       "result": "primary_match",
-      "uri": "spotify:track:2sCl0FFOzZSmYZs90zOpd1"
+      "uri": "spotify:track:3pbtBomO4Zt5gGiqsYeiBH"
     },
     {
-      "timestamp": "2026-08-01T17:28:20.301630+02:00",
-      "artist": "Ace Of Base",
-      "title": "All That She Wants",
+      "timestamp": "2026-08-01T18:31:46.673665+02:00",
+      "artist": "Eros Ramazzotti",
+      "title": "Piu Bella Cosa",
       "result": "primary_match",
-      "uri": "spotify:track:6kWJvPfC4DgUpRsXKNa9z9"
+      "uri": "spotify:track:0KligwQn4Iy344p2Q5m6k6"
     },
     {
-      "timestamp": "2026-08-01T17:28:20.934132+02:00",
-      "artist": "Earth Wind & Fire",
-      "title": "Let's Groove",
+      "timestamp": "2026-08-01T18:31:47.471219+02:00",
+      "artist": "Matia Bazar",
+      "title": "Ti Sento",
       "result": "primary_match",
-      "uri": "spotify:track:3koCCeSaVUyrRo3N2gHrd8"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:21.613769+02:00",
-      "artist": "The Rolling Stones",
-      "title": "Start Me Up",
-      "result": "primary_match",
-      "uri": "spotify:track:7HKez549fwJQDzx3zLjHKC"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:22.239823+02:00",
-      "artist": "Ronan Keating",
-      "title": "When You Say Nothing At All",
-      "result": "primary_match",
-      "uri": "spotify:track:2NE0T1E2NmCDKcGLipXwtM"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:22.836624+02:00",
-      "artist": "Myles Smith & Niall Horan",
-      "title": "Drive Safe",
-      "result": "primary_match",
-      "uri": "spotify:track:024GxR7aMUMCPtp8Y3c1zn"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:23.451260+02:00",
-      "artist": "Boney M",
-      "title": "Daddy Cool",
-      "result": "primary_match",
-      "uri": "spotify:track:702Xo5V8OhlY2cQEczCT2j"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:23.990453+02:00",
-      "artist": "Leopold 3",
-      "title": "Zomernacht",
-      "result": "primary_match",
-      "uri": "spotify:track:1kqqVrzZMUSz0ifjswdqyM"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:24.677615+02:00",
-      "artist": "Gwen Stefani & Akon",
-      "title": "The Sweet Escape",
-      "result": "primary_match",
-      "uri": "spotify:track:1jiZ84ovxfvbVFwaEJF8gN"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:25.296777+02:00",
-      "artist": "Chumbawamba",
-      "title": "Tubthumping",
-      "result": "primary_match",
-      "uri": "spotify:track:5YScXJKtefsgdskIy60N7A"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:25.934499+02:00",
-      "artist": "Janet Jackson",
-      "title": "When I Think Of You",
-      "result": "primary_match",
-      "uri": "spotify:track:3mJ6pNcFM2CkykCYSREdKT"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:26.562763+02:00",
-      "artist": "Kings Of Leon",
-      "title": "Sex On Fire",
-      "result": "primary_match",
-      "uri": "spotify:track:0ntQJM78wzOLVeCUAW7Y45"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:27.211598+02:00",
-      "artist": "Anne-marie Feat. Shania Twain",
-      "title": "Unhealthy",
-      "result": "primary_match",
-      "uri": "spotify:track:2Z5EUCXngeoYD7wmJBcJv1"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:27.790253+02:00",
-      "artist": "The Romantics",
-      "title": "What I Like About You",
-      "result": "primary_match",
-      "uri": "spotify:track:6NdcSEhpGGAYXNnnhGS2s6"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:28.473178+02:00",
-      "artist": "Kylie Minogue",
-      "title": "Better The Devil You Know",
-      "result": "primary_match",
-      "uri": "spotify:track:1uiQNFERY6n5FxIEPGxzwA"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:29.140853+02:00",
-      "artist": "Katrina & The Waves",
-      "title": "Walking On Sunshine",
-      "result": "primary_match",
-      "uri": "spotify:track:05wIrZSwuaVWhcv5FfqeH0"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:29.722206+02:00",
-      "artist": "Abba",
-      "title": "Waterloo",
-      "result": "primary_match",
-      "uri": "spotify:track:5n3ZomaSndQ5v9eYUrFFI1"
+      "uri": "spotify:track:72BnKkKnrOeCDY9vy2avFk"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T17:28:17.307253+02:00",
-      "time": "16:27",
-      "artist": "Coldplay",
-      "title": "Viva La Vida",
-      "uri": "spotify:track:3Fcfwhm8oRrBvBZ8KGhtea"
+      "timestamp": "2026-08-01T18:31:43.382560+02:00",
+      "time": "17:33",
+      "artist": "Estelle & Kanye West",
+      "title": "American Boy",
+      "uri": "spotify:track:6etwirSInfuJrSOlogS6Sh"
     },
     {
-      "timestamp": "2026-08-01T17:28:18.098473+02:00",
-      "time": "16:31",
-      "artist": "Aretha Franklin & George Michael",
-      "title": "I Knew You Were Waiting (for Me)",
-      "uri": "spotify:track:2gJDyiRxxIglLXp545SPVL"
+      "timestamp": "2026-08-01T18:31:44.175871+02:00",
+      "time": "17:45",
+      "artist": "Des'ree",
+      "title": "Life",
+      "uri": "spotify:track:5LGqFIVBf3ZUeFBpc87CFS"
     },
     {
-      "timestamp": "2026-08-01T17:28:18.667281+02:00",
-      "time": "16:35",
-      "artist": "The Scene",
-      "title": "Blauw",
-      "uri": "spotify:track:1jlphb2nyrZ76BIjSgdbcG"
+      "timestamp": "2026-08-01T18:31:44.906419+02:00",
+      "time": "17:48",
+      "artist": "Howard Jones",
+      "title": "What Is Love",
+      "uri": "spotify:track:38xESlP7Zp7OAhb0aJruNS"
     },
     {
-      "timestamp": "2026-08-01T17:28:19.212736+02:00",
-      "time": "16:40",
-      "artist": "Les Poppys",
-      "title": "Non, Non, Rien N'a Changé",
-      "uri": "spotify:track:1fxoAloBlcKe3t49QwIL4m"
+      "timestamp": "2026-08-01T18:31:45.606093+02:00",
+      "time": "17:55",
+      "artist": "The Pebbles",
+      "title": "Seven Horses In The Sky",
+      "uri": "spotify:track:5mbbTVHb8grXHGZPJr3raB"
     },
     {
-      "timestamp": "2026-08-01T17:28:19.847226+02:00",
-      "time": "16:44",
-      "artist": "Anna Kendrick",
-      "title": "When I'm Gone",
-      "uri": "spotify:track:2sCl0FFOzZSmYZs90zOpd1"
+      "timestamp": "2026-08-01T18:31:46.274719+02:00",
+      "time": "18:06",
+      "artist": "Diana Ross",
+      "title": "Upside Down",
+      "uri": "spotify:track:3pbtBomO4Zt5gGiqsYeiBH"
     },
     {
-      "timestamp": "2026-08-01T17:28:20.502378+02:00",
-      "time": "16:49",
-      "artist": "Ace Of Base",
-      "title": "All That She Wants",
-      "uri": "spotify:track:6kWJvPfC4DgUpRsXKNa9z9"
+      "timestamp": "2026-08-01T18:31:46.898122+02:00",
+      "time": "18:14",
+      "artist": "Eros Ramazzotti",
+      "title": "Piu Bella Cosa",
+      "uri": "spotify:track:0KligwQn4Iy344p2Q5m6k6"
     },
     {
-      "timestamp": "2026-08-01T17:28:21.135053+02:00",
-      "time": "16:51",
-      "artist": "Earth Wind & Fire",
-      "title": "Let's Groove",
-      "uri": "spotify:track:3koCCeSaVUyrRo3N2gHrd8"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:21.800293+02:00",
-      "time": "17:06",
-      "artist": "The Rolling Stones",
-      "title": "Start Me Up",
-      "uri": "spotify:track:7HKez549fwJQDzx3zLjHKC"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:22.428203+02:00",
-      "time": "17:13",
-      "artist": "Ronan Keating",
-      "title": "When You Say Nothing At All",
-      "uri": "spotify:track:2NE0T1E2NmCDKcGLipXwtM"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:23.083927+02:00",
-      "time": "17:18",
-      "artist": "Myles Smith & Niall Horan",
-      "title": "Drive Safe",
-      "uri": "spotify:track:024GxR7aMUMCPtp8Y3c1zn"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:23.648439+02:00",
-      "time": "17:22",
-      "artist": "Boney M",
-      "title": "Daddy Cool",
-      "uri": "spotify:track:702Xo5V8OhlY2cQEczCT2j"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:24.241603+02:00",
-      "time": "15:32",
-      "artist": "Leopold 3",
-      "title": "Zomernacht",
-      "uri": "spotify:track:1kqqVrzZMUSz0ifjswdqyM"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:24.923719+02:00",
-      "time": "15:36",
-      "artist": "Gwen Stefani & Akon",
-      "title": "The Sweet Escape",
-      "uri": "spotify:track:1jiZ84ovxfvbVFwaEJF8gN"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:25.491491+02:00",
-      "time": "15:40",
-      "artist": "Chumbawamba",
-      "title": "Tubthumping",
-      "uri": "spotify:track:5YScXJKtefsgdskIy60N7A"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:26.144744+02:00",
-      "time": "15:50",
-      "artist": "Janet Jackson",
-      "title": "When I Think Of You",
-      "uri": "spotify:track:3mJ6pNcFM2CkykCYSREdKT"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:26.787859+02:00",
-      "time": "15:53",
-      "artist": "Kings Of Leon",
-      "title": "Sex On Fire",
-      "uri": "spotify:track:0ntQJM78wzOLVeCUAW7Y45"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:27.409662+02:00",
-      "time": "15:56",
-      "artist": "Anne-marie Feat. Shania Twain",
-      "title": "Unhealthy",
-      "uri": "spotify:track:2Z5EUCXngeoYD7wmJBcJv1"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:28.085801+02:00",
-      "time": "16:04",
-      "artist": "The Romantics",
-      "title": "What I Like About You",
-      "uri": "spotify:track:6NdcSEhpGGAYXNnnhGS2s6"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:28.786348+02:00",
-      "time": "16:10",
-      "artist": "Kylie Minogue",
-      "title": "Better The Devil You Know",
-      "uri": "spotify:track:1uiQNFERY6n5FxIEPGxzwA"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:29.315618+02:00",
-      "time": "16:17",
-      "artist": "Katrina & The Waves",
-      "title": "Walking On Sunshine",
-      "uri": "spotify:track:05wIrZSwuaVWhcv5FfqeH0"
-    },
-    {
-      "timestamp": "2026-08-01T17:28:29.903298+02:00",
-      "time": "16:21",
-      "artist": "Abba",
-      "title": "Waterloo",
-      "uri": "spotify:track:5n3ZomaSndQ5v9eYUrFFI1"
+      "timestamp": "2026-08-01T18:31:47.683106+02:00",
+      "time": "18:27",
+      "artist": "Matia Bazar",
+      "title": "Ti Sento",
+      "uri": "spotify:track:72BnKkKnrOeCDY9vy2avFk"
     }
   ],
   "skipped_tracks": [],

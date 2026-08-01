@@ -1,79 +1,51 @@
 {
-  "timestamp": "2026-08-01T17:29:14.604076+02:00",
+  "timestamp": "2026-08-01T18:32:21.908315+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T17:29:10.767073+02:00",
-      "artist": "Steve W.",
-      "title": "The Best Of The Best 4.73",
-      "result": "fallback_match",
-      "uri": "spotify:track:2DgCXdsjJzuqxGggiYLroW"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:11.618060+02:00",
-      "artist": "Steve W.",
-      "title": "The Best Of The Best 4.7",
-      "result": "fallback_match",
-      "uri": "spotify:track:6L23RcO1qfXCic5nhLbLwd"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:12.466424+02:00",
-      "artist": "Steve W.",
-      "title": "The Best Of The Best 4.67",
-      "result": "fallback_match",
-      "uri": "spotify:track:6vt0I1cw1YmAIKDJvHVIM5"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:13.275149+02:00",
-      "artist": "Steve W.",
-      "title": "The Best Of The Best 4.6",
-      "result": "fallback_match",
-      "uri": "spotify:track:6L23RcO1qfXCic5nhLbLwd"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:14.312198+02:00",
+      "timestamp": "2026-08-01T18:32:19.191750+02:00",
       "artist": "DJ V-nyl",
-      "title": "DJ V-nyl in the mix 109.1",
+      "title": "DJ V-nyl in the mix 109.2",
       "result": "fallback_match",
       "uri": "spotify:track:0WC0UsKcyfXTNLN7FDx7Dw"
+    },
+    {
+      "timestamp": "2026-08-01T18:32:20.307190+02:00",
+      "artist": "DJ Pascal",
+      "title": "DJ Pascal in the mix 141.2",
+      "result": "fallback_match",
+      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
+    },
+    {
+      "timestamp": "2026-08-01T18:32:21.588406+02:00",
+      "artist": "DJ Pascal",
+      "title": "DJ Pascal in the mix 142.2",
+      "result": "fallback_match",
+      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T17:29:10.924476+02:00",
-      "time": "14:00",
-      "artist": "Steve W.",
-      "title": "The Best Of The Best 4.73",
-      "uri": "spotify:track:2DgCXdsjJzuqxGggiYLroW"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:11.815578+02:00",
-      "time": "14:15",
-      "artist": "Steve W.",
-      "title": "The Best Of The Best 4.7",
-      "uri": "spotify:track:6L23RcO1qfXCic5nhLbLwd"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:12.679676+02:00",
-      "time": "14:29",
-      "artist": "Steve W.",
-      "title": "The Best Of The Best 4.67",
-      "uri": "spotify:track:6vt0I1cw1YmAIKDJvHVIM5"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:13.589867+02:00",
-      "time": "14:43",
-      "artist": "Steve W.",
-      "title": "The Best Of The Best 4.6",
-      "uri": "spotify:track:6L23RcO1qfXCic5nhLbLwd"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:14.502856+02:00",
-      "time": "15:00",
+      "timestamp": "2026-08-01T18:32:19.399081+02:00",
+      "time": "15:30",
       "artist": "DJ V-nyl",
-      "title": "DJ V-nyl in the mix 109.1",
+      "title": "DJ V-nyl in the mix 109.2",
       "uri": "spotify:track:0WC0UsKcyfXTNLN7FDx7Dw"
+    },
+    {
+      "timestamp": "2026-08-01T18:32:20.546867+02:00",
+      "time": "16:00",
+      "artist": "DJ Pascal",
+      "title": "DJ Pascal in the mix 141.2",
+      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
+    },
+    {
+      "timestamp": "2026-08-01T18:32:21.807395+02:00",
+      "time": "16:30",
+      "artist": "DJ Pascal",
+      "title": "DJ Pascal in the mix 142.2",
+      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
     }
   ],
   "skipped_tracks": [],

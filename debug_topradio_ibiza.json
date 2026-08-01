@@ -1,149 +1,107 @@
 {
-  "timestamp": "2026-08-01T17:29:08.914108+02:00",
+  "timestamp": "2026-08-01T18:32:17.065792+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T17:29:03.007485+02:00",
-      "artist": "Ben Evers & najeh",
-      "title": "Chica",
+      "timestamp": "2026-08-01T18:32:10.931207+02:00",
+      "artist": "Voltage",
+      "title": "Break 'm With You",
       "result": "primary_match",
-      "uri": "spotify:track:4iUauxwhmi9baLkC1zYrI1"
+      "uri": "spotify:track:1BZHf8PuKxeCo3hTcinG0D"
     },
     {
-      "timestamp": "2026-08-01T17:29:03.536052+02:00",
-      "artist": "Dennis Lloyd",
-      "title": "Nevermind (Wankelmut Remix)",
+      "timestamp": "2026-08-01T18:32:11.578613+02:00",
+      "artist": "Oxia",
+      "title": "Domino (Rework Edit)",
       "result": "primary_match",
-      "uri": "spotify:track:1CNCmckkTkCoJ8FsuwwL7t"
+      "uri": "spotify:track:4T2ZV00HRxWZR7pNFtT4Xy"
     },
     {
-      "timestamp": "2026-08-01T17:29:04.071561+02:00",
-      "artist": "C-Mos",
-      "title": "2 Million Ways (Axwell Remix)",
-      "result": "primary_match",
-      "uri": "spotify:track:5d0xTYPko4gewEHpJl5ZJy"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:04.905879+02:00",
-      "artist": "Amelie",
-      "title": "Butch",
+      "timestamp": "2026-08-01T18:32:12.538755+02:00",
+      "artist": "Weiss vs. James Hype",
+      "title": "Feel My Needs",
       "result": "fallback_match",
-      "uri": "spotify:track:0mrMCJaPv01LO2tJlFGOWa"
+      "uri": "spotify:track:0dZlON0G0od05O549PikZU"
     },
     {
-      "timestamp": "2026-08-01T17:29:05.625975+02:00",
-      "artist": "D-Note",
-      "title": "Shed My Skin",
+      "timestamp": "2026-08-01T18:32:13.134224+02:00",
+      "artist": "Kölsch",
+      "title": "All That Matters",
       "result": "primary_match",
-      "uri": "spotify:track:5mPELqPkLBV6q3GgYqY3Al"
+      "uri": "spotify:track:5hGBJKU8aJaZPVSV7NxoTp"
     },
     {
-      "timestamp": "2026-08-01T17:29:06.227480+02:00",
-      "artist": "Leclaire. & Janse",
-      "title": "Let It Go",
+      "timestamp": "2026-08-01T18:32:13.827934+02:00",
+      "artist": "Tech It Deep",
+      "title": "Maria Maria",
       "result": "primary_match",
-      "uri": "spotify:track:3QyOaE6gYFYsWG7vckKgcZ"
+      "uri": "spotify:track:5MGzRBSlXuNhN19ze9o5GY"
     },
     {
-      "timestamp": "2026-08-01T17:29:06.780989+02:00",
-      "artist": "millforlife & MUSHROOMZ",
-      "title": "Inkunzi",
+      "timestamp": "2026-08-01T18:32:15.769679+02:00",
+      "artist": "Lazare & ADDAM",
+      "title": "Muhuuuuu",
       "result": "primary_match",
-      "uri": "spotify:track:50h4U5q4hJLR2tSeta4RrF"
+      "uri": "spotify:track:7qrnsZLQIjYljtyWUkmZNa"
     },
     {
-      "timestamp": "2026-08-01T17:29:07.401638+02:00",
-      "artist": "Danny Tenaglia",
-      "title": "Music Is The Answer",
+      "timestamp": "2026-08-01T18:32:16.732135+02:00",
+      "artist": "Robin Schulz & Jasmine Thompson",
+      "title": "Sun Goes Down",
       "result": "primary_match",
-      "uri": "spotify:track:0scnE7Y7YLjKyEfCmDXvSZ"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:07.946867+02:00",
-      "artist": "Shouse",
-      "title": "Won't Forget You",
-      "result": "primary_match",
-      "uri": "spotify:track:4C44xH1Nh6KFSTv78FRpvt"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:08.584310+02:00",
-      "artist": "Purple Disco Machine",
-      "title": "Fire + Ice (feat. Jake Shears)",
-      "result": "primary_match",
-      "uri": "spotify:track:54F4Vou1VXstyMzc2TcWGL"
+      "uri": "spotify:track:4zLBcDtvYNVtF9fnG6lme3"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T17:29:03.182189+02:00",
-      "time": "14:04",
-      "artist": "Ben Evers & najeh",
-      "title": "Chica",
-      "uri": "spotify:track:4iUauxwhmi9baLkC1zYrI1"
+      "timestamp": "2026-08-01T18:32:11.159892+02:00",
+      "time": "15:39",
+      "artist": "Voltage",
+      "title": "Break 'm With You",
+      "uri": "spotify:track:1BZHf8PuKxeCo3hTcinG0D"
     },
     {
-      "timestamp": "2026-08-01T17:29:03.717357+02:00",
-      "time": "14:13",
-      "artist": "Dennis Lloyd",
-      "title": "Nevermind (Wankelmut Remix)",
-      "uri": "spotify:track:1CNCmckkTkCoJ8FsuwwL7t"
+      "timestamp": "2026-08-01T18:32:11.843617+02:00",
+      "time": "15:42",
+      "artist": "Oxia",
+      "title": "Domino (Rework Edit)",
+      "uri": "spotify:track:4T2ZV00HRxWZR7pNFtT4Xy"
     },
     {
-      "timestamp": "2026-08-01T17:29:04.249001+02:00",
-      "time": "14:24",
-      "artist": "C-Mos",
-      "title": "2 Million Ways (Axwell Remix)",
-      "uri": "spotify:track:5d0xTYPko4gewEHpJl5ZJy"
+      "timestamp": "2026-08-01T18:32:12.748647+02:00",
+      "time": "15:48",
+      "artist": "Weiss vs. James Hype",
+      "title": "Feel My Needs",
+      "uri": "spotify:track:0dZlON0G0od05O549PikZU"
     },
     {
-      "timestamp": "2026-08-01T17:29:05.207260+02:00",
-      "time": "14:34",
-      "artist": "Amelie",
-      "title": "Butch",
-      "uri": "spotify:track:0mrMCJaPv01LO2tJlFGOWa"
+      "timestamp": "2026-08-01T18:32:13.356555+02:00",
+      "time": "15:53",
+      "artist": "Kölsch",
+      "title": "All That Matters",
+      "uri": "spotify:track:5hGBJKU8aJaZPVSV7NxoTp"
     },
     {
-      "timestamp": "2026-08-01T17:29:05.796635+02:00",
-      "time": "14:41",
-      "artist": "D-Note",
-      "title": "Shed My Skin",
-      "uri": "spotify:track:5mPELqPkLBV6q3GgYqY3Al"
+      "timestamp": "2026-08-01T18:32:15.272903+02:00",
+      "time": "15:57",
+      "artist": "Tech It Deep",
+      "title": "Maria Maria",
+      "uri": "spotify:track:5MGzRBSlXuNhN19ze9o5GY"
     },
     {
-      "timestamp": "2026-08-01T17:29:06.394460+02:00",
-      "time": "14:45",
-      "artist": "Leclaire. & Janse",
-      "title": "Let It Go",
-      "uri": "spotify:track:3QyOaE6gYFYsWG7vckKgcZ"
+      "timestamp": "2026-08-01T18:32:16.002686+02:00",
+      "time": "16:19",
+      "artist": "Lazare & ADDAM",
+      "title": "Muhuuuuu",
+      "uri": "spotify:track:7qrnsZLQIjYljtyWUkmZNa"
     },
     {
-      "timestamp": "2026-08-01T17:29:06.984342+02:00",
-      "time": "14:51",
-      "artist": "millforlife & MUSHROOMZ",
-      "title": "Inkunzi",
-      "uri": "spotify:track:50h4U5q4hJLR2tSeta4RrF"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:07.581023+02:00",
-      "time": "14:54",
-      "artist": "Danny Tenaglia",
-      "title": "Music Is The Answer",
-      "uri": "spotify:track:0scnE7Y7YLjKyEfCmDXvSZ"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:08.167607+02:00",
-      "time": "15:17",
-      "artist": "Shouse",
-      "title": "Won't Forget You",
-      "uri": "spotify:track:4C44xH1Nh6KFSTv78FRpvt"
-    },
-    {
-      "timestamp": "2026-08-01T17:29:08.812653+02:00",
-      "time": "15:20",
-      "artist": "Purple Disco Machine",
-      "title": "Fire + Ice (feat. Jake Shears)",
-      "uri": "spotify:track:54F4Vou1VXstyMzc2TcWGL"
+      "timestamp": "2026-08-01T18:32:16.964284+02:00",
+      "time": "16:22",
+      "artist": "Robin Schulz & Jasmine Thompson",
+      "title": "Sun Goes Down",
+      "uri": "spotify:track:4zLBcDtvYNVtF9fnG6lme3"
     }
   ],
   "skipped_tracks": [],
