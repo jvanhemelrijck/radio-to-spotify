@@ -1,51 +1,65 @@
 {
-  "timestamp": "2026-08-01T23:06:37.708833+02:00",
+  "timestamp": "2026-08-02T00:12:53.288587+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T23:06:34.814740+02:00",
-      "artist": "Steve & Raff",
-      "title": "Steve & Raff in the mix 94.1",
-      "result": "fallback_match",
-      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
-    },
-    {
-      "timestamp": "2026-08-01T23:06:35.945674+02:00",
-      "artist": "Steve & Raff",
-      "title": "Steve & Raff in the mix 94.2",
-      "result": "fallback_match",
-      "uri": "spotify:track:3hUSTeZvKBhIq52JC35j4Y"
-    },
-    {
-      "timestamp": "2026-08-01T23:06:37.303730+02:00",
+      "timestamp": "2026-08-02T00:12:51.229248+02:00",
       "artist": "DJ Jason",
-      "title": "DJ Jason in the mix 73.1",
+      "title": "DJ Jason in the mix 73.2",
       "result": "fallback_match",
       "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
+    },
+    {
+      "timestamp": "2026-08-02T00:12:51.758757+02:00",
+      "artist": "C.Y.B.",
+      "title": "Now",
+      "result": "primary_match",
+      "uri": "spotify:track:4zs4SgMP0RcOB5gsiRLYEs"
+    },
+    {
+      "timestamp": "2026-08-02T00:12:52.527432+02:00",
+      "artist": "Da Rick & Da Boy Tommy",
+      "title": "Confusion",
+      "result": "fallback_match",
+      "uri": "spotify:track:5kXufSBanSLRpgbUcLZpil"
+    },
+    {
+      "timestamp": "2026-08-02T00:12:53.039101+02:00",
+      "artist": "Mory Klein",
+      "title": "Kick That Bass (Edit)",
+      "result": "primary_match",
+      "uri": "spotify:track:2LeOYlK9OfikoO0g9hRo72"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T23:06:35.029065+02:00",
-      "time": "20:00",
-      "artist": "Steve & Raff",
-      "title": "Steve & Raff in the mix 94.1",
-      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
-    },
-    {
-      "timestamp": "2026-08-01T23:06:36.162094+02:00",
-      "time": "20:30",
-      "artist": "Steve & Raff",
-      "title": "Steve & Raff in the mix 94.2",
-      "uri": "spotify:track:3hUSTeZvKBhIq52JC35j4Y"
-    },
-    {
-      "timestamp": "2026-08-01T23:06:37.607698+02:00",
-      "time": "21:00",
+      "timestamp": "2026-08-02T00:12:51.419923+02:00",
+      "time": "21:31",
       "artist": "DJ Jason",
-      "title": "DJ Jason in the mix 73.1",
+      "title": "DJ Jason in the mix 73.2",
       "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
+    },
+    {
+      "timestamp": "2026-08-02T00:12:51.897597+02:00",
+      "time": "22:01",
+      "artist": "C.Y.B.",
+      "title": "Now",
+      "uri": "spotify:track:4zs4SgMP0RcOB5gsiRLYEs"
+    },
+    {
+      "timestamp": "2026-08-02T00:12:52.672357+02:00",
+      "time": "22:04",
+      "artist": "Da Rick & Da Boy Tommy",
+      "title": "Confusion",
+      "uri": "spotify:track:5kXufSBanSLRpgbUcLZpil"
+    },
+    {
+      "timestamp": "2026-08-02T00:12:53.187753+02:00",
+      "time": "22:08",
+      "artist": "Mory Klein",
+      "title": "Kick That Bass (Edit)",
+      "uri": "spotify:track:2LeOYlK9OfikoO0g9hRo72"
     }
   ],
   "skipped_tracks": [],

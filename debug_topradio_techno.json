@@ -1,108 +1,39 @@
 {
-  "timestamp": "2026-08-01T23:06:44.396929+02:00",
+  "timestamp": "2026-08-02T00:12:56.262887+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T23:06:39.573374+02:00",
-      "artist": "Charlotte De Witte",
-      "title": "Formula (Edit)",
+      "timestamp": "2026-08-02T00:12:55.205482+02:00",
+      "artist": "Frankyeffe",
+      "title": "Move Your Feet",
+      "result": "primary_match",
+      "uri": "spotify:track:5q0CH8qAsZL6Rknh5r0Xb9"
+    },
+    {
+      "timestamp": "2026-08-02T00:12:56.029099+02:00",
+      "artist": "Victor Ruiz",
+      "title": "Energy (Original Mix)",
       "result": "fallback_match",
-      "uri": "spotify:track:2r026RG46AioE6ze45oOd9"
-    },
-    {
-      "timestamp": "2026-08-01T23:06:40.267500+02:00",
-      "artist": "Thomas Schumacher",
-      "title": "Feist",
-      "result": "primary_match",
-      "uri": "spotify:track:44prubbjabFZcwpWxwZmE7"
-    },
-    {
-      "timestamp": "2026-08-01T23:06:40.954722+02:00",
-      "artist": "Adam Beyer & Green Velvet & Layton Giordani",
-      "title": "Space Date (Remixes) (Pleasurekraft Remix)",
-      "result": "primary_match",
-      "uri": "spotify:track:6Z7g4cGUd0qpAdaY1jadz4"
-    },
-    {
-      "timestamp": "2026-08-01T23:06:41.697968+02:00",
-      "artist": "Eats Everything",
-      "title": "Space Raiders (Charlotte De Witte Remix)",
-      "result": "primary_match",
-      "uri": "spotify:track:2myB33H85ywlZasCnWPNds"
-    },
-    {
-      "timestamp": "2026-08-01T23:06:42.569086+02:00",
-      "artist": "Inox Traxx",
-      "title": "Difference",
-      "result": "primary_match",
-      "uri": "spotify:track:641DUZgl9NLHjgBSXHIl5y"
-    },
-    {
-      "timestamp": "2026-08-01T23:06:43.346423+02:00",
-      "artist": "Amelie Lens",
-      "title": "Breathe",
-      "result": "primary_match",
-      "uri": "spotify:track:5S703nKfFEUgXKwSYDo3h3"
-    },
-    {
-      "timestamp": "2026-08-01T23:06:44.294690+02:00",
-      "artist": "Moguai & Kai Tracid",
-      "title": "Dt64 (Original Mix)",
-      "result": "no_match"
+      "uri": "spotify:track:4EMEqHr2OoobVApJlz4sV2"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T23:06:39.816469+02:00",
-      "time": "20:00",
-      "artist": "Charlotte De Witte",
-      "title": "Formula (Edit)",
-      "uri": "spotify:track:2r026RG46AioE6ze45oOd9"
+      "timestamp": "2026-08-02T00:12:55.420515+02:00",
+      "time": "21:24",
+      "artist": "Frankyeffe",
+      "title": "Move Your Feet",
+      "uri": "spotify:track:5q0CH8qAsZL6Rknh5r0Xb9"
     },
     {
-      "timestamp": "2026-08-01T23:06:40.473379+02:00",
-      "time": "20:03",
-      "artist": "Thomas Schumacher",
-      "title": "Feist",
-      "uri": "spotify:track:44prubbjabFZcwpWxwZmE7"
-    },
-    {
-      "timestamp": "2026-08-01T23:06:41.254992+02:00",
-      "time": "20:21",
-      "artist": "Adam Beyer & Green Velvet & Layton Giordani",
-      "title": "Space Date (Remixes) (Pleasurekraft Remix)",
-      "uri": "spotify:track:6Z7g4cGUd0qpAdaY1jadz4"
-    },
-    {
-      "timestamp": "2026-08-01T23:06:41.960571+02:00",
-      "time": "20:40",
-      "artist": "Eats Everything",
-      "title": "Space Raiders (Charlotte De Witte Remix)",
-      "uri": "spotify:track:2myB33H85ywlZasCnWPNds"
-    },
-    {
-      "timestamp": "2026-08-01T23:06:42.788107+02:00",
-      "time": "20:47",
-      "artist": "Inox Traxx",
-      "title": "Difference",
-      "uri": "spotify:track:641DUZgl9NLHjgBSXHIl5y"
-    },
-    {
-      "timestamp": "2026-08-01T23:06:43.559317+02:00",
-      "time": "21:00",
-      "artist": "Amelie Lens",
-      "title": "Breathe",
-      "uri": "spotify:track:5S703nKfFEUgXKwSYDo3h3"
+      "timestamp": "2026-08-02T00:12:56.161733+02:00",
+      "time": "21:50",
+      "artist": "Victor Ruiz",
+      "title": "Energy (Original Mix)",
+      "uri": "spotify:track:4EMEqHr2OoobVApJlz4sV2"
     }
   ],
-  "skipped_tracks": [
-    {
-      "timestamp": "2026-08-01T23:06:44.295686+02:00",
-      "artist": "Moguai & Kai Tracid",
-      "title": "Dt64 (Original Mix)",
-      "reason": "spotify_not_found"
-    }
-  ],
+  "skipped_tracks": [],
   "errors": []
 }
