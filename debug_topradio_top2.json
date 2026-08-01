@@ -1,179 +1,165 @@
 {
-  "timestamp": "2026-08-01T16:01:07.008978+02:00",
+  "timestamp": "2026-08-01T17:29:01.855098+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T16:01:03.916723+02:00",
-      "artist": "Red Carpet",
-      "title": "Alright",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:28:55.465469+02:00",
+      "artist": "Burak Yeter",
+      "title": "Tuesday",
+      "result": "primary_match",
+      "uri": "spotify:track:7EVk9tRb6beJLTHrg6AkY9"
     },
     {
-      "timestamp": "2026-08-01T16:01:04.143343+02:00",
-      "artist": "Harry Hayes",
-      "title": "I Did You Wrong",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:28:56.005008+02:00",
+      "artist": "Chase & Status & Bou",
+      "title": "Baddadan",
+      "result": "primary_match",
+      "uri": "spotify:track:2ZWmmrWUgDBcPSLihBMvhg"
     },
     {
-      "timestamp": "2026-08-01T16:01:04.371607+02:00",
-      "artist": "Switch",
-      "title": "A Bit Patchy (Eric Prydz Remix)",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:28:56.864531+02:00",
+      "artist": "Demon & Heartbreaker",
+      "title": "You Are My High",
+      "result": "fallback_match",
+      "uri": "spotify:track:190AMGbvawETJudFMCp9tD"
     },
     {
-      "timestamp": "2026-08-01T16:01:04.602665+02:00",
-      "artist": "Dr. Kucho! & Gregor Salto",
-      "title": "Can't Stop Playing (Oliver Heldens & Gregor Salto Remix Edit)",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:28:57.503158+02:00",
+      "artist": "LF System",
+      "title": "Afraid To Feel",
+      "result": "primary_match",
+      "uri": "spotify:track:40SBS57su9xLiE1WqkXOVr"
     },
     {
-      "timestamp": "2026-08-01T16:01:04.843346+02:00",
-      "artist": "Netsky",
-      "title": "Give And Take",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:28:58.073097+02:00",
+      "artist": "DJ's from Mars & Mauro Picotto & MATTN",
+      "title": "Komodo",
+      "result": "primary_match",
+      "uri": "spotify:track:6YJdEysJS2J6YtpCAiKpIP"
     },
     {
-      "timestamp": "2026-08-01T16:01:05.067869+02:00",
-      "artist": "Mohtiv",
-      "title": "Outta My Mind",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:28:58.659064+02:00",
+      "artist": "Spiller",
+      "title": "Groovejet (If This Ain't Love) (not without friends Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:6yb14tUTLWfBStXgcQJbPV"
     },
     {
-      "timestamp": "2026-08-01T16:01:05.306904+02:00",
-      "artist": "Format",
-      "title": "Solid Sessions (Joris Voorn Remix)",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:28:59.318527+02:00",
+      "artist": "Oskar Med K",
+      "title": "Make Me Feel",
+      "result": "primary_match",
+      "uri": "spotify:track:6VLEP2a1vS5k2IUugZrn0z"
     },
     {
-      "timestamp": "2026-08-01T16:01:05.534857+02:00",
-      "artist": "KAAZE & CERES",
-      "title": "Faded",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:28:59.834669+02:00",
+      "artist": "Faithless",
+      "title": "We Come 1",
+      "result": "primary_match",
+      "uri": "spotify:track:2HV1YSl2FaDNujBrCi2dpv"
     },
     {
-      "timestamp": "2026-08-01T16:01:05.767110+02:00",
-      "artist": "Disciples",
-      "title": "They Don't Know",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:29:00.393274+02:00",
+      "artist": "Just Us & Gabry Ponte & Hi-gate",
+      "title": "Dance To The Beat (Pitchin')",
+      "result": "primary_match",
+      "uri": "spotify:track:5swGONEYPfI5mEG7clVsRj"
     },
     {
-      "timestamp": "2026-08-01T16:01:05.991886+02:00",
-      "artist": "Juliet",
-      "title": "Avalon (Thin White Duke Radio Edit)",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:29:01.005232+02:00",
+      "artist": "David Morales",
+      "title": "Needin' U",
+      "result": "primary_match",
+      "uri": "spotify:track:4lgDZcisljVlutaku19eqV"
     },
     {
-      "timestamp": "2026-08-01T16:01:06.221808+02:00",
-      "artist": "Ten Walls",
-      "title": "Walking With Elephants",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:06.454040+02:00",
-      "artist": "Shameboy",
-      "title": "Rechoque",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:06.679668+02:00",
-      "artist": "Eric Prydz",
-      "title": "Pjanoo",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:06.906504+02:00",
-      "artist": "FISHER",
-      "title": "Stay",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:29:01.589530+02:00",
+      "artist": "Ricky L & Mck",
+      "title": "Born Again",
+      "result": "primary_match",
+      "uri": "spotify:track:34OPoR4HnWzVXEx9bLi2DJ"
     }
   ],
-  "added_tracks": [],
-  "skipped_tracks": [
+  "added_tracks": [
     {
-      "timestamp": "2026-08-01T16:01:03.917733+02:00",
-      "artist": "Red Carpet",
-      "title": "Alright",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:28:55.621813+02:00",
+      "time": "14:04",
+      "artist": "Burak Yeter",
+      "title": "Tuesday",
+      "uri": "spotify:track:7EVk9tRb6beJLTHrg6AkY9"
     },
     {
-      "timestamp": "2026-08-01T16:01:04.144431+02:00",
-      "artist": "Harry Hayes",
-      "title": "I Did You Wrong",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:28:56.174382+02:00",
+      "time": "14:08",
+      "artist": "Chase & Status & Bou",
+      "title": "Baddadan",
+      "uri": "spotify:track:2ZWmmrWUgDBcPSLihBMvhg"
     },
     {
-      "timestamp": "2026-08-01T16:01:04.372706+02:00",
-      "artist": "Switch",
-      "title": "A Bit Patchy (Eric Prydz Remix)",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:28:57.061010+02:00",
+      "time": "14:19",
+      "artist": "Demon & Heartbreaker",
+      "title": "You Are My High",
+      "uri": "spotify:track:190AMGbvawETJudFMCp9tD"
     },
     {
-      "timestamp": "2026-08-01T16:01:04.603783+02:00",
-      "artist": "Dr. Kucho! & Gregor Salto",
-      "title": "Can't Stop Playing (Oliver Heldens & Gregor Salto Remix Edit)",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:28:57.675167+02:00",
+      "time": "14:25",
+      "artist": "LF System",
+      "title": "Afraid To Feel",
+      "uri": "spotify:track:40SBS57su9xLiE1WqkXOVr"
     },
     {
-      "timestamp": "2026-08-01T16:01:04.844449+02:00",
-      "artist": "Netsky",
-      "title": "Give And Take",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:28:58.301540+02:00",
+      "time": "14:28",
+      "artist": "DJ's from Mars & Mauro Picotto & MATTN",
+      "title": "Komodo",
+      "uri": "spotify:track:6YJdEysJS2J6YtpCAiKpIP"
     },
     {
-      "timestamp": "2026-08-01T16:01:05.068988+02:00",
-      "artist": "Mohtiv",
-      "title": "Outta My Mind",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:28:58.876524+02:00",
+      "time": "14:31",
+      "artist": "Spiller",
+      "title": "Groovejet (If This Ain't Love) (not without friends Remix)",
+      "uri": "spotify:track:6yb14tUTLWfBStXgcQJbPV"
     },
     {
-      "timestamp": "2026-08-01T16:01:05.308123+02:00",
-      "artist": "Format",
-      "title": "Solid Sessions (Joris Voorn Remix)",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:28:59.479209+02:00",
+      "time": "14:42",
+      "artist": "Oskar Med K",
+      "title": "Make Me Feel",
+      "uri": "spotify:track:6VLEP2a1vS5k2IUugZrn0z"
     },
     {
-      "timestamp": "2026-08-01T16:01:05.535935+02:00",
-      "artist": "KAAZE & CERES",
-      "title": "Faded",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:29:00.003022+02:00",
+      "time": "14:45",
+      "artist": "Faithless",
+      "title": "We Come 1",
+      "uri": "spotify:track:2HV1YSl2FaDNujBrCi2dpv"
     },
     {
-      "timestamp": "2026-08-01T16:01:05.768188+02:00",
-      "artist": "Disciples",
-      "title": "They Don't Know",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:29:00.582967+02:00",
+      "time": "15:10",
+      "artist": "Just Us & Gabry Ponte & Hi-gate",
+      "title": "Dance To The Beat (Pitchin')",
+      "uri": "spotify:track:5swGONEYPfI5mEG7clVsRj"
     },
     {
-      "timestamp": "2026-08-01T16:01:05.992974+02:00",
-      "artist": "Juliet",
-      "title": "Avalon (Thin White Duke Radio Edit)",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:29:01.203814+02:00",
+      "time": "15:18",
+      "artist": "David Morales",
+      "title": "Needin' U",
+      "uri": "spotify:track:4lgDZcisljVlutaku19eqV"
     },
     {
-      "timestamp": "2026-08-01T16:01:06.223021+02:00",
-      "artist": "Ten Walls",
-      "title": "Walking With Elephants",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:06.455082+02:00",
-      "artist": "Shameboy",
-      "title": "Rechoque",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:06.680751+02:00",
-      "artist": "Eric Prydz",
-      "title": "Pjanoo",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:06.907650+02:00",
-      "artist": "FISHER",
-      "title": "Stay",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:29:01.754138+02:00",
+      "time": "15:25",
+      "artist": "Ricky L & Mck",
+      "title": "Born Again",
+      "uri": "spotify:track:34OPoR4HnWzVXEx9bLi2DJ"
     }
   ],
+  "skipped_tracks": [],
   "errors": []
 }

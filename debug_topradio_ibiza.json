@@ -1,107 +1,151 @@
 {
-  "timestamp": "2026-08-01T16:01:09.793158+02:00",
+  "timestamp": "2026-08-01T17:29:08.914108+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T16:01:08.083950+02:00",
-      "artist": "Jack David & Laylo",
-      "title": "Sanity",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:29:03.007485+02:00",
+      "artist": "Ben Evers & najeh",
+      "title": "Chica",
+      "result": "primary_match",
+      "uri": "spotify:track:4iUauxwhmi9baLkC1zYrI1"
     },
     {
-      "timestamp": "2026-08-01T16:01:08.309176+02:00",
-      "artist": "Rules & Bandit",
-      "title": "Could Have Been So Good",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:29:03.536052+02:00",
+      "artist": "Dennis Lloyd",
+      "title": "Nevermind (Wankelmut Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:1CNCmckkTkCoJ8FsuwwL7t"
     },
     {
-      "timestamp": "2026-08-01T16:01:08.533486+02:00",
-      "artist": "Kings Of Tomorrow",
-      "title": "Finally",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:29:04.071561+02:00",
+      "artist": "C-Mos",
+      "title": "2 Million Ways (Axwell Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:5d0xTYPko4gewEHpJl5ZJy"
     },
     {
-      "timestamp": "2026-08-01T16:01:08.784133+02:00",
-      "artist": "Arno Cost",
-      "title": "Magenta",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:29:04.905879+02:00",
+      "artist": "Amelie",
+      "title": "Butch",
+      "result": "fallback_match",
+      "uri": "spotify:track:0mrMCJaPv01LO2tJlFGOWa"
     },
     {
-      "timestamp": "2026-08-01T16:01:09.010535+02:00",
-      "artist": "Afro Medusa",
-      "title": "Pasilda (Knee Deep Mix)",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:29:05.625975+02:00",
+      "artist": "D-Note",
+      "title": "Shed My Skin",
+      "result": "primary_match",
+      "uri": "spotify:track:5mPELqPkLBV6q3GgYqY3Al"
     },
     {
-      "timestamp": "2026-08-01T16:01:09.237779+02:00",
-      "artist": "Lost Frequencies",
-      "title": "Reality",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:29:06.227480+02:00",
+      "artist": "Leclaire. & Janse",
+      "title": "Let It Go",
+      "result": "primary_match",
+      "uri": "spotify:track:3QyOaE6gYFYsWG7vckKgcZ"
     },
     {
-      "timestamp": "2026-08-01T16:01:09.461176+02:00",
-      "artist": "Gavin Moss & RUSSI",
-      "title": "Believe Me",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:29:06.780989+02:00",
+      "artist": "millforlife & MUSHROOMZ",
+      "title": "Inkunzi",
+      "result": "primary_match",
+      "uri": "spotify:track:50h4U5q4hJLR2tSeta4RrF"
     },
     {
-      "timestamp": "2026-08-01T16:01:09.690706+02:00",
-      "artist": "Lindstrom & Christabelle",
-      "title": "Lovesick",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:29:07.401638+02:00",
+      "artist": "Danny Tenaglia",
+      "title": "Music Is The Answer",
+      "result": "primary_match",
+      "uri": "spotify:track:0scnE7Y7YLjKyEfCmDXvSZ"
+    },
+    {
+      "timestamp": "2026-08-01T17:29:07.946867+02:00",
+      "artist": "Shouse",
+      "title": "Won't Forget You",
+      "result": "primary_match",
+      "uri": "spotify:track:4C44xH1Nh6KFSTv78FRpvt"
+    },
+    {
+      "timestamp": "2026-08-01T17:29:08.584310+02:00",
+      "artist": "Purple Disco Machine",
+      "title": "Fire + Ice (feat. Jake Shears)",
+      "result": "primary_match",
+      "uri": "spotify:track:54F4Vou1VXstyMzc2TcWGL"
     }
   ],
-  "added_tracks": [],
-  "skipped_tracks": [
+  "added_tracks": [
     {
-      "timestamp": "2026-08-01T16:01:08.085053+02:00",
-      "artist": "Jack David & Laylo",
-      "title": "Sanity",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:29:03.182189+02:00",
+      "time": "14:04",
+      "artist": "Ben Evers & najeh",
+      "title": "Chica",
+      "uri": "spotify:track:4iUauxwhmi9baLkC1zYrI1"
     },
     {
-      "timestamp": "2026-08-01T16:01:08.310249+02:00",
-      "artist": "Rules & Bandit",
-      "title": "Could Have Been So Good",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:29:03.717357+02:00",
+      "time": "14:13",
+      "artist": "Dennis Lloyd",
+      "title": "Nevermind (Wankelmut Remix)",
+      "uri": "spotify:track:1CNCmckkTkCoJ8FsuwwL7t"
     },
     {
-      "timestamp": "2026-08-01T16:01:08.534575+02:00",
-      "artist": "Kings Of Tomorrow",
-      "title": "Finally",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:29:04.249001+02:00",
+      "time": "14:24",
+      "artist": "C-Mos",
+      "title": "2 Million Ways (Axwell Remix)",
+      "uri": "spotify:track:5d0xTYPko4gewEHpJl5ZJy"
     },
     {
-      "timestamp": "2026-08-01T16:01:08.785207+02:00",
-      "artist": "Arno Cost",
-      "title": "Magenta",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:29:05.207260+02:00",
+      "time": "14:34",
+      "artist": "Amelie",
+      "title": "Butch",
+      "uri": "spotify:track:0mrMCJaPv01LO2tJlFGOWa"
     },
     {
-      "timestamp": "2026-08-01T16:01:09.011640+02:00",
-      "artist": "Afro Medusa",
-      "title": "Pasilda (Knee Deep Mix)",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:29:05.796635+02:00",
+      "time": "14:41",
+      "artist": "D-Note",
+      "title": "Shed My Skin",
+      "uri": "spotify:track:5mPELqPkLBV6q3GgYqY3Al"
     },
     {
-      "timestamp": "2026-08-01T16:01:09.238815+02:00",
-      "artist": "Lost Frequencies",
-      "title": "Reality",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:29:06.394460+02:00",
+      "time": "14:45",
+      "artist": "Leclaire. & Janse",
+      "title": "Let It Go",
+      "uri": "spotify:track:3QyOaE6gYFYsWG7vckKgcZ"
     },
     {
-      "timestamp": "2026-08-01T16:01:09.462247+02:00",
-      "artist": "Gavin Moss & RUSSI",
-      "title": "Believe Me",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:29:06.984342+02:00",
+      "time": "14:51",
+      "artist": "millforlife & MUSHROOMZ",
+      "title": "Inkunzi",
+      "uri": "spotify:track:50h4U5q4hJLR2tSeta4RrF"
     },
     {
-      "timestamp": "2026-08-01T16:01:09.691772+02:00",
-      "artist": "Lindstrom & Christabelle",
-      "title": "Lovesick",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:29:07.581023+02:00",
+      "time": "14:54",
+      "artist": "Danny Tenaglia",
+      "title": "Music Is The Answer",
+      "uri": "spotify:track:0scnE7Y7YLjKyEfCmDXvSZ"
+    },
+    {
+      "timestamp": "2026-08-01T17:29:08.167607+02:00",
+      "time": "15:17",
+      "artist": "Shouse",
+      "title": "Won't Forget You",
+      "uri": "spotify:track:4C44xH1Nh6KFSTv78FRpvt"
+    },
+    {
+      "timestamp": "2026-08-01T17:29:08.812653+02:00",
+      "time": "15:20",
+      "artist": "Purple Disco Machine",
+      "title": "Fire + Ice (feat. Jake Shears)",
+      "uri": "spotify:track:54F4Vou1VXstyMzc2TcWGL"
     }
   ],
+  "skipped_tracks": [],
   "errors": []
 }

@@ -1,141 +1,120 @@
 {
-  "timestamp": "2026-08-01T16:01:19.281099+02:00",
+  "timestamp": "2026-08-01T17:29:21.410861+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T16:01:16.884039+02:00",
-      "artist": "Key4050 & John O'Callaghan & Bryan Kearney",
-      "title": "Feel Less",
+      "timestamp": "2026-08-01T17:29:16.058533+02:00",
+      "artist": "VanNood & Noa van Volen",
+      "title": "Forbidden Planet (edit)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T16:01:17.111020+02:00",
-      "artist": "Adam Beyer & Bart Skils",
-      "title": "Your Mind (edit)",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:29:16.427971+02:00",
+      "artist": "Charlotte de Witte",
+      "title": "Selected",
+      "result": "primary_match",
+      "uri": "spotify:track:3l6gjCdW8oJwJ4eLw6HFnT"
     },
     {
-      "timestamp": "2026-08-01T16:01:17.340803+02:00",
-      "artist": "BEAUZ & Kevu",
-      "title": "Ocho (Beauz & Kevu Vip) [Radio Edit]",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:29:17.190310+02:00",
+      "artist": "Popof & Space 92",
+      "title": "Insomnia (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:7xyrRv1YubsnomdJczrtc7"
     },
     {
-      "timestamp": "2026-08-01T16:01:17.565730+02:00",
-      "artist": "Space 92",
-      "title": "Offbeat (Edit)",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:29:18.008425+02:00",
+      "artist": "Charlotte de Witte",
+      "title": "Sanctum (feat. Marion Di Napoli) (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:6R84ZlQF7gGkPB6o3GLZXB"
     },
     {
-      "timestamp": "2026-08-01T16:01:17.792038+02:00",
-      "artist": "A*S*Y*S",
-      "title": "The Acid (edit)",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:29:18.897354+02:00",
+      "artist": "Amelie Lens",
+      "title": "Follow (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:64O5KSVugmumgCRuQRRXh8"
     },
     {
-      "timestamp": "2026-08-01T16:01:18.022409+02:00",
-      "artist": "Zimmz",
-      "title": "Reverie (edit)",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:29:19.557557+02:00",
+      "artist": "Svenson & Gielen, Nifra & Johan Gielen",
+      "title": "The Beauty of Silence",
+      "result": "primary_match",
+      "uri": "spotify:track:0LypgM5bxz0Vxd2a0XFoYj"
     },
     {
-      "timestamp": "2026-08-01T16:01:18.251710+02:00",
-      "artist": "Mauro Picotto & Lilly Palmer",
-      "title": "Komodo",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:18.483449+02:00",
+      "timestamp": "2026-08-01T17:29:20.377344+02:00",
       "artist": "Joyhauser",
-      "title": "Elements (edit)",
-      "result": "no_match"
+      "title": "Galaxy Phase (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:7MS4h8K9BFnWV1tKCLQ85g"
     },
     {
-      "timestamp": "2026-08-01T16:01:18.719643+02:00",
-      "artist": "VE/RA",
-      "title": "Hypnotized",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:18.945616+02:00",
-      "artist": "Shanti V Deedrah",
-      "title": "Here to Eternity",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:19.178757+02:00",
-      "artist": "HI-LO & Oliver Heldens & Temper",
-      "title": "Work That Body (Edit)",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:29:21.135721+02:00",
+      "artist": "Dusty Kid",
+      "title": "Kollera (edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:0da6LlHZIPH81TFK5jkkdF"
     }
   ],
-  "added_tracks": [],
+  "added_tracks": [
+    {
+      "timestamp": "2026-08-01T17:29:16.588667+02:00",
+      "time": "14:11",
+      "artist": "Charlotte de Witte",
+      "title": "Selected",
+      "uri": "spotify:track:3l6gjCdW8oJwJ4eLw6HFnT"
+    },
+    {
+      "timestamp": "2026-08-01T17:29:17.437198+02:00",
+      "time": "14:36",
+      "artist": "Popof & Space 92",
+      "title": "Insomnia (edit)",
+      "uri": "spotify:track:7xyrRv1YubsnomdJczrtc7"
+    },
+    {
+      "timestamp": "2026-08-01T17:29:18.250109+02:00",
+      "time": "14:55",
+      "artist": "Charlotte de Witte",
+      "title": "Sanctum (feat. Marion Di Napoli) (edit)",
+      "uri": "spotify:track:6R84ZlQF7gGkPB6o3GLZXB"
+    },
+    {
+      "timestamp": "2026-08-01T17:29:19.101646+02:00",
+      "time": "15:00",
+      "artist": "Amelie Lens",
+      "title": "Follow (edit)",
+      "uri": "spotify:track:64O5KSVugmumgCRuQRRXh8"
+    },
+    {
+      "timestamp": "2026-08-01T17:29:19.712008+02:00",
+      "time": "15:09",
+      "artist": "Svenson & Gielen, Nifra & Johan Gielen",
+      "title": "The Beauty of Silence",
+      "uri": "spotify:track:0LypgM5bxz0Vxd2a0XFoYj"
+    },
+    {
+      "timestamp": "2026-08-01T17:29:20.535909+02:00",
+      "time": "15:15",
+      "artist": "Joyhauser",
+      "title": "Galaxy Phase (edit)",
+      "uri": "spotify:track:7MS4h8K9BFnWV1tKCLQ85g"
+    },
+    {
+      "timestamp": "2026-08-01T17:29:21.309707+02:00",
+      "time": "15:22",
+      "artist": "Dusty Kid",
+      "title": "Kollera (edit)",
+      "uri": "spotify:track:0da6LlHZIPH81TFK5jkkdF"
+    }
+  ],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T16:01:16.885094+02:00",
-      "artist": "Key4050 & John O'Callaghan & Bryan Kearney",
-      "title": "Feel Less",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:17.112090+02:00",
-      "artist": "Adam Beyer & Bart Skils",
-      "title": "Your Mind (edit)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:17.341884+02:00",
-      "artist": "BEAUZ & Kevu",
-      "title": "Ocho (Beauz & Kevu Vip) [Radio Edit]",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:17.566772+02:00",
-      "artist": "Space 92",
-      "title": "Offbeat (Edit)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:17.793170+02:00",
-      "artist": "A*S*Y*S",
-      "title": "The Acid (edit)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:18.023449+02:00",
-      "artist": "Zimmz",
-      "title": "Reverie (edit)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:18.252789+02:00",
-      "artist": "Mauro Picotto & Lilly Palmer",
-      "title": "Komodo",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:18.484504+02:00",
-      "artist": "Joyhauser",
-      "title": "Elements (edit)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:18.720726+02:00",
-      "artist": "VE/RA",
-      "title": "Hypnotized",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:18.946683+02:00",
-      "artist": "Shanti V Deedrah",
-      "title": "Here to Eternity",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T16:01:19.179867+02:00",
-      "artist": "HI-LO & Oliver Heldens & Temper",
-      "title": "Work That Body (Edit)",
+      "timestamp": "2026-08-01T17:29:16.059509+02:00",
+      "artist": "VanNood & Noa van Volen",
+      "title": "Forbidden Planet (edit)",
       "reason": "spotify_not_found"
     }
   ],

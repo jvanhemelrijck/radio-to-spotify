@@ -1,35 +1,249 @@
 {
-  "timestamp": "2026-08-01T16:01:02.824145+02:00",
+  "timestamp": "2026-08-01T17:28:53.974791+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T16:01:02.495139+02:00",
-      "artist": "BL3SS",
-      "title": "Terms and conditions",
-      "result": "no_match"
+      "timestamp": "2026-08-01T17:28:43.814369+02:00",
+      "artist": "Bob Sinclar",
+      "title": "Rock This Party",
+      "result": "primary_match",
+      "uri": "spotify:track:5qiIxojpo8YTFgOOcDuOaB"
     },
     {
-      "timestamp": "2026-08-01T16:01:02.721811+02:00",
-      "artist": "Carlita & Malive & Jasper.wav",
-      "title": "Solar Skin",
-      "result": "no_match"
-    }
-  ],
-  "added_tracks": [],
-  "skipped_tracks": [
-    {
-      "timestamp": "2026-08-01T16:01:02.496248+02:00",
-      "artist": "BL3SS",
-      "title": "Terms and conditions",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:28:44.372222+02:00",
+      "artist": "Tom Odell",
+      "title": "Another Love (Tiesto Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:4Et6tUEO7biKxZEfJXpNj1"
     },
     {
-      "timestamp": "2026-08-01T16:01:02.722850+02:00",
-      "artist": "Carlita & Malive & Jasper.wav",
-      "title": "Solar Skin",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-01T17:28:44.944725+02:00",
+      "artist": "Sam Feldt & JVKE & Anitta",
+      "title": "Mi Amor",
+      "result": "primary_match",
+      "uri": "spotify:track:5u2EjRHBYRLFvfMXpBAewy"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:45.534550+02:00",
+      "artist": "Deep Zone",
+      "title": "It's Gonna Be Allright",
+      "result": "primary_match",
+      "uri": "spotify:track:6QVVPW3vkqt1JFOFBprEbr"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:46.120917+02:00",
+      "artist": "BLACKPINK",
+      "title": "JUMP",
+      "result": "primary_match",
+      "uri": "spotify:track:5H1sKFMzDeMtXwND3V6hRY"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:46.814608+02:00",
+      "artist": "Tez Cadey",
+      "title": "Seve",
+      "result": "primary_match",
+      "uri": "spotify:track:6UqRGwjwYL0stXbaodTxwo"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:47.434569+02:00",
+      "artist": "Robin Schulz & Erika Sirola",
+      "title": "Speechless",
+      "result": "primary_match",
+      "uri": "spotify:track:7wDTDI7giGtVFqgNipVcAR"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:48.151630+02:00",
+      "artist": "Edward Maya",
+      "title": "Stereo Love",
+      "result": "primary_match",
+      "uri": "spotify:track:0gBfLS4aqbrr1ZvVv8dqWB"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:48.685305+02:00",
+      "artist": "Ely Oaks",
+      "title": "Impossible",
+      "result": "primary_match",
+      "uri": "spotify:track:64rrzPOGT6mu1928QXogfu"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:49.338471+02:00",
+      "artist": "Jason Derulo & 2 Chainz",
+      "title": "Talk Dirty",
+      "result": "primary_match",
+      "uri": "spotify:track:5l3CML2OnzfNs5RfVgbcLt"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:50.002442+02:00",
+      "artist": "David Guetta & Sia",
+      "title": "Beautiful People",
+      "result": "primary_match",
+      "uri": "spotify:track:4TwEdnSiTPDR1vg1QZ5K8W"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:50.511945+02:00",
+      "artist": "Martin Garrix & Troye Sivan",
+      "title": "There For You",
+      "result": "primary_match",
+      "uri": "spotify:track:6jA8HL9i4QGzsj6fjoxp8Y"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:51.337567+02:00",
+      "artist": "Willy William",
+      "title": "Trompeta",
+      "result": "primary_match",
+      "uri": "spotify:track:5cppeoXfiK59UEsEeOvuNo"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:52.022866+02:00",
+      "artist": "Nelly",
+      "title": "Hot In Herre",
+      "result": "primary_match",
+      "uri": "spotify:track:3hpUL1gDZWiz8k4DtYhZsS"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:52.571665+02:00",
+      "artist": "DJ Licious & Armen Paul",
+      "title": "Hope",
+      "result": "primary_match",
+      "uri": "spotify:track:7cq9AiuDxB2vtkZuNDOQey"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:53.138731+02:00",
+      "artist": "Mr. Belt & Wezol",
+      "title": "It's Not Right (But It's Ok)",
+      "result": "primary_match",
+      "uri": "spotify:track:5OFVzqSeFxGpvDGyHvVeLj"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:53.711950+02:00",
+      "artist": "Sophie Ellis-Bextor",
+      "title": "Murder On The Dancefloor",
+      "result": "primary_match",
+      "uri": "spotify:track:4tKGFmENO69tZR9ahgZu48"
     }
   ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-08-01T17:28:43.989971+02:00",
+      "time": "14:03",
+      "artist": "Bob Sinclar",
+      "title": "Rock This Party",
+      "uri": "spotify:track:5qiIxojpo8YTFgOOcDuOaB"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:44.565279+02:00",
+      "time": "14:06",
+      "artist": "Tom Odell",
+      "title": "Another Love (Tiesto Remix)",
+      "uri": "spotify:track:4Et6tUEO7biKxZEfJXpNj1"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:45.155532+02:00",
+      "time": "14:12",
+      "artist": "Sam Feldt & JVKE & Anitta",
+      "title": "Mi Amor",
+      "uri": "spotify:track:5u2EjRHBYRLFvfMXpBAewy"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:45.701191+02:00",
+      "time": "14:15",
+      "artist": "Deep Zone",
+      "title": "It's Gonna Be Allright",
+      "uri": "spotify:track:6QVVPW3vkqt1JFOFBprEbr"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:46.395049+02:00",
+      "time": "14:21",
+      "artist": "BLACKPINK",
+      "title": "JUMP",
+      "uri": "spotify:track:5H1sKFMzDeMtXwND3V6hRY"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:47.005093+02:00",
+      "time": "14:23",
+      "artist": "Tez Cadey",
+      "title": "Seve",
+      "uri": "spotify:track:6UqRGwjwYL0stXbaodTxwo"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:47.746136+02:00",
+      "time": "14:28",
+      "artist": "Robin Schulz & Erika Sirola",
+      "title": "Speechless",
+      "uri": "spotify:track:7wDTDI7giGtVFqgNipVcAR"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:48.337350+02:00",
+      "time": "14:33",
+      "artist": "Edward Maya",
+      "title": "Stereo Love",
+      "uri": "spotify:track:0gBfLS4aqbrr1ZvVv8dqWB"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:48.906988+02:00",
+      "time": "14:37",
+      "artist": "Ely Oaks",
+      "title": "Impossible",
+      "uri": "spotify:track:64rrzPOGT6mu1928QXogfu"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:49.580116+02:00",
+      "time": "14:40",
+      "artist": "Jason Derulo & 2 Chainz",
+      "title": "Talk Dirty",
+      "uri": "spotify:track:5l3CML2OnzfNs5RfVgbcLt"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:50.162471+02:00",
+      "time": "14:47",
+      "artist": "David Guetta & Sia",
+      "title": "Beautiful People",
+      "uri": "spotify:track:4TwEdnSiTPDR1vg1QZ5K8W"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:50.728246+02:00",
+      "time": "14:50",
+      "artist": "Martin Garrix & Troye Sivan",
+      "title": "There For You",
+      "uri": "spotify:track:6jA8HL9i4QGzsj6fjoxp8Y"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:51.580905+02:00",
+      "time": "14:57",
+      "artist": "Willy William",
+      "title": "Trompeta",
+      "uri": "spotify:track:5cppeoXfiK59UEsEeOvuNo"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:52.211788+02:00",
+      "time": "15:07",
+      "artist": "Nelly",
+      "title": "Hot In Herre",
+      "uri": "spotify:track:3hpUL1gDZWiz8k4DtYhZsS"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:52.791944+02:00",
+      "time": "15:15",
+      "artist": "DJ Licious & Armen Paul",
+      "title": "Hope",
+      "uri": "spotify:track:7cq9AiuDxB2vtkZuNDOQey"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:53.328578+02:00",
+      "time": "15:19",
+      "artist": "Mr. Belt & Wezol",
+      "title": "It's Not Right (But It's Ok)",
+      "uri": "spotify:track:5OFVzqSeFxGpvDGyHvVeLj"
+    },
+    {
+      "timestamp": "2026-08-01T17:28:53.873852+02:00",
+      "time": "15:25",
+      "artist": "Sophie Ellis-Bextor",
+      "title": "Murder On The Dancefloor",
+      "uri": "spotify:track:4tKGFmENO69tZR9ahgZu48"
+    }
+  ],
+  "skipped_tracks": [],
   "errors": []
 }
