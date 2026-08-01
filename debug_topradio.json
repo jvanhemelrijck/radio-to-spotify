@@ -1,201 +1,69 @@
 {
-  "timestamp": "2026-08-01T13:06:48.938005+02:00",
+  "timestamp": "2026-08-01T14:14:07.024384+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T13:06:44.119286+02:00",
-      "artist": "Peggy Gou",
-      "title": "(It Goes Like) Nanana",
+      "timestamp": "2026-08-01T14:14:06.090060+02:00",
+      "artist": "Milky & Mall Grab",
+      "title": "Just The Way You Are",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T13:06:44.430969+02:00",
-      "artist": "Avicii & Rita Ora",
-      "title": "Lonely Together",
+      "timestamp": "2026-08-01T14:14:06.304526+02:00",
+      "artist": "Willy William",
+      "title": "Trompeta",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T13:06:44.745438+02:00",
-      "artist": "Lost Frequencies & Nathan Nicholson",
-      "title": "So Much Beauty (Around Us)",
+      "timestamp": "2026-08-01T14:14:06.509359+02:00",
+      "artist": "Kygo & Khalid & Gryffin",
+      "title": "Save My Love",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T13:06:45.062225+02:00",
-      "artist": "Kid Cudi & Crookers",
-      "title": "Day 'n' Nite",
+      "timestamp": "2026-08-01T14:14:06.714634+02:00",
+      "artist": "Madonna",
+      "title": "Danceteria",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T13:06:45.374470+02:00",
-      "artist": "ILLENIUM & Ryan Tedder",
-      "title": "With Your Love",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:45.689008+02:00",
-      "artist": "Alok & The Chainsmokers",
-      "title": "Jungle",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:46.001112+02:00",
-      "artist": "Stardust",
-      "title": "Music Sounds Better With You",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:46.318017+02:00",
-      "artist": "Calvin Harris & Sam Smith",
-      "title": "Desire",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:46.631413+02:00",
-      "artist": "Mnek & Zara Larsson",
-      "title": "Never Forget You",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:46.954320+02:00",
-      "artist": "Lucas & Steve",
-      "title": "Love On Hold",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:47.269525+02:00",
-      "artist": "Katy Perry",
-      "title": "Chained To The Rhythm",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:47.579166+02:00",
-      "artist": "DJ Snake & Justin Bieber",
-      "title": "Let Me Love You",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:47.891238+02:00",
-      "artist": "Ava Max",
-      "title": "Kings & Queens",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:48.204711+02:00",
-      "artist": "Ella Henderson & Rudimental",
-      "title": "Alibi",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:48.518047+02:00",
-      "artist": "Chris Brown & Benny Benassi",
-      "title": "Beautiful People",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:48.835308+02:00",
-      "artist": "Starley",
-      "title": "Call On Me (Ryan Riback Remix)",
+      "timestamp": "2026-08-01T14:14:06.921085+02:00",
+      "artist": "Robin Schulz",
+      "title": "Better Times",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T13:06:44.120347+02:00",
-      "artist": "Peggy Gou",
-      "title": "(It Goes Like) Nanana",
+      "timestamp": "2026-08-01T14:14:06.091052+02:00",
+      "artist": "Milky & Mall Grab",
+      "title": "Just The Way You Are",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T13:06:44.432037+02:00",
-      "artist": "Avicii & Rita Ora",
-      "title": "Lonely Together",
+      "timestamp": "2026-08-01T14:14:06.305719+02:00",
+      "artist": "Willy William",
+      "title": "Trompeta",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T13:06:44.746706+02:00",
-      "artist": "Lost Frequencies & Nathan Nicholson",
-      "title": "So Much Beauty (Around Us)",
+      "timestamp": "2026-08-01T14:14:06.510423+02:00",
+      "artist": "Kygo & Khalid & Gryffin",
+      "title": "Save My Love",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T13:06:45.063301+02:00",
-      "artist": "Kid Cudi & Crookers",
-      "title": "Day 'n' Nite",
+      "timestamp": "2026-08-01T14:14:06.715744+02:00",
+      "artist": "Madonna",
+      "title": "Danceteria",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T13:06:45.375864+02:00",
-      "artist": "ILLENIUM & Ryan Tedder",
-      "title": "With Your Love",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:45.690067+02:00",
-      "artist": "Alok & The Chainsmokers",
-      "title": "Jungle",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:46.002173+02:00",
-      "artist": "Stardust",
-      "title": "Music Sounds Better With You",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:46.319092+02:00",
-      "artist": "Calvin Harris & Sam Smith",
-      "title": "Desire",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:46.632484+02:00",
-      "artist": "Mnek & Zara Larsson",
-      "title": "Never Forget You",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:46.955483+02:00",
-      "artist": "Lucas & Steve",
-      "title": "Love On Hold",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:47.270610+02:00",
-      "artist": "Katy Perry",
-      "title": "Chained To The Rhythm",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:47.580181+02:00",
-      "artist": "DJ Snake & Justin Bieber",
-      "title": "Let Me Love You",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:47.892260+02:00",
-      "artist": "Ava Max",
-      "title": "Kings & Queens",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:48.205741+02:00",
-      "artist": "Ella Henderson & Rudimental",
-      "title": "Alibi",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:48.519060+02:00",
-      "artist": "Chris Brown & Benny Benassi",
-      "title": "Beautiful People",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:48.836702+02:00",
-      "artist": "Starley",
-      "title": "Call On Me (Ryan Riback Remix)",
+      "timestamp": "2026-08-01T14:14:06.922451+02:00",
+      "artist": "Robin Schulz",
+      "title": "Better Times",
       "reason": "spotify_not_found"
     }
   ],

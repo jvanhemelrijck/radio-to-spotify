@@ -1,81 +1,45 @@
 {
-  "timestamp": "2026-08-01T13:06:57.396430+02:00",
+  "timestamp": "2026-08-01T14:14:11.292512+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T13:06:55.703133+02:00",
-      "artist": "Calvin Harris & Clementine Douglas",
-      "title": "Blessings (THEMBA Remix)",
+      "timestamp": "2026-08-01T14:14:10.767745+02:00",
+      "artist": "Paul Kalkbrenner",
+      "title": "Sky And Sand",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T13:06:56.020572+02:00",
-      "artist": "Acer's Eleven",
-      "title": "This Feeling",
+      "timestamp": "2026-08-01T14:14:10.982113+02:00",
+      "artist": "Jorden Dux & KNJA",
+      "title": "Summer In December",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T13:06:56.336070+02:00",
-      "artist": "SHAUN & Conor Maynard",
-      "title": "Way Back Home [Sam Feldt Edit]",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:56.650151+02:00",
-      "artist": "SecondCity",
-      "title": "I Wanna Feel",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:56.962026+02:00",
-      "artist": "Jethro & LÖVEE & Jessi G",
-      "title": "Summertime Sadness",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:57.294044+02:00",
-      "artist": "Adam Port & Stryv",
-      "title": "Move",
+      "timestamp": "2026-08-01T14:14:11.189906+02:00",
+      "artist": "PAWSA",
+      "title": "Too Cool To Be Careless",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T13:06:55.704324+02:00",
-      "artist": "Calvin Harris & Clementine Douglas",
-      "title": "Blessings (THEMBA Remix)",
+      "timestamp": "2026-08-01T14:14:10.768685+02:00",
+      "artist": "Paul Kalkbrenner",
+      "title": "Sky And Sand",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T13:06:56.021780+02:00",
-      "artist": "Acer's Eleven",
-      "title": "This Feeling",
+      "timestamp": "2026-08-01T14:14:10.983215+02:00",
+      "artist": "Jorden Dux & KNJA",
+      "title": "Summer In December",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T13:06:56.337287+02:00",
-      "artist": "SHAUN & Conor Maynard",
-      "title": "Way Back Home [Sam Feldt Edit]",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:56.651177+02:00",
-      "artist": "SecondCity",
-      "title": "I Wanna Feel",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:56.963285+02:00",
-      "artist": "Jethro & LÖVEE & Jessi G",
-      "title": "Summertime Sadness",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:57.295130+02:00",
-      "artist": "Adam Port & Stryv",
-      "title": "Move",
+      "timestamp": "2026-08-01T14:14:11.191094+02:00",
+      "artist": "PAWSA",
+      "title": "Too Cool To Be Careless",
       "reason": "spotify_not_found"
     }
   ],

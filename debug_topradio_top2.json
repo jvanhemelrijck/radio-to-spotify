@@ -1,153 +1,117 @@
 {
-  "timestamp": "2026-08-01T13:06:54.137879+02:00",
+  "timestamp": "2026-08-01T14:14:09.776202+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T13:06:50.581368+02:00",
-      "artist": "Calvin Harris & Rihanna",
-      "title": "This Is What You Came For",
+      "timestamp": "2026-08-01T14:14:08.023641+02:00",
+      "artist": "Different Gear & Sia",
+      "title": "Drink To Get Drunk",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T13:06:50.897566+02:00",
-      "artist": "Finnebassen",
-      "title": "If You Only Knew",
+      "timestamp": "2026-08-01T14:14:08.229417+02:00",
+      "artist": "Alex Wann & Route 94 & Jess Glynne",
+      "title": "My Love",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T13:06:51.210337+02:00",
-      "artist": "Jamie xx & Robyn",
-      "title": "Life",
+      "timestamp": "2026-08-01T14:14:08.435143+02:00",
+      "artist": "Morgan Page & Lissie",
+      "title": "The Longest Road (Deadmau5 Remix Radio Edit)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T13:06:51.523230+02:00",
-      "artist": "Carnival",
-      "title": "Not Over Yet",
+      "timestamp": "2026-08-01T14:14:08.640617+02:00",
+      "artist": "Tensnake",
+      "title": "Coma Cat",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T13:06:51.839818+02:00",
-      "artist": "Devault",
-      "title": "Feels Like Us",
+      "timestamp": "2026-08-01T14:14:08.847994+02:00",
+      "artist": "Odymel & Funk Tribu",
+      "title": "Forbidden Voices",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T13:06:52.153207+02:00",
-      "artist": "Todd Terje",
-      "title": "Inspector Norse",
+      "timestamp": "2026-08-01T14:14:09.050664+02:00",
+      "artist": "Piero Pirupa & Marco Lys",
+      "title": "I Got To Move",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T13:06:52.463551+02:00",
-      "artist": "Philip George",
-      "title": "Wish You Were Mine",
+      "timestamp": "2026-08-01T14:14:09.259296+02:00",
+      "artist": "Camelphat",
+      "title": "Constellations",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T13:06:52.774453+02:00",
-      "artist": "Matt Sassari & HUGEL",
-      "title": "It Feels So Good",
+      "timestamp": "2026-08-01T14:14:09.467970+02:00",
+      "artist": "Roya",
+      "title": "Turn Me On",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T13:06:53.082819+02:00",
-      "artist": "Nils Van Zandt",
-      "title": "Move On Baby",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:53.399540+02:00",
-      "artist": "Argy & Omnya",
-      "title": "Aria",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:53.722963+02:00",
-      "artist": "Nneka",
-      "title": "Shining Star (Joe Goddard Remix)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:54.035342+02:00",
-      "artist": "Josh Baker & Silva Bumpa & Paige Cavell",
-      "title": "Feel This Way",
+      "timestamp": "2026-08-01T14:14:09.673840+02:00",
+      "artist": "A7S",
+      "title": "Lost In The Music",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T13:06:50.582492+02:00",
-      "artist": "Calvin Harris & Rihanna",
-      "title": "This Is What You Came For",
+      "timestamp": "2026-08-01T14:14:08.024703+02:00",
+      "artist": "Different Gear & Sia",
+      "title": "Drink To Get Drunk",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T13:06:50.898802+02:00",
-      "artist": "Finnebassen",
-      "title": "If You Only Knew",
+      "timestamp": "2026-08-01T14:14:08.230655+02:00",
+      "artist": "Alex Wann & Route 94 & Jess Glynne",
+      "title": "My Love",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T13:06:51.211457+02:00",
-      "artist": "Jamie xx & Robyn",
-      "title": "Life",
+      "timestamp": "2026-08-01T14:14:08.436279+02:00",
+      "artist": "Morgan Page & Lissie",
+      "title": "The Longest Road (Deadmau5 Remix Radio Edit)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T13:06:51.524320+02:00",
-      "artist": "Carnival",
-      "title": "Not Over Yet",
+      "timestamp": "2026-08-01T14:14:08.641691+02:00",
+      "artist": "Tensnake",
+      "title": "Coma Cat",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T13:06:51.841029+02:00",
-      "artist": "Devault",
-      "title": "Feels Like Us",
+      "timestamp": "2026-08-01T14:14:08.849154+02:00",
+      "artist": "Odymel & Funk Tribu",
+      "title": "Forbidden Voices",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T13:06:52.154302+02:00",
-      "artist": "Todd Terje",
-      "title": "Inspector Norse",
+      "timestamp": "2026-08-01T14:14:09.051873+02:00",
+      "artist": "Piero Pirupa & Marco Lys",
+      "title": "I Got To Move",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T13:06:52.464688+02:00",
-      "artist": "Philip George",
-      "title": "Wish You Were Mine",
+      "timestamp": "2026-08-01T14:14:09.260396+02:00",
+      "artist": "Camelphat",
+      "title": "Constellations",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T13:06:52.775708+02:00",
-      "artist": "Matt Sassari & HUGEL",
-      "title": "It Feels So Good",
+      "timestamp": "2026-08-01T14:14:09.469225+02:00",
+      "artist": "Roya",
+      "title": "Turn Me On",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T13:06:53.083906+02:00",
-      "artist": "Nils Van Zandt",
-      "title": "Move On Baby",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:53.400570+02:00",
-      "artist": "Argy & Omnya",
-      "title": "Aria",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:53.724175+02:00",
-      "artist": "Nneka",
-      "title": "Shining Star (Joe Goddard Remix)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T13:06:54.036752+02:00",
-      "artist": "Josh Baker & Silva Bumpa & Paige Cavell",
-      "title": "Feel This Way",
+      "timestamp": "2026-08-01T14:14:09.674822+02:00",
+      "artist": "A7S",
+      "title": "Lost In The Music",
       "reason": "spotify_not_found"
     }
   ],
