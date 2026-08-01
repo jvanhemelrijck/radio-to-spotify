@@ -1,268 +1,406 @@
 {
-  "timestamp": "2026-08-01T14:14:02.400497+02:00",
+  "timestamp": "2026-08-01T16:00:57.643472+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-08-01T14:13:59.902628+02:00",
-      "artist": "Suzan & Freek",
-      "title": "Halverwege",
-      "time": "13:09"
+      "timestamp": "2026-08-01T16:00:52.617143+02:00",
+      "artist": "K3",
+      "title": "De Zomer Van Oya Lélé",
+      "time": "14:25"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902646+02:00",
-      "artist": "Blondie",
-      "title": "Heart Of Glass",
-      "time": "13:15"
+      "timestamp": "2026-08-01T16:00:52.617162+02:00",
+      "artist": "Natalie Imbruglia",
+      "title": "Torn",
+      "time": "14:29"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902651+02:00",
-      "artist": "U2",
-      "title": "I Still Haven't Found What I'm Looking For",
-      "time": "13:19"
+      "timestamp": "2026-08-01T16:00:52.617167+02:00",
+      "artist": "Modern Talking",
+      "title": "You're My Heart, You're My Soul",
+      "time": "14:33"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902653+02:00",
-      "artist": "Margriet Hermans",
-      "title": "Niets Houdt Me Tegen",
-      "time": "13:24"
+      "timestamp": "2026-08-01T16:00:52.617170+02:00",
+      "artist": "Stan Van Samang",
+      "title": "Hot Shot",
+      "time": "14:37"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902655+02:00",
-      "artist": "Laura Tesoro",
-      "title": "Plastic Paradise",
-      "time": "13:27"
+      "timestamp": "2026-08-01T16:00:52.617172+02:00",
+      "artist": "Meau & Douwe Bob",
+      "title": "Nog Even Blijven",
+      "time": "14:41"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902658+02:00",
-      "artist": "De Kreuners",
-      "title": "Ik Wil Je",
-      "time": "13:31"
+      "timestamp": "2026-08-01T16:00:52.617214+02:00",
+      "artist": "Seal",
+      "title": "Crazy",
+      "time": "15:04"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902913+02:00",
-      "artist": "Suzan & Freek",
-      "title": "Halverwege",
-      "time": "13:09"
+      "timestamp": "2026-08-01T16:00:52.617216+02:00",
+      "artist": "Jeremie Vrielynck",
+      "title": "Op Weg Naar Mezelf",
+      "time": "15:08"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902919+02:00",
-      "artist": "Blondie",
-      "title": "Heart Of Glass",
-      "time": "13:15"
+      "timestamp": "2026-08-01T16:00:52.617219+02:00",
+      "artist": "Supertramp",
+      "title": "The Logical Song",
+      "time": "15:11"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902923+02:00",
-      "artist": "U2",
-      "title": "I Still Haven't Found What I'm Looking For",
-      "time": "13:19"
+      "timestamp": "2026-08-01T16:00:52.617221+02:00",
+      "artist": "Justen De Wildt",
+      "title": "Cheerio",
+      "time": "15:16"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902927+02:00",
-      "artist": "Margriet Hermans",
-      "title": "Niets Houdt Me Tegen",
-      "time": "13:24"
+      "timestamp": "2026-08-01T16:00:52.617223+02:00",
+      "artist": "Men Without Hats",
+      "title": "The Safety Dance",
+      "time": "15:20"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902931+02:00",
-      "artist": "Laura Tesoro",
-      "title": "Plastic Paradise",
-      "time": "13:27"
+      "timestamp": "2026-08-01T16:00:52.617287+02:00",
+      "artist": "Seal",
+      "title": "Crazy",
+      "time": "15:04"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902935+02:00",
-      "artist": "De Kreuners",
-      "title": "Ik Wil Je",
-      "time": "13:31"
+      "timestamp": "2026-08-01T16:00:52.617292+02:00",
+      "artist": "Jeremie Vrielynck",
+      "title": "Op Weg Naar Mezelf",
+      "time": "15:08"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902939+02:00",
-      "artist": "John Newman",
-      "title": "Love Me Again",
-      "time": "13:34"
+      "timestamp": "2026-08-01T16:00:52.617296+02:00",
+      "artist": "Supertramp",
+      "title": "The Logical Song",
+      "time": "15:11"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902943+02:00",
-      "artist": "Maroon 5 Feat. Sza",
-      "title": "What Lovers Do",
-      "time": "13:39"
+      "timestamp": "2026-08-01T16:00:52.617299+02:00",
+      "artist": "Justen De Wildt",
+      "title": "Cheerio",
+      "time": "15:16"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902948+02:00",
-      "artist": "New Kids On The Block",
-      "title": "Tonight",
-      "time": "13:42"
+      "timestamp": "2026-08-01T16:00:52.617303+02:00",
+      "artist": "Men Without Hats",
+      "title": "The Safety Dance",
+      "time": "15:20"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902951+02:00",
-      "artist": "Willy Sommers",
-      "title": "De Eerste Keer",
-      "time": "13:47"
+      "timestamp": "2026-08-01T16:00:52.617306+02:00",
+      "artist": "Judith",
+      "title": "I'd Love To Be In Love",
+      "time": "15:24"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902955+02:00",
-      "artist": "Billy Joel",
-      "title": "We Didn't Start The Fire",
-      "time": "13:50"
+      "timestamp": "2026-08-01T16:00:52.617310+02:00",
+      "artist": "Dotan",
+      "title": "Home",
+      "time": "15:27"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902959+02:00",
-      "artist": "Lady Gaga",
-      "title": "Bad Romance",
-      "time": "13:54"
+      "timestamp": "2026-08-01T16:00:52.617313+02:00",
+      "artist": "Leopold 3",
+      "title": "Zomernacht",
+      "time": "15:32"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902964+02:00",
-      "artist": "Phil Collins",
-      "title": "Sussudio",
-      "time": "14:03"
+      "timestamp": "2026-08-01T16:00:52.617317+02:00",
+      "artist": "Gwen Stefani & Akon",
+      "title": "The Sweet Escape",
+      "time": "15:36"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902968+02:00",
-      "artist": "Tom Dice",
-      "title": "Done, So Long, Goodbye",
-      "time": "14:07"
+      "timestamp": "2026-08-01T16:00:52.617320+02:00",
+      "artist": "Chumbawamba",
+      "title": "Tubthumping",
+      "time": "15:40"
     },
     {
-      "timestamp": "2026-08-01T14:13:59.902971+02:00",
-      "artist": "Samson & Marie",
-      "title": "Wij Willen Voetballen",
-      "time": "14:11"
+      "timestamp": "2026-08-01T16:00:52.617323+02:00",
+      "artist": "Garry Hagger",
+      "title": "Beter Dan Goed",
+      "time": "15:47"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:52.617327+02:00",
+      "artist": "Janet Jackson",
+      "title": "When I Think Of You",
+      "time": "15:50"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:52.617330+02:00",
+      "artist": "Kings Of Leon",
+      "title": "Sex On Fire",
+      "time": "15:53"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:52.617333+02:00",
+      "artist": "Anne-marie Feat. Shania Twain",
+      "title": "Unhealthy",
+      "time": "15:56"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T14:14:00.179483+02:00",
-      "artist": "Blondie",
-      "title": "Heart Of Glass",
+      "timestamp": "2026-08-01T16:00:52.933432+02:00",
+      "artist": "Supertramp",
+      "title": "The Logical Song",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:00.398041+02:00",
-      "artist": "U2",
-      "title": "I Still Haven't Found What I'm Looking For",
+      "timestamp": "2026-08-01T16:00:53.163242+02:00",
+      "artist": "Men Without Hats",
+      "title": "The Safety Dance",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:00.629644+02:00",
-      "artist": "Margriet Hermans",
-      "title": "Niets Houdt Me Tegen",
+      "timestamp": "2026-08-01T16:00:53.418900+02:00",
+      "artist": "Dotan",
+      "title": "Home",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:00.836369+02:00",
-      "artist": "Maroon 5 Feat. Sza",
-      "title": "What Lovers Do",
+      "timestamp": "2026-08-01T16:00:53.646018+02:00",
+      "artist": "Leopold 3",
+      "title": "Zomernacht",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:01.040973+02:00",
+      "timestamp": "2026-08-01T16:00:53.875798+02:00",
+      "artist": "Gwen Stefani & Akon",
+      "title": "The Sweet Escape",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:54.098103+02:00",
+      "artist": "Chumbawamba",
+      "title": "Tubthumping",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:54.322113+02:00",
+      "artist": "Janet Jackson",
+      "title": "When I Think Of You",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:54.549083+02:00",
+      "artist": "Kings Of Leon",
+      "title": "Sex On Fire",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:54.776398+02:00",
+      "artist": "Anne-marie Feat. Shania Twain",
+      "title": "Unhealthy",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:55.005443+02:00",
       "artist": "New Kids On The Block",
       "title": "Tonight",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:01.253640+02:00",
+      "timestamp": "2026-08-01T16:00:55.236145+02:00",
       "artist": "Billy Joel",
       "title": "We Didn't Start The Fire",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:01.464631+02:00",
+      "timestamp": "2026-08-01T16:00:55.466555+02:00",
       "artist": "Lady Gaga",
       "title": "Bad Romance",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:01.671635+02:00",
+      "timestamp": "2026-08-01T16:00:55.694134+02:00",
       "artist": "Phil Collins",
       "title": "Sussudio",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:01.877442+02:00",
+      "timestamp": "2026-08-01T16:00:55.919262+02:00",
       "artist": "Tom Dice",
       "title": "Done, So Long, Goodbye",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:02.089137+02:00",
+      "timestamp": "2026-08-01T16:00:56.149180+02:00",
       "artist": "Samson & Marie",
       "title": "Wij Willen Voetballen",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:02.297275+02:00",
-      "artist": "2 Fabiola Feat. Loredana",
-      "title": "She's After My Piano",
+      "timestamp": "2026-08-01T16:00:56.375830+02:00",
+      "artist": "Mumford And Sons",
+      "title": "Little Lion Man",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:56.600045+02:00",
+      "artist": "Mentissa",
+      "title": "Mamma Mia",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:56.849864+02:00",
+      "artist": "Natalie Imbruglia",
+      "title": "Torn",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:57.079412+02:00",
+      "artist": "Modern Talking",
+      "title": "You're My Heart, You're My Soul",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:57.310634+02:00",
+      "artist": "Bob Marley & Funkstar De Luxe",
+      "title": "Sun Is Shining",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:57.540337+02:00",
+      "artist": "James Blunt",
+      "title": "Stay The Night",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T14:14:00.180555+02:00",
-      "artist": "Blondie",
-      "title": "Heart Of Glass",
+      "timestamp": "2026-08-01T16:00:52.934592+02:00",
+      "artist": "Supertramp",
+      "title": "The Logical Song",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:00.399419+02:00",
-      "artist": "U2",
-      "title": "I Still Haven't Found What I'm Looking For",
+      "timestamp": "2026-08-01T16:00:53.164306+02:00",
+      "artist": "Men Without Hats",
+      "title": "The Safety Dance",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:00.630501+02:00",
-      "artist": "Margriet Hermans",
-      "title": "Niets Houdt Me Tegen",
+      "timestamp": "2026-08-01T16:00:53.419999+02:00",
+      "artist": "Dotan",
+      "title": "Home",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:00.837306+02:00",
-      "artist": "Maroon 5 Feat. Sza",
-      "title": "What Lovers Do",
+      "timestamp": "2026-08-01T16:00:53.647000+02:00",
+      "artist": "Leopold 3",
+      "title": "Zomernacht",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:01.041992+02:00",
+      "timestamp": "2026-08-01T16:00:53.876862+02:00",
+      "artist": "Gwen Stefani & Akon",
+      "title": "The Sweet Escape",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:54.099153+02:00",
+      "artist": "Chumbawamba",
+      "title": "Tubthumping",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:54.323245+02:00",
+      "artist": "Janet Jackson",
+      "title": "When I Think Of You",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:54.550129+02:00",
+      "artist": "Kings Of Leon",
+      "title": "Sex On Fire",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:54.777477+02:00",
+      "artist": "Anne-marie Feat. Shania Twain",
+      "title": "Unhealthy",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:55.006540+02:00",
       "artist": "New Kids On The Block",
       "title": "Tonight",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:01.254743+02:00",
+      "timestamp": "2026-08-01T16:00:55.237221+02:00",
       "artist": "Billy Joel",
       "title": "We Didn't Start The Fire",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:01.465671+02:00",
+      "timestamp": "2026-08-01T16:00:55.467598+02:00",
       "artist": "Lady Gaga",
       "title": "Bad Romance",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:01.672670+02:00",
+      "timestamp": "2026-08-01T16:00:55.695188+02:00",
       "artist": "Phil Collins",
       "title": "Sussudio",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:01.878582+02:00",
+      "timestamp": "2026-08-01T16:00:55.920328+02:00",
       "artist": "Tom Dice",
       "title": "Done, So Long, Goodbye",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:02.090231+02:00",
+      "timestamp": "2026-08-01T16:00:56.150217+02:00",
       "artist": "Samson & Marie",
       "title": "Wij Willen Voetballen",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:02.298352+02:00",
-      "artist": "2 Fabiola Feat. Loredana",
-      "title": "She's After My Piano",
+      "timestamp": "2026-08-01T16:00:56.376949+02:00",
+      "artist": "Mumford And Sons",
+      "title": "Little Lion Man",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:56.601112+02:00",
+      "artist": "Mentissa",
+      "title": "Mamma Mia",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:56.850988+02:00",
+      "artist": "Natalie Imbruglia",
+      "title": "Torn",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:57.080513+02:00",
+      "artist": "Modern Talking",
+      "title": "You're My Heart, You're My Soul",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:57.311857+02:00",
+      "artist": "Bob Marley & Funkstar De Luxe",
+      "title": "Sun Is Shining",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:00:57.541335+02:00",
+      "artist": "James Blunt",
+      "title": "Stay The Night",
       "reason": "spotify_not_found"
     }
   ],

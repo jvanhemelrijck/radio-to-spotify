@@ -1,153 +1,285 @@
 {
-  "timestamp": "2026-08-01T14:14:14.676647+02:00",
+  "timestamp": "2026-08-01T16:01:15.915029+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T14:14:12.302608+02:00",
-      "artist": "Age Of Love",
-      "title": "The Age of Love (Jam & Spoon Mix)",
+      "timestamp": "2026-08-01T16:01:10.808235+02:00",
+      "artist": "Street Corner Symphony",
+      "title": "Symphonic Tonic",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:12.507652+02:00",
-      "artist": "Hardy Hard",
-      "title": "Here Comes That Sound",
+      "timestamp": "2026-08-01T16:01:11.033783+02:00",
+      "artist": "DJ MD",
+      "title": "Rio",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:12.714820+02:00",
-      "artist": "Sato",
-      "title": "The Riddler (Jump Jump Mix)",
+      "timestamp": "2026-08-01T16:01:11.262735+02:00",
+      "artist": "Ixxel",
+      "title": "Drop That Beat",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:12.923840+02:00",
-      "artist": "Syndicate of Law",
-      "title": "Right On Time (Original '00' Mix)",
+      "timestamp": "2026-08-01T16:01:11.486454+02:00",
+      "artist": "Pride",
+      "title": "Turn It Up (Dirty Bitch Mix)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:13.132732+02:00",
-      "artist": "Mac Zimms",
-      "title": "Sunburst",
+      "timestamp": "2026-08-01T16:01:11.716990+02:00",
+      "artist": "Nalin & Kane",
+      "title": "Beachball",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:13.337698+02:00",
-      "artist": "U96",
-      "title": "Das Boot",
+      "timestamp": "2026-08-01T16:01:11.942949+02:00",
+      "artist": "DJ Manu",
+      "title": "The Shaker",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:13.542774+02:00",
-      "artist": "Carlos Perón",
-      "title": "The Silmarillia (Marino Stephano Mix)",
+      "timestamp": "2026-08-01T16:01:12.174841+02:00",
+      "artist": "The O.T. Quartet",
+      "title": "Hold That Sucker Down",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:13.748239+02:00",
-      "artist": "Karlos Mendes",
-      "title": "Sex-A-Phone",
+      "timestamp": "2026-08-01T16:01:12.398830+02:00",
+      "artist": "Junk Project",
+      "title": "Control",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:13.955373+02:00",
-      "artist": "Kissogram & Woody",
-      "title": "If I Had Know This Before",
+      "timestamp": "2026-08-01T16:01:12.631697+02:00",
+      "artist": "Scorpio Rising",
+      "title": "Nagasaki",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:14.160848+02:00",
-      "artist": "Funny F.",
-      "title": "Funky",
+      "timestamp": "2026-08-01T16:01:12.855361+02:00",
+      "artist": "Commander Tom",
+      "title": "Are Am Eye",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:14.370410+02:00",
-      "artist": "B.B.E.",
-      "title": "Seven Days and One Week",
+      "timestamp": "2026-08-01T16:01:13.081562+02:00",
+      "artist": "Fiocco",
+      "title": "The Spirit",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:14.574406+02:00",
-      "artist": "Moloko",
-      "title": "Indigo (Robbie Rivera's Dark Mix)",
+      "timestamp": "2026-08-01T16:01:13.314276+02:00",
+      "artist": "Andrew Brix",
+      "title": "Piano Euphoria",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:13.546271+02:00",
+      "artist": "Public Energy",
+      "title": "Three O Three",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:13.773483+02:00",
+      "artist": "Le Park",
+      "title": "Litchies",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:13.996433+02:00",
+      "artist": "Didier Sinclair",
+      "title": "Lovely Flight",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:14.222899+02:00",
+      "artist": "CJ Bolland",
+      "title": "The Prophet",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:14.448235+02:00",
+      "artist": "Ramirez",
+      "title": "Hablando (Accordeon Mix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:14.674506+02:00",
+      "artist": "Afro Medusa",
+      "title": "Pasilda (Knee Deep Mix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:14.903090+02:00",
+      "artist": "Lunatic House Sounds",
+      "title": "Hallucinogen",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:15.133503+02:00",
+      "artist": "Jones & Stephenson",
+      "title": "The First Rebirth",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:15.358601+02:00",
+      "artist": "Carat Trax II By Zolex",
+      "title": "The Message",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:15.583744+02:00",
+      "artist": "De Bos",
+      "title": "On The Run",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:15.812690+02:00",
+      "artist": "DJ Dex",
+      "title": "Inhale/Exhale",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T14:14:12.303705+02:00",
-      "artist": "Age Of Love",
-      "title": "The Age of Love (Jam & Spoon Mix)",
+      "timestamp": "2026-08-01T16:01:10.809465+02:00",
+      "artist": "Street Corner Symphony",
+      "title": "Symphonic Tonic",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:12.508754+02:00",
-      "artist": "Hardy Hard",
-      "title": "Here Comes That Sound",
+      "timestamp": "2026-08-01T16:01:11.035004+02:00",
+      "artist": "DJ MD",
+      "title": "Rio",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:12.715937+02:00",
-      "artist": "Sato",
-      "title": "The Riddler (Jump Jump Mix)",
+      "timestamp": "2026-08-01T16:01:11.263819+02:00",
+      "artist": "Ixxel",
+      "title": "Drop That Beat",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:12.924903+02:00",
-      "artist": "Syndicate of Law",
-      "title": "Right On Time (Original '00' Mix)",
+      "timestamp": "2026-08-01T16:01:11.487546+02:00",
+      "artist": "Pride",
+      "title": "Turn It Up (Dirty Bitch Mix)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:13.134155+02:00",
-      "artist": "Mac Zimms",
-      "title": "Sunburst",
+      "timestamp": "2026-08-01T16:01:11.718243+02:00",
+      "artist": "Nalin & Kane",
+      "title": "Beachball",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:13.338776+02:00",
-      "artist": "U96",
-      "title": "Das Boot",
+      "timestamp": "2026-08-01T16:01:11.944015+02:00",
+      "artist": "DJ Manu",
+      "title": "The Shaker",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:13.543906+02:00",
-      "artist": "Carlos Perón",
-      "title": "The Silmarillia (Marino Stephano Mix)",
+      "timestamp": "2026-08-01T16:01:12.176016+02:00",
+      "artist": "The O.T. Quartet",
+      "title": "Hold That Sucker Down",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:13.749294+02:00",
-      "artist": "Karlos Mendes",
-      "title": "Sex-A-Phone",
+      "timestamp": "2026-08-01T16:01:12.399926+02:00",
+      "artist": "Junk Project",
+      "title": "Control",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:13.956675+02:00",
-      "artist": "Kissogram & Woody",
-      "title": "If I Had Know This Before",
+      "timestamp": "2026-08-01T16:01:12.632779+02:00",
+      "artist": "Scorpio Rising",
+      "title": "Nagasaki",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:14.162056+02:00",
-      "artist": "Funny F.",
-      "title": "Funky",
+      "timestamp": "2026-08-01T16:01:12.856540+02:00",
+      "artist": "Commander Tom",
+      "title": "Are Am Eye",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:14.371554+02:00",
-      "artist": "B.B.E.",
-      "title": "Seven Days and One Week",
+      "timestamp": "2026-08-01T16:01:13.082658+02:00",
+      "artist": "Fiocco",
+      "title": "The Spirit",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:14.575523+02:00",
-      "artist": "Moloko",
-      "title": "Indigo (Robbie Rivera's Dark Mix)",
+      "timestamp": "2026-08-01T16:01:13.315357+02:00",
+      "artist": "Andrew Brix",
+      "title": "Piano Euphoria",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:13.547505+02:00",
+      "artist": "Public Energy",
+      "title": "Three O Three",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:13.774552+02:00",
+      "artist": "Le Park",
+      "title": "Litchies",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:13.997541+02:00",
+      "artist": "Didier Sinclair",
+      "title": "Lovely Flight",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:14.224043+02:00",
+      "artist": "CJ Bolland",
+      "title": "The Prophet",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:14.449296+02:00",
+      "artist": "Ramirez",
+      "title": "Hablando (Accordeon Mix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:14.675582+02:00",
+      "artist": "Afro Medusa",
+      "title": "Pasilda (Knee Deep Mix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:14.904180+02:00",
+      "artist": "Lunatic House Sounds",
+      "title": "Hallucinogen",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:15.134555+02:00",
+      "artist": "Jones & Stephenson",
+      "title": "The First Rebirth",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:15.359662+02:00",
+      "artist": "Carat Trax II By Zolex",
+      "title": "The Message",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:15.584850+02:00",
+      "artist": "De Bos",
+      "title": "On The Run",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:15.813778+02:00",
+      "artist": "DJ Dex",
+      "title": "Inhale/Exhale",
       "reason": "spotify_not_found"
     }
   ],

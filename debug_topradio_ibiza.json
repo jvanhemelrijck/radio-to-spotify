@@ -1,45 +1,105 @@
 {
-  "timestamp": "2026-08-01T14:14:11.292512+02:00",
+  "timestamp": "2026-08-01T16:01:09.793158+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T14:14:10.767745+02:00",
-      "artist": "Paul Kalkbrenner",
-      "title": "Sky And Sand",
+      "timestamp": "2026-08-01T16:01:08.083950+02:00",
+      "artist": "Jack David & Laylo",
+      "title": "Sanity",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:10.982113+02:00",
-      "artist": "Jorden Dux & KNJA",
-      "title": "Summer In December",
+      "timestamp": "2026-08-01T16:01:08.309176+02:00",
+      "artist": "Rules & Bandit",
+      "title": "Could Have Been So Good",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:11.189906+02:00",
-      "artist": "PAWSA",
-      "title": "Too Cool To Be Careless",
+      "timestamp": "2026-08-01T16:01:08.533486+02:00",
+      "artist": "Kings Of Tomorrow",
+      "title": "Finally",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:08.784133+02:00",
+      "artist": "Arno Cost",
+      "title": "Magenta",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:09.010535+02:00",
+      "artist": "Afro Medusa",
+      "title": "Pasilda (Knee Deep Mix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:09.237779+02:00",
+      "artist": "Lost Frequencies",
+      "title": "Reality",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:09.461176+02:00",
+      "artist": "Gavin Moss & RUSSI",
+      "title": "Believe Me",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:09.690706+02:00",
+      "artist": "Lindstrom & Christabelle",
+      "title": "Lovesick",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T14:14:10.768685+02:00",
-      "artist": "Paul Kalkbrenner",
-      "title": "Sky And Sand",
+      "timestamp": "2026-08-01T16:01:08.085053+02:00",
+      "artist": "Jack David & Laylo",
+      "title": "Sanity",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:10.983215+02:00",
-      "artist": "Jorden Dux & KNJA",
-      "title": "Summer In December",
+      "timestamp": "2026-08-01T16:01:08.310249+02:00",
+      "artist": "Rules & Bandit",
+      "title": "Could Have Been So Good",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:11.191094+02:00",
-      "artist": "PAWSA",
-      "title": "Too Cool To Be Careless",
+      "timestamp": "2026-08-01T16:01:08.534575+02:00",
+      "artist": "Kings Of Tomorrow",
+      "title": "Finally",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:08.785207+02:00",
+      "artist": "Arno Cost",
+      "title": "Magenta",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:09.011640+02:00",
+      "artist": "Afro Medusa",
+      "title": "Pasilda (Knee Deep Mix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:09.238815+02:00",
+      "artist": "Lost Frequencies",
+      "title": "Reality",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:09.462247+02:00",
+      "artist": "Gavin Moss & RUSSI",
+      "title": "Believe Me",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:09.691772+02:00",
+      "artist": "Lindstrom & Christabelle",
+      "title": "Lovesick",
       "reason": "spotify_not_found"
     }
   ],

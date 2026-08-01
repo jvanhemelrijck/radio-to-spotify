@@ -1,69 +1,33 @@
 {
-  "timestamp": "2026-08-01T14:14:07.024384+02:00",
+  "timestamp": "2026-08-01T16:01:02.824145+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T14:14:06.090060+02:00",
-      "artist": "Milky & Mall Grab",
-      "title": "Just The Way You Are",
+      "timestamp": "2026-08-01T16:01:02.495139+02:00",
+      "artist": "BL3SS",
+      "title": "Terms and conditions",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:06.304526+02:00",
-      "artist": "Willy William",
-      "title": "Trompeta",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T14:14:06.509359+02:00",
-      "artist": "Kygo & Khalid & Gryffin",
-      "title": "Save My Love",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T14:14:06.714634+02:00",
-      "artist": "Madonna",
-      "title": "Danceteria",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T14:14:06.921085+02:00",
-      "artist": "Robin Schulz",
-      "title": "Better Times",
+      "timestamp": "2026-08-01T16:01:02.721811+02:00",
+      "artist": "Carlita & Malive & Jasper.wav",
+      "title": "Solar Skin",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T14:14:06.091052+02:00",
-      "artist": "Milky & Mall Grab",
-      "title": "Just The Way You Are",
+      "timestamp": "2026-08-01T16:01:02.496248+02:00",
+      "artist": "BL3SS",
+      "title": "Terms and conditions",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:06.305719+02:00",
-      "artist": "Willy William",
-      "title": "Trompeta",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T14:14:06.510423+02:00",
-      "artist": "Kygo & Khalid & Gryffin",
-      "title": "Save My Love",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T14:14:06.715744+02:00",
-      "artist": "Madonna",
-      "title": "Danceteria",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T14:14:06.922451+02:00",
-      "artist": "Robin Schulz",
-      "title": "Better Times",
+      "timestamp": "2026-08-01T16:01:02.722850+02:00",
+      "artist": "Carlita & Malive & Jasper.wav",
+      "title": "Solar Skin",
       "reason": "spotify_not_found"
     }
   ],

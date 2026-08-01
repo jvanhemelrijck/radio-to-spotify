@@ -1,21 +1,141 @@
 {
-  "timestamp": "2026-08-01T14:14:15.788546+02:00",
+  "timestamp": "2026-08-01T16:01:19.281099+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T14:14:15.686391+02:00",
-      "artist": "DJ Furax & Maite Dedecker",
-      "title": "Sex & Pills",
+      "timestamp": "2026-08-01T16:01:16.884039+02:00",
+      "artist": "Key4050 & John O'Callaghan & Bryan Kearney",
+      "title": "Feel Less",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:17.111020+02:00",
+      "artist": "Adam Beyer & Bart Skils",
+      "title": "Your Mind (edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:17.340803+02:00",
+      "artist": "BEAUZ & Kevu",
+      "title": "Ocho (Beauz & Kevu Vip) [Radio Edit]",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:17.565730+02:00",
+      "artist": "Space 92",
+      "title": "Offbeat (Edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:17.792038+02:00",
+      "artist": "A*S*Y*S",
+      "title": "The Acid (edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:18.022409+02:00",
+      "artist": "Zimmz",
+      "title": "Reverie (edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:18.251710+02:00",
+      "artist": "Mauro Picotto & Lilly Palmer",
+      "title": "Komodo",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:18.483449+02:00",
+      "artist": "Joyhauser",
+      "title": "Elements (edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:18.719643+02:00",
+      "artist": "VE/RA",
+      "title": "Hypnotized",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:18.945616+02:00",
+      "artist": "Shanti V Deedrah",
+      "title": "Here to Eternity",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:19.178757+02:00",
+      "artist": "HI-LO & Oliver Heldens & Temper",
+      "title": "Work That Body (Edit)",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T14:14:15.687665+02:00",
-      "artist": "DJ Furax & Maite Dedecker",
-      "title": "Sex & Pills",
+      "timestamp": "2026-08-01T16:01:16.885094+02:00",
+      "artist": "Key4050 & John O'Callaghan & Bryan Kearney",
+      "title": "Feel Less",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:17.112090+02:00",
+      "artist": "Adam Beyer & Bart Skils",
+      "title": "Your Mind (edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:17.341884+02:00",
+      "artist": "BEAUZ & Kevu",
+      "title": "Ocho (Beauz & Kevu Vip) [Radio Edit]",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:17.566772+02:00",
+      "artist": "Space 92",
+      "title": "Offbeat (Edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:17.793170+02:00",
+      "artist": "A*S*Y*S",
+      "title": "The Acid (edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:18.023449+02:00",
+      "artist": "Zimmz",
+      "title": "Reverie (edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:18.252789+02:00",
+      "artist": "Mauro Picotto & Lilly Palmer",
+      "title": "Komodo",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:18.484504+02:00",
+      "artist": "Joyhauser",
+      "title": "Elements (edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:18.720726+02:00",
+      "artist": "VE/RA",
+      "title": "Hypnotized",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:18.946683+02:00",
+      "artist": "Shanti V Deedrah",
+      "title": "Here to Eternity",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:19.179867+02:00",
+      "artist": "HI-LO & Oliver Heldens & Temper",
+      "title": "Work That Body (Edit)",
       "reason": "spotify_not_found"
     }
   ],

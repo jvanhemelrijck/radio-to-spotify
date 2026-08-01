@@ -1,117 +1,177 @@
 {
-  "timestamp": "2026-08-01T14:14:09.776202+02:00",
+  "timestamp": "2026-08-01T16:01:07.008978+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T14:14:08.023641+02:00",
-      "artist": "Different Gear & Sia",
-      "title": "Drink To Get Drunk",
+      "timestamp": "2026-08-01T16:01:03.916723+02:00",
+      "artist": "Red Carpet",
+      "title": "Alright",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:08.229417+02:00",
-      "artist": "Alex Wann & Route 94 & Jess Glynne",
-      "title": "My Love",
+      "timestamp": "2026-08-01T16:01:04.143343+02:00",
+      "artist": "Harry Hayes",
+      "title": "I Did You Wrong",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:08.435143+02:00",
-      "artist": "Morgan Page & Lissie",
-      "title": "The Longest Road (Deadmau5 Remix Radio Edit)",
+      "timestamp": "2026-08-01T16:01:04.371607+02:00",
+      "artist": "Switch",
+      "title": "A Bit Patchy (Eric Prydz Remix)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:08.640617+02:00",
-      "artist": "Tensnake",
-      "title": "Coma Cat",
+      "timestamp": "2026-08-01T16:01:04.602665+02:00",
+      "artist": "Dr. Kucho! & Gregor Salto",
+      "title": "Can't Stop Playing (Oliver Heldens & Gregor Salto Remix Edit)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:08.847994+02:00",
-      "artist": "Odymel & Funk Tribu",
-      "title": "Forbidden Voices",
+      "timestamp": "2026-08-01T16:01:04.843346+02:00",
+      "artist": "Netsky",
+      "title": "Give And Take",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:09.050664+02:00",
-      "artist": "Piero Pirupa & Marco Lys",
-      "title": "I Got To Move",
+      "timestamp": "2026-08-01T16:01:05.067869+02:00",
+      "artist": "Mohtiv",
+      "title": "Outta My Mind",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:09.259296+02:00",
-      "artist": "Camelphat",
-      "title": "Constellations",
+      "timestamp": "2026-08-01T16:01:05.306904+02:00",
+      "artist": "Format",
+      "title": "Solid Sessions (Joris Voorn Remix)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:09.467970+02:00",
-      "artist": "Roya",
-      "title": "Turn Me On",
+      "timestamp": "2026-08-01T16:01:05.534857+02:00",
+      "artist": "KAAZE & CERES",
+      "title": "Faded",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T14:14:09.673840+02:00",
-      "artist": "A7S",
-      "title": "Lost In The Music",
+      "timestamp": "2026-08-01T16:01:05.767110+02:00",
+      "artist": "Disciples",
+      "title": "They Don't Know",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:05.991886+02:00",
+      "artist": "Juliet",
+      "title": "Avalon (Thin White Duke Radio Edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:06.221808+02:00",
+      "artist": "Ten Walls",
+      "title": "Walking With Elephants",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:06.454040+02:00",
+      "artist": "Shameboy",
+      "title": "Rechoque",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:06.679668+02:00",
+      "artist": "Eric Prydz",
+      "title": "Pjanoo",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:06.906504+02:00",
+      "artist": "FISHER",
+      "title": "Stay",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T14:14:08.024703+02:00",
-      "artist": "Different Gear & Sia",
-      "title": "Drink To Get Drunk",
+      "timestamp": "2026-08-01T16:01:03.917733+02:00",
+      "artist": "Red Carpet",
+      "title": "Alright",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:08.230655+02:00",
-      "artist": "Alex Wann & Route 94 & Jess Glynne",
-      "title": "My Love",
+      "timestamp": "2026-08-01T16:01:04.144431+02:00",
+      "artist": "Harry Hayes",
+      "title": "I Did You Wrong",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:08.436279+02:00",
-      "artist": "Morgan Page & Lissie",
-      "title": "The Longest Road (Deadmau5 Remix Radio Edit)",
+      "timestamp": "2026-08-01T16:01:04.372706+02:00",
+      "artist": "Switch",
+      "title": "A Bit Patchy (Eric Prydz Remix)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:08.641691+02:00",
-      "artist": "Tensnake",
-      "title": "Coma Cat",
+      "timestamp": "2026-08-01T16:01:04.603783+02:00",
+      "artist": "Dr. Kucho! & Gregor Salto",
+      "title": "Can't Stop Playing (Oliver Heldens & Gregor Salto Remix Edit)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:08.849154+02:00",
-      "artist": "Odymel & Funk Tribu",
-      "title": "Forbidden Voices",
+      "timestamp": "2026-08-01T16:01:04.844449+02:00",
+      "artist": "Netsky",
+      "title": "Give And Take",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:09.051873+02:00",
-      "artist": "Piero Pirupa & Marco Lys",
-      "title": "I Got To Move",
+      "timestamp": "2026-08-01T16:01:05.068988+02:00",
+      "artist": "Mohtiv",
+      "title": "Outta My Mind",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:09.260396+02:00",
-      "artist": "Camelphat",
-      "title": "Constellations",
+      "timestamp": "2026-08-01T16:01:05.308123+02:00",
+      "artist": "Format",
+      "title": "Solid Sessions (Joris Voorn Remix)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:09.469225+02:00",
-      "artist": "Roya",
-      "title": "Turn Me On",
+      "timestamp": "2026-08-01T16:01:05.535935+02:00",
+      "artist": "KAAZE & CERES",
+      "title": "Faded",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T14:14:09.674822+02:00",
-      "artist": "A7S",
-      "title": "Lost In The Music",
+      "timestamp": "2026-08-01T16:01:05.768188+02:00",
+      "artist": "Disciples",
+      "title": "They Don't Know",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:05.992974+02:00",
+      "artist": "Juliet",
+      "title": "Avalon (Thin White Duke Radio Edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:06.223021+02:00",
+      "artist": "Ten Walls",
+      "title": "Walking With Elephants",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:06.455082+02:00",
+      "artist": "Shameboy",
+      "title": "Rechoque",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:06.680751+02:00",
+      "artist": "Eric Prydz",
+      "title": "Pjanoo",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T16:01:06.907650+02:00",
+      "artist": "FISHER",
+      "title": "Stay",
       "reason": "spotify_not_found"
     }
   ],
