@@ -1,117 +1,81 @@
 {
-  "timestamp": "2026-08-01T11:34:57.166454+02:00",
+  "timestamp": "2026-08-01T13:06:57.396430+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T11:34:55.417095+02:00",
-      "artist": "The Bausa",
-      "title": "Magnetic",
+      "timestamp": "2026-08-01T13:06:55.703133+02:00",
+      "artist": "Calvin Harris & Clementine Douglas",
+      "title": "Blessings (THEMBA Remix)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T11:34:55.627432+02:00",
-      "artist": "DE SOFFER",
-      "title": "Waste No Time",
+      "timestamp": "2026-08-01T13:06:56.020572+02:00",
+      "artist": "Acer's Eleven",
+      "title": "This Feeling",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T11:34:55.832255+02:00",
-      "artist": "Ten Walls",
-      "title": "Walking With Elephants",
+      "timestamp": "2026-08-01T13:06:56.336070+02:00",
+      "artist": "SHAUN & Conor Maynard",
+      "title": "Way Back Home [Sam Feldt Edit]",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T11:34:56.035823+02:00",
-      "artist": "Caribou",
-      "title": "Can't Do Without You",
+      "timestamp": "2026-08-01T13:06:56.650151+02:00",
+      "artist": "SecondCity",
+      "title": "I Wanna Feel",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T11:34:56.241178+02:00",
-      "artist": "goodlife",
-      "title": "Good Life (feat. Elderbrook)",
+      "timestamp": "2026-08-01T13:06:56.962026+02:00",
+      "artist": "Jethro & LÖVEE & Jessi G",
+      "title": "Summertime Sadness",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T11:34:56.447588+02:00",
-      "artist": "Ankhoï & Luch",
-      "title": "THE FUTURE",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T11:34:56.654216+02:00",
-      "artist": "Joe Stone & Mkaya",
-      "title": "Dance With Me",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T11:34:56.858599+02:00",
-      "artist": "Tchami",
-      "title": "Untrue (Edit)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T11:34:57.064061+02:00",
-      "artist": "Miguel Campbell",
-      "title": "Wanting More",
+      "timestamp": "2026-08-01T13:06:57.294044+02:00",
+      "artist": "Adam Port & Stryv",
+      "title": "Move",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T11:34:55.418160+02:00",
-      "artist": "The Bausa",
-      "title": "Magnetic",
+      "timestamp": "2026-08-01T13:06:55.704324+02:00",
+      "artist": "Calvin Harris & Clementine Douglas",
+      "title": "Blessings (THEMBA Remix)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T11:34:55.628432+02:00",
-      "artist": "DE SOFFER",
-      "title": "Waste No Time",
+      "timestamp": "2026-08-01T13:06:56.021780+02:00",
+      "artist": "Acer's Eleven",
+      "title": "This Feeling",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T11:34:55.833545+02:00",
-      "artist": "Ten Walls",
-      "title": "Walking With Elephants",
+      "timestamp": "2026-08-01T13:06:56.337287+02:00",
+      "artist": "SHAUN & Conor Maynard",
+      "title": "Way Back Home [Sam Feldt Edit]",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T11:34:56.036848+02:00",
-      "artist": "Caribou",
-      "title": "Can't Do Without You",
+      "timestamp": "2026-08-01T13:06:56.651177+02:00",
+      "artist": "SecondCity",
+      "title": "I Wanna Feel",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T11:34:56.242238+02:00",
-      "artist": "goodlife",
-      "title": "Good Life (feat. Elderbrook)",
+      "timestamp": "2026-08-01T13:06:56.963285+02:00",
+      "artist": "Jethro & LÖVEE & Jessi G",
+      "title": "Summertime Sadness",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T11:34:56.448668+02:00",
-      "artist": "Ankhoï & Luch",
-      "title": "THE FUTURE",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T11:34:56.655328+02:00",
-      "artist": "Joe Stone & Mkaya",
-      "title": "Dance With Me",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T11:34:56.859636+02:00",
-      "artist": "Tchami",
-      "title": "Untrue (Edit)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T11:34:57.065109+02:00",
-      "artist": "Miguel Campbell",
-      "title": "Wanting More",
+      "timestamp": "2026-08-01T13:06:57.295130+02:00",
+      "artist": "Adam Port & Stryv",
+      "title": "Move",
       "reason": "spotify_not_found"
     }
   ],

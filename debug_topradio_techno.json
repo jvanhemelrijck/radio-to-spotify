@@ -1,93 +1,69 @@
 {
-  "timestamp": "2026-08-01T11:35:06.496694+02:00",
+  "timestamp": "2026-08-01T13:07:05.642375+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T11:35:05.154910+02:00",
-      "artist": "Layton Giordani & Bart Skils",
-      "title": "Deadly Valentine",
+      "timestamp": "2026-08-01T13:07:04.271007+02:00",
+      "artist": "T-78 & Roberto Molinaro",
+      "title": "Bombacid",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T11:35:05.369655+02:00",
-      "artist": "Dusty Kid",
-      "title": "Kollera (edit)",
+      "timestamp": "2026-08-01T13:07:04.593950+02:00",
+      "artist": "Adam Beyer & Layton Giordani & Green Velvet",
+      "title": "Space Date (edit)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T11:35:05.573480+02:00",
-      "artist": "Luciid",
-      "title": "Era Of Us",
+      "timestamp": "2026-08-01T13:07:04.914810+02:00",
+      "artist": "Lizz V",
+      "title": "Voicemail (Neila Edel Remix) (edit)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T11:35:05.779869+02:00",
-      "artist": "Enrico Sangiuliano",
-      "title": "Cosmic Ratio (edit)",
+      "timestamp": "2026-08-01T13:07:05.229798+02:00",
+      "artist": "Enrico Sangiuliano & Charlotte de Witte",
+      "title": "Reflection (Edit)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T11:35:05.987532+02:00",
-      "artist": "Joyhauser",
-      "title": "C166W (Edit)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T11:35:06.192787+02:00",
-      "artist": "Liam Wilson",
-      "title": "Attention",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T11:35:06.394479+02:00",
-      "artist": "VanNood & Dew & Ashes",
-      "title": "Arrival (edit)",
+      "timestamp": "2026-08-01T13:07:05.540291+02:00",
+      "artist": "VanNood & Condenz",
+      "title": "Permission to Launch",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T11:35:05.155975+02:00",
-      "artist": "Layton Giordani & Bart Skils",
-      "title": "Deadly Valentine",
+      "timestamp": "2026-08-01T13:07:04.271978+02:00",
+      "artist": "T-78 & Roberto Molinaro",
+      "title": "Bombacid",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T11:35:05.370703+02:00",
-      "artist": "Dusty Kid",
-      "title": "Kollera (edit)",
+      "timestamp": "2026-08-01T13:07:04.595070+02:00",
+      "artist": "Adam Beyer & Layton Giordani & Green Velvet",
+      "title": "Space Date (edit)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T11:35:05.574804+02:00",
-      "artist": "Luciid",
-      "title": "Era Of Us",
+      "timestamp": "2026-08-01T13:07:04.915985+02:00",
+      "artist": "Lizz V",
+      "title": "Voicemail (Neila Edel Remix) (edit)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T11:35:05.780945+02:00",
-      "artist": "Enrico Sangiuliano",
-      "title": "Cosmic Ratio (edit)",
+      "timestamp": "2026-08-01T13:07:05.230817+02:00",
+      "artist": "Enrico Sangiuliano & Charlotte de Witte",
+      "title": "Reflection (Edit)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T11:35:05.988529+02:00",
-      "artist": "Joyhauser",
-      "title": "C166W (Edit)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T11:35:06.193796+02:00",
-      "artist": "Liam Wilson",
-      "title": "Attention",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T11:35:06.395448+02:00",
-      "artist": "VanNood & Dew & Ashes",
-      "title": "Arrival (edit)",
+      "timestamp": "2026-08-01T13:07:05.541189+02:00",
+      "artist": "VanNood & Condenz",
+      "title": "Permission to Launch",
       "reason": "spotify_not_found"
     }
   ],
