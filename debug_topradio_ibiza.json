@@ -1,107 +1,93 @@
 {
-  "timestamp": "2026-08-01T18:32:17.065792+02:00",
+  "timestamp": "2026-08-01T19:45:18.731024+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T18:32:10.931207+02:00",
-      "artist": "Voltage",
-      "title": "Break 'm With You",
+      "timestamp": "2026-08-01T19:45:15.251430+02:00",
+      "artist": "Lane Boy & Wes Tones",
+      "title": "I Don't Care At All",
       "result": "primary_match",
-      "uri": "spotify:track:1BZHf8PuKxeCo3hTcinG0D"
+      "uri": "spotify:track:7r1tm5Ai3kdoYDKDMNLPcL"
     },
     {
-      "timestamp": "2026-08-01T18:32:11.578613+02:00",
-      "artist": "Oxia",
-      "title": "Domino (Rework Edit)",
+      "timestamp": "2026-08-01T19:45:15.853695+02:00",
+      "artist": "Alok & me n ü & Ten Fé",
+      "title": "Superrich",
       "result": "primary_match",
-      "uri": "spotify:track:4T2ZV00HRxWZR7pNFtT4Xy"
+      "uri": "spotify:track:7C9Bcp8XgBqdetAyvp5Vms"
     },
     {
-      "timestamp": "2026-08-01T18:32:12.538755+02:00",
-      "artist": "Weiss vs. James Hype",
-      "title": "Feel My Needs",
-      "result": "fallback_match",
-      "uri": "spotify:track:0dZlON0G0od05O549PikZU"
+      "timestamp": "2026-08-01T19:45:16.536169+02:00",
+      "artist": "Shimza & AR/CO & Kasango",
+      "title": "Fire Fire",
+      "result": "primary_match",
+      "uri": "spotify:track:35dt2bP4CcBzepyufQbvYZ"
     },
     {
-      "timestamp": "2026-08-01T18:32:13.134224+02:00",
-      "artist": "Kölsch",
-      "title": "All That Matters",
+      "timestamp": "2026-08-01T19:45:17.160296+02:00",
+      "artist": "Rosbeh",
+      "title": "Gaze Up (feat. Antonio Blakstad)",
       "result": "primary_match",
-      "uri": "spotify:track:5hGBJKU8aJaZPVSV7NxoTp"
+      "uri": "spotify:track:0TpGRIvJhZuNpGbZ79nM2d"
     },
     {
-      "timestamp": "2026-08-01T18:32:13.827934+02:00",
-      "artist": "Tech It Deep",
-      "title": "Maria Maria",
+      "timestamp": "2026-08-01T19:45:17.769077+02:00",
+      "artist": "The Bausa",
+      "title": "Magnetic",
       "result": "primary_match",
-      "uri": "spotify:track:5MGzRBSlXuNhN19ze9o5GY"
+      "uri": "spotify:track:4hFDFmMnSYZ32ssqNUOCjt"
     },
     {
-      "timestamp": "2026-08-01T18:32:15.769679+02:00",
-      "artist": "Lazare & ADDAM",
-      "title": "Muhuuuuu",
+      "timestamp": "2026-08-01T19:45:18.415226+02:00",
+      "artist": "Mecdoux & Chill Covers",
+      "title": "Take My Hand",
       "result": "primary_match",
-      "uri": "spotify:track:7qrnsZLQIjYljtyWUkmZNa"
-    },
-    {
-      "timestamp": "2026-08-01T18:32:16.732135+02:00",
-      "artist": "Robin Schulz & Jasmine Thompson",
-      "title": "Sun Goes Down",
-      "result": "primary_match",
-      "uri": "spotify:track:4zLBcDtvYNVtF9fnG6lme3"
+      "uri": "spotify:track:2WfUcK7vW9wx6c1MY8ilFX"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T18:32:11.159892+02:00",
-      "time": "15:39",
-      "artist": "Voltage",
-      "title": "Break 'm With You",
-      "uri": "spotify:track:1BZHf8PuKxeCo3hTcinG0D"
+      "timestamp": "2026-08-01T19:45:15.449821+02:00",
+      "time": "16:37",
+      "artist": "Lane Boy & Wes Tones",
+      "title": "I Don't Care At All",
+      "uri": "spotify:track:7r1tm5Ai3kdoYDKDMNLPcL"
     },
     {
-      "timestamp": "2026-08-01T18:32:11.843617+02:00",
-      "time": "15:42",
-      "artist": "Oxia",
-      "title": "Domino (Rework Edit)",
-      "uri": "spotify:track:4T2ZV00HRxWZR7pNFtT4Xy"
+      "timestamp": "2026-08-01T19:45:16.122270+02:00",
+      "time": "16:43",
+      "artist": "Alok & me n ü & Ten Fé",
+      "title": "Superrich",
+      "uri": "spotify:track:7C9Bcp8XgBqdetAyvp5Vms"
     },
     {
-      "timestamp": "2026-08-01T18:32:12.748647+02:00",
-      "time": "15:48",
-      "artist": "Weiss vs. James Hype",
-      "title": "Feel My Needs",
-      "uri": "spotify:track:0dZlON0G0od05O549PikZU"
+      "timestamp": "2026-08-01T19:45:16.749899+02:00",
+      "time": "16:57",
+      "artist": "Shimza & AR/CO & Kasango",
+      "title": "Fire Fire",
+      "uri": "spotify:track:35dt2bP4CcBzepyufQbvYZ"
     },
     {
-      "timestamp": "2026-08-01T18:32:13.356555+02:00",
-      "time": "15:53",
-      "artist": "Kölsch",
-      "title": "All That Matters",
-      "uri": "spotify:track:5hGBJKU8aJaZPVSV7NxoTp"
+      "timestamp": "2026-08-01T19:45:17.334962+02:00",
+      "time": "17:22",
+      "artist": "Rosbeh",
+      "title": "Gaze Up (feat. Antonio Blakstad)",
+      "uri": "spotify:track:0TpGRIvJhZuNpGbZ79nM2d"
     },
     {
-      "timestamp": "2026-08-01T18:32:15.272903+02:00",
-      "time": "15:57",
-      "artist": "Tech It Deep",
-      "title": "Maria Maria",
-      "uri": "spotify:track:5MGzRBSlXuNhN19ze9o5GY"
+      "timestamp": "2026-08-01T19:45:17.956141+02:00",
+      "time": "17:35",
+      "artist": "The Bausa",
+      "title": "Magnetic",
+      "uri": "spotify:track:4hFDFmMnSYZ32ssqNUOCjt"
     },
     {
-      "timestamp": "2026-08-01T18:32:16.002686+02:00",
-      "time": "16:19",
-      "artist": "Lazare & ADDAM",
-      "title": "Muhuuuuu",
-      "uri": "spotify:track:7qrnsZLQIjYljtyWUkmZNa"
-    },
-    {
-      "timestamp": "2026-08-01T18:32:16.964284+02:00",
-      "time": "16:22",
-      "artist": "Robin Schulz & Jasmine Thompson",
-      "title": "Sun Goes Down",
-      "uri": "spotify:track:4zLBcDtvYNVtF9fnG6lme3"
+      "timestamp": "2026-08-01T19:45:18.629688+02:00",
+      "time": "17:42",
+      "artist": "Mecdoux & Chill Covers",
+      "title": "Take My Hand",
+      "uri": "spotify:track:2WfUcK7vW9wx6c1MY8ilFX"
     }
   ],
   "skipped_tracks": [],

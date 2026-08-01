@@ -1,50 +1,36 @@
 {
-  "timestamp": "2026-08-01T18:32:21.908315+02:00",
+  "timestamp": "2026-08-01T19:45:22.021002+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T18:32:19.191750+02:00",
-      "artist": "DJ V-nyl",
-      "title": "DJ V-nyl in the mix 109.2",
-      "result": "fallback_match",
-      "uri": "spotify:track:0WC0UsKcyfXTNLN7FDx7Dw"
-    },
-    {
-      "timestamp": "2026-08-01T18:32:20.307190+02:00",
-      "artist": "DJ Pascal",
-      "title": "DJ Pascal in the mix 141.2",
+      "timestamp": "2026-08-01T19:45:20.576732+02:00",
+      "artist": "DJ Jymmi",
+      "title": "DJ Jymmi in the mix 78.1",
       "result": "fallback_match",
       "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
     },
     {
-      "timestamp": "2026-08-01T18:32:21.588406+02:00",
-      "artist": "DJ Pascal",
-      "title": "DJ Pascal in the mix 142.2",
+      "timestamp": "2026-08-01T19:45:21.711069+02:00",
+      "artist": "DJ Jymmi",
+      "title": "DJ Jymmi in the mix 78.2",
       "result": "fallback_match",
       "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T18:32:19.399081+02:00",
-      "time": "15:30",
-      "artist": "DJ V-nyl",
-      "title": "DJ V-nyl in the mix 109.2",
-      "uri": "spotify:track:0WC0UsKcyfXTNLN7FDx7Dw"
-    },
-    {
-      "timestamp": "2026-08-01T18:32:20.546867+02:00",
-      "time": "16:00",
-      "artist": "DJ Pascal",
-      "title": "DJ Pascal in the mix 141.2",
+      "timestamp": "2026-08-01T19:45:20.876114+02:00",
+      "time": "17:00",
+      "artist": "DJ Jymmi",
+      "title": "DJ Jymmi in the mix 78.1",
       "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
     },
     {
-      "timestamp": "2026-08-01T18:32:21.807395+02:00",
-      "time": "16:30",
-      "artist": "DJ Pascal",
-      "title": "DJ Pascal in the mix 142.2",
+      "timestamp": "2026-08-01T19:45:21.920352+02:00",
+      "time": "17:30",
+      "artist": "DJ Jymmi",
+      "title": "DJ Jymmi in the mix 78.2",
       "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
     }
   ],

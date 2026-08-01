@@ -1,79 +1,93 @@
 {
-  "timestamp": "2026-08-01T18:32:28.176085+02:00",
+  "timestamp": "2026-08-01T19:45:27.066746+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T18:32:24.273107+02:00",
-      "artist": "Nostrum",
-      "title": "Blow Back (Remastered) (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:39VhLXkYLowXZTafFDtWmZ"
+      "timestamp": "2026-08-01T19:45:23.450786+02:00",
+      "artist": "Joey Risdon",
+      "title": "Acid Kicks In",
+      "result": "primary_match",
+      "uri": "spotify:track:2y5YS7OCVGtCbAGnETy1JE"
     },
     {
-      "timestamp": "2026-08-01T18:32:25.285317+02:00",
+      "timestamp": "2026-08-01T19:45:24.055498+02:00",
+      "artist": "Noa van Volen",
+      "title": "The Unknown",
+      "result": "primary_match",
+      "uri": "spotify:track:1pAeCcRdDULCi0pIx15RHe"
+    },
+    {
+      "timestamp": "2026-08-01T19:45:24.617829+02:00",
+      "artist": "Charlotte de Witte & Amelie Lens",
+      "title": "One Mind",
+      "result": "primary_match",
+      "uri": "spotify:track:2Y2Ydnk6XPTe4IpOTNs5Xh"
+    },
+    {
+      "timestamp": "2026-08-01T19:45:25.210697+02:00",
+      "artist": "Andy Farley & BK",
+      "title": "Beef Jerky",
+      "result": "primary_match",
+      "uri": "spotify:track:6QwoQQLc9JoWz7XK7jymzQ"
+    },
+    {
+      "timestamp": "2026-08-01T19:45:26.112511+02:00",
       "artist": "Enrico Sangiuliano",
-      "title": "A Further Existence (edit)",
+      "title": "Glitch In Time (Edit)",
       "result": "fallback_match",
-      "uri": "spotify:track:16jT7ghxB7HfUw9OM72xOv"
+      "uri": "spotify:track:6tmnRTIGKDHbn7H7WOevLH"
     },
     {
-      "timestamp": "2026-08-01T18:32:26.534826+02:00",
-      "artist": "Adam Beyer & Layton Giordani & Green Velvet",
-      "title": "Space Date (Pleasurekraft Remix) (edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:6Z7g4cGUd0qpAdaY1jadz4"
-    },
-    {
-      "timestamp": "2026-08-01T18:32:27.203241+02:00",
-      "artist": "Kaufmann (DE) & BRONCHO",
-      "title": "Broncho's Sandman",
+      "timestamp": "2026-08-01T19:45:26.779391+02:00",
+      "artist": "Liquid Soul",
+      "title": "Crazy People (Victor Ruiz Remix)",
       "result": "primary_match",
-      "uri": "spotify:track:089algZdACmeYGeEOYILpS"
-    },
-    {
-      "timestamp": "2026-08-01T18:32:27.867345+02:00",
-      "artist": "Nikolauss",
-      "title": "Follow the Path",
-      "result": "primary_match",
-      "uri": "spotify:track:07tamLl7Xu0Mg0fSoRfp56"
+      "uri": "spotify:track:3amcv0aAbe57YRevwUxjVw"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T18:32:24.483145+02:00",
-      "time": "15:45",
-      "artist": "Nostrum",
-      "title": "Blow Back (Remastered) (edit)",
-      "uri": "spotify:track:39VhLXkYLowXZTafFDtWmZ"
+      "timestamp": "2026-08-01T19:45:23.646096+02:00",
+      "time": "16:36",
+      "artist": "Joey Risdon",
+      "title": "Acid Kicks In",
+      "uri": "spotify:track:2y5YS7OCVGtCbAGnETy1JE"
     },
     {
-      "timestamp": "2026-08-01T18:32:25.610799+02:00",
-      "time": "15:49",
+      "timestamp": "2026-08-01T19:45:24.239161+02:00",
+      "time": "16:45",
+      "artist": "Noa van Volen",
+      "title": "The Unknown",
+      "uri": "spotify:track:1pAeCcRdDULCi0pIx15RHe"
+    },
+    {
+      "timestamp": "2026-08-01T19:45:24.827243+02:00",
+      "time": "17:08",
+      "artist": "Charlotte de Witte & Amelie Lens",
+      "title": "One Mind",
+      "uri": "spotify:track:2Y2Ydnk6XPTe4IpOTNs5Xh"
+    },
+    {
+      "timestamp": "2026-08-01T19:45:25.412885+02:00",
+      "time": "17:29",
+      "artist": "Andy Farley & BK",
+      "title": "Beef Jerky",
+      "uri": "spotify:track:6QwoQQLc9JoWz7XK7jymzQ"
+    },
+    {
+      "timestamp": "2026-08-01T19:45:26.325854+02:00",
+      "time": "17:38",
       "artist": "Enrico Sangiuliano",
-      "title": "A Further Existence (edit)",
-      "uri": "spotify:track:16jT7ghxB7HfUw9OM72xOv"
+      "title": "Glitch In Time (Edit)",
+      "uri": "spotify:track:6tmnRTIGKDHbn7H7WOevLH"
     },
     {
-      "timestamp": "2026-08-01T18:32:26.771667+02:00",
-      "time": "16:05",
-      "artist": "Adam Beyer & Layton Giordani & Green Velvet",
-      "title": "Space Date (Pleasurekraft Remix) (edit)",
-      "uri": "spotify:track:6Z7g4cGUd0qpAdaY1jadz4"
-    },
-    {
-      "timestamp": "2026-08-01T18:32:27.413641+02:00",
-      "time": "16:09",
-      "artist": "Kaufmann (DE) & BRONCHO",
-      "title": "Broncho's Sandman",
-      "uri": "spotify:track:089algZdACmeYGeEOYILpS"
-    },
-    {
-      "timestamp": "2026-08-01T18:32:28.074872+02:00",
-      "time": "16:24",
-      "artist": "Nikolauss",
-      "title": "Follow the Path",
-      "uri": "spotify:track:07tamLl7Xu0Mg0fSoRfp56"
+      "timestamp": "2026-08-01T19:45:26.965879+02:00",
+      "time": "17:41",
+      "artist": "Liquid Soul",
+      "title": "Crazy People (Victor Ruiz Remix)",
+      "uri": "spotify:track:3amcv0aAbe57YRevwUxjVw"
     }
   ],
   "skipped_tracks": [],
