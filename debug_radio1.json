@@ -1,838 +1,502 @@
 {
-  "timestamp": "2026-08-01T06:55:19.447413+02:00",
+  "timestamp": "2026-08-01T09:30:31.417015+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-08-01T06:55:06.903089+02:00",
-      "artist": "The Allman Brothers Band",
-      "title": "Midnight Rider",
-      "time": "03:28"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903108+02:00",
-      "artist": "Johan Verminnen",
-      "title": "Ik Wil Zo Graag De Wereld Zien",
-      "time": "03:30"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903113+02:00",
-      "artist": "Dwight Yoakam",
-      "title": "Tired Of Waiting For You",
-      "time": "03:34"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903116+02:00",
-      "artist": "Ozark Henry",
-      "title": "Word Up",
-      "time": "03:37"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903300+02:00",
-      "artist": "Lenny Lenny",
-      "title": "She Only Loves You (in The Summertime)",
-      "time": "04:10"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903304+02:00",
-      "artist": "Prince",
-      "title": "Darling Nikki",
-      "time": "04:13"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903317+02:00",
-      "artist": "Zwangere Guy",
-      "title": "Wie Is Guy",
-      "time": "04:50"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903320+02:00",
-      "artist": "Seu Jorge & Marisa Monte",
-      "title": "Quando Chego",
-      "time": "04:53"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903323+02:00",
-      "artist": "Carla Bruni",
-      "title": "Raphaël",
-      "time": "04:58"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903332+02:00",
-      "artist": "Moby",
-      "title": "Run On",
-      "time": "05:25"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903335+02:00",
-      "artist": "Willem Ardui",
-      "title": "De Zon",
-      "time": "05:29"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903337+02:00",
-      "artist": "Wilco",
-      "title": "Love Is Everywhere (beware)",
-      "time": "05:31"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903339+02:00",
-      "artist": "Spandau Ballet",
-      "title": "To Cut A Long Story Short",
-      "time": "05:35"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903341+02:00",
-      "artist": "Jamiroquai",
-      "title": "Alright",
-      "time": "05:38"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903347+02:00",
-      "artist": "Joe Jackson",
-      "title": "On Your Radio",
-      "time": "06:02"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903349+02:00",
-      "artist": "Heather Nova",
-      "title": "The Orchard",
-      "time": "06:06"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903352+02:00",
-      "artist": "Sue Saad And The Next",
-      "title": "Young Girl",
-      "time": "06:11"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903354+02:00",
-      "artist": "Elbow",
-      "title": "Lippy Kids",
-      "time": "06:15"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903429+02:00",
-      "artist": "Joe Jackson",
-      "title": "On Your Radio",
-      "time": "06:02"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903434+02:00",
-      "artist": "Heather Nova",
-      "title": "The Orchard",
-      "time": "06:06"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903438+02:00",
-      "artist": "Sue Saad And The Next",
-      "title": "Young Girl",
-      "time": "06:11"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903441+02:00",
-      "artist": "Elbow",
-      "title": "Lippy Kids",
-      "time": "06:15"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903445+02:00",
-      "artist": "Lamb",
-      "title": "Gabriel",
-      "time": "06:21"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903448+02:00",
-      "artist": "Ertebrekers",
-      "title": "'t Zuden",
-      "time": "06:25"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903451+02:00",
-      "artist": "Michael Penn",
-      "title": "No Myth",
-      "time": "06:29"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903455+02:00",
-      "artist": "Isaac Hayes",
-      "title": "Theme From Shaft",
-      "time": "06:31"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903458+02:00",
-      "artist": "Olivia Rodrigo",
-      "title": "Stupid Song",
-      "time": "06:35"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903461+02:00",
-      "artist": "Mam",
-      "title": "Oote",
-      "time": "06:39"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903464+02:00",
-      "artist": "Harry Styles",
-      "title": "Satellite",
-      "time": "06:43"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903467+02:00",
-      "artist": "Ll Cool J",
-      "title": "I Need Love",
-      "time": "06:47"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903471+02:00",
-      "artist": "Zaho De Sagazan",
-      "title": "Langage (orchestral)",
-      "time": "06:51"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:06.903474+02:00",
+      "timestamp": "2026-08-01T09:30:24.296421+02:00",
       "artist": "Angèle",
       "title": "Dis-le",
       "time": "06:54"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296435+02:00",
+      "artist": "Ramses Shaffy",
+      "title": "Zing-vecht-huil-bid-lach-werk En Bewonder",
+      "time": "06:58"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296439+02:00",
+      "artist": "Young Gun Silver Fox",
+      "title": "Burning Daylight",
+      "time": "07:03"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296442+02:00",
+      "artist": "Madou",
+      "title": "Witte Nachten",
+      "time": "07:14"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296444+02:00",
+      "artist": "Jasper Erkens",
+      "title": "Nothing Could Stop Us",
+      "time": "07:19"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296447+02:00",
+      "artist": "Walter Ego Feat. Chillow",
+      "title": "Keuning Thus",
+      "time": "07:26"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296615+02:00",
+      "artist": "Jasper Erkens",
+      "title": "Nothing Could Stop Us",
+      "time": "07:19"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296618+02:00",
+      "artist": "Walter Ego Feat. Chillow",
+      "title": "Keuning Thus",
+      "time": "07:26"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296621+02:00",
+      "artist": "Ed Sheeran",
+      "title": "Castle On The Hill",
+      "time": "07:32"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296623+02:00",
+      "artist": "Massive Attack",
+      "title": "Unfinished Sympathy",
+      "time": "07:44"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296625+02:00",
+      "artist": "Ace",
+      "title": "How Long",
+      "time": "07:57"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296628+02:00",
+      "artist": "Outkast",
+      "title": "Hey Ya!",
+      "time": "08:06"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296630+02:00",
+      "artist": "Lianne La Havas",
+      "title": "Is Your Love Big Enough?",
+      "time": "08:19"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296632+02:00",
+      "artist": "Alabama Shakes",
+      "title": "Another Life",
+      "time": "08:33"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296635+02:00",
+      "artist": "The Machines",
+      "title": "Don't Be Cruel",
+      "time": "08:42"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296639+02:00",
+      "artist": "Ace",
+      "title": "How Long",
+      "time": "07:57"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296641+02:00",
+      "artist": "Outkast",
+      "title": "Hey Ya!",
+      "time": "08:06"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296643+02:00",
+      "artist": "Lianne La Havas",
+      "title": "Is Your Love Big Enough?",
+      "time": "08:19"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296645+02:00",
+      "artist": "Alabama Shakes",
+      "title": "Another Life",
+      "time": "08:33"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296647+02:00",
+      "artist": "The Machines",
+      "title": "Don't Be Cruel",
+      "time": "08:42"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296650+02:00",
+      "artist": "Electric Light Orchestra",
+      "title": "Sweet Talking Woman",
+      "time": "08:49"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296652+02:00",
+      "artist": "Duffy",
+      "title": "Warwick Avenue",
+      "time": "08:55"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296654+02:00",
+      "artist": "Jungle",
+      "title": "Someday, Somewhere",
+      "time": "09:05"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296656+02:00",
+      "artist": "Helena Casella",
+      "title": "Forsaken Soul",
+      "time": "09:09"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296658+02:00",
+      "artist": "Oscar And The Wolf, S10",
+      "title": "Safe And Sound",
+      "time": "09:13"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296721+02:00",
+      "artist": "Outkast",
+      "title": "Hey Ya!",
+      "time": "08:06"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296728+02:00",
+      "artist": "Lianne La Havas",
+      "title": "Is Your Love Big Enough?",
+      "time": "08:19"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296732+02:00",
+      "artist": "Alabama Shakes",
+      "title": "Another Life",
+      "time": "08:33"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296736+02:00",
+      "artist": "The Machines",
+      "title": "Don't Be Cruel",
+      "time": "08:42"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296741+02:00",
+      "artist": "Electric Light Orchestra",
+      "title": "Sweet Talking Woman",
+      "time": "08:49"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296744+02:00",
+      "artist": "Duffy",
+      "title": "Warwick Avenue",
+      "time": "08:55"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296748+02:00",
+      "artist": "Jungle",
+      "title": "Someday, Somewhere",
+      "time": "09:05"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296753+02:00",
+      "artist": "Helena Casella",
+      "title": "Forsaken Soul",
+      "time": "09:09"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296758+02:00",
+      "artist": "Oscar And The Wolf, S10",
+      "title": "Safe And Sound",
+      "time": "09:13"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296763+02:00",
+      "artist": "Zwangere Guy",
+      "title": "Kim Clijsters",
+      "time": "09:16"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296768+02:00",
+      "artist": "Eels",
+      "title": "Cap In Hand",
+      "time": "09:19"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296771+02:00",
+      "artist": "Rosalía",
+      "title": "Focu 'ranni",
+      "time": "09:22"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:24.296774+02:00",
+      "artist": "Leon Bridges",
+      "title": "Light The Way",
+      "time": "09:25"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T06:55:07.523971+02:00",
-      "artist": "Joe Jackson",
-      "title": "On Your Radio",
+      "timestamp": "2026-08-01T09:30:24.769169+02:00",
+      "artist": "Outkast",
+      "title": "Hey Ya!",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T06:55:07.743785+02:00",
-      "artist": "Sue Saad And The Next",
-      "title": "Young Girl",
+      "timestamp": "2026-08-01T09:30:25.085711+02:00",
+      "artist": "Lianne La Havas",
+      "title": "Is Your Love Big Enough?",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T06:55:08.022872+02:00",
-      "artist": "Elbow",
-      "title": "Lippy Kids",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:08.248053+02:00",
-      "artist": "Lamb",
-      "title": "Gabriel",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:08.471660+02:00",
-      "artist": "Michael Penn",
-      "title": "No Myth",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:08.704547+02:00",
-      "artist": "Isaac Hayes",
-      "title": "Theme From Shaft",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:08.932585+02:00",
-      "artist": "Olivia Rodrigo",
-      "title": "Stupid Song",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:09.152866+02:00",
-      "artist": "Mam",
-      "title": "Oote",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:09.385072+02:00",
-      "artist": "Harry Styles",
-      "title": "Satellite",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:09.623912+02:00",
-      "artist": "Ll Cool J",
-      "title": "I Need Love",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:09.851393+02:00",
-      "artist": "Zaho De Sagazan",
-      "title": "Langage (orchestral)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:10.077686+02:00",
-      "artist": "Jonathan Jeremiah",
-      "title": "Kolkata Bear",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:10.301911+02:00",
-      "artist": "Senne Guns",
-      "title": "De Goudvis",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:10.523068+02:00",
-      "artist": "Stealers Wheel",
-      "title": "Late Again",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:10.746148+02:00",
-      "artist": "Gregory Porter",
-      "title": "Mister Holland",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:10.969296+02:00",
-      "artist": "Arrested Development",
-      "title": "Ease My Mind",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:11.212613+02:00",
-      "artist": "Darryl Hall",
-      "title": "Dreamtime",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:11.439143+02:00",
-      "artist": "Elton John",
-      "title": "Goodbye Yellow Brick Road",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:11.671389+02:00",
-      "artist": "Eva De Roovere",
-      "title": "De Jager",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:11.896893+02:00",
-      "artist": "The Allman Brothers Band",
-      "title": "Midnight Rider",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:12.122518+02:00",
-      "artist": "Johan Verminnen",
-      "title": "Ik Wil Zo Graag De Wereld Zien",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:12.348247+02:00",
-      "artist": "Dwight Yoakam",
-      "title": "Tired Of Waiting For You",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:12.570331+02:00",
-      "artist": "Ozark Henry",
-      "title": "Word Up",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:12.793633+02:00",
-      "artist": "Fun Lovin' Criminals",
-      "title": "Scooby Snacks",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:13.016960+02:00",
-      "artist": "Stevie Wonder",
-      "title": "You Haven't Done Nothin'",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:13.246433+02:00",
-      "artist": "Het Zesde Metaal",
-      "title": "In De Plaaster",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:13.471718+02:00",
-      "artist": "The Blind Boys Of Alabama",
-      "title": "Motherless Child",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:13.695731+02:00",
-      "artist": "M",
-      "title": "Popmuzik",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:13.917899+02:00",
-      "artist": "Anderson .paak Feat. Schoolboy Q",
-      "title": "Am I Wrong",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:14.137086+02:00",
-      "artist": "Prince",
-      "title": "Darling Nikki",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:14.359900+02:00",
-      "artist": "Manu Chao",
-      "title": "Clandestino",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:14.589082+02:00",
-      "artist": "Simon",
-      "title": "Loop Mezelf Voorbij",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:14.815035+02:00",
-      "artist": "Ben L'oncle Soul",
-      "title": "Seven Nation Army",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:15.038056+02:00",
-      "artist": "Roosbeef",
-      "title": "Binnensmonds",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:15.267096+02:00",
-      "artist": "Raymond Van Het Groenewoud",
-      "title": "Zoals Gewoonlijk",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:15.494371+02:00",
-      "artist": "Huey Lewis And The News",
-      "title": "The Power Of Love",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:15.717977+02:00",
-      "artist": "The Hollies",
-      "title": "Long Cool Woman In A Black Dress",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:15.947281+02:00",
-      "artist": "Kt Tunstall",
-      "title": "Suddenly I See",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:16.171654+02:00",
+      "timestamp": "2026-08-01T09:30:25.398672+02:00",
       "artist": "Alabama Shakes",
       "title": "Another Life",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T06:55:16.400026+02:00",
+      "timestamp": "2026-08-01T09:30:25.707042+02:00",
+      "artist": "The Machines",
+      "title": "Don't Be Cruel",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:26.017686+02:00",
+      "artist": "Electric Light Orchestra",
+      "title": "Sweet Talking Woman",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:26.326280+02:00",
+      "artist": "Duffy",
+      "title": "Warwick Avenue",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:26.643728+02:00",
       "artist": "Zwangere Guy",
-      "title": "Wie Is Guy",
+      "title": "Kim Clijsters",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T06:55:16.624908+02:00",
-      "artist": "Carla Bruni",
-      "title": "Raphaël",
+      "timestamp": "2026-08-01T09:30:26.955124+02:00",
+      "artist": "Michael Penn",
+      "title": "No Myth",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T06:55:16.846853+02:00",
-      "artist": "James Brown",
-      "title": "It's A Man's, Man's, Man's World",
+      "timestamp": "2026-08-01T09:30:27.263946+02:00",
+      "artist": "Isaac Hayes",
+      "title": "Theme From Shaft",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T06:55:17.070989+02:00",
-      "artist": "Fulco",
-      "title": "Faam",
+      "timestamp": "2026-08-01T09:30:27.577914+02:00",
+      "artist": "Olivia Rodrigo",
+      "title": "Stupid Song",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T06:55:17.305858+02:00",
-      "artist": "Noa Lee",
-      "title": "Aim",
+      "timestamp": "2026-08-01T09:30:27.892190+02:00",
+      "artist": "Mam",
+      "title": "Oote",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T06:55:17.530763+02:00",
-      "artist": "Roxy Music",
-      "title": "In Every Dream Home A Heartache",
+      "timestamp": "2026-08-01T09:30:28.200871+02:00",
+      "artist": "Harry Styles",
+      "title": "Satellite",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T06:55:17.760261+02:00",
-      "artist": "Moby",
-      "title": "Run On",
+      "timestamp": "2026-08-01T09:30:28.510390+02:00",
+      "artist": "Ll Cool J",
+      "title": "I Need Love",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T06:55:17.988597+02:00",
-      "artist": "Willem Ardui",
-      "title": "De Zon",
+      "timestamp": "2026-08-01T09:30:28.818588+02:00",
+      "artist": "Zaho De Sagazan",
+      "title": "Langage (orchestral)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T06:55:18.216183+02:00",
-      "artist": "Wilco",
-      "title": "Love Is Everywhere (beware)",
+      "timestamp": "2026-08-01T09:30:29.130368+02:00",
+      "artist": "Ramses Shaffy",
+      "title": "Zing-vecht-huil-bid-lach-werk En Bewonder",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T06:55:18.441793+02:00",
-      "artist": "Spandau Ballet",
-      "title": "To Cut A Long Story Short",
+      "timestamp": "2026-08-01T09:30:29.439721+02:00",
+      "artist": "Young Gun Silver Fox",
+      "title": "Burning Daylight",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T06:55:18.662697+02:00",
-      "artist": "The War On Drugs",
-      "title": "Thinking Of A Place",
+      "timestamp": "2026-08-01T09:30:29.751925+02:00",
+      "artist": "Madou",
+      "title": "Witte Nachten",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T06:55:18.888057+02:00",
-      "artist": "Leonard Cohen",
-      "title": "Famous Blue Raincoat",
+      "timestamp": "2026-08-01T09:30:30.062449+02:00",
+      "artist": "Jasper Erkens",
+      "title": "Nothing Could Stop Us",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T06:55:19.112460+02:00",
-      "artist": "Joan Armatrading",
-      "title": "Me Myself I",
+      "timestamp": "2026-08-01T09:30:30.375395+02:00",
+      "artist": "Walter Ego Feat. Chillow",
+      "title": "Keuning Thus",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-01T06:55:19.344520+02:00",
-      "artist": "Bart Peeters",
-      "title": "Denk Je Soms Nog Aan Mij",
+      "timestamp": "2026-08-01T09:30:30.690416+02:00",
+      "artist": "Ed Sheeran",
+      "title": "Castle On The Hill",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:31.003378+02:00",
+      "artist": "Massive Attack",
+      "title": "Unfinished Sympathy",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:31.314488+02:00",
+      "artist": "Ace",
+      "title": "How Long",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-01T06:55:07.525067+02:00",
-      "artist": "Joe Jackson",
-      "title": "On Your Radio",
+      "timestamp": "2026-08-01T09:30:24.770008+02:00",
+      "artist": "Outkast",
+      "title": "Hey Ya!",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T06:55:07.744535+02:00",
-      "artist": "Sue Saad And The Next",
-      "title": "Young Girl",
+      "timestamp": "2026-08-01T09:30:25.086640+02:00",
+      "artist": "Lianne La Havas",
+      "title": "Is Your Love Big Enough?",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T06:55:08.023915+02:00",
-      "artist": "Elbow",
-      "title": "Lippy Kids",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:08.249037+02:00",
-      "artist": "Lamb",
-      "title": "Gabriel",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:08.473242+02:00",
-      "artist": "Michael Penn",
-      "title": "No Myth",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:08.705344+02:00",
-      "artist": "Isaac Hayes",
-      "title": "Theme From Shaft",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:08.933407+02:00",
-      "artist": "Olivia Rodrigo",
-      "title": "Stupid Song",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:09.153589+02:00",
-      "artist": "Mam",
-      "title": "Oote",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:09.385846+02:00",
-      "artist": "Harry Styles",
-      "title": "Satellite",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:09.624696+02:00",
-      "artist": "Ll Cool J",
-      "title": "I Need Love",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:09.852158+02:00",
-      "artist": "Zaho De Sagazan",
-      "title": "Langage (orchestral)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:10.078533+02:00",
-      "artist": "Jonathan Jeremiah",
-      "title": "Kolkata Bear",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:10.302613+02:00",
-      "artist": "Senne Guns",
-      "title": "De Goudvis",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:10.524054+02:00",
-      "artist": "Stealers Wheel",
-      "title": "Late Again",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:10.747125+02:00",
-      "artist": "Gregory Porter",
-      "title": "Mister Holland",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:10.970071+02:00",
-      "artist": "Arrested Development",
-      "title": "Ease My Mind",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:11.213668+02:00",
-      "artist": "Darryl Hall",
-      "title": "Dreamtime",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:11.440048+02:00",
-      "artist": "Elton John",
-      "title": "Goodbye Yellow Brick Road",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:11.672213+02:00",
-      "artist": "Eva De Roovere",
-      "title": "De Jager",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:11.897592+02:00",
-      "artist": "The Allman Brothers Band",
-      "title": "Midnight Rider",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:12.123280+02:00",
-      "artist": "Johan Verminnen",
-      "title": "Ik Wil Zo Graag De Wereld Zien",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:12.349064+02:00",
-      "artist": "Dwight Yoakam",
-      "title": "Tired Of Waiting For You",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:12.571315+02:00",
-      "artist": "Ozark Henry",
-      "title": "Word Up",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:12.794632+02:00",
-      "artist": "Fun Lovin' Criminals",
-      "title": "Scooby Snacks",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:13.017895+02:00",
-      "artist": "Stevie Wonder",
-      "title": "You Haven't Done Nothin'",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:13.247300+02:00",
-      "artist": "Het Zesde Metaal",
-      "title": "In De Plaaster",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:13.472649+02:00",
-      "artist": "The Blind Boys Of Alabama",
-      "title": "Motherless Child",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:13.696559+02:00",
-      "artist": "M",
-      "title": "Popmuzik",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:13.918794+02:00",
-      "artist": "Anderson .paak Feat. Schoolboy Q",
-      "title": "Am I Wrong",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:14.137982+02:00",
-      "artist": "Prince",
-      "title": "Darling Nikki",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:14.360776+02:00",
-      "artist": "Manu Chao",
-      "title": "Clandestino",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:14.589887+02:00",
-      "artist": "Simon",
-      "title": "Loop Mezelf Voorbij",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:14.815763+02:00",
-      "artist": "Ben L'oncle Soul",
-      "title": "Seven Nation Army",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:15.039057+02:00",
-      "artist": "Roosbeef",
-      "title": "Binnensmonds",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:15.268030+02:00",
-      "artist": "Raymond Van Het Groenewoud",
-      "title": "Zoals Gewoonlijk",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:15.495390+02:00",
-      "artist": "Huey Lewis And The News",
-      "title": "The Power Of Love",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:15.718730+02:00",
-      "artist": "The Hollies",
-      "title": "Long Cool Woman In A Black Dress",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:15.948128+02:00",
-      "artist": "Kt Tunstall",
-      "title": "Suddenly I See",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-01T06:55:16.172577+02:00",
+      "timestamp": "2026-08-01T09:30:25.399467+02:00",
       "artist": "Alabama Shakes",
       "title": "Another Life",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T06:55:16.400856+02:00",
+      "timestamp": "2026-08-01T09:30:25.708075+02:00",
+      "artist": "The Machines",
+      "title": "Don't Be Cruel",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:26.018464+02:00",
+      "artist": "Electric Light Orchestra",
+      "title": "Sweet Talking Woman",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:26.327161+02:00",
+      "artist": "Duffy",
+      "title": "Warwick Avenue",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:26.644724+02:00",
       "artist": "Zwangere Guy",
-      "title": "Wie Is Guy",
+      "title": "Kim Clijsters",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T06:55:16.625951+02:00",
-      "artist": "Carla Bruni",
-      "title": "Raphaël",
+      "timestamp": "2026-08-01T09:30:26.955740+02:00",
+      "artist": "Michael Penn",
+      "title": "No Myth",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T06:55:16.847731+02:00",
-      "artist": "James Brown",
-      "title": "It's A Man's, Man's, Man's World",
+      "timestamp": "2026-08-01T09:30:27.264749+02:00",
+      "artist": "Isaac Hayes",
+      "title": "Theme From Shaft",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T06:55:17.071936+02:00",
-      "artist": "Fulco",
-      "title": "Faam",
+      "timestamp": "2026-08-01T09:30:27.578705+02:00",
+      "artist": "Olivia Rodrigo",
+      "title": "Stupid Song",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T06:55:17.306691+02:00",
-      "artist": "Noa Lee",
-      "title": "Aim",
+      "timestamp": "2026-08-01T09:30:27.893076+02:00",
+      "artist": "Mam",
+      "title": "Oote",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T06:55:17.531680+02:00",
-      "artist": "Roxy Music",
-      "title": "In Every Dream Home A Heartache",
+      "timestamp": "2026-08-01T09:30:28.201509+02:00",
+      "artist": "Harry Styles",
+      "title": "Satellite",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T06:55:17.761082+02:00",
-      "artist": "Moby",
-      "title": "Run On",
+      "timestamp": "2026-08-01T09:30:28.511078+02:00",
+      "artist": "Ll Cool J",
+      "title": "I Need Love",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T06:55:17.989459+02:00",
-      "artist": "Willem Ardui",
-      "title": "De Zon",
+      "timestamp": "2026-08-01T09:30:28.819251+02:00",
+      "artist": "Zaho De Sagazan",
+      "title": "Langage (orchestral)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T06:55:18.216954+02:00",
-      "artist": "Wilco",
-      "title": "Love Is Everywhere (beware)",
+      "timestamp": "2026-08-01T09:30:29.131223+02:00",
+      "artist": "Ramses Shaffy",
+      "title": "Zing-vecht-huil-bid-lach-werk En Bewonder",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T06:55:18.442555+02:00",
-      "artist": "Spandau Ballet",
-      "title": "To Cut A Long Story Short",
+      "timestamp": "2026-08-01T09:30:29.440369+02:00",
+      "artist": "Young Gun Silver Fox",
+      "title": "Burning Daylight",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T06:55:18.663457+02:00",
-      "artist": "The War On Drugs",
-      "title": "Thinking Of A Place",
+      "timestamp": "2026-08-01T09:30:29.752755+02:00",
+      "artist": "Madou",
+      "title": "Witte Nachten",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T06:55:18.888932+02:00",
-      "artist": "Leonard Cohen",
-      "title": "Famous Blue Raincoat",
+      "timestamp": "2026-08-01T09:30:30.063200+02:00",
+      "artist": "Jasper Erkens",
+      "title": "Nothing Could Stop Us",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T06:55:19.113437+02:00",
-      "artist": "Joan Armatrading",
-      "title": "Me Myself I",
+      "timestamp": "2026-08-01T09:30:30.376120+02:00",
+      "artist": "Walter Ego Feat. Chillow",
+      "title": "Keuning Thus",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-01T06:55:19.345430+02:00",
-      "artist": "Bart Peeters",
-      "title": "Denk Je Soms Nog Aan Mij",
+      "timestamp": "2026-08-01T09:30:30.691262+02:00",
+      "artist": "Ed Sheeran",
+      "title": "Castle On The Hill",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:31.004515+02:00",
+      "artist": "Massive Attack",
+      "title": "Unfinished Sympathy",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-01T09:30:31.315261+02:00",
+      "artist": "Ace",
+      "title": "How Long",
       "reason": "spotify_not_found"
     }
   ],
