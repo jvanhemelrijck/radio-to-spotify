@@ -1,121 +1,135 @@
 {
-  "timestamp": "2026-08-01T20:45:13.388842+02:00",
+  "timestamp": "2026-08-01T22:01:12.560163+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T20:45:08.871665+02:00",
-      "artist": "Lilly Palmer",
-      "title": "TECHY MF",
-      "result": "primary_match",
-      "uri": "spotify:track:3j17V2ltFQ6XBs9tPljYCb"
+      "timestamp": "2026-08-01T22:01:05.448230+02:00",
+      "artist": "CJ Bolland & The Advent",
+      "title": "Camargue 2019 (Enrico Sangiuliano Remix) [feat. Enrico Sangiuliano]",
+      "result": "fallback_match",
+      "uri": "spotify:track:0isJGzkaJPqZqrbonohNXw"
     },
     {
-      "timestamp": "2026-08-01T20:45:09.425466+02:00",
-      "artist": "VanNood & OVY",
-      "title": "Sage",
+      "timestamp": "2026-08-01T22:01:06.162710+02:00",
+      "artist": "Airod & Amelie Lens",
+      "title": "Adrenaline",
       "result": "primary_match",
-      "uri": "spotify:track:45P08GxNCsexsbCAf5PkNn"
+      "uri": "spotify:track:5xbzKTayrK9VmxS7gTh855"
     },
     {
-      "timestamp": "2026-08-01T20:45:09.954192+02:00",
-      "artist": "Layton Giordani",
-      "title": "Hyper World",
+      "timestamp": "2026-08-01T22:01:06.914441+02:00",
+      "artist": "Belocca",
+      "title": "Chemical Substance",
       "result": "primary_match",
-      "uri": "spotify:track:1vKivygBifYvOgzcMA85f2"
+      "uri": "spotify:track:1XpK1wF7Ae0AOCsoGe4uPo"
     },
     {
-      "timestamp": "2026-08-01T20:45:10.661365+02:00",
-      "artist": "Twins Project",
-      "title": "Bass in Your Face (Space 92 Remix)",
+      "timestamp": "2026-08-01T22:01:07.905461+02:00",
+      "artist": "Spektre",
+      "title": "Carnival of Souls",
       "result": "primary_match",
-      "uri": "spotify:track:3MyPGRAE1eXKoGDnBIzYjG"
+      "uri": "spotify:track:0hu8jHiCsQgCRdwy17r6jQ"
     },
     {
-      "timestamp": "2026-08-01T20:45:11.237402+02:00",
-      "artist": "Adam Beyer & Bart Skils",
-      "title": "Your Mind",
-      "result": "primary_match",
-      "uri": "spotify:track:5NZdurYcFYOg3s2YyzeVgE"
+      "timestamp": "2026-08-01T22:01:09.262141+02:00",
+      "artist": "Rdlf",
+      "title": "Venom (Original Mix)",
+      "result": "fallback_match",
+      "uri": "spotify:track:00Vl7arTUXakzp945ICJSl"
     },
     {
-      "timestamp": "2026-08-01T20:45:11.861207+02:00",
-      "artist": "T-78",
-      "title": "Megator",
+      "timestamp": "2026-08-01T22:01:09.937626+02:00",
+      "artist": "Nicole Moudaber",
+      "title": "Reasons To Love You (Space 92 Remix)",
       "result": "primary_match",
-      "uri": "spotify:track:7yyNaKHvH76G4tohz4cM7u"
+      "uri": "spotify:track:4fT39zh4M3QTYTppfoZXDT"
     },
     {
-      "timestamp": "2026-08-01T20:45:12.414057+02:00",
-      "artist": "Joyhauser",
-      "title": "C166W (Edit)",
+      "timestamp": "2026-08-01T22:01:10.707973+02:00",
+      "artist": "Eli Brown",
+      "title": "Fading To Black (Bart Skils Remix)",
       "result": "primary_match",
-      "uri": "spotify:track:5VfNegTEmOF1ZxJTxsk9Oq"
+      "uri": "spotify:track:4iJf345WG3JpkJH7LsfTDW"
     },
     {
-      "timestamp": "2026-08-01T20:45:12.972955+02:00",
-      "artist": "Beico & Beico & Mt93",
-      "title": "Let There Be Dark",
+      "timestamp": "2026-08-01T22:01:11.475500+02:00",
+      "artist": "Gesaffelstein",
+      "title": "Control Movement",
       "result": "primary_match",
-      "uri": "spotify:track:3dG1a8sEDHMLhIbZScZ2JM"
+      "uri": "spotify:track:7pz85TDgSWcaZg0Buue9Rn"
+    },
+    {
+      "timestamp": "2026-08-01T22:01:12.196547+02:00",
+      "artist": "VanNood & Condenz",
+      "title": "Permission to Launch",
+      "result": "primary_match",
+      "uri": "spotify:track:1g6n9BuA19b39IaArAK3tt"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T20:45:09.042454+02:00",
-      "time": "17:48",
-      "artist": "Lilly Palmer",
-      "title": "TECHY MF",
-      "uri": "spotify:track:3j17V2ltFQ6XBs9tPljYCb"
+      "timestamp": "2026-08-01T22:01:05.773547+02:00",
+      "time": "18:51",
+      "artist": "CJ Bolland & The Advent",
+      "title": "Camargue 2019 (Enrico Sangiuliano Remix) [feat. Enrico Sangiuliano]",
+      "uri": "spotify:track:0isJGzkaJPqZqrbonohNXw"
     },
     {
-      "timestamp": "2026-08-01T20:45:09.612255+02:00",
-      "time": "17:51",
-      "artist": "VanNood & OVY",
-      "title": "Sage",
-      "uri": "spotify:track:45P08GxNCsexsbCAf5PkNn"
+      "timestamp": "2026-08-01T22:01:06.497630+02:00",
+      "time": "19:00",
+      "artist": "Airod & Amelie Lens",
+      "title": "Adrenaline",
+      "uri": "spotify:track:5xbzKTayrK9VmxS7gTh855"
     },
     {
-      "timestamp": "2026-08-01T20:45:10.229219+02:00",
-      "time": "18:00",
-      "artist": "Layton Giordani",
-      "title": "Hyper World",
-      "uri": "spotify:track:1vKivygBifYvOgzcMA85f2"
+      "timestamp": "2026-08-01T22:01:07.175399+02:00",
+      "time": "19:06",
+      "artist": "Belocca",
+      "title": "Chemical Substance",
+      "uri": "spotify:track:1XpK1wF7Ae0AOCsoGe4uPo"
     },
     {
-      "timestamp": "2026-08-01T20:45:10.864636+02:00",
-      "time": "18:06",
-      "artist": "Twins Project",
-      "title": "Bass in Your Face (Space 92 Remix)",
-      "uri": "spotify:track:3MyPGRAE1eXKoGDnBIzYjG"
+      "timestamp": "2026-08-01T22:01:08.301062+02:00",
+      "time": "19:22",
+      "artist": "Spektre",
+      "title": "Carnival of Souls",
+      "uri": "spotify:track:0hu8jHiCsQgCRdwy17r6jQ"
     },
     {
-      "timestamp": "2026-08-01T20:45:11.465582+02:00",
-      "time": "18:19",
-      "artist": "Adam Beyer & Bart Skils",
-      "title": "Your Mind",
-      "uri": "spotify:track:5NZdurYcFYOg3s2YyzeVgE"
+      "timestamp": "2026-08-01T22:01:09.507858+02:00",
+      "time": "19:30",
+      "artist": "Rdlf",
+      "title": "Venom (Original Mix)",
+      "uri": "spotify:track:00Vl7arTUXakzp945ICJSl"
     },
     {
-      "timestamp": "2026-08-01T20:45:12.034387+02:00",
-      "time": "18:27",
-      "artist": "T-78",
-      "title": "Megator",
-      "uri": "spotify:track:7yyNaKHvH76G4tohz4cM7u"
+      "timestamp": "2026-08-01T22:01:10.236649+02:00",
+      "time": "19:34",
+      "artist": "Nicole Moudaber",
+      "title": "Reasons To Love You (Space 92 Remix)",
+      "uri": "spotify:track:4fT39zh4M3QTYTppfoZXDT"
     },
     {
-      "timestamp": "2026-08-01T20:45:12.575943+02:00",
-      "time": "18:38",
-      "artist": "Joyhauser",
-      "title": "C166W (Edit)",
-      "uri": "spotify:track:5VfNegTEmOF1ZxJTxsk9Oq"
+      "timestamp": "2026-08-01T22:01:11.040623+02:00",
+      "time": "19:44",
+      "artist": "Eli Brown",
+      "title": "Fading To Black (Bart Skils Remix)",
+      "uri": "spotify:track:4iJf345WG3JpkJH7LsfTDW"
     },
     {
-      "timestamp": "2026-08-01T20:45:13.287906+02:00",
-      "time": "18:42",
-      "artist": "Beico & Beico & Mt93",
-      "title": "Let There Be Dark",
-      "uri": "spotify:track:3dG1a8sEDHMLhIbZScZ2JM"
+      "timestamp": "2026-08-01T22:01:11.759154+02:00",
+      "time": "19:50",
+      "artist": "Gesaffelstein",
+      "title": "Control Movement",
+      "uri": "spotify:track:7pz85TDgSWcaZg0Buue9Rn"
+    },
+    {
+      "timestamp": "2026-08-01T22:01:12.458758+02:00",
+      "time": "19:56",
+      "artist": "VanNood & Condenz",
+      "title": "Permission to Launch",
+      "uri": "spotify:track:1g6n9BuA19b39IaArAK3tt"
     }
   ],
   "skipped_tracks": [],

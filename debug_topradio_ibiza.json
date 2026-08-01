@@ -1,121 +1,79 @@
 {
-  "timestamp": "2026-08-01T20:45:04.855438+02:00",
+  "timestamp": "2026-08-01T22:01:00.329631+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T20:44:58.819206+02:00",
-      "artist": "Imagine Dragons",
-      "title": "Shots (Broiler Remix)",
+      "timestamp": "2026-08-01T22:00:55.833394+02:00",
+      "artist": "Luis Coren",
+      "title": "Peace And Love",
       "result": "primary_match",
-      "uri": "spotify:track:0XNs7vY76MM4W5Bakfhjn7"
+      "uri": "spotify:track:57IjEiMjFRKIiYJ5riLsXp"
     },
     {
-      "timestamp": "2026-08-01T20:44:59.466284+02:00",
-      "artist": "oskar med k & Haley Joelle",
-      "title": "i think i'm addicted",
+      "timestamp": "2026-08-01T22:00:56.605416+02:00",
+      "artist": "&ME & Black Coffee",
+      "title": "Rapture pt. III",
       "result": "primary_match",
-      "uri": "spotify:track:6ux2llhjAuhSLggEaBoaLY"
+      "uri": "spotify:track:200DiJQhDi69nkGXOrrJgn"
     },
     {
-      "timestamp": "2026-08-01T20:45:00.167033+02:00",
-      "artist": "Fish Go Deep",
-      "title": "The Cure & The Cause (Dennis Ferrer Remix)",
-      "result": "primary_match",
-      "uri": "spotify:track:5mIjBU8wTULTmmKolSXylx"
-    },
-    {
-      "timestamp": "2026-08-01T20:45:00.880086+02:00",
-      "artist": "Ankhoï & Luch",
-      "title": "THE FUTURE",
-      "result": "primary_match",
-      "uri": "spotify:track:6IL05BDJ8EHbC70tC2pCXf"
-    },
-    {
-      "timestamp": "2026-08-01T20:45:01.915712+02:00",
-      "artist": "Claptone",
-      "title": "No Eyes (feat. Jaw) [Radio Edit]",
+      "timestamp": "2026-08-01T22:00:58.096757+02:00",
+      "artist": "Lykke Li & The Magician",
+      "title": "I Follow Rivers",
       "result": "fallback_match",
-      "uri": "spotify:track:4035yp8Z7EyAg3yDchzxA8"
+      "uri": "spotify:track:3zNNXjjjeLrzIXSJZKalDi"
     },
     {
-      "timestamp": "2026-08-01T20:45:02.518902+02:00",
-      "artist": "Hooverphonic",
-      "title": "Jackie Cane (The Magnificent Tree - The 2025 Remixes)",
+      "timestamp": "2026-08-01T22:00:58.728901+02:00",
+      "artist": "Ginton & Valentino Rose",
+      "title": "Awilo",
       "result": "primary_match",
-      "uri": "spotify:track:23sDO2DILob0aVnW0CD22Z"
+      "uri": "spotify:track:3y70WwKNIvELShRtXn3n08"
     },
     {
-      "timestamp": "2026-08-01T20:45:03.370049+02:00",
-      "artist": "BLOND:ISH & Stevie Appleton",
-      "title": "Never Walk Alone",
-      "result": "primary_match",
-      "uri": "spotify:track:1bE98D49uKNetOyLiaB8tG"
-    },
-    {
-      "timestamp": "2026-08-01T20:45:04.465359+02:00",
-      "artist": "Dennis Ferrer",
-      "title": "Sinfonia Della Notte (Original Mix)",
+      "timestamp": "2026-08-01T22:00:59.970112+02:00",
+      "artist": "Pete Heller",
+      "title": "Big Love",
       "result": "fallback_match",
-      "uri": "spotify:track:49TbrhhHfBrArjFW4fxL1y"
+      "uri": "spotify:track:0xbgKLrvKKCPrYJuAKVnas"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T20:44:58.997503+02:00",
-      "time": "17:44",
-      "artist": "Imagine Dragons",
-      "title": "Shots (Broiler Remix)",
-      "uri": "spotify:track:0XNs7vY76MM4W5Bakfhjn7"
+      "timestamp": "2026-08-01T22:00:56.138642+02:00",
+      "time": "18:47",
+      "artist": "Luis Coren",
+      "title": "Peace And Love",
+      "uri": "spotify:track:57IjEiMjFRKIiYJ5riLsXp"
     },
     {
-      "timestamp": "2026-08-01T20:44:59.747593+02:00",
-      "time": "17:47",
-      "artist": "oskar med k & Haley Joelle",
-      "title": "i think i'm addicted",
-      "uri": "spotify:track:6ux2llhjAuhSLggEaBoaLY"
+      "timestamp": "2026-08-01T22:00:56.850760+02:00",
+      "time": "18:58",
+      "artist": "&ME & Black Coffee",
+      "title": "Rapture pt. III",
+      "uri": "spotify:track:200DiJQhDi69nkGXOrrJgn"
     },
     {
-      "timestamp": "2026-08-01T20:45:00.352304+02:00",
-      "time": "17:50",
-      "artist": "Fish Go Deep",
-      "title": "The Cure & The Cause (Dennis Ferrer Remix)",
-      "uri": "spotify:track:5mIjBU8wTULTmmKolSXylx"
+      "timestamp": "2026-08-01T22:00:58.360879+02:00",
+      "time": "19:24",
+      "artist": "Lykke Li & The Magician",
+      "title": "I Follow Rivers",
+      "uri": "spotify:track:3zNNXjjjeLrzIXSJZKalDi"
     },
     {
-      "timestamp": "2026-08-01T20:45:01.127764+02:00",
-      "time": "17:53",
-      "artist": "Ankhoï & Luch",
-      "title": "THE FUTURE",
-      "uri": "spotify:track:6IL05BDJ8EHbC70tC2pCXf"
+      "timestamp": "2026-08-01T22:00:58.959336+02:00",
+      "time": "19:28",
+      "artist": "Ginton & Valentino Rose",
+      "title": "Awilo",
+      "uri": "spotify:track:3y70WwKNIvELShRtXn3n08"
     },
     {
-      "timestamp": "2026-08-01T20:45:02.106622+02:00",
-      "time": "18:02",
-      "artist": "Claptone",
-      "title": "No Eyes (feat. Jaw) [Radio Edit]",
-      "uri": "spotify:track:4035yp8Z7EyAg3yDchzxA8"
-    },
-    {
-      "timestamp": "2026-08-01T20:45:02.868145+02:00",
-      "time": "18:24",
-      "artist": "Hooverphonic",
-      "title": "Jackie Cane (The Magnificent Tree - The 2025 Remixes)",
-      "uri": "spotify:track:23sDO2DILob0aVnW0CD22Z"
-    },
-    {
-      "timestamp": "2026-08-01T20:45:03.615750+02:00",
-      "time": "18:31",
-      "artist": "BLOND:ISH & Stevie Appleton",
-      "title": "Never Walk Alone",
-      "uri": "spotify:track:1bE98D49uKNetOyLiaB8tG"
-    },
-    {
-      "timestamp": "2026-08-01T20:45:04.754098+02:00",
-      "time": "18:34",
-      "artist": "Dennis Ferrer",
-      "title": "Sinfonia Della Notte (Original Mix)",
-      "uri": "spotify:track:49TbrhhHfBrArjFW4fxL1y"
+      "timestamp": "2026-08-01T22:01:00.228083+02:00",
+      "time": "19:59",
+      "artist": "Pete Heller",
+      "title": "Big Love",
+      "uri": "spotify:track:0xbgKLrvKKCPrYJuAKVnas"
     }
   ],
   "skipped_tracks": [],

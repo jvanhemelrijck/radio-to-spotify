@@ -1,205 +1,247 @@
 {
-  "timestamp": "2026-08-01T20:44:51.212057+02:00",
+  "timestamp": "2026-08-01T22:00:44.640469+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-01T20:44:42.292404+02:00",
-      "artist": "Astroline",
-      "title": "Feel The Fire",
+      "timestamp": "2026-08-01T22:00:32.128140+02:00",
+      "artist": "Touch Of Joy",
+      "title": "Don't Give It Up",
+      "result": "primary_match",
+      "uri": "spotify:track:0YzZz3fjIOYotn1d8vLTBE"
+    },
+    {
+      "timestamp": "2026-08-01T22:00:32.982099+02:00",
+      "artist": "Embargo!",
+      "title": "Embargo!",
+      "result": "primary_match",
+      "uri": "spotify:track:2g7n6cab89LbDDXkhp9FgQ"
+    },
+    {
+      "timestamp": "2026-08-01T22:00:33.736394+02:00",
+      "artist": "Funkhauser",
+      "title": "Enola G.",
+      "result": "primary_match",
+      "uri": "spotify:track:4f7ezwWbZPUA1b2IcYvOyf"
+    },
+    {
+      "timestamp": "2026-08-01T22:00:34.373019+02:00",
+      "artist": "2 Unlimited",
+      "title": "Jump For Joy",
+      "result": "primary_match",
+      "uri": "spotify:track:779YoYhIOju0FgevQgWMUg"
+    },
+    {
+      "timestamp": "2026-08-01T22:00:35.084460+02:00",
+      "artist": "SNAP!",
+      "title": "Rhythm Is A Dancer",
+      "result": "primary_match",
+      "uri": "spotify:track:5uFYYOyT3EclOVhiFzPJSz"
+    },
+    {
+      "timestamp": "2026-08-01T22:00:35.911089+02:00",
+      "artist": "Baauer",
+      "title": "Harlem Shake",
+      "result": "primary_match",
+      "uri": "spotify:track:01XFgRZfZI7oBagNf1Loml"
+    },
+    {
+      "timestamp": "2026-08-01T22:00:36.636411+02:00",
+      "artist": "Jessy Matador",
+      "title": "Allez Ola Olé",
+      "result": "primary_match",
+      "uri": "spotify:track:1xSl7uE9De7aLDEGXahCJB"
+    },
+    {
+      "timestamp": "2026-08-01T22:00:37.310111+02:00",
+      "artist": "Jan Wayne",
+      "title": "Because The Night",
+      "result": "primary_match",
+      "uri": "spotify:track:46T7WAIHdt9v6xsqtWU6CH"
+    },
+    {
+      "timestamp": "2026-08-01T22:00:38.069116+02:00",
+      "artist": "Icona Pop Feat. Charli XCX",
+      "title": "I Love It",
+      "result": "primary_match",
+      "uri": "spotify:track:2U8NXPTXZWG2O0ye2sYRiH"
+    },
+    {
+      "timestamp": "2026-08-01T22:00:38.753853+02:00",
+      "artist": "LMFAO",
+      "title": "Party Rock Anthem",
+      "result": "primary_match",
+      "uri": "spotify:track:2bWv2V1JREGtxEuPcMWFBU"
+    },
+    {
+      "timestamp": "2026-08-01T22:00:39.895511+02:00",
+      "artist": "Mark With A K",
+      "title": "Drunk",
       "result": "fallback_match",
-      "uri": "spotify:track:6FYKiTQJdH4xadeD13GvlW"
+      "uri": "spotify:track:2zne1I8ShSnszKyXschN3P"
     },
     {
-      "timestamp": "2026-08-01T20:44:42.909155+02:00",
-      "artist": "Daddy Yankee",
-      "title": "Gasolina",
+      "timestamp": "2026-08-01T22:00:40.512277+02:00",
+      "artist": "Pakito",
+      "title": "Living On Video",
       "result": "primary_match",
-      "uri": "spotify:track:5YoITs1m0q8UOQ4AW7N5ga"
+      "uri": "spotify:track:54c9wWo4ofRhVuwZjVtMNV"
     },
     {
-      "timestamp": "2026-08-01T20:44:43.518401+02:00",
-      "artist": "Shakira",
-      "title": "Dai Dai",
+      "timestamp": "2026-08-01T22:00:41.174354+02:00",
+      "artist": "Lasgo",
+      "title": "Wonderful",
       "result": "primary_match",
-      "uri": "spotify:track:0kosUz0jePvjiz4ctmR6wL"
+      "uri": "spotify:track:2KmH6Umerhr1VXqDNrUITM"
     },
     {
-      "timestamp": "2026-08-01T20:44:44.106561+02:00",
-      "artist": "Scooter",
-      "title": "How Much Is The Fish?",
+      "timestamp": "2026-08-01T22:00:41.807250+02:00",
+      "artist": "Mad'House",
+      "title": "Like A Prayer",
       "result": "primary_match",
-      "uri": "spotify:track:73aOM4jyU3begiIYxYUd89"
+      "uri": "spotify:track:0PLGnOgmf8RPgZNkaaSYyM"
     },
     {
-      "timestamp": "2026-08-01T20:44:45.137800+02:00",
-      "artist": "Dimensional Holofonic Sound",
-      "title": "The House Of God",
-      "result": "fallback_match",
-      "uri": "spotify:track:56BuDOFUt6KgtMvYxFyEGr"
-    },
-    {
-      "timestamp": "2026-08-01T20:44:45.787286+02:00",
-      "artist": "Dvbbs & Borgeous",
-      "title": "Tsunami",
+      "timestamp": "2026-08-01T22:00:42.531428+02:00",
+      "artist": "In-Grid",
+      "title": "Tu Es Foutu",
       "result": "primary_match",
-      "uri": "spotify:track:0vZCG0H9KhtU7K8MEUVAoV"
+      "uri": "spotify:track:5TX4QkyawyBAjNjwF2qBzG"
     },
     {
-      "timestamp": "2026-08-01T20:44:46.470097+02:00",
-      "artist": "KATSEYE",
-      "title": "PINKY UP",
+      "timestamp": "2026-08-01T22:00:43.355867+02:00",
+      "artist": "Armin Van Buuren & Silver Panda",
+      "title": "Here In My Arms (Enjoy The Silence)",
       "result": "primary_match",
-      "uri": "spotify:track:4KmkJjHTNlr1jFY56Lyz4E"
+      "uri": "spotify:track:1rwOLMfAwW4M6sehYf7Lop"
     },
     {
-      "timestamp": "2026-08-01T20:44:47.022257+02:00",
-      "artist": "French Affair",
-      "title": "My Heart Goes Boom",
+      "timestamp": "2026-08-01T22:00:44.184735+02:00",
+      "artist": "X-Session",
+      "title": "Hot Shot",
       "result": "primary_match",
-      "uri": "spotify:track:31lr1w81JYmvu2xaoy2B6n"
-    },
-    {
-      "timestamp": "2026-08-01T20:44:47.953212+02:00",
-      "artist": "DJ Massiv vs The Rebel",
-      "title": "Like This",
-      "result": "fallback_match",
-      "uri": "spotify:track:1MeWI8rkSxzgKdJ1Yx35tO"
-    },
-    {
-      "timestamp": "2026-08-01T20:44:48.540550+02:00",
-      "artist": "Tropicana & DJ Bart",
-      "title": "Things To Come",
-      "result": "primary_match",
-      "uri": "spotify:track:1jmjstYZmKOigcM0VSmMLi"
-    },
-    {
-      "timestamp": "2026-08-01T20:44:49.172437+02:00",
-      "artist": "Da Rick",
-      "title": "Attention",
-      "result": "primary_match",
-      "uri": "spotify:track:13Oyq0XIyZR7wcZ8dOTbdg"
-    },
-    {
-      "timestamp": "2026-08-01T20:44:49.813013+02:00",
-      "artist": "Vincè La Petite Culotte & Juanmih",
-      "title": "Cantalo",
-      "result": "primary_match",
-      "uri": "spotify:track:5C2rHupK7Y5GnPyKT6D9d7"
-    },
-    {
-      "timestamp": "2026-08-01T20:44:50.408058+02:00",
-      "artist": "The Outhere Brothers",
-      "title": "Don't Stop (Wiggle Wiggle)",
-      "result": "primary_match",
-      "uri": "spotify:track:2KxI0T225HU0PVDYzlw5Qr"
-    },
-    {
-      "timestamp": "2026-08-01T20:44:50.923681+02:00",
-      "artist": "Zhi-Vago",
-      "title": "Celebrate the love",
-      "result": "primary_match",
-      "uri": "spotify:track:5H2kdrrliKZawLbHngybAz"
+      "uri": "spotify:track:6rzPOc2UZt0FWCv9B4qin4"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-01T20:44:42.467516+02:00",
-      "time": "17:47",
-      "artist": "Astroline",
-      "title": "Feel The Fire",
-      "uri": "spotify:track:6FYKiTQJdH4xadeD13GvlW"
+      "timestamp": "2026-08-01T22:00:32.356024+02:00",
+      "time": "18:45",
+      "artist": "Touch Of Joy",
+      "title": "Don't Give It Up",
+      "uri": "spotify:track:0YzZz3fjIOYotn1d8vLTBE"
     },
     {
-      "timestamp": "2026-08-01T20:44:43.079718+02:00",
-      "time": "17:54",
-      "artist": "Daddy Yankee",
-      "title": "Gasolina",
-      "uri": "spotify:track:5YoITs1m0q8UOQ4AW7N5ga"
+      "timestamp": "2026-08-01T22:00:33.282850+02:00",
+      "time": "18:50",
+      "artist": "Embargo!",
+      "title": "Embargo!",
+      "uri": "spotify:track:2g7n6cab89LbDDXkhp9FgQ"
     },
     {
-      "timestamp": "2026-08-01T20:44:43.687011+02:00",
-      "time": "17:57",
-      "artist": "Shakira",
-      "title": "Dai Dai",
-      "uri": "spotify:track:0kosUz0jePvjiz4ctmR6wL"
+      "timestamp": "2026-08-01T22:00:33.992255+02:00",
+      "time": "18:53",
+      "artist": "Funkhauser",
+      "title": "Enola G.",
+      "uri": "spotify:track:4f7ezwWbZPUA1b2IcYvOyf"
     },
     {
-      "timestamp": "2026-08-01T20:44:44.385126+02:00",
-      "time": "18:03",
-      "artist": "Scooter",
-      "title": "How Much Is The Fish?",
-      "uri": "spotify:track:73aOM4jyU3begiIYxYUd89"
+      "timestamp": "2026-08-01T22:00:34.674562+02:00",
+      "time": "18:58",
+      "artist": "2 Unlimited",
+      "title": "Jump For Joy",
+      "uri": "spotify:track:779YoYhIOju0FgevQgWMUg"
     },
     {
-      "timestamp": "2026-08-01T20:44:45.343635+02:00",
-      "time": "18:07",
-      "artist": "Dimensional Holofonic Sound",
-      "title": "The House Of God",
-      "uri": "spotify:track:56BuDOFUt6KgtMvYxFyEGr"
+      "timestamp": "2026-08-01T22:00:35.400374+02:00",
+      "time": "19:04",
+      "artist": "SNAP!",
+      "title": "Rhythm Is A Dancer",
+      "uri": "spotify:track:5uFYYOyT3EclOVhiFzPJSz"
     },
     {
-      "timestamp": "2026-08-01T20:44:45.990791+02:00",
-      "time": "18:10",
-      "artist": "Dvbbs & Borgeous",
-      "title": "Tsunami",
-      "uri": "spotify:track:0vZCG0H9KhtU7K8MEUVAoV"
+      "timestamp": "2026-08-01T22:00:36.116702+02:00",
+      "time": "19:14",
+      "artist": "Baauer",
+      "title": "Harlem Shake",
+      "uri": "spotify:track:01XFgRZfZI7oBagNf1Loml"
     },
     {
-      "timestamp": "2026-08-01T20:44:46.656107+02:00",
-      "time": "18:13",
-      "artist": "KATSEYE",
-      "title": "PINKY UP",
-      "uri": "spotify:track:4KmkJjHTNlr1jFY56Lyz4E"
+      "timestamp": "2026-08-01T22:00:36.836789+02:00",
+      "time": "19:17",
+      "artist": "Jessy Matador",
+      "title": "Allez Ola Olé",
+      "uri": "spotify:track:1xSl7uE9De7aLDEGXahCJB"
     },
     {
-      "timestamp": "2026-08-01T20:44:47.269832+02:00",
-      "time": "18:18",
-      "artist": "French Affair",
-      "title": "My Heart Goes Boom",
-      "uri": "spotify:track:31lr1w81JYmvu2xaoy2B6n"
+      "timestamp": "2026-08-01T22:00:37.602639+02:00",
+      "time": "19:20",
+      "artist": "Jan Wayne",
+      "title": "Because The Night",
+      "uri": "spotify:track:46T7WAIHdt9v6xsqtWU6CH"
     },
     {
-      "timestamp": "2026-08-01T20:44:48.128426+02:00",
-      "time": "18:22",
-      "artist": "DJ Massiv vs The Rebel",
-      "title": "Like This",
-      "uri": "spotify:track:1MeWI8rkSxzgKdJ1Yx35tO"
+      "timestamp": "2026-08-01T22:00:38.335097+02:00",
+      "time": "19:27",
+      "artist": "Icona Pop Feat. Charli XCX",
+      "title": "I Love It",
+      "uri": "spotify:track:2U8NXPTXZWG2O0ye2sYRiH"
     },
     {
-      "timestamp": "2026-08-01T20:44:48.767954+02:00",
-      "time": "18:26",
-      "artist": "Tropicana & DJ Bart",
-      "title": "Things To Come",
-      "uri": "spotify:track:1jmjstYZmKOigcM0VSmMLi"
+      "timestamp": "2026-08-01T22:00:38.985067+02:00",
+      "time": "19:30",
+      "artist": "LMFAO",
+      "title": "Party Rock Anthem",
+      "uri": "spotify:track:2bWv2V1JREGtxEuPcMWFBU"
     },
     {
-      "timestamp": "2026-08-01T20:44:49.377874+02:00",
-      "time": "18:31",
-      "artist": "Da Rick",
-      "title": "Attention",
-      "uri": "spotify:track:13Oyq0XIyZR7wcZ8dOTbdg"
+      "timestamp": "2026-08-01T22:00:40.115644+02:00",
+      "time": "19:34",
+      "artist": "Mark With A K",
+      "title": "Drunk",
+      "uri": "spotify:track:2zne1I8ShSnszKyXschN3P"
     },
     {
-      "timestamp": "2026-08-01T20:44:49.973187+02:00",
-      "time": "18:35",
-      "artist": "Vincè La Petite Culotte & Juanmih",
-      "title": "Cantalo",
-      "uri": "spotify:track:5C2rHupK7Y5GnPyKT6D9d7"
+      "timestamp": "2026-08-01T22:00:40.767488+02:00",
+      "time": "19:37",
+      "artist": "Pakito",
+      "title": "Living On Video",
+      "uri": "spotify:track:54c9wWo4ofRhVuwZjVtMNV"
     },
     {
-      "timestamp": "2026-08-01T20:44:50.581304+02:00",
-      "time": "18:38",
-      "artist": "The Outhere Brothers",
-      "title": "Don't Stop (Wiggle Wiggle)",
-      "uri": "spotify:track:2KxI0T225HU0PVDYzlw5Qr"
+      "timestamp": "2026-08-01T22:00:41.379475+02:00",
+      "time": "19:40",
+      "artist": "Lasgo",
+      "title": "Wonderful",
+      "uri": "spotify:track:2KmH6Umerhr1VXqDNrUITM"
     },
     {
-      "timestamp": "2026-08-01T20:44:51.110659+02:00",
-      "time": "18:41",
-      "artist": "Zhi-Vago",
-      "title": "Celebrate the love",
-      "uri": "spotify:track:5H2kdrrliKZawLbHngybAz"
+      "timestamp": "2026-08-01T22:00:42.078426+02:00",
+      "time": "19:43",
+      "artist": "Mad'House",
+      "title": "Like A Prayer",
+      "uri": "spotify:track:0PLGnOgmf8RPgZNkaaSYyM"
+    },
+    {
+      "timestamp": "2026-08-01T22:00:42.797620+02:00",
+      "time": "19:50",
+      "artist": "In-Grid",
+      "title": "Tu Es Foutu",
+      "uri": "spotify:track:5TX4QkyawyBAjNjwF2qBzG"
+    },
+    {
+      "timestamp": "2026-08-01T22:00:43.806846+02:00",
+      "time": "19:53",
+      "artist": "Armin Van Buuren & Silver Panda",
+      "title": "Here In My Arms (Enjoy The Silence)",
+      "uri": "spotify:track:1rwOLMfAwW4M6sehYf7Lop"
+    },
+    {
+      "timestamp": "2026-08-01T22:00:44.539116+02:00",
+      "time": "19:56",
+      "artist": "X-Session",
+      "title": "Hot Shot",
+      "uri": "spotify:track:6rzPOc2UZt0FWCv9B4qin4"
     }
   ],
   "skipped_tracks": [],
