@@ -1,149 +1,177 @@
 {
-  "timestamp": "2026-08-02T23:04:04.616848+02:00",
+  "timestamp": "2026-08-03T00:12:08.269575+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T23:03:57.623411+02:00",
-      "artist": "Timbaland & Nelly Furtado & Justin timberlake",
-      "title": "Give It To Me",
-      "result": "primary_match",
-      "uri": "spotify:track:0wbDgMuAoy7O7pL3a69uZx"
-    },
-    {
-      "timestamp": "2026-08-02T23:03:58.242749+02:00",
-      "artist": "Pitbull & Ne-Yo & Nayer & Afrojack",
-      "title": "Give Me Everything",
-      "result": "primary_match",
-      "uri": "spotify:track:4QNpBfC0zvjKqPJcyqBy9W"
-    },
-    {
-      "timestamp": "2026-08-02T23:03:58.931210+02:00",
-      "artist": "Armand Van Helden & Duane Harden",
-      "title": "You Don't Know Me",
-      "result": "primary_match",
-      "uri": "spotify:track:7BpyfQEmvi0sUmOq29plEE"
-    },
-    {
-      "timestamp": "2026-08-02T23:03:59.518138+02:00",
-      "artist": "The Chainsmokers",
-      "title": "Paris",
-      "result": "primary_match",
-      "uri": "spotify:track:72jbDTw1piOOj770jWNeaG"
-    },
-    {
-      "timestamp": "2026-08-02T23:04:00.244952+02:00",
-      "artist": "Marshmello & Farruko",
-      "title": "Esta Vida",
-      "result": "primary_match",
-      "uri": "spotify:track:5OSGdSxtulzlzdPdK2MQJC"
-    },
-    {
-      "timestamp": "2026-08-02T23:04:01.336080+02:00",
-      "artist": "Maurizzio",
-      "title": "New Emotion (Here Comes The Rain Again)",
+      "timestamp": "2026-08-03T00:12:00.061183+02:00",
+      "artist": "Faith Evans",
+      "title": "Mesmerized (Freemasons Remix)",
       "result": "fallback_match",
-      "uri": "spotify:track:78RIER8V6EhrqVPOBi2GYa"
+      "uri": "spotify:track:03znXEjRNNubpWG8CESRK1"
     },
     {
-      "timestamp": "2026-08-02T23:04:01.997596+02:00",
-      "artist": "Mau P",
-      "title": "neck",
+      "timestamp": "2026-08-03T00:12:00.676149+02:00",
+      "artist": "Milk Inc.",
+      "title": "Walk On Water",
       "result": "primary_match",
-      "uri": "spotify:track:6KrrcOQiX7NQ4h038wKTUy"
+      "uri": "spotify:track:6Phug5Bw0QShaFvRMeBVzZ"
     },
     {
-      "timestamp": "2026-08-02T23:04:02.718650+02:00",
-      "artist": "Flo rida",
-      "title": "Good Feeling",
+      "timestamp": "2026-08-03T00:12:01.403449+02:00",
+      "artist": "Robin Schulz & Izzy Bizu",
+      "title": "Only Way Is Up",
       "result": "primary_match",
-      "uri": "spotify:track:2LEF1A8DOZ9wRYikWgVlZ8"
+      "uri": "spotify:track:7cYrKZfoN2ioWEFGGBGuKV"
     },
     {
-      "timestamp": "2026-08-02T23:04:03.436415+02:00",
-      "artist": "The Chemical Brothers",
-      "title": "Galvanize",
+      "timestamp": "2026-08-03T00:12:01.972183+02:00",
+      "artist": "Zedd & Elley Duhe",
+      "title": "Happy Now",
       "result": "primary_match",
-      "uri": "spotify:track:4bz7uB4edifWKJXSDxwHcs"
+      "uri": "spotify:track:4keoy2fqgwGnbWlm3ZVZFa"
     },
     {
-      "timestamp": "2026-08-02T23:04:04.177009+02:00",
-      "artist": "James Hype & Kim Petras",
-      "title": "Drums",
+      "timestamp": "2026-08-03T00:12:02.772508+02:00",
+      "artist": "Kygo & Paul McCartney & Michael Jackson",
+      "title": "Say Say Say",
       "result": "primary_match",
-      "uri": "spotify:track:4AFlChQQJbB1MOCgOiiyYc"
+      "uri": "spotify:track:16vUeW77F6Xiz1irHBvTAM"
+    },
+    {
+      "timestamp": "2026-08-03T00:12:03.350287+02:00",
+      "artist": "Missy Elliott",
+      "title": "4 My People (Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:2dnJIgDxsUUZLO8KoyFe0X"
+    },
+    {
+      "timestamp": "2026-08-03T00:12:04.146672+02:00",
+      "artist": "Rihanna",
+      "title": "Only Girl (In The World)",
+      "result": "primary_match",
+      "uri": "spotify:track:0AH6WMe3OlAlUb5miXt2FQ"
+    },
+    {
+      "timestamp": "2026-08-03T00:12:05.047468+02:00",
+      "artist": "ROSÉ & Bruno Mars",
+      "title": "APT. (Remix)",
+      "result": "fallback_match",
+      "uri": "spotify:track:6k9agveCRKkD9XOJ6XzSOL"
+    },
+    {
+      "timestamp": "2026-08-03T00:12:05.746409+02:00",
+      "artist": "Jonas Blue & Dakota",
+      "title": "Fast Car",
+      "result": "primary_match",
+      "uri": "spotify:track:2mCF8L0brIs88eH6Kf2h9p"
+    },
+    {
+      "timestamp": "2026-08-03T00:12:06.559076+02:00",
+      "artist": "Kenya Grace",
+      "title": "Strangers",
+      "result": "primary_match",
+      "uri": "spotify:track:593knnQN4REEshx8th9zgK"
+    },
+    {
+      "timestamp": "2026-08-03T00:12:07.311534+02:00",
+      "artist": "Ke$Ha",
+      "title": "Tik Tok",
+      "result": "primary_match",
+      "uri": "spotify:track:5PSba04SiAEUe3q6PyaTpQ"
+    },
+    {
+      "timestamp": "2026-08-03T00:12:07.954425+02:00",
+      "artist": "Sonique",
+      "title": "It Feels So Good",
+      "result": "primary_match",
+      "uri": "spotify:track:4FyMujXLB9RY8hFgYpwWqN"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T23:03:57.806774+02:00",
-      "time": "19:57",
-      "artist": "Timbaland & Nelly Furtado & Justin timberlake",
-      "title": "Give It To Me",
-      "uri": "spotify:track:0wbDgMuAoy7O7pL3a69uZx"
+      "timestamp": "2026-08-03T00:12:00.240044+02:00",
+      "time": "21:03",
+      "artist": "Faith Evans",
+      "title": "Mesmerized (Freemasons Remix)",
+      "uri": "spotify:track:03znXEjRNNubpWG8CESRK1"
     },
     {
-      "timestamp": "2026-08-02T23:03:58.476904+02:00",
-      "time": "20:03",
-      "artist": "Pitbull & Ne-Yo & Nayer & Afrojack",
-      "title": "Give Me Everything",
-      "uri": "spotify:track:4QNpBfC0zvjKqPJcyqBy9W"
+      "timestamp": "2026-08-03T00:12:00.975636+02:00",
+      "time": "21:12",
+      "artist": "Milk Inc.",
+      "title": "Walk On Water",
+      "uri": "spotify:track:6Phug5Bw0QShaFvRMeBVzZ"
     },
     {
-      "timestamp": "2026-08-02T23:03:59.117159+02:00",
-      "time": "20:13",
-      "artist": "Armand Van Helden & Duane Harden",
-      "title": "You Don't Know Me",
-      "uri": "spotify:track:7BpyfQEmvi0sUmOq29plEE"
+      "timestamp": "2026-08-03T00:12:01.569559+02:00",
+      "time": "21:15",
+      "artist": "Robin Schulz & Izzy Bizu",
+      "title": "Only Way Is Up",
+      "uri": "spotify:track:7cYrKZfoN2ioWEFGGBGuKV"
     },
     {
-      "timestamp": "2026-08-02T23:03:59.724611+02:00",
-      "time": "20:23",
-      "artist": "The Chainsmokers",
-      "title": "Paris",
-      "uri": "spotify:track:72jbDTw1piOOj770jWNeaG"
+      "timestamp": "2026-08-03T00:12:02.309043+02:00",
+      "time": "21:20",
+      "artist": "Zedd & Elley Duhe",
+      "title": "Happy Now",
+      "uri": "spotify:track:4keoy2fqgwGnbWlm3ZVZFa"
     },
     {
-      "timestamp": "2026-08-02T23:04:00.434496+02:00",
-      "time": "20:30",
-      "artist": "Marshmello & Farruko",
-      "title": "Esta Vida",
-      "uri": "spotify:track:5OSGdSxtulzlzdPdK2MQJC"
+      "timestamp": "2026-08-03T00:12:02.977025+02:00",
+      "time": "21:26",
+      "artist": "Kygo & Paul McCartney & Michael Jackson",
+      "title": "Say Say Say",
+      "uri": "spotify:track:16vUeW77F6Xiz1irHBvTAM"
     },
     {
-      "timestamp": "2026-08-02T23:04:01.517966+02:00",
-      "time": "20:33",
-      "artist": "Maurizzio",
-      "title": "New Emotion (Here Comes The Rain Again)",
-      "uri": "spotify:track:78RIER8V6EhrqVPOBi2GYa"
+      "timestamp": "2026-08-03T00:12:03.650597+02:00",
+      "time": "21:29",
+      "artist": "Missy Elliott",
+      "title": "4 My People (Remix)",
+      "uri": "spotify:track:2dnJIgDxsUUZLO8KoyFe0X"
     },
     {
-      "timestamp": "2026-08-02T23:04:02.290667+02:00",
-      "time": "20:37",
-      "artist": "Mau P",
-      "title": "neck",
-      "uri": "spotify:track:6KrrcOQiX7NQ4h038wKTUy"
+      "timestamp": "2026-08-03T00:12:04.332609+02:00",
+      "time": "21:38",
+      "artist": "Rihanna",
+      "title": "Only Girl (In The World)",
+      "uri": "spotify:track:0AH6WMe3OlAlUb5miXt2FQ"
     },
     {
-      "timestamp": "2026-08-02T23:04:02.944737+02:00",
-      "time": "20:44",
-      "artist": "Flo rida",
-      "title": "Good Feeling",
-      "uri": "spotify:track:2LEF1A8DOZ9wRYikWgVlZ8"
+      "timestamp": "2026-08-03T00:12:05.234996+02:00",
+      "time": "21:42",
+      "artist": "ROSÉ & Bruno Mars",
+      "title": "APT. (Remix)",
+      "uri": "spotify:track:6k9agveCRKkD9XOJ6XzSOL"
     },
     {
-      "timestamp": "2026-08-02T23:04:03.637315+02:00",
-      "time": "20:54",
-      "artist": "The Chemical Brothers",
-      "title": "Galvanize",
-      "uri": "spotify:track:4bz7uB4edifWKJXSDxwHcs"
+      "timestamp": "2026-08-03T00:12:05.981599+02:00",
+      "time": "21:47",
+      "artist": "Jonas Blue & Dakota",
+      "title": "Fast Car",
+      "uri": "spotify:track:2mCF8L0brIs88eH6Kf2h9p"
     },
     {
-      "timestamp": "2026-08-02T23:04:04.515297+02:00",
-      "time": "20:57",
-      "artist": "James Hype & Kim Petras",
-      "title": "Drums",
-      "uri": "spotify:track:4AFlChQQJbB1MOCgOiiyYc"
+      "timestamp": "2026-08-03T00:12:06.843155+02:00",
+      "time": "21:51",
+      "artist": "Kenya Grace",
+      "title": "Strangers",
+      "uri": "spotify:track:593knnQN4REEshx8th9zgK"
+    },
+    {
+      "timestamp": "2026-08-03T00:12:07.492086+02:00",
+      "time": "21:54",
+      "artist": "Ke$Ha",
+      "title": "Tik Tok",
+      "uri": "spotify:track:5PSba04SiAEUe3q6PyaTpQ"
+    },
+    {
+      "timestamp": "2026-08-03T00:12:08.168448+02:00",
+      "time": "22:07",
+      "artist": "Sonique",
+      "title": "It Feels So Good",
+      "uri": "spotify:track:4FyMujXLB9RY8hFgYpwWqN"
     }
   ],
   "skipped_tracks": [],

@@ -1,149 +1,135 @@
 {
-  "timestamp": "2026-08-02T23:04:13.728739+02:00",
+  "timestamp": "2026-08-03T00:12:17.413527+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T23:04:06.199020+02:00",
-      "artist": "Silva Bumpa & Riordan",
-      "title": "Lifting",
+      "timestamp": "2026-08-03T00:12:11.157649+02:00",
+      "artist": "Chase & Status",
+      "title": "Liquor & Cigarettes",
       "result": "primary_match",
-      "uri": "spotify:track:5FYqQZJG2PRl2WqttIseZ1"
+      "uri": "spotify:track:5etN0BsaiQlp0D6ltU4BX7"
     },
     {
-      "timestamp": "2026-08-02T23:04:06.824791+02:00",
-      "artist": "HUGEL & Diplo & Yuna",
-      "title": "Forever",
+      "timestamp": "2026-08-03T00:12:11.815162+02:00",
+      "artist": "Kolsch",
+      "title": "Loreley",
       "result": "primary_match",
-      "uri": "spotify:track:0WS1qLcXKsCGt5e3dqq30S"
+      "uri": "spotify:track:5plDcIUqvmCsbc1rvJRfk1"
     },
     {
-      "timestamp": "2026-08-02T23:04:07.429297+02:00",
-      "artist": "David Zowie",
-      "title": "House Every Weekend",
+      "timestamp": "2026-08-03T00:12:12.409440+02:00",
+      "artist": "Purple Disco Machine",
+      "title": "Dished (Male Stripper)",
       "result": "primary_match",
-      "uri": "spotify:track:1uXIbRf2sJYzhjujs4KsK7"
+      "uri": "spotify:track:09k2AILtAhprlB7VZmw5n3"
     },
     {
-      "timestamp": "2026-08-02T23:04:08.603751+02:00",
-      "artist": "Dirty South & Axwell & Rudy Saunders",
-      "title": "Open Your Heart",
+      "timestamp": "2026-08-03T00:12:13.134413+02:00",
+      "artist": "MGMT",
+      "title": "Kids",
+      "result": "primary_match",
+      "uri": "spotify:track:1jJci4qxiYcOHhQR247rEU"
+    },
+    {
+      "timestamp": "2026-08-03T00:12:13.742390+02:00",
+      "artist": "M83",
+      "title": "Midnight City (Eric Prydz Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:0FoSiffuAmaJ3VyPaebY6I"
+    },
+    {
+      "timestamp": "2026-08-03T00:12:14.887646+02:00",
+      "artist": "Massh & Adam Port & Keinemusik",
+      "title": "All I Got (feat. NINAE)",
       "result": "fallback_match",
-      "uri": "spotify:track:1FJOSimO5hdf1TigRDwCPU"
+      "uri": "spotify:track:2LMK2xLfWLKbfjZgtBWByM"
     },
     {
-      "timestamp": "2026-08-02T23:04:09.299304+02:00",
-      "artist": "D.O.D",
-      "title": "Set Me Free",
+      "timestamp": "2026-08-03T00:12:15.621486+02:00",
+      "artist": "Paul Kalkbrenner",
+      "title": "Cloud Rider",
       "result": "primary_match",
-      "uri": "spotify:track:5zA3gMIFlgnhNQj39GcTqE"
+      "uri": "spotify:track:42iMXyOvLeD2vKu7ZlREVh"
     },
     {
-      "timestamp": "2026-08-02T23:04:09.961595+02:00",
-      "artist": "CamelPhat",
-      "title": "Cola",
+      "timestamp": "2026-08-03T00:12:16.261506+02:00",
+      "artist": "Afrojack & Gil Glaze",
+      "title": "Allein",
       "result": "primary_match",
-      "uri": "spotify:track:0aL5jEWqfIwNDB3tdzyzH4"
+      "uri": "spotify:track:4B1qnuNGtFSwuCUg7U7FCI"
     },
     {
-      "timestamp": "2026-08-02T23:04:10.669411+02:00",
-      "artist": "Tiesto",
-      "title": "Drifting",
-      "result": "primary_match",
-      "uri": "spotify:track:4EmH2iRucAgCOnhuJRotUi"
-    },
-    {
-      "timestamp": "2026-08-02T23:04:11.364424+02:00",
-      "artist": "Daft Punk",
-      "title": "One More Time",
-      "result": "primary_match",
-      "uri": "spotify:track:0DiWol3AO6WpXZgp0goxAV"
-    },
-    {
-      "timestamp": "2026-08-02T23:04:12.614908+02:00",
-      "artist": "Reflekt",
-      "title": "Need To Feel Loved (Adam K & Soha Remix)",
+      "timestamp": "2026-08-03T00:12:17.123833+02:00",
+      "artist": "Swedish House Mafia & Lykke Li",
+      "title": "Happiness Is So Sad (TOPtune Of The Week)",
       "result": "fallback_match",
-      "uri": "spotify:track:30cjLreSF4Xq0uAB89i2Ac"
-    },
-    {
-      "timestamp": "2026-08-02T23:04:13.447885+02:00",
-      "artist": "Eliza Rose",
-      "title": "B.O.T.A. (Baddest Of Them All)",
-      "result": "primary_match",
-      "uri": "spotify:track:39JofJHEtg8I4fSyo7Imft"
+      "uri": "spotify:track:5Vz9XUiw2emOIRLobTMEkD"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T23:04:06.372860+02:00",
-      "time": "20:02",
-      "artist": "Silva Bumpa & Riordan",
-      "title": "Lifting",
-      "uri": "spotify:track:5FYqQZJG2PRl2WqttIseZ1"
+      "timestamp": "2026-08-03T00:12:11.361130+02:00",
+      "time": "21:11",
+      "artist": "Chase & Status",
+      "title": "Liquor & Cigarettes",
+      "uri": "spotify:track:5etN0BsaiQlp0D6ltU4BX7"
     },
     {
-      "timestamp": "2026-08-02T23:04:07.000948+02:00",
-      "time": "20:08",
-      "artist": "HUGEL & Diplo & Yuna",
-      "title": "Forever",
-      "uri": "spotify:track:0WS1qLcXKsCGt5e3dqq30S"
+      "timestamp": "2026-08-03T00:12:12.031577+02:00",
+      "time": "21:17",
+      "artist": "Kolsch",
+      "title": "Loreley",
+      "uri": "spotify:track:5plDcIUqvmCsbc1rvJRfk1"
     },
     {
-      "timestamp": "2026-08-02T23:04:07.784882+02:00",
-      "time": "20:10",
-      "artist": "David Zowie",
-      "title": "House Every Weekend",
-      "uri": "spotify:track:1uXIbRf2sJYzhjujs4KsK7"
+      "timestamp": "2026-08-03T00:12:12.681181+02:00",
+      "time": "21:26",
+      "artist": "Purple Disco Machine",
+      "title": "Dished (Male Stripper)",
+      "uri": "spotify:track:09k2AILtAhprlB7VZmw5n3"
     },
     {
-      "timestamp": "2026-08-02T23:04:08.788237+02:00",
-      "time": "20:13",
-      "artist": "Dirty South & Axwell & Rudy Saunders",
-      "title": "Open Your Heart",
-      "uri": "spotify:track:1FJOSimO5hdf1TigRDwCPU"
+      "timestamp": "2026-08-03T00:12:13.324058+02:00",
+      "time": "21:36",
+      "artist": "MGMT",
+      "title": "Kids",
+      "uri": "spotify:track:1jJci4qxiYcOHhQR247rEU"
     },
     {
-      "timestamp": "2026-08-02T23:04:09.491133+02:00",
-      "time": "20:23",
-      "artist": "D.O.D",
-      "title": "Set Me Free",
-      "uri": "spotify:track:5zA3gMIFlgnhNQj39GcTqE"
+      "timestamp": "2026-08-03T00:12:14.162265+02:00",
+      "time": "21:42",
+      "artist": "M83",
+      "title": "Midnight City (Eric Prydz Remix)",
+      "uri": "spotify:track:0FoSiffuAmaJ3VyPaebY6I"
     },
     {
-      "timestamp": "2026-08-02T23:04:10.156868+02:00",
-      "time": "20:29",
-      "artist": "CamelPhat",
-      "title": "Cola",
-      "uri": "spotify:track:0aL5jEWqfIwNDB3tdzyzH4"
+      "timestamp": "2026-08-03T00:12:15.139749+02:00",
+      "time": "21:52",
+      "artist": "Massh & Adam Port & Keinemusik",
+      "title": "All I Got (feat. NINAE)",
+      "uri": "spotify:track:2LMK2xLfWLKbfjZgtBWByM"
     },
     {
-      "timestamp": "2026-08-02T23:04:10.883822+02:00",
-      "time": "20:39",
-      "artist": "Tiesto",
-      "title": "Drifting",
-      "uri": "spotify:track:4EmH2iRucAgCOnhuJRotUi"
+      "timestamp": "2026-08-03T00:12:15.803563+02:00",
+      "time": "21:57",
+      "artist": "Paul Kalkbrenner",
+      "title": "Cloud Rider",
+      "uri": "spotify:track:42iMXyOvLeD2vKu7ZlREVh"
     },
     {
-      "timestamp": "2026-08-02T23:04:11.699595+02:00",
-      "time": "20:42",
-      "artist": "Daft Punk",
-      "title": "One More Time",
-      "uri": "spotify:track:0DiWol3AO6WpXZgp0goxAV"
+      "timestamp": "2026-08-03T00:12:16.452242+02:00",
+      "time": "22:06",
+      "artist": "Afrojack & Gil Glaze",
+      "title": "Allein",
+      "uri": "spotify:track:4B1qnuNGtFSwuCUg7U7FCI"
     },
     {
-      "timestamp": "2026-08-02T23:04:12.945428+02:00",
-      "time": "20:48",
-      "artist": "Reflekt",
-      "title": "Need To Feel Loved (Adam K & Soha Remix)",
-      "uri": "spotify:track:30cjLreSF4Xq0uAB89i2Ac"
-    },
-    {
-      "timestamp": "2026-08-02T23:04:13.627548+02:00",
-      "time": "20:58",
-      "artist": "Eliza Rose",
-      "title": "B.O.T.A. (Baddest Of Them All)",
-      "uri": "spotify:track:39JofJHEtg8I4fSyo7Imft"
+      "timestamp": "2026-08-03T00:12:17.312233+02:00",
+      "time": "22:09",
+      "artist": "Swedish House Mafia & Lykke Li",
+      "title": "Happiness Is So Sad (TOPtune Of The Week)",
+      "uri": "spotify:track:5Vz9XUiw2emOIRLobTMEkD"
     }
   ],
   "skipped_tracks": [],

@@ -1,51 +1,51 @@
 {
-  "timestamp": "2026-08-02T23:04:16.978750+02:00",
+  "timestamp": "2026-08-03T00:12:21.458978+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T23:04:15.376975+02:00",
-      "artist": "goodlife",
-      "title": "Good Life (feat. Elderbrook)",
+      "timestamp": "2026-08-03T00:12:19.783594+02:00",
+      "artist": "CYRIL & Dean Lewis",
+      "title": "Fall At Your Feet",
       "result": "primary_match",
-      "uri": "spotify:track:7FJVrTfU5eWPQowHttM4Rp"
+      "uri": "spotify:track:0M0a2E5H8pUmqDHs0A4931"
     },
     {
-      "timestamp": "2026-08-02T23:04:16.000935+02:00",
-      "artist": "WestCoast",
-      "title": "Older Now",
+      "timestamp": "2026-08-03T00:12:20.421412+02:00",
+      "artist": "Karim Naas & Syon",
+      "title": "Temptation",
       "result": "primary_match",
-      "uri": "spotify:track:3DUNIGXgwpvbV38TiVnqat"
+      "uri": "spotify:track:2H7DGhi0jujT3PEaqkD2mM"
     },
     {
-      "timestamp": "2026-08-02T23:04:16.655006+02:00",
-      "artist": "Lilly Wood & The Prick & Robin Schulz",
-      "title": "Prayer In C",
+      "timestamp": "2026-08-03T00:12:21.107240+02:00",
+      "artist": "Andhim & AMÉMÉ & Malou & Avi Snow",
+      "title": "Feel the Love (Hotlap Remix)",
       "result": "primary_match",
-      "uri": "spotify:track:0uVyZywUNOp6S0dU5r8TS8"
+      "uri": "spotify:track:2bR6kl5tv8SU8Ps0mrH8Wy"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T23:04:15.581892+02:00",
-      "time": "20:21",
-      "artist": "goodlife",
-      "title": "Good Life (feat. Elderbrook)",
-      "uri": "spotify:track:7FJVrTfU5eWPQowHttM4Rp"
+      "timestamp": "2026-08-03T00:12:20.003024+02:00",
+      "time": "21:20",
+      "artist": "CYRIL & Dean Lewis",
+      "title": "Fall At Your Feet",
+      "uri": "spotify:track:0M0a2E5H8pUmqDHs0A4931"
     },
     {
-      "timestamp": "2026-08-02T23:04:16.184982+02:00",
-      "time": "20:43",
-      "artist": "WestCoast",
-      "title": "Older Now",
-      "uri": "spotify:track:3DUNIGXgwpvbV38TiVnqat"
+      "timestamp": "2026-08-03T00:12:20.705297+02:00",
+      "time": "21:38",
+      "artist": "Karim Naas & Syon",
+      "title": "Temptation",
+      "uri": "spotify:track:2H7DGhi0jujT3PEaqkD2mM"
     },
     {
-      "timestamp": "2026-08-02T23:04:16.877588+02:00",
-      "time": "20:51",
-      "artist": "Lilly Wood & The Prick & Robin Schulz",
-      "title": "Prayer In C",
-      "uri": "spotify:track:0uVyZywUNOp6S0dU5r8TS8"
+      "timestamp": "2026-08-03T00:12:21.358021+02:00",
+      "time": "21:56",
+      "artist": "Andhim & AMÉMÉ & Malou & Avi Snow",
+      "title": "Feel the Love (Hotlap Remix)",
+      "uri": "spotify:track:2bR6kl5tv8SU8Ps0mrH8Wy"
     }
   ],
   "skipped_tracks": [],

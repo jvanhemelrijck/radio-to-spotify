@@ -1,79 +1,93 @@
 {
-  "timestamp": "2026-08-02T23:04:35.301097+02:00",
+  "timestamp": "2026-08-03T00:12:41.012273+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T23:04:31.517935+02:00",
-      "artist": "VanNood & OVY",
-      "title": "Sonar",
+      "timestamp": "2026-08-03T00:12:37.295525+02:00",
+      "artist": "Charlotte de Witte",
+      "title": "Time",
       "result": "primary_match",
-      "uri": "spotify:track:7pQEdXtKcqMEY7hXYnXPt3"
+      "uri": "spotify:track:3tOeG7NdcGimVmX2UZKjm1"
     },
     {
-      "timestamp": "2026-08-02T23:04:32.434974+02:00",
-      "artist": "HI-LO & Oliver Heldens & Temper",
-      "title": "Work That Body (Edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:20NQhs8KmLKBXmPJXB7jn9"
-    },
-    {
-      "timestamp": "2026-08-02T23:04:33.268795+02:00",
-      "artist": "Spektre & Juliet Fox",
-      "title": "Spektre & Juliet Fox - Thinking About You",
-      "result": "fallback_match",
-      "uri": "spotify:track:12bO6fs3RtcZgC3MSJEhSu"
-    },
-    {
-      "timestamp": "2026-08-02T23:04:33.981743+02:00",
-      "artist": "Ben Klock",
-      "title": "Subzero",
+      "timestamp": "2026-08-03T00:12:37.914509+02:00",
+      "artist": "Balthazar & JackRock",
+      "title": "Synchronize Your Love",
       "result": "primary_match",
-      "uri": "spotify:track:7p6oXzBSPAXXz8Xb8gBPki"
+      "uri": "spotify:track:30zuTmjdAFAeZJkYAbdLSy"
     },
     {
-      "timestamp": "2026-08-02T23:04:34.971584+02:00",
-      "artist": "Enrico Sangiuliano",
-      "title": "Hidden T",
+      "timestamp": "2026-08-03T00:12:38.592388+02:00",
+      "artist": "Space 92",
+      "title": "Phobos",
       "result": "primary_match",
-      "uri": "spotify:track:5rF0vS8heSwpbTiPkjBbUQ"
+      "uri": "spotify:track:5weOq4YmiAgStu1cmSZQuB"
+    },
+    {
+      "timestamp": "2026-08-03T00:12:39.246414+02:00",
+      "artist": "Nostrum",
+      "title": "Blow Back (Remastered)",
+      "result": "primary_match",
+      "uri": "spotify:track:0TrUX8Y5y7Cj8jzBGn9GW3"
+    },
+    {
+      "timestamp": "2026-08-03T00:12:40.132816+02:00",
+      "artist": "VE/RA",
+      "title": "Hypnotized",
+      "result": "primary_match",
+      "uri": "spotify:track:0kXMokAZDS4sJNffwVz6FA"
+    },
+    {
+      "timestamp": "2026-08-03T00:12:40.730018+02:00",
+      "artist": "Maceo Plex",
+      "title": "Conjure Dreams",
+      "result": "primary_match",
+      "uri": "spotify:track:3B82rCeX1aIZGC19Hf85fh"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T23:04:31.708340+02:00",
-      "time": "20:11",
-      "artist": "VanNood & OVY",
-      "title": "Sonar",
-      "uri": "spotify:track:7pQEdXtKcqMEY7hXYnXPt3"
+      "timestamp": "2026-08-03T00:12:37.531451+02:00",
+      "time": "21:05",
+      "artist": "Charlotte de Witte",
+      "title": "Time",
+      "uri": "spotify:track:3tOeG7NdcGimVmX2UZKjm1"
     },
     {
-      "timestamp": "2026-08-02T23:04:32.615740+02:00",
-      "time": "20:34",
-      "artist": "HI-LO & Oliver Heldens & Temper",
-      "title": "Work That Body (Edit)",
-      "uri": "spotify:track:20NQhs8KmLKBXmPJXB7jn9"
+      "timestamp": "2026-08-03T00:12:38.133701+02:00",
+      "time": "21:15",
+      "artist": "Balthazar & JackRock",
+      "title": "Synchronize Your Love",
+      "uri": "spotify:track:30zuTmjdAFAeZJkYAbdLSy"
     },
     {
-      "timestamp": "2026-08-02T23:04:33.493569+02:00",
-      "time": "20:36",
-      "artist": "Spektre & Juliet Fox",
-      "title": "Spektre & Juliet Fox - Thinking About You",
-      "uri": "spotify:track:12bO6fs3RtcZgC3MSJEhSu"
+      "timestamp": "2026-08-03T00:12:38.849991+02:00",
+      "time": "21:21",
+      "artist": "Space 92",
+      "title": "Phobos",
+      "uri": "spotify:track:5weOq4YmiAgStu1cmSZQuB"
     },
     {
-      "timestamp": "2026-08-02T23:04:34.314994+02:00",
-      "time": "20:51",
-      "artist": "Ben Klock",
-      "title": "Subzero",
-      "uri": "spotify:track:7p6oXzBSPAXXz8Xb8gBPki"
+      "timestamp": "2026-08-03T00:12:39.439165+02:00",
+      "time": "21:34",
+      "artist": "Nostrum",
+      "title": "Blow Back (Remastered)",
+      "uri": "spotify:track:0TrUX8Y5y7Cj8jzBGn9GW3"
     },
     {
-      "timestamp": "2026-08-02T23:04:35.199752+02:00",
-      "time": "20:57",
-      "artist": "Enrico Sangiuliano",
-      "title": "Hidden T",
-      "uri": "spotify:track:5rF0vS8heSwpbTiPkjBbUQ"
+      "timestamp": "2026-08-03T00:12:40.382272+02:00",
+      "time": "21:51",
+      "artist": "VE/RA",
+      "title": "Hypnotized",
+      "uri": "spotify:track:0kXMokAZDS4sJNffwVz6FA"
+    },
+    {
+      "timestamp": "2026-08-03T00:12:40.911048+02:00",
+      "time": "21:57",
+      "artist": "Maceo Plex",
+      "title": "Conjure Dreams",
+      "uri": "spotify:track:3B82rCeX1aIZGC19Hf85fh"
     }
   ],
   "skipped_tracks": [],
