@@ -1,23 +1,39 @@
 {
-  "timestamp": "2026-08-02T18:15:06.087561+02:00",
+  "timestamp": "2026-08-02T19:28:27.515636+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T18:15:05.985918+02:00",
-      "artist": "VanNood & OVY",
-      "title": "Sonar (edit)",
-      "result": "no_match"
-    }
-  ],
-  "added_tracks": [],
-  "skipped_tracks": [
+      "timestamp": "2026-08-02T19:28:26.460444+02:00",
+      "artist": "Dusty Kid",
+      "title": "Kollera",
+      "result": "primary_match",
+      "uri": "spotify:track:0ZrXNuryJ6FYjww6jU6RUm"
+    },
     {
-      "timestamp": "2026-08-02T18:15:05.986813+02:00",
-      "artist": "VanNood & OVY",
-      "title": "Sonar (edit)",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-02T19:28:27.268952+02:00",
+      "artist": "Enrico Sangiuliano & Charlotte de Witte",
+      "title": "Reflection (Edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:6R84ZlQF7gGkPB6o3GLZXB"
     }
   ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-08-02T19:28:26.636290+02:00",
+      "time": "17:07",
+      "artist": "Dusty Kid",
+      "title": "Kollera",
+      "uri": "spotify:track:0ZrXNuryJ6FYjww6jU6RUm"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:27.414299+02:00",
+      "time": "17:14",
+      "artist": "Enrico Sangiuliano & Charlotte de Witte",
+      "title": "Reflection (Edit)",
+      "uri": "spotify:track:6R84ZlQF7gGkPB6o3GLZXB"
+    }
+  ],
+  "skipped_tracks": [],
   "errors": []
 }

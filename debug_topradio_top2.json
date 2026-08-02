@@ -1,135 +1,93 @@
 {
-  "timestamp": "2026-08-02T18:14:55.082864+02:00",
+  "timestamp": "2026-08-02T19:28:17.929903+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T18:14:49.335525+02:00",
-      "artist": "Pickle",
-      "title": "Get Silly",
+      "timestamp": "2026-08-02T19:28:14.358833+02:00",
+      "artist": "Shakedown & Anyma & Layton Giordani",
+      "title": "At Night (Anyma X Layton Giordani Remix)",
       "result": "primary_match",
-      "uri": "spotify:track:7que6KGImzpzFfW6jWARLF"
+      "uri": "spotify:track:01A16AjdJ0dKGixfZa0Ugd"
     },
     {
-      "timestamp": "2026-08-02T18:14:50.281872+02:00",
-      "artist": "Driver Seed",
-      "title": "You Don't Really Matter",
+      "timestamp": "2026-08-02T19:28:14.971239+02:00",
+      "artist": "Fedde Le Grand",
+      "title": "I Am Ready",
+      "result": "primary_match",
+      "uri": "spotify:track:3mAOkRhh3mZPrXs2PTtLJg"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:15.852919+02:00",
+      "artist": "Fatima Yamaha",
+      "title": "What's A Girl To Do (Joris Voorn Edit)",
       "result": "fallback_match",
-      "uri": "spotify:track:59fyCmcNW52IWXNfMjvl5h"
+      "uri": "spotify:track:3TUNP9ttXFYGr179q7xJcX"
     },
     {
-      "timestamp": "2026-08-02T18:14:51.013993+02:00",
-      "artist": "Dr. Kucho!",
-      "title": "Lies To Yourself",
+      "timestamp": "2026-08-02T19:28:16.422873+02:00",
+      "artist": "Dom Dolla",
+      "title": "Girl$",
       "result": "primary_match",
-      "uri": "spotify:track:08qnc1hv5hAcyA0A9Z9vO2"
+      "uri": "spotify:track:46N3FCKFABRjNoNBVq4osr"
     },
     {
-      "timestamp": "2026-08-02T18:14:51.564983+02:00",
-      "artist": "Tom Novy",
-      "title": "Your Body",
+      "timestamp": "2026-08-02T19:28:17.046485+02:00",
+      "artist": "Calvin Harris",
+      "title": "I'm Not Alone",
       "result": "primary_match",
-      "uri": "spotify:track:0jwYW50Xctkw18syigz5il"
+      "uri": "spotify:track:5v98VA4TXznJNrw0XRphIb"
     },
     {
-      "timestamp": "2026-08-02T18:14:52.210963+02:00",
-      "artist": "Swedish House Mafia",
-      "title": "Wait So Long",
+      "timestamp": "2026-08-02T19:28:17.639758+02:00",
+      "artist": "Netsky",
+      "title": "Iron Heart",
       "result": "primary_match",
-      "uri": "spotify:track:1UlkpIKiVchDMB03AN6LmT"
-    },
-    {
-      "timestamp": "2026-08-02T18:14:52.847252+02:00",
-      "artist": "Matt Guy",
-      "title": "Set My Mind Free",
-      "result": "primary_match",
-      "uri": "spotify:track:6YG9ny9p9PmMjIyJ0B1pVw"
-    },
-    {
-      "timestamp": "2026-08-02T18:14:53.440449+02:00",
-      "artist": "Chocolate Puma & Kris Kiss",
-      "title": "Step Back",
-      "result": "primary_match",
-      "uri": "spotify:track:4FHcNutMJhxInRn3gZFpV5"
-    },
-    {
-      "timestamp": "2026-08-02T18:14:54.103328+02:00",
-      "artist": "PAWSA & The Adventures of Stevie V",
-      "title": "Dirty Cash (Money Talks)",
-      "result": "primary_match",
-      "uri": "spotify:track:2VyvDGdcVY04cNYou9MFVX"
-    },
-    {
-      "timestamp": "2026-08-02T18:14:54.755269+02:00",
-      "artist": "Burns",
-      "title": "Talamanca",
-      "result": "primary_match",
-      "uri": "spotify:track:7dDLAQ1y0qOq3E4DhNh8FS"
+      "uri": "spotify:track:1KENVP5f9ASBqxEUvBz54d"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T18:14:49.588986+02:00",
-      "time": "15:11",
-      "artist": "Pickle",
-      "title": "Get Silly",
-      "uri": "spotify:track:7que6KGImzpzFfW6jWARLF"
+      "timestamp": "2026-08-02T19:28:14.513248+02:00",
+      "time": "16:26",
+      "artist": "Shakedown & Anyma & Layton Giordani",
+      "title": "At Night (Anyma X Layton Giordani Remix)",
+      "uri": "spotify:track:01A16AjdJ0dKGixfZa0Ugd"
     },
     {
-      "timestamp": "2026-08-02T18:14:50.584197+02:00",
-      "time": "15:17",
-      "artist": "Driver Seed",
-      "title": "You Don't Really Matter",
-      "uri": "spotify:track:59fyCmcNW52IWXNfMjvl5h"
+      "timestamp": "2026-08-02T19:28:15.196634+02:00",
+      "time": "16:30",
+      "artist": "Fedde Le Grand",
+      "title": "I Am Ready",
+      "uri": "spotify:track:3mAOkRhh3mZPrXs2PTtLJg"
     },
     {
-      "timestamp": "2026-08-02T18:14:51.202091+02:00",
-      "time": "15:24",
-      "artist": "Dr. Kucho!",
-      "title": "Lies To Yourself",
-      "uri": "spotify:track:08qnc1hv5hAcyA0A9Z9vO2"
+      "timestamp": "2026-08-02T19:28:16.012498+02:00",
+      "time": "16:52",
+      "artist": "Fatima Yamaha",
+      "title": "What's A Girl To Do (Joris Voorn Edit)",
+      "uri": "spotify:track:3TUNP9ttXFYGr179q7xJcX"
     },
     {
-      "timestamp": "2026-08-02T18:14:51.805503+02:00",
-      "time": "15:34",
-      "artist": "Tom Novy",
-      "title": "Your Body",
-      "uri": "spotify:track:0jwYW50Xctkw18syigz5il"
+      "timestamp": "2026-08-02T19:28:16.625466+02:00",
+      "time": "17:12",
+      "artist": "Dom Dolla",
+      "title": "Girl$",
+      "uri": "spotify:track:46N3FCKFABRjNoNBVq4osr"
     },
     {
-      "timestamp": "2026-08-02T18:14:52.418552+02:00",
-      "time": "15:49",
-      "artist": "Swedish House Mafia",
-      "title": "Wait So Long",
-      "uri": "spotify:track:1UlkpIKiVchDMB03AN6LmT"
+      "timestamp": "2026-08-02T19:28:17.207915+02:00",
+      "time": "17:18",
+      "artist": "Calvin Harris",
+      "title": "I'm Not Alone",
+      "uri": "spotify:track:5v98VA4TXznJNrw0XRphIb"
     },
     {
-      "timestamp": "2026-08-02T18:14:53.038793+02:00",
-      "time": "15:52",
-      "artist": "Matt Guy",
-      "title": "Set My Mind Free",
-      "uri": "spotify:track:6YG9ny9p9PmMjIyJ0B1pVw"
-    },
-    {
-      "timestamp": "2026-08-02T18:14:53.695503+02:00",
-      "time": "15:57",
-      "artist": "Chocolate Puma & Kris Kiss",
-      "title": "Step Back",
-      "uri": "spotify:track:4FHcNutMJhxInRn3gZFpV5"
-    },
-    {
-      "timestamp": "2026-08-02T18:14:54.310898+02:00",
-      "time": "16:10",
-      "artist": "PAWSA & The Adventures of Stevie V",
-      "title": "Dirty Cash (Money Talks)",
-      "uri": "spotify:track:2VyvDGdcVY04cNYou9MFVX"
-    },
-    {
-      "timestamp": "2026-08-02T18:14:54.981377+02:00",
-      "time": "16:13",
-      "artist": "Burns",
-      "title": "Talamanca",
-      "uri": "spotify:track:7dDLAQ1y0qOq3E4DhNh8FS"
+      "timestamp": "2026-08-02T19:28:17.828591+02:00",
+      "time": "17:25",
+      "artist": "Netsky",
+      "title": "Iron Heart",
+      "uri": "spotify:track:1KENVP5f9ASBqxEUvBz54d"
     }
   ],
   "skipped_tracks": [],

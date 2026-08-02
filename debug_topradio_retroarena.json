@@ -1,53 +1,38 @@
 {
-  "timestamp": "2026-08-02T18:15:04.238531+02:00",
+  "timestamp": "2026-08-02T19:28:24.894594+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T18:15:02.122088+02:00",
-      "artist": "DJ Stef M.",
-      "title": "Stef M in the mix 96.1",
-      "result": "fallback_match",
-      "uri": "spotify:track:27AHAtAirQapVldIm4c9ZX"
-    },
-    {
-      "timestamp": "2026-08-02T18:15:03.050903+02:00",
-      "artist": "DJ Stef M.",
-      "title": "Stef M in the mix 96.2",
-      "result": "fallback_match",
-      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
-    },
-    {
-      "timestamp": "2026-08-02T18:15:03.940778+02:00",
+      "timestamp": "2026-08-02T19:28:23.603068+02:00",
       "artist": "Mr.JB",
-      "title": "Mr.JB in the mix 109.1",
+      "title": "Mr.JB in the mix 109.2",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:24.585678+02:00",
+      "artist": "DJ Jason",
+      "title": "DJ Jason in the mix 85.1",
       "result": "fallback_match",
-      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
+      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T18:15:02.425343+02:00",
-      "time": "15:31",
-      "artist": "DJ Stef M.",
-      "title": "Stef M in the mix 96.1",
-      "uri": "spotify:track:27AHAtAirQapVldIm4c9ZX"
-    },
-    {
-      "timestamp": "2026-08-02T18:15:03.241889+02:00",
-      "time": "15:31",
-      "artist": "DJ Stef M.",
-      "title": "Stef M in the mix 96.2",
-      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
-    },
-    {
-      "timestamp": "2026-08-02T18:15:04.137463+02:00",
-      "time": "16:00",
-      "artist": "Mr.JB",
-      "title": "Mr.JB in the mix 109.1",
-      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
+      "timestamp": "2026-08-02T19:28:24.793786+02:00",
+      "time": "17:00",
+      "artist": "DJ Jason",
+      "title": "DJ Jason in the mix 85.1",
+      "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
     }
   ],
-  "skipped_tracks": [],
+  "skipped_tracks": [
+    {
+      "timestamp": "2026-08-02T19:28:23.604147+02:00",
+      "artist": "Mr.JB",
+      "title": "Mr.JB in the mix 109.2",
+      "reason": "spotify_not_found"
+    }
+  ],
   "errors": []
 }

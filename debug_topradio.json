@@ -1,65 +1,275 @@
 {
-  "timestamp": "2026-08-02T18:14:47.892729+02:00",
+  "timestamp": "2026-08-02T19:28:12.961448+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T18:14:45.427839+02:00",
-      "artist": "Regi",
-      "title": "Summer Life",
+      "timestamp": "2026-08-02T19:28:00.810124+02:00",
+      "artist": "Kungs & Cookin' On 3 Burners",
+      "title": "This Girl",
       "result": "primary_match",
-      "uri": "spotify:track:6Atv0sayukqWWM8vZHfZIB"
+      "uri": "spotify:track:1A8j067qyiNwQnZT0bzUpZ"
     },
     {
-      "timestamp": "2026-08-02T18:14:46.083894+02:00",
-      "artist": "Freemasons & Amanda Wilson",
-      "title": "Watchin'",
+      "timestamp": "2026-08-02T19:28:01.344097+02:00",
+      "artist": "Route 94",
+      "title": "My Love",
       "result": "primary_match",
-      "uri": "spotify:track:6g61SBYVSs5kM3okvZnDm8"
+      "uri": "spotify:track:4N1MFKjziFHH4IS3RYYUrU"
     },
     {
-      "timestamp": "2026-08-02T18:14:46.736266+02:00",
-      "artist": "Dave McCullen",
-      "title": "B*tch",
+      "timestamp": "2026-08-02T19:28:01.900276+02:00",
+      "artist": "Yolanda Be Cool & DCup",
+      "title": "We No Speak Americano",
       "result": "primary_match",
-      "uri": "spotify:track:3iiTbxBrK0tl80rwji85nQ"
+      "uri": "spotify:track:0CJ1quCQhVX9Ax2jYwwovA"
     },
     {
-      "timestamp": "2026-08-02T18:14:47.570173+02:00",
-      "artist": "Justice",
-      "title": "D.A.N.C.E.",
+      "timestamp": "2026-08-02T19:28:02.535618+02:00",
+      "artist": "David Zowie",
+      "title": "House Every Weekend",
       "result": "primary_match",
-      "uri": "spotify:track:33yAEqzKXexYM3WlOYtTfQ"
+      "uri": "spotify:track:1uXIbRf2sJYzhjujs4KsK7"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:03.330049+02:00",
+      "artist": "Martin Solveig & Sam White",
+      "title": "+1",
+      "result": "primary_match",
+      "uri": "spotify:track:1Lt4t4pHow1DGBY6Mtvy5X"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:03.957771+02:00",
+      "artist": "Kylie Minogue",
+      "title": "Padam Padam",
+      "result": "primary_match",
+      "uri": "spotify:track:44MuEHdlociG8KjhPhOVw5"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:04.603883+02:00",
+      "artist": "Playahitty",
+      "title": "The Summer is Magic",
+      "result": "primary_match",
+      "uri": "spotify:track:3riZWJaCsJLpTH9s2gGtGc"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:05.308085+02:00",
+      "artist": "The Weeknd & Daft Punk",
+      "title": "I Feel It Coming",
+      "result": "primary_match",
+      "uri": "spotify:track:3dhjNA0jGA8vHBQ1VdD6vV"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:05.947925+02:00",
+      "artist": "Moby & BLONDISH & Kiko Franco",
+      "title": "Natural Blues",
+      "result": "primary_match",
+      "uri": "spotify:track:0YMP9iIN0kPO3kp7pnxZpB"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:06.582922+02:00",
+      "artist": "David Guetta & Bebe Rexha",
+      "title": "I'm Good (Blue)",
+      "result": "primary_match",
+      "uri": "spotify:track:4uUG5RXrOk84mYEfFvj3cK"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:07.201886+02:00",
+      "artist": "Deadmau5",
+      "title": "Faxing Berlin",
+      "result": "primary_match",
+      "uri": "spotify:track:1MJ0WXFroNxA9q2qFmh2E7"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:07.859659+02:00",
+      "artist": "Lost Frequencies",
+      "title": "Are You With Me",
+      "result": "primary_match",
+      "uri": "spotify:track:4255amV4enzl28KAn16rUO"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:08.489274+02:00",
+      "artist": "Dj Koze",
+      "title": "Pick Up",
+      "result": "primary_match",
+      "uri": "spotify:track:7dFvYtokT2xQH1HvaQgbgY"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:09.189470+02:00",
+      "artist": "Deorro & Elvis Crespo",
+      "title": "Bailar",
+      "result": "primary_match",
+      "uri": "spotify:track:45sGyAtAxD6efaN0bJAFgh"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:09.852789+02:00",
+      "artist": "Danzel",
+      "title": "My Arms Keep Missing You",
+      "result": "primary_match",
+      "uri": "spotify:track:2wVTKmxzVg2D320utn9nu6"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:10.487830+02:00",
+      "artist": "Bakermat",
+      "title": "One Day (Vandaag)",
+      "result": "primary_match",
+      "uri": "spotify:track:0GSU6yLOJqO10ziQuBLWOE"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:11.199921+02:00",
+      "artist": "Purple Disco Machine",
+      "title": "Dopamine",
+      "result": "primary_match",
+      "uri": "spotify:track:5JBtWpLoGO62gb5vax505b"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:11.799420+02:00",
+      "artist": "Hi-Tack",
+      "title": "Say, Say, Say (Waiting For You)",
+      "result": "primary_match",
+      "uri": "spotify:track:5fpjavxccYCvgNPxlYLIz3"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:12.471053+02:00",
+      "artist": "Supafly",
+      "title": "Let's Get Down (Federico Scavo Remix Radio Edit)",
+      "result": "primary_match",
+      "uri": "spotify:track:3jzo8oJXS4mtVlqyg6cW51"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T18:14:45.669143+02:00",
-      "time": "16:02",
-      "artist": "Regi",
-      "title": "Summer Life",
-      "uri": "spotify:track:6Atv0sayukqWWM8vZHfZIB"
+      "timestamp": "2026-08-02T19:28:00.966986+02:00",
+      "time": "16:15",
+      "artist": "Kungs & Cookin' On 3 Burners",
+      "title": "This Girl",
+      "uri": "spotify:track:1A8j067qyiNwQnZT0bzUpZ"
     },
     {
-      "timestamp": "2026-08-02T18:14:46.307931+02:00",
-      "time": "16:05",
-      "artist": "Freemasons & Amanda Wilson",
-      "title": "Watchin'",
-      "uri": "spotify:track:6g61SBYVSs5kM3okvZnDm8"
+      "timestamp": "2026-08-02T19:28:01.497901+02:00",
+      "time": "16:20",
+      "artist": "Route 94",
+      "title": "My Love",
+      "uri": "spotify:track:4N1MFKjziFHH4IS3RYYUrU"
     },
     {
-      "timestamp": "2026-08-02T18:14:47.205968+02:00",
-      "time": "16:08",
-      "artist": "Dave McCullen",
-      "title": "B*tch",
-      "uri": "spotify:track:3iiTbxBrK0tl80rwji85nQ"
+      "timestamp": "2026-08-02T19:28:02.082052+02:00",
+      "time": "16:24",
+      "artist": "Yolanda Be Cool & DCup",
+      "title": "We No Speak Americano",
+      "uri": "spotify:track:0CJ1quCQhVX9Ax2jYwwovA"
     },
     {
-      "timestamp": "2026-08-02T18:14:47.791375+02:00",
-      "time": "16:11",
-      "artist": "Justice",
-      "title": "D.A.N.C.E.",
-      "uri": "spotify:track:33yAEqzKXexYM3WlOYtTfQ"
+      "timestamp": "2026-08-02T19:28:02.793234+02:00",
+      "time": "16:27",
+      "artist": "David Zowie",
+      "title": "House Every Weekend",
+      "uri": "spotify:track:1uXIbRf2sJYzhjujs4KsK7"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:03.479661+02:00",
+      "time": "16:30",
+      "artist": "Martin Solveig & Sam White",
+      "title": "+1",
+      "uri": "spotify:track:1Lt4t4pHow1DGBY6Mtvy5X"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:04.105665+02:00",
+      "time": "16:33",
+      "artist": "Kylie Minogue",
+      "title": "Padam Padam",
+      "uri": "spotify:track:44MuEHdlociG8KjhPhOVw5"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:04.877527+02:00",
+      "time": "16:36",
+      "artist": "Playahitty",
+      "title": "The Summer is Magic",
+      "uri": "spotify:track:3riZWJaCsJLpTH9s2gGtGc"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:05.482470+02:00",
+      "time": "16:40",
+      "artist": "The Weeknd & Daft Punk",
+      "title": "I Feel It Coming",
+      "uri": "spotify:track:3dhjNA0jGA8vHBQ1VdD6vV"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:06.186363+02:00",
+      "time": "16:48",
+      "artist": "Moby & BLONDISH & Kiko Franco",
+      "title": "Natural Blues",
+      "uri": "spotify:track:0YMP9iIN0kPO3kp7pnxZpB"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:06.782339+02:00",
+      "time": "16:51",
+      "artist": "David Guetta & Bebe Rexha",
+      "title": "I'm Good (Blue)",
+      "uri": "spotify:track:4uUG5RXrOk84mYEfFvj3cK"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:07.353195+02:00",
+      "time": "16:54",
+      "artist": "Deadmau5",
+      "title": "Faxing Berlin",
+      "uri": "spotify:track:1MJ0WXFroNxA9q2qFmh2E7"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:08.075348+02:00",
+      "time": "17:01",
+      "artist": "Lost Frequencies",
+      "title": "Are You With Me",
+      "uri": "spotify:track:4255amV4enzl28KAn16rUO"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:08.646917+02:00",
+      "time": "17:03",
+      "artist": "Dj Koze",
+      "title": "Pick Up",
+      "uri": "spotify:track:7dFvYtokT2xQH1HvaQgbgY"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:09.381191+02:00",
+      "time": "17:08",
+      "artist": "Deorro & Elvis Crespo",
+      "title": "Bailar",
+      "uri": "spotify:track:45sGyAtAxD6efaN0bJAFgh"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:10.058963+02:00",
+      "time": "17:10",
+      "artist": "Danzel",
+      "title": "My Arms Keep Missing You",
+      "uri": "spotify:track:2wVTKmxzVg2D320utn9nu6"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:10.697623+02:00",
+      "time": "17:13",
+      "artist": "Bakermat",
+      "title": "One Day (Vandaag)",
+      "uri": "spotify:track:0GSU6yLOJqO10ziQuBLWOE"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:11.356200+02:00",
+      "time": "17:17",
+      "artist": "Purple Disco Machine",
+      "title": "Dopamine",
+      "uri": "spotify:track:5JBtWpLoGO62gb5vax505b"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:11.977717+02:00",
+      "time": "17:20",
+      "artist": "Hi-Tack",
+      "title": "Say, Say, Say (Waiting For You)",
+      "uri": "spotify:track:5fpjavxccYCvgNPxlYLIz3"
+    },
+    {
+      "timestamp": "2026-08-02T19:28:12.859883+02:00",
+      "time": "17:23",
+      "artist": "Supafly",
+      "title": "Let's Get Down (Federico Scavo Remix Radio Edit)",
+      "uri": "spotify:track:3jzo8oJXS4mtVlqyg6cW51"
     }
   ],
   "skipped_tracks": [],
