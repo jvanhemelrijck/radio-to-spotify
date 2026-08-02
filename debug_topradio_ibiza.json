@@ -1,69 +1,33 @@
 {
-  "timestamp": "2026-08-02T11:12:43.877003+02:00",
+  "timestamp": "2026-08-02T12:52:27.388354+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T11:12:42.945235+02:00",
-      "artist": "Lost Frequencies",
-      "title": "Reality",
+      "timestamp": "2026-08-02T12:52:26.974888+02:00",
+      "artist": "Mecdoux & Chill Covers",
+      "title": "Ordinary",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T11:12:43.150967+02:00",
-      "artist": "CYRIL & MOONLGHT & The La's",
-      "title": "There She Goes",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:43.362136+02:00",
-      "artist": "Dawilk & phil's ok.",
-      "title": "Feel The Sunset",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:43.570706+02:00",
-      "artist": "AVAION & oskar med k",
-      "title": "Can't Find You",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:43.774215+02:00",
-      "artist": "Walk on Water",
-      "title": "Heathwave",
+      "timestamp": "2026-08-02T12:52:27.286003+02:00",
+      "artist": "joki & Thierry Von Der Warth & Mugisho",
+      "title": "Yahweh",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T11:12:42.946428+02:00",
-      "artist": "Lost Frequencies",
-      "title": "Reality",
+      "timestamp": "2026-08-02T12:52:26.975683+02:00",
+      "artist": "Mecdoux & Chill Covers",
+      "title": "Ordinary",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T11:12:43.152228+02:00",
-      "artist": "CYRIL & MOONLGHT & The La's",
-      "title": "There She Goes",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:43.363380+02:00",
-      "artist": "Dawilk & phil's ok.",
-      "title": "Feel The Sunset",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:43.571708+02:00",
-      "artist": "AVAION & oskar med k",
-      "title": "Can't Find You",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:43.775368+02:00",
-      "artist": "Walk on Water",
-      "title": "Heathwave",
+      "timestamp": "2026-08-02T12:52:27.286956+02:00",
+      "artist": "joki & Thierry Von Der Warth & Mugisho",
+      "title": "Yahweh",
       "reason": "spotify_not_found"
     }
   ],

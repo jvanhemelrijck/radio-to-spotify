@@ -1,95 +1,9 @@
 {
-  "timestamp": "2026-08-02T11:12:52.119040+02:00",
+  "timestamp": "2026-08-02T12:52:34.347727+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
-  "search_attempts": [
-    {
-      "timestamp": "2026-08-02T11:12:50.785844+02:00",
-      "artist": "Will Atkinson",
-      "title": "Big Bada Boom",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:50.991230+02:00",
-      "artist": "Space 92",
-      "title": "Phobos (edit)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:51.198237+02:00",
-      "artist": "VanNood & Noa van Volen",
-      "title": "Forbidden Planet (edit)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:51.401732+02:00",
-      "artist": "Franco Smith & TimiR",
-      "title": "Nasty",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:51.610227+02:00",
-      "artist": "HYBRD & Alan Fitzpatrick & Theo Nasa",
-      "title": "This Is HYBRD",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:51.813971+02:00",
-      "artist": "Charlotte de Witte",
-      "title": "Liquid Slow (edit)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:52.016590+02:00",
-      "artist": "DJ Furax & Maite Dedecker",
-      "title": "Sex & Pills",
-      "result": "no_match"
-    }
-  ],
+  "search_attempts": [],
   "added_tracks": [],
-  "skipped_tracks": [
-    {
-      "timestamp": "2026-08-02T11:12:50.786870+02:00",
-      "artist": "Will Atkinson",
-      "title": "Big Bada Boom",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:50.992204+02:00",
-      "artist": "Space 92",
-      "title": "Phobos (edit)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:51.199355+02:00",
-      "artist": "VanNood & Noa van Volen",
-      "title": "Forbidden Planet (edit)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:51.403105+02:00",
-      "artist": "Franco Smith & TimiR",
-      "title": "Nasty",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:51.612028+02:00",
-      "artist": "HYBRD & Alan Fitzpatrick & Theo Nasa",
-      "title": "This Is HYBRD",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:51.815086+02:00",
-      "artist": "Charlotte de Witte",
-      "title": "Liquid Slow (edit)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T11:12:52.017811+02:00",
-      "artist": "DJ Furax & Maite Dedecker",
-      "title": "Sex & Pills",
-      "reason": "spotify_not_found"
-    }
-  ],
+  "skipped_tracks": [],
   "errors": []
 }
