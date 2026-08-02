@@ -1,81 +1,57 @@
 {
-  "timestamp": "2026-08-02T15:58:10.809492+02:00",
+  "timestamp": "2026-08-02T17:10:32.301011+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T15:58:09.141241+02:00",
-      "artist": "Klangkarussell & GIVVEN & SENES",
-      "title": "Sun Went Down, Sky Went Dark",
+      "timestamp": "2026-08-02T17:10:31.516621+02:00",
+      "artist": "SecondCity",
+      "title": "I Wanna Feel",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T15:58:09.442467+02:00",
-      "artist": "WizTheMc & bees & honey",
-      "title": "Show Me Love",
+      "timestamp": "2026-08-02T17:10:31.740154+02:00",
+      "artist": "Naarly & Daytona & Lews & FIRSTCLASS",
+      "title": "Addicted (feat. TIMID.)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T15:58:09.759545+02:00",
-      "artist": "Tchami",
-      "title": "Untrue (Edit)",
+      "timestamp": "2026-08-02T17:10:31.968542+02:00",
+      "artist": "Mkaya",
+      "title": "Umuntu",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T15:58:10.080893+02:00",
-      "artist": "Acer's Eleven",
-      "title": "Lovers Walk",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T15:58:10.394532+02:00",
-      "artist": "Calvin Harris & Clementine Douglas",
-      "title": "Blessings (THEMBA Remix)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T15:58:10.707104+02:00",
-      "artist": "Horizon Blue",
-      "title": "Summer Nights",
+      "timestamp": "2026-08-02T17:10:32.198653+02:00",
+      "artist": "Afro Medusa",
+      "title": "Pasilda",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T15:58:09.142345+02:00",
-      "artist": "Klangkarussell & GIVVEN & SENES",
-      "title": "Sun Went Down, Sky Went Dark",
+      "timestamp": "2026-08-02T17:10:31.517636+02:00",
+      "artist": "SecondCity",
+      "title": "I Wanna Feel",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T15:58:09.443513+02:00",
-      "artist": "WizTheMc & bees & honey",
-      "title": "Show Me Love",
+      "timestamp": "2026-08-02T17:10:31.741115+02:00",
+      "artist": "Naarly & Daytona & Lews & FIRSTCLASS",
+      "title": "Addicted (feat. TIMID.)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T15:58:09.760563+02:00",
-      "artist": "Tchami",
-      "title": "Untrue (Edit)",
+      "timestamp": "2026-08-02T17:10:31.969529+02:00",
+      "artist": "Mkaya",
+      "title": "Umuntu",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T15:58:10.081945+02:00",
-      "artist": "Acer's Eleven",
-      "title": "Lovers Walk",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T15:58:10.395959+02:00",
-      "artist": "Calvin Harris & Clementine Douglas",
-      "title": "Blessings (THEMBA Remix)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T15:58:10.708252+02:00",
-      "artist": "Horizon Blue",
-      "title": "Summer Nights",
+      "timestamp": "2026-08-02T17:10:32.199591+02:00",
+      "artist": "Afro Medusa",
+      "title": "Pasilda",
       "reason": "spotify_not_found"
     }
   ],

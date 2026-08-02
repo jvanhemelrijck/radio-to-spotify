@@ -1,45 +1,33 @@
 {
-  "timestamp": "2026-08-02T15:58:21.521614+02:00",
+  "timestamp": "2026-08-02T17:10:35.873358+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T15:58:20.801125+02:00",
-      "artist": "Luciid",
-      "title": "Era Of Us",
+      "timestamp": "2026-08-02T17:10:35.545416+02:00",
+      "artist": "Adam Beyer & Layton Giordani & Green Velvet",
+      "title": "Space Date (edit)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T15:58:21.109667+02:00",
-      "artist": "Liam Wilson",
-      "title": "Attention",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T15:58:21.419522+02:00",
-      "artist": "The YellowHeads & Space 92",
-      "title": "Planet X (edit)",
+      "timestamp": "2026-08-02T17:10:35.770834+02:00",
+      "artist": "Zimmz",
+      "title": "Reverie (edit)",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T15:58:20.802231+02:00",
-      "artist": "Luciid",
-      "title": "Era Of Us",
+      "timestamp": "2026-08-02T17:10:35.546226+02:00",
+      "artist": "Adam Beyer & Layton Giordani & Green Velvet",
+      "title": "Space Date (edit)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T15:58:21.110982+02:00",
-      "artist": "Liam Wilson",
-      "title": "Attention",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T15:58:21.420535+02:00",
-      "artist": "The YellowHeads & Space 92",
-      "title": "Planet X (edit)",
+      "timestamp": "2026-08-02T17:10:35.771690+02:00",
+      "artist": "Zimmz",
+      "title": "Reverie (edit)",
       "reason": "spotify_not_found"
     }
   ],
