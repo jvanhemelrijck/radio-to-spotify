@@ -1,53 +1,35 @@
 {
-  "timestamp": "2026-08-02T01:14:44.242739+02:00",
+  "timestamp": "2026-08-02T02:16:17.852137+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T01:14:42.879322+02:00",
-      "artist": "Layton Giordani",
-      "title": "System Majority",
-      "result": "primary_match",
-      "uri": "spotify:track:56EXLmH4cdum3tfm9OTvSd"
+      "timestamp": "2026-08-02T02:16:17.379669+02:00",
+      "artist": "Pan-Pot",
+      "title": "Funke",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T01:14:43.455263+02:00",
-      "artist": "Charlotte de Witte",
-      "title": "The Heads That Know (feat. Comma Dee)",
-      "result": "primary_match",
-      "uri": "spotify:track:34yR53qn56KlYXmhbuwjaa"
-    },
-    {
-      "timestamp": "2026-08-02T01:14:43.986482+02:00",
-      "artist": "Amelie Lens",
-      "title": "Drift",
-      "result": "primary_match",
-      "uri": "spotify:track:1SvtbtUuLErmX73EeS8nhC"
+      "timestamp": "2026-08-02T02:16:17.749896+02:00",
+      "artist": "Spektre & Juliet Fox",
+      "title": "Spektre & Juliet Fox - Thinking About You",
+      "result": "no_match"
     }
   ],
-  "added_tracks": [
+  "added_tracks": [],
+  "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T01:14:43.089968+02:00",
-      "time": "22:12",
-      "artist": "Layton Giordani",
-      "title": "System Majority",
-      "uri": "spotify:track:56EXLmH4cdum3tfm9OTvSd"
+      "timestamp": "2026-08-02T02:16:17.380398+02:00",
+      "artist": "Pan-Pot",
+      "title": "Funke",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T01:14:43.633310+02:00",
-      "time": "22:53",
-      "artist": "Charlotte de Witte",
-      "title": "The Heads That Know (feat. Comma Dee)",
-      "uri": "spotify:track:34yR53qn56KlYXmhbuwjaa"
-    },
-    {
-      "timestamp": "2026-08-02T01:14:44.141484+02:00",
-      "time": "23:00",
-      "artist": "Amelie Lens",
-      "title": "Drift",
-      "uri": "spotify:track:1SvtbtUuLErmX73EeS8nhC"
+      "timestamp": "2026-08-02T02:16:17.751007+02:00",
+      "artist": "Spektre & Juliet Fox",
+      "title": "Spektre & Juliet Fox - Thinking About You",
+      "reason": "spotify_not_found"
     }
   ],
-  "skipped_tracks": [],
   "errors": []
 }

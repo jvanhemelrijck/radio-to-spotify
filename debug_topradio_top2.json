@@ -1,165 +1,107 @@
 {
-  "timestamp": "2026-08-02T01:14:27.539233+02:00",
+  "timestamp": "2026-08-02T02:16:04.977029+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T01:14:21.218136+02:00",
-      "artist": "Stardust",
-      "title": "Music Sounds Better With You",
-      "result": "primary_match",
-      "uri": "spotify:track:303ccTay2FiDTZ9fZ2AdBt"
+      "timestamp": "2026-08-02T02:16:02.576626+02:00",
+      "artist": "Young Marco",
+      "title": "What You Say?",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T01:14:21.704527+02:00",
-      "artist": "Kavinsky",
-      "title": "Nightcall (Breakbot Remix)",
-      "result": "primary_match",
-      "uri": "spotify:track:199fvGLqoH23blptlIIz86"
+      "timestamp": "2026-08-02T02:16:02.911531+02:00",
+      "artist": "Joris Voorn",
+      "title": "Ryo",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T01:14:22.255012+02:00",
-      "artist": "Vintage Culture & GoodBoys",
-      "title": "This Feeling",
-      "result": "primary_match",
-      "uri": "spotify:track:79SrdoXn93tgSzksq73X2y"
+      "timestamp": "2026-08-02T02:16:03.224778+02:00",
+      "artist": "Venbee & goddard.",
+      "title": "Messy In Heaven",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T01:14:22.902312+02:00",
-      "artist": "The Temper Trap",
-      "title": "Sweet Disposition (Axwell Dirty South Remix)",
-      "result": "primary_match",
-      "uri": "spotify:track:6i1KqEQPnB3qoXUTWY6GeN"
+      "timestamp": "2026-08-02T02:16:03.540718+02:00",
+      "artist": "The Prodigy",
+      "title": "No Good (Start The Dance) (Edit)",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T01:14:23.553408+02:00",
-      "artist": "Disco Lines & Ship Wrek",
-      "title": "I Don’t Trust A Soul",
-      "result": "primary_match",
-      "uri": "spotify:track:6XIh9BtczdxO7HRQwrIPti"
+      "timestamp": "2026-08-02T02:16:03.893358+02:00",
+      "artist": "Jaden Bojsen",
+      "title": "In The Air Magenta",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T01:14:24.041891+02:00",
-      "artist": "Murdock & Gracie Van Brunt",
-      "title": "Amnesia",
-      "result": "primary_match",
-      "uri": "spotify:track:73E2wwutwumqRetxrBz4BC"
+      "timestamp": "2026-08-02T02:16:04.206703+02:00",
+      "artist": "Fred Again & Swedish House Mafia",
+      "title": "Turn On The Lights Again",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T01:14:24.571739+02:00",
-      "artist": "Blackstrobe",
-      "title": "Italian Fireflies",
-      "result": "primary_match",
-      "uri": "spotify:track:0WXRin9RtbezLw3VfN0b0y"
+      "timestamp": "2026-08-02T02:16:04.530433+02:00",
+      "artist": "Harry Hayes",
+      "title": "I Did You Wrong",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T01:14:25.347049+02:00",
-      "artist": "Chase & Status & Delilah",
-      "title": "Time",
-      "result": "primary_match",
-      "uri": "spotify:track:2HOMVMnOukowkziBJZyf7o"
-    },
-    {
-      "timestamp": "2026-08-02T01:14:25.930369+02:00",
-      "artist": "KETTAMA",
-      "title": "It Gets Better (Forever Mix)",
-      "result": "primary_match",
-      "uri": "spotify:track:5fEg39wxUxNG9Ig5cFpWlc"
-    },
-    {
-      "timestamp": "2026-08-02T01:14:26.591962+02:00",
-      "artist": "Badger & Natasha Bedingfield",
-      "title": "These Words",
-      "result": "primary_match",
-      "uri": "spotify:track:7leW1Dmvs9A4oDh9i5Qwpz"
-    },
-    {
-      "timestamp": "2026-08-02T01:14:27.132621+02:00",
-      "artist": "Tinlicker & Helsloot",
-      "title": "Because You Move Me",
-      "result": "primary_match",
-      "uri": "spotify:track:05GvwwTLLID738BbKN1ze0"
+      "timestamp": "2026-08-02T02:16:04.874787+02:00",
+      "artist": "Sebastian Ingrosso",
+      "title": "New Day (feat. Celine Dion)",
+      "result": "no_match"
     }
   ],
-  "added_tracks": [
+  "added_tracks": [],
+  "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T01:14:21.365569+02:00",
-      "time": "22:11",
-      "artist": "Stardust",
-      "title": "Music Sounds Better With You",
-      "uri": "spotify:track:303ccTay2FiDTZ9fZ2AdBt"
+      "timestamp": "2026-08-02T02:16:02.577572+02:00",
+      "artist": "Young Marco",
+      "title": "What You Say?",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T01:14:21.855575+02:00",
-      "time": "22:18",
-      "artist": "Kavinsky",
-      "title": "Nightcall (Breakbot Remix)",
-      "uri": "spotify:track:199fvGLqoH23blptlIIz86"
+      "timestamp": "2026-08-02T02:16:02.912435+02:00",
+      "artist": "Joris Voorn",
+      "title": "Ryo",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T01:14:22.556311+02:00",
-      "time": "22:22",
-      "artist": "Vintage Culture & GoodBoys",
-      "title": "This Feeling",
-      "uri": "spotify:track:79SrdoXn93tgSzksq73X2y"
+      "timestamp": "2026-08-02T02:16:03.225763+02:00",
+      "artist": "Venbee & goddard.",
+      "title": "Messy In Heaven",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T01:14:23.065269+02:00",
-      "time": "22:25",
-      "artist": "The Temper Trap",
-      "title": "Sweet Disposition (Axwell Dirty South Remix)",
-      "uri": "spotify:track:6i1KqEQPnB3qoXUTWY6GeN"
+      "timestamp": "2026-08-02T02:16:03.541738+02:00",
+      "artist": "The Prodigy",
+      "title": "No Good (Start The Dance) (Edit)",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T01:14:23.688717+02:00",
-      "time": "22:35",
-      "artist": "Disco Lines & Ship Wrek",
-      "title": "I Don’t Trust A Soul",
-      "uri": "spotify:track:6XIh9BtczdxO7HRQwrIPti"
+      "timestamp": "2026-08-02T02:16:03.894338+02:00",
+      "artist": "Jaden Bojsen",
+      "title": "In The Air Magenta",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T01:14:24.192322+02:00",
-      "time": "22:41",
-      "artist": "Murdock & Gracie Van Brunt",
-      "title": "Amnesia",
-      "uri": "spotify:track:73E2wwutwumqRetxrBz4BC"
+      "timestamp": "2026-08-02T02:16:04.207567+02:00",
+      "artist": "Fred Again & Swedish House Mafia",
+      "title": "Turn On The Lights Again",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T01:14:24.744405+02:00",
-      "time": "22:47",
-      "artist": "Blackstrobe",
-      "title": "Italian Fireflies",
-      "uri": "spotify:track:0WXRin9RtbezLw3VfN0b0y"
+      "timestamp": "2026-08-02T02:16:04.531437+02:00",
+      "artist": "Harry Hayes",
+      "title": "I Did You Wrong",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T01:14:25.484540+02:00",
-      "time": "22:52",
-      "artist": "Chase & Status & Delilah",
-      "title": "Time",
-      "uri": "spotify:track:2HOMVMnOukowkziBJZyf7o"
-    },
-    {
-      "timestamp": "2026-08-02T01:14:26.195326+02:00",
-      "time": "22:56",
-      "artist": "KETTAMA",
-      "title": "It Gets Better (Forever Mix)",
-      "uri": "spotify:track:5fEg39wxUxNG9Ig5cFpWlc"
-    },
-    {
-      "timestamp": "2026-08-02T01:14:26.747225+02:00",
-      "time": "23:08",
-      "artist": "Badger & Natasha Bedingfield",
-      "title": "These Words",
-      "uri": "spotify:track:7leW1Dmvs9A4oDh9i5Qwpz"
-    },
-    {
-      "timestamp": "2026-08-02T01:14:27.437890+02:00",
-      "time": "23:10",
-      "artist": "Tinlicker & Helsloot",
-      "title": "Because You Move Me",
-      "uri": "spotify:track:05GvwwTLLID738BbKN1ze0"
+      "timestamp": "2026-08-02T02:16:04.875883+02:00",
+      "artist": "Sebastian Ingrosso",
+      "title": "New Day (feat. Celine Dion)",
+      "reason": "spotify_not_found"
     }
   ],
-  "skipped_tracks": [],
   "errors": []
 }

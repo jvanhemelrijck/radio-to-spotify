@@ -1,81 +1,83 @@
 {
-  "timestamp": "2026-08-02T01:14:31.448406+02:00",
+  "timestamp": "2026-08-02T02:16:08.846794+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T01:14:28.782450+02:00",
-      "artist": "BLOND-ISH & Francis Mercier & Amadou & Mariam",
-      "title": "Sete",
-      "result": "primary_match",
-      "uri": "spotify:track:6YvEIuaWAkuLZMI1a2Qy9x"
+      "timestamp": "2026-08-02T02:16:06.695654+02:00",
+      "artist": "Tom Odell",
+      "title": "Another Love (Zwette Edit)",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T01:14:29.474512+02:00",
-      "artist": "Lost Frequencies",
-      "title": "Love Is The Only Thing",
-      "result": "primary_match",
-      "uri": "spotify:track:4r6c2ClnuYLwNv4lEM7XlW"
+      "timestamp": "2026-08-02T02:16:07.205520+02:00",
+      "artist": "Superfunk & Ron Carroll",
+      "title": "Lucky Star",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T01:14:30.196231+02:00",
-      "artist": "CamelPhat",
-      "title": "Cola",
-      "result": "primary_match",
-      "uri": "spotify:track:0aL5jEWqfIwNDB3tdzyzH4"
+      "timestamp": "2026-08-02T02:16:07.547449+02:00",
+      "artist": "SHAUN & Conor Maynard",
+      "title": "Way Back Home [Sam Feldt Edit]",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T01:14:30.717435+02:00",
-      "artist": "why u so",
-      "title": "Hold On",
-      "result": "primary_match",
-      "uri": "spotify:track:43FNnp0KnanReB8KCTl97p"
+      "timestamp": "2026-08-02T02:16:08.056437+02:00",
+      "artist": "Bob Sinclar & Shine TTW",
+      "title": "I Go",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T01:14:31.213788+02:00",
-      "artist": "Claptone & Chicane & Moya Brennan",
-      "title": "Saltwater",
-      "result": "primary_match",
-      "uri": "spotify:track:6mYbG65qmFebuFrKkVXGnx"
+      "timestamp": "2026-08-02T02:16:08.408380+02:00",
+      "artist": "SecondCity",
+      "title": "I Wanna Feel",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T02:16:08.744661+02:00",
+      "artist": "Mecdoux",
+      "title": "Make Me Feel",
+      "result": "no_match"
     }
   ],
-  "added_tracks": [
+  "added_tracks": [],
+  "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T01:14:28.995690+02:00",
-      "time": "22:13",
-      "artist": "BLOND-ISH & Francis Mercier & Amadou & Mariam",
-      "title": "Sete",
-      "uri": "spotify:track:6YvEIuaWAkuLZMI1a2Qy9x"
+      "timestamp": "2026-08-02T02:16:06.696485+02:00",
+      "artist": "Tom Odell",
+      "title": "Another Love (Zwette Edit)",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T01:14:29.685572+02:00",
-      "time": "22:20",
-      "artist": "Lost Frequencies",
-      "title": "Love Is The Only Thing",
-      "uri": "spotify:track:4r6c2ClnuYLwNv4lEM7XlW"
+      "timestamp": "2026-08-02T02:16:07.206473+02:00",
+      "artist": "Superfunk & Ron Carroll",
+      "title": "Lucky Star",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T01:14:30.377907+02:00",
-      "time": "22:30",
-      "artist": "CamelPhat",
-      "title": "Cola",
-      "uri": "spotify:track:0aL5jEWqfIwNDB3tdzyzH4"
+      "timestamp": "2026-08-02T02:16:07.548580+02:00",
+      "artist": "SHAUN & Conor Maynard",
+      "title": "Way Back Home [Sam Feldt Edit]",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T01:14:30.880031+02:00",
-      "time": "22:44",
-      "artist": "why u so",
-      "title": "Hold On",
-      "uri": "spotify:track:43FNnp0KnanReB8KCTl97p"
+      "timestamp": "2026-08-02T02:16:08.057461+02:00",
+      "artist": "Bob Sinclar & Shine TTW",
+      "title": "I Go",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T01:14:31.347058+02:00",
-      "time": "23:00",
-      "artist": "Claptone & Chicane & Moya Brennan",
-      "title": "Saltwater",
-      "uri": "spotify:track:6mYbG65qmFebuFrKkVXGnx"
+      "timestamp": "2026-08-02T02:16:08.409141+02:00",
+      "artist": "SecondCity",
+      "title": "I Wanna Feel",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T02:16:08.745480+02:00",
+      "artist": "Mecdoux",
+      "title": "Make Me Feel",
+      "reason": "spotify_not_found"
     }
   ],
-  "skipped_tracks": [],
   "errors": []
 }
