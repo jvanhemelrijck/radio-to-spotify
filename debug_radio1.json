@@ -1,556 +1,442 @@
 {
-  "timestamp": "2026-08-02T08:46:41.622579+02:00",
+  "timestamp": "2026-08-02T11:12:17.937502+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-08-02T08:46:36.065190+02:00",
-      "artist": "Salt-n-pepa And En Vogue",
-      "title": "Whatta Man",
-      "time": "06:16"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065208+02:00",
-      "artist": "Floris Francis Arthur",
-      "title": "Wolfje",
-      "time": "06:20"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065211+02:00",
-      "artist": "Blondie",
-      "title": "Atomic",
-      "time": "06:24"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065382+02:00",
-      "artist": "Puma Blue",
-      "title": "Desire",
-      "time": "06:47"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065386+02:00",
-      "artist": "Lenny Lenny",
-      "title": "She Only Loves You (in The Summertime)",
-      "time": "06:51"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065388+02:00",
-      "artist": "Kris De Bruyne",
-      "title": "Amsterdam",
-      "time": "06:54"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065391+02:00",
-      "artist": "Ben Folds",
-      "title": "Kylie From Connecticut",
-      "time": "06:56"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065394+02:00",
-      "artist": "Isolde Lasoen",
-      "title": "Egoland",
-      "time": "07:03"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065400+02:00",
-      "artist": "Kris De Bruyne",
-      "title": "Amsterdam",
-      "time": "06:54"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065403+02:00",
-      "artist": "Ben Folds",
-      "title": "Kylie From Connecticut",
-      "time": "06:56"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065404+02:00",
-      "artist": "Isolde Lasoen",
-      "title": "Egoland",
-      "time": "07:03"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065406+02:00",
-      "artist": "France Gall",
-      "title": "Ella, Elle L'a",
-      "time": "07:08"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065408+02:00",
-      "artist": "Het Algoritme",
-      "title": "Huilend In Een Taxi",
-      "time": "07:22"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065410+02:00",
-      "artist": "Mamas Gun",
-      "title": "Joy",
-      "time": "07:32"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065412+02:00",
-      "artist": "Todd Rundgren",
-      "title": "I Saw The Light",
-      "time": "07:42"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065414+02:00",
-      "artist": "Klaas",
-      "title": "Zeven Tuinen",
-      "time": "07:45"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065415+02:00",
-      "artist": "Olivia Rodrigo",
-      "title": "The Cure",
-      "time": "07:54"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065417+02:00",
-      "artist": "George Michael",
-      "title": "Faith",
-      "time": "08:06"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065419+02:00",
+      "timestamp": "2026-08-02T11:12:15.205034+02:00",
       "artist": "Oscar And The Wolf, S10",
       "title": "Safe And Sound",
       "time": "08:19"
     },
     {
-      "timestamp": "2026-08-02T08:46:36.065421+02:00",
-      "artist": "Kris De Bruyne",
-      "title": "Amsterdam",
-      "time": "06:54"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065423+02:00",
-      "artist": "Ben Folds",
-      "title": "Kylie From Connecticut",
-      "time": "06:56"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065425+02:00",
-      "artist": "Isolde Lasoen",
-      "title": "Egoland",
-      "time": "07:03"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065426+02:00",
-      "artist": "France Gall",
-      "title": "Ella, Elle L'a",
-      "time": "07:08"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065428+02:00",
-      "artist": "Het Algoritme",
-      "title": "Huilend In Een Taxi",
-      "time": "07:22"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065430+02:00",
-      "artist": "Mamas Gun",
-      "title": "Joy",
-      "time": "07:32"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065432+02:00",
-      "artist": "Todd Rundgren",
-      "title": "I Saw The Light",
-      "time": "07:42"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065434+02:00",
-      "artist": "Klaas",
-      "title": "Zeven Tuinen",
-      "time": "07:45"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065436+02:00",
-      "artist": "Olivia Rodrigo",
-      "title": "The Cure",
-      "time": "07:54"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065438+02:00",
-      "artist": "George Michael",
-      "title": "Faith",
-      "time": "08:06"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065439+02:00",
-      "artist": "Oscar And The Wolf, S10",
-      "title": "Safe And Sound",
-      "time": "08:19"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065441+02:00",
+      "timestamp": "2026-08-02T11:12:15.205052+02:00",
       "artist": "Boz Scaggs",
       "title": "Lido Shuffle",
       "time": "08:33"
     },
     {
-      "timestamp": "2026-08-02T08:46:36.065443+02:00",
+      "timestamp": "2026-08-02T11:12:15.205057+02:00",
       "artist": "Olivia Dean",
       "title": "Baby Steps",
       "time": "08:42"
     },
     {
-      "timestamp": "2026-08-02T08:46:36.065491+02:00",
-      "artist": "Kris De Bruyne",
-      "title": "Amsterdam",
-      "time": "06:54"
+      "timestamp": "2026-08-02T11:12:15.205060+02:00",
+      "artist": "Crosby, Stills, Nash And Young",
+      "title": "Our House",
+      "time": "08:46"
     },
     {
-      "timestamp": "2026-08-02T08:46:36.065494+02:00",
-      "artist": "Ben Folds",
-      "title": "Kylie From Connecticut",
-      "time": "06:56"
+      "timestamp": "2026-08-02T11:12:15.205063+02:00",
+      "artist": "Joan As Police Woman",
+      "title": "The Magic",
+      "time": "08:56"
     },
     {
-      "timestamp": "2026-08-02T08:46:36.065497+02:00",
-      "artist": "Isolde Lasoen",
-      "title": "Egoland",
-      "time": "07:03"
+      "timestamp": "2026-08-02T11:12:15.205066+02:00",
+      "artist": "The Pointer Sisters",
+      "title": "Fire",
+      "time": "09:06"
     },
     {
-      "timestamp": "2026-08-02T08:46:36.065500+02:00",
-      "artist": "France Gall",
-      "title": "Ella, Elle L'a",
-      "time": "07:08"
+      "timestamp": "2026-08-02T11:12:15.205069+02:00",
+      "artist": "Nits",
+      "title": "J.o.s. Days",
+      "time": "09:17"
     },
     {
-      "timestamp": "2026-08-02T08:46:36.065503+02:00",
-      "artist": "Het Algoritme",
-      "title": "Huilend In Een Taxi",
-      "time": "07:22"
+      "timestamp": "2026-08-02T11:12:15.205072+02:00",
+      "artist": "Roosbeef",
+      "title": "Twijfelaar",
+      "time": "09:34"
     },
     {
-      "timestamp": "2026-08-02T08:46:36.065506+02:00",
-      "artist": "Mamas Gun",
-      "title": "Joy",
-      "time": "07:32"
+      "timestamp": "2026-08-02T11:12:15.205075+02:00",
+      "artist": "Seu Jorge & Marisa Monte",
+      "title": "Quando Chego",
+      "time": "09:45"
     },
     {
-      "timestamp": "2026-08-02T08:46:36.065508+02:00",
-      "artist": "Todd Rundgren",
-      "title": "I Saw The Light",
-      "time": "07:42"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065511+02:00",
-      "artist": "Klaas",
-      "title": "Zeven Tuinen",
-      "time": "07:45"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065513+02:00",
-      "artist": "Olivia Rodrigo",
-      "title": "The Cure",
-      "time": "07:54"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065516+02:00",
-      "artist": "George Michael",
-      "title": "Faith",
-      "time": "08:06"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.065519+02:00",
+      "timestamp": "2026-08-02T11:12:15.205080+02:00",
       "artist": "Oscar And The Wolf, S10",
       "title": "Safe And Sound",
       "time": "08:19"
     },
     {
-      "timestamp": "2026-08-02T08:46:36.065522+02:00",
+      "timestamp": "2026-08-02T11:12:15.205083+02:00",
       "artist": "Boz Scaggs",
       "title": "Lido Shuffle",
       "time": "08:33"
     },
     {
-      "timestamp": "2026-08-02T08:46:36.065524+02:00",
+      "timestamp": "2026-08-02T11:12:15.205085+02:00",
       "artist": "Olivia Dean",
       "title": "Baby Steps",
       "time": "08:42"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205088+02:00",
+      "artist": "Crosby, Stills, Nash And Young",
+      "title": "Our House",
+      "time": "08:46"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205090+02:00",
+      "artist": "Joan As Police Woman",
+      "title": "The Magic",
+      "time": "08:56"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205093+02:00",
+      "artist": "The Pointer Sisters",
+      "title": "Fire",
+      "time": "09:06"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205095+02:00",
+      "artist": "Nits",
+      "title": "J.o.s. Days",
+      "time": "09:17"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205097+02:00",
+      "artist": "Roosbeef",
+      "title": "Twijfelaar",
+      "time": "09:34"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205099+02:00",
+      "artist": "Seu Jorge & Marisa Monte",
+      "title": "Quando Chego",
+      "time": "09:45"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205102+02:00",
+      "artist": "'t Hof Van Commerce",
+      "title": "Ben Ier Weg",
+      "time": "09:55"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205104+02:00",
+      "artist": "Frank Sinatra & Antonio Carlos Jobim",
+      "title": "The Girl From Ipanema",
+      "time": "10:55"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205107+02:00",
+      "artist": "Nino Rota",
+      "title": "Love Theme (uit The Godfather)",
+      "time": "10:58"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205111+02:00",
+      "artist": "Marva",
+      "title": "Oempalapapero",
+      "time": "11:07"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205114+02:00",
+      "artist": "Oscar And The Wolf, S10",
+      "title": "Safe And Sound",
+      "time": "08:19"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205116+02:00",
+      "artist": "Boz Scaggs",
+      "title": "Lido Shuffle",
+      "time": "08:33"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205118+02:00",
+      "artist": "Olivia Dean",
+      "title": "Baby Steps",
+      "time": "08:42"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205121+02:00",
+      "artist": "Crosby, Stills, Nash And Young",
+      "title": "Our House",
+      "time": "08:46"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205124+02:00",
+      "artist": "Joan As Police Woman",
+      "title": "The Magic",
+      "time": "08:56"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205126+02:00",
+      "artist": "The Pointer Sisters",
+      "title": "Fire",
+      "time": "09:06"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205129+02:00",
+      "artist": "Nits",
+      "title": "J.o.s. Days",
+      "time": "09:17"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205131+02:00",
+      "artist": "Roosbeef",
+      "title": "Twijfelaar",
+      "time": "09:34"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205134+02:00",
+      "artist": "Seu Jorge & Marisa Monte",
+      "title": "Quando Chego",
+      "time": "09:45"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205136+02:00",
+      "artist": "'t Hof Van Commerce",
+      "title": "Ben Ier Weg",
+      "time": "09:55"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205139+02:00",
+      "artist": "Frank Sinatra & Antonio Carlos Jobim",
+      "title": "The Girl From Ipanema",
+      "time": "10:55"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205141+02:00",
+      "artist": "Nino Rota",
+      "title": "Love Theme (uit The Godfather)",
+      "time": "10:58"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205143+02:00",
+      "artist": "Marva",
+      "title": "Oempalapapero",
+      "time": "11:07"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205195+02:00",
+      "artist": "Oscar And The Wolf, S10",
+      "title": "Safe And Sound",
+      "time": "08:19"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205201+02:00",
+      "artist": "Boz Scaggs",
+      "title": "Lido Shuffle",
+      "time": "08:33"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205206+02:00",
+      "artist": "Olivia Dean",
+      "title": "Baby Steps",
+      "time": "08:42"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205209+02:00",
+      "artist": "Crosby, Stills, Nash And Young",
+      "title": "Our House",
+      "time": "08:46"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205213+02:00",
+      "artist": "Joan As Police Woman",
+      "title": "The Magic",
+      "time": "08:56"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205217+02:00",
+      "artist": "The Pointer Sisters",
+      "title": "Fire",
+      "time": "09:06"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205222+02:00",
+      "artist": "Nits",
+      "title": "J.o.s. Days",
+      "time": "09:17"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205226+02:00",
+      "artist": "Roosbeef",
+      "title": "Twijfelaar",
+      "time": "09:34"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205230+02:00",
+      "artist": "Seu Jorge & Marisa Monte",
+      "title": "Quando Chego",
+      "time": "09:45"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205234+02:00",
+      "artist": "'t Hof Van Commerce",
+      "title": "Ben Ier Weg",
+      "time": "09:55"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205237+02:00",
+      "artist": "Frank Sinatra & Antonio Carlos Jobim",
+      "title": "The Girl From Ipanema",
+      "time": "10:55"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205241+02:00",
+      "artist": "Nino Rota",
+      "title": "Love Theme (uit The Godfather)",
+      "time": "10:58"
+    },
+    {
+      "timestamp": "2026-08-02T11:12:15.205245+02:00",
+      "artist": "Marva",
+      "title": "Oempalapapero",
+      "time": "11:07"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T08:46:36.374139+02:00",
-      "artist": "Kris De Bruyne",
-      "title": "Amsterdam",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.612774+02:00",
-      "artist": "Ben Folds",
-      "title": "Kylie From Connecticut",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.843226+02:00",
-      "artist": "Isolde Lasoen",
-      "title": "Egoland",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:37.075005+02:00",
-      "artist": "France Gall",
-      "title": "Ella, Elle L'a",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:37.309813+02:00",
-      "artist": "Todd Rundgren",
-      "title": "I Saw The Light",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:37.540907+02:00",
-      "artist": "George Michael",
-      "title": "Faith",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:37.784428+02:00",
+      "timestamp": "2026-08-02T11:12:15.519700+02:00",
       "artist": "Boz Scaggs",
       "title": "Lido Shuffle",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T08:46:38.027804+02:00",
-      "artist": "The Weeknd",
-      "title": "Out Of Time",
+      "timestamp": "2026-08-02T11:12:15.727152+02:00",
+      "artist": "Crosby, Stills, Nash And Young",
+      "title": "Our House",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T08:46:38.260184+02:00",
-      "artist": "T-rex",
-      "title": "Metal Guru",
+      "timestamp": "2026-08-02T11:12:15.943204+02:00",
+      "artist": "Joan As Police Woman",
+      "title": "The Magic",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T08:46:38.490955+02:00",
-      "artist": "Xtc",
-      "title": "Dear God",
+      "timestamp": "2026-08-02T11:12:16.149655+02:00",
+      "artist": "The Pointer Sisters",
+      "title": "Fire",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T08:46:38.718050+02:00",
-      "artist": "Acda En De Munnik",
-      "title": "Niet Of Nooit Geweest",
+      "timestamp": "2026-08-02T11:12:16.352146+02:00",
+      "artist": "Nits",
+      "title": "J.o.s. Days",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T08:46:38.948842+02:00",
-      "artist": "Levellers",
-      "title": "What A Beautiful Day",
+      "timestamp": "2026-08-02T11:12:16.565865+02:00",
+      "artist": "Roosbeef",
+      "title": "Twijfelaar",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T08:46:39.183531+02:00",
-      "artist": "Little Steven",
-      "title": "Bitter Fruit",
+      "timestamp": "2026-08-02T11:12:16.785241+02:00",
+      "artist": "'t Hof Van Commerce",
+      "title": "Ben Ier Weg",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T08:46:39.420444+02:00",
-      "artist": "Jimmy Ruffin",
-      "title": "What Becomes Of The Broken Hearted",
+      "timestamp": "2026-08-02T11:12:17.002215+02:00",
+      "artist": "Frank Sinatra & Antonio Carlos Jobim",
+      "title": "The Girl From Ipanema",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T08:46:39.652714+02:00",
-      "artist": "Ben Howard",
-      "title": "Keep Your Head Up",
+      "timestamp": "2026-08-02T11:12:17.209393+02:00",
+      "artist": "Nino Rota",
+      "title": "Love Theme (uit The Godfather)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T08:46:39.884513+02:00",
-      "artist": "Salt-n-pepa And En Vogue",
-      "title": "Whatta Man",
+      "timestamp": "2026-08-02T11:12:17.412408+02:00",
+      "artist": "Marva",
+      "title": "Oempalapapero",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T08:46:40.117232+02:00",
-      "artist": "Blondie",
-      "title": "Atomic",
+      "timestamp": "2026-08-02T11:12:17.619476+02:00",
+      "artist": "Todd Rundgren",
+      "title": "I Saw The Light",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T08:46:40.344885+02:00",
-      "artist": "The Killers",
-      "title": "Human",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:40.580508+02:00",
-      "artist": "The Doobie Brothers",
-      "title": "Take Me In Your Arms",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:40.812563+02:00",
-      "artist": "Stef Bos",
-      "title": "Vrouwen Aan De Macht",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:41.044878+02:00",
-      "artist": "(sandy) Alex G",
-      "title": "Southern Sky",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:41.274068+02:00",
-      "artist": "The J.geils Band",
-      "title": "Freeze Frame",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:41.519764+02:00",
-      "artist": "Puma Blue",
-      "title": "Desire",
+      "timestamp": "2026-08-02T11:12:17.833727+02:00",
+      "artist": "George Michael",
+      "title": "Faith",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T08:46:36.375337+02:00",
-      "artist": "Kris De Bruyne",
-      "title": "Amsterdam",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.613689+02:00",
-      "artist": "Ben Folds",
-      "title": "Kylie From Connecticut",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:36.844122+02:00",
-      "artist": "Isolde Lasoen",
-      "title": "Egoland",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:37.075948+02:00",
-      "artist": "France Gall",
-      "title": "Ella, Elle L'a",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:37.310712+02:00",
-      "artist": "Todd Rundgren",
-      "title": "I Saw The Light",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:37.541783+02:00",
-      "artist": "George Michael",
-      "title": "Faith",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:37.785334+02:00",
+      "timestamp": "2026-08-02T11:12:15.520639+02:00",
       "artist": "Boz Scaggs",
       "title": "Lido Shuffle",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T08:46:38.028679+02:00",
-      "artist": "The Weeknd",
-      "title": "Out Of Time",
+      "timestamp": "2026-08-02T11:12:15.728941+02:00",
+      "artist": "Crosby, Stills, Nash And Young",
+      "title": "Our House",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T08:46:38.261089+02:00",
-      "artist": "T-rex",
-      "title": "Metal Guru",
+      "timestamp": "2026-08-02T11:12:15.944039+02:00",
+      "artist": "Joan As Police Woman",
+      "title": "The Magic",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T08:46:38.491833+02:00",
-      "artist": "Xtc",
-      "title": "Dear God",
+      "timestamp": "2026-08-02T11:12:16.150487+02:00",
+      "artist": "The Pointer Sisters",
+      "title": "Fire",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T08:46:38.719088+02:00",
-      "artist": "Acda En De Munnik",
-      "title": "Niet Of Nooit Geweest",
+      "timestamp": "2026-08-02T11:12:16.353210+02:00",
+      "artist": "Nits",
+      "title": "J.o.s. Days",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T08:46:38.949761+02:00",
-      "artist": "Levellers",
-      "title": "What A Beautiful Day",
+      "timestamp": "2026-08-02T11:12:16.567090+02:00",
+      "artist": "Roosbeef",
+      "title": "Twijfelaar",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T08:46:39.184460+02:00",
-      "artist": "Little Steven",
-      "title": "Bitter Fruit",
+      "timestamp": "2026-08-02T11:12:16.786293+02:00",
+      "artist": "'t Hof Van Commerce",
+      "title": "Ben Ier Weg",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T08:46:39.421541+02:00",
-      "artist": "Jimmy Ruffin",
-      "title": "What Becomes Of The Broken Hearted",
+      "timestamp": "2026-08-02T11:12:17.003274+02:00",
+      "artist": "Frank Sinatra & Antonio Carlos Jobim",
+      "title": "The Girl From Ipanema",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T08:46:39.653643+02:00",
-      "artist": "Ben Howard",
-      "title": "Keep Your Head Up",
+      "timestamp": "2026-08-02T11:12:17.210313+02:00",
+      "artist": "Nino Rota",
+      "title": "Love Theme (uit The Godfather)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T08:46:39.885437+02:00",
-      "artist": "Salt-n-pepa And En Vogue",
-      "title": "Whatta Man",
+      "timestamp": "2026-08-02T11:12:17.413273+02:00",
+      "artist": "Marva",
+      "title": "Oempalapapero",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T08:46:40.118161+02:00",
-      "artist": "Blondie",
-      "title": "Atomic",
+      "timestamp": "2026-08-02T11:12:17.620505+02:00",
+      "artist": "Todd Rundgren",
+      "title": "I Saw The Light",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T08:46:40.345767+02:00",
-      "artist": "The Killers",
-      "title": "Human",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:40.581431+02:00",
-      "artist": "The Doobie Brothers",
-      "title": "Take Me In Your Arms",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:40.813353+02:00",
-      "artist": "Stef Bos",
-      "title": "Vrouwen Aan De Macht",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:41.045892+02:00",
-      "artist": "(sandy) Alex G",
-      "title": "Southern Sky",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:41.275010+02:00",
-      "artist": "The J.geils Band",
-      "title": "Freeze Frame",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T08:46:41.520661+02:00",
-      "artist": "Puma Blue",
-      "title": "Desire",
+      "timestamp": "2026-08-02T11:12:17.834617+02:00",
+      "artist": "George Michael",
+      "title": "Faith",
       "reason": "spotify_not_found"
     }
   ],

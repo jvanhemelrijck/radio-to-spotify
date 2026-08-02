@@ -1,105 +1,69 @@
 {
-  "timestamp": "2026-08-02T08:47:12.791705+02:00",
+  "timestamp": "2026-08-02T11:12:43.877003+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T08:47:11.039921+02:00",
-      "artist": "Afro Medusa",
-      "title": "Pasilda (Knee Deep Mix)",
+      "timestamp": "2026-08-02T11:12:42.945235+02:00",
+      "artist": "Lost Frequencies",
+      "title": "Reality",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T08:47:11.272069+02:00",
-      "artist": "Trinix",
-      "title": "Go Down",
+      "timestamp": "2026-08-02T11:12:43.150967+02:00",
+      "artist": "CYRIL & MOONLGHT & The La's",
+      "title": "There She Goes",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T08:47:11.499826+02:00",
-      "artist": "Rules & Bandit",
-      "title": "Could Have Been So Good",
+      "timestamp": "2026-08-02T11:12:43.362136+02:00",
+      "artist": "Dawilk & phil's ok.",
+      "title": "Feel The Sunset",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T08:47:11.757991+02:00",
-      "artist": "Tiesto & Soaky Siren",
-      "title": "Tantalizing",
+      "timestamp": "2026-08-02T11:12:43.570706+02:00",
+      "artist": "AVAION & oskar med k",
+      "title": "Can't Find You",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T08:47:11.998485+02:00",
-      "artist": "Phillippe B",
-      "title": "Ibiza Mi Amor",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T08:47:12.228559+02:00",
-      "artist": "Alex Martura",
-      "title": "Closer",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T08:47:12.457647+02:00",
-      "artist": "Lilly Wood & The Prick & Robin Schulz",
-      "title": "Prayer In C",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T08:47:12.689534+02:00",
-      "artist": "Thierry Von Der Warth",
-      "title": "Someday",
+      "timestamp": "2026-08-02T11:12:43.774215+02:00",
+      "artist": "Walk on Water",
+      "title": "Heathwave",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T08:47:11.040856+02:00",
-      "artist": "Afro Medusa",
-      "title": "Pasilda (Knee Deep Mix)",
+      "timestamp": "2026-08-02T11:12:42.946428+02:00",
+      "artist": "Lost Frequencies",
+      "title": "Reality",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T08:47:11.272993+02:00",
-      "artist": "Trinix",
-      "title": "Go Down",
+      "timestamp": "2026-08-02T11:12:43.152228+02:00",
+      "artist": "CYRIL & MOONLGHT & The La's",
+      "title": "There She Goes",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T08:47:11.500772+02:00",
-      "artist": "Rules & Bandit",
-      "title": "Could Have Been So Good",
+      "timestamp": "2026-08-02T11:12:43.363380+02:00",
+      "artist": "Dawilk & phil's ok.",
+      "title": "Feel The Sunset",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T08:47:11.758948+02:00",
-      "artist": "Tiesto & Soaky Siren",
-      "title": "Tantalizing",
+      "timestamp": "2026-08-02T11:12:43.571708+02:00",
+      "artist": "AVAION & oskar med k",
+      "title": "Can't Find You",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T08:47:11.999459+02:00",
-      "artist": "Phillippe B",
-      "title": "Ibiza Mi Amor",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T08:47:12.229517+02:00",
-      "artist": "Alex Martura",
-      "title": "Closer",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T08:47:12.458620+02:00",
-      "artist": "Lilly Wood & The Prick & Robin Schulz",
-      "title": "Prayer In C",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T08:47:12.690451+02:00",
-      "artist": "Thierry Von Der Warth",
-      "title": "Someday",
+      "timestamp": "2026-08-02T11:12:43.775368+02:00",
+      "artist": "Walk on Water",
+      "title": "Heathwave",
       "reason": "spotify_not_found"
     }
   ],
