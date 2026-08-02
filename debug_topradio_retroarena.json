@@ -1,219 +1,247 @@
 {
-  "timestamp": "2026-08-02T21:57:49.320142+02:00",
+  "timestamp": "2026-08-02T23:04:30.281118+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T21:57:33.975906+02:00",
-      "artist": "Mike Mayo",
-      "title": "Evolution",
+      "timestamp": "2026-08-02T23:04:18.582658+02:00",
+      "artist": "The O.T. Quartet",
+      "title": "Hold That Sucker Down",
       "result": "primary_match",
-      "uri": "spotify:track:37bI1hBlUUEw6vPID7jL1T"
+      "uri": "spotify:track:0te4Zc7e3G6rvgVJM4O5AA"
     },
     {
-      "timestamp": "2026-08-02T21:57:34.565933+02:00",
-      "artist": "Chicago Zone",
-      "title": "Private Projection",
+      "timestamp": "2026-08-02T23:04:19.286704+02:00",
+      "artist": "Robert Miles",
+      "title": "Children",
       "result": "primary_match",
-      "uri": "spotify:track:77YLw16qpQhWJceSJyVjrG"
+      "uri": "spotify:track:3boi65u59Ex9jbhLXcXwre"
     },
     {
-      "timestamp": "2026-08-02T21:57:35.469225+02:00",
-      "artist": "DJ Sneak",
-      "title": "Fear The World",
+      "timestamp": "2026-08-02T23:04:20.150992+02:00",
+      "artist": "CJ Bolland",
+      "title": "The Prophet",
+      "result": "primary_match",
+      "uri": "spotify:track:7Fz0w7Xjlle9LRbMDlXVTW"
+    },
+    {
+      "timestamp": "2026-08-02T23:04:20.770828+02:00",
+      "artist": "Armand Van Helden",
+      "title": "Witch Doctor",
+      "result": "primary_match",
+      "uri": "spotify:track:1z8cY06EB1MQmKMny2zTSf"
+    },
+    {
+      "timestamp": "2026-08-02T23:04:21.446614+02:00",
+      "artist": "Mox Epoque & BK",
+      "title": "Be Sure!",
+      "result": "primary_match",
+      "uri": "spotify:track:3kdAEjIippucERiUYffAci"
+    },
+    {
+      "timestamp": "2026-08-02T23:04:22.260568+02:00",
+      "artist": "Green Velvet",
+      "title": "Answering Machine",
+      "result": "primary_match",
+      "uri": "spotify:track:1hhJshGUTlwrke0pIT1F2O"
+    },
+    {
+      "timestamp": "2026-08-02T23:04:23.036176+02:00",
+      "artist": "Blaze",
+      "title": "Lovelee Dae",
+      "result": "primary_match",
+      "uri": "spotify:track:0sN8rCY6AuZFsDto4AlLOh"
+    },
+    {
+      "timestamp": "2026-08-02T23:04:23.688870+02:00",
+      "artist": "Humate",
+      "title": "Love Stimulation",
+      "result": "primary_match",
+      "uri": "spotify:track:0lr3tWqXKWGZOfEbNdNArR"
+    },
+    {
+      "timestamp": "2026-08-02T23:04:24.337396+02:00",
+      "artist": "Amnesia",
+      "title": "Ibiza",
+      "result": "primary_match",
+      "uri": "spotify:track:5jIjaergXm1U4HP491rCQ3"
+    },
+    {
+      "timestamp": "2026-08-02T23:04:25.358000+02:00",
+      "artist": "Cherry Moon Trax",
+      "title": "Welcome To My House",
       "result": "fallback_match",
-      "uri": "spotify:track:5VhHd1NH4lxUGddilFQBmY"
+      "uri": "spotify:track:3byHmc9MVltJUBvNJJf4ew"
     },
     {
-      "timestamp": "2026-08-02T21:57:36.217508+02:00",
-      "artist": "Rank 1",
-      "title": "Such Is Life",
+      "timestamp": "2026-08-02T23:04:25.959846+02:00",
+      "artist": "Vitalic",
+      "title": "La Rock 01",
       "result": "primary_match",
-      "uri": "spotify:track:7oOtXVeN0VA6jzFMt5Iknp"
+      "uri": "spotify:track:3V0hacSJj9idqFmeEKCGH3"
     },
     {
-      "timestamp": "2026-08-02T21:57:36.859396+02:00",
-      "artist": "DJ Greg C",
-      "title": "Color Sound",
+      "timestamp": "2026-08-02T23:04:26.744877+02:00",
+      "artist": "The Operator",
+      "title": "This Is The Ultimate",
       "result": "primary_match",
-      "uri": "spotify:track:3qxrPhhxn37pgMwSbWFFep"
+      "uri": "spotify:track:2OlIdSk2hZKJPgpyQl8P0l"
     },
     {
-      "timestamp": "2026-08-02T21:57:37.988044+02:00",
-      "artist": "Turntable Hype",
-      "title": "Turntable Hype",
-      "result": "fallback_match",
-      "uri": "spotify:track:4qIWnceAlZL0aw7eVbB0pG"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:42.186047+02:00",
-      "artist": "Freaks",
-      "title": "Where Were You When The Lights Went Out",
+      "timestamp": "2026-08-02T23:04:27.416589+02:00",
+      "artist": "Extreme Trax",
+      "title": "Final Fantasy",
       "result": "primary_match",
-      "uri": "spotify:track:1lzAMtc1v2gFmLvkMmJwgi"
+      "uri": "spotify:track:32FfVlpMpetvb4faIoeNbP"
     },
     {
-      "timestamp": "2026-08-02T21:57:42.872868+02:00",
-      "artist": "La Bush Team",
-      "title": "Renaissance",
+      "timestamp": "2026-08-02T23:04:28.030301+02:00",
+      "artist": "Get Far",
+      "title": "Shining Star (Gianluca Motta Edit)",
       "result": "primary_match",
-      "uri": "spotify:track:347POKDXpNnk3poc7WWLSI"
+      "uri": "spotify:track:3shPyqaRtM5pisiQMjsx0I"
     },
     {
-      "timestamp": "2026-08-02T21:57:43.554022+02:00",
-      "artist": "Funny F.",
-      "title": "Funky",
+      "timestamp": "2026-08-02T23:04:28.571407+02:00",
+      "artist": "Fairmont",
+      "title": "Gazebo",
       "result": "primary_match",
-      "uri": "spotify:track:7E8kIvETEbDgbjwSaqt1pu"
+      "uri": "spotify:track:5vNEzlDJegD3CyBbhQ0AAv"
     },
     {
-      "timestamp": "2026-08-02T21:57:44.564435+02:00",
-      "artist": "DJ Rush",
-      "title": "One Two Zero",
-      "result": "fallback_match",
-      "uri": "spotify:track:2WyLyygONxNBVtXCRLMjFY"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:45.150302+02:00",
-      "artist": "Le Park",
-      "title": "Litchies",
+      "timestamp": "2026-08-02T23:04:29.248703+02:00",
+      "artist": "Zsa Zsa Deluxe",
+      "title": "Lekker High",
       "result": "primary_match",
-      "uri": "spotify:track:6uchFgQIOqt1JaFSkn6Cj4"
+      "uri": "spotify:track:70erpwbrAkxPn6QIsvTPLC"
     },
     {
-      "timestamp": "2026-08-02T21:57:46.029769+02:00",
-      "artist": "Saucermen",
-      "title": "Aquarius (Club Mix)",
-      "result": "fallback_match",
-      "uri": "spotify:track:1FJOSimO5hdf1TigRDwCPU"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:47.131450+02:00",
-      "artist": "Ida Engberg",
-      "title": "Disco Volante (Sébastien Léger Radio Mix)",
-      "result": "fallback_match",
-      "uri": "spotify:track:15bHCbfvKztQN4yUtmgao1"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:48.090618+02:00",
-      "artist": "Vibrations Inc",
-      "title": "Dr Drum",
-      "result": "fallback_match",
-      "uri": "spotify:track:51dzG4IpBp1usoKBZ5qldb"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:48.987010+02:00",
-      "artist": "Da Rick & Da Boy Tommy",
-      "title": "Bill & Monica",
-      "result": "fallback_match",
-      "uri": "spotify:track:3T9YlwattcnBUavFOjmThx"
+      "timestamp": "2026-08-02T23:04:29.954714+02:00",
+      "artist": "Space Frog",
+      "title": "Follow Me",
+      "result": "primary_match",
+      "uri": "spotify:track:1SRZGlXELF0rpaZ6rVURCp"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T21:57:34.154910+02:00",
-      "time": "19:00",
-      "artist": "Mike Mayo",
-      "title": "Evolution",
-      "uri": "spotify:track:37bI1hBlUUEw6vPID7jL1T"
+      "timestamp": "2026-08-02T23:04:18.893867+02:00",
+      "time": "19:56",
+      "artist": "The O.T. Quartet",
+      "title": "Hold That Sucker Down",
+      "uri": "spotify:track:0te4Zc7e3G6rvgVJM4O5AA"
     },
     {
-      "timestamp": "2026-08-02T21:57:34.807560+02:00",
-      "time": "19:04",
-      "artist": "Chicago Zone",
-      "title": "Private Projection",
-      "uri": "spotify:track:77YLw16qpQhWJceSJyVjrG"
+      "timestamp": "2026-08-02T23:04:19.758231+02:00",
+      "time": "20:00",
+      "artist": "Robert Miles",
+      "title": "Children",
+      "uri": "spotify:track:3boi65u59Ex9jbhLXcXwre"
     },
     {
-      "timestamp": "2026-08-02T21:57:35.679973+02:00",
-      "time": "19:08",
-      "artist": "DJ Sneak",
-      "title": "Fear The World",
-      "uri": "spotify:track:5VhHd1NH4lxUGddilFQBmY"
+      "timestamp": "2026-08-02T23:04:20.350046+02:00",
+      "time": "20:03",
+      "artist": "CJ Bolland",
+      "title": "The Prophet",
+      "uri": "spotify:track:7Fz0w7Xjlle9LRbMDlXVTW"
     },
     {
-      "timestamp": "2026-08-02T21:57:36.430851+02:00",
-      "time": "19:11",
-      "artist": "Rank 1",
-      "title": "Such Is Life",
-      "uri": "spotify:track:7oOtXVeN0VA6jzFMt5Iknp"
+      "timestamp": "2026-08-02T23:04:20.994235+02:00",
+      "time": "20:07",
+      "artist": "Armand Van Helden",
+      "title": "Witch Doctor",
+      "uri": "spotify:track:1z8cY06EB1MQmKMny2zTSf"
     },
     {
-      "timestamp": "2026-08-02T21:57:37.104040+02:00",
-      "time": "19:15",
-      "artist": "DJ Greg C",
-      "title": "Color Sound",
-      "uri": "spotify:track:3qxrPhhxn37pgMwSbWFFep"
+      "timestamp": "2026-08-02T23:04:21.699311+02:00",
+      "time": "20:11",
+      "artist": "Mox Epoque & BK",
+      "title": "Be Sure!",
+      "uri": "spotify:track:3kdAEjIippucERiUYffAci"
     },
     {
-      "timestamp": "2026-08-02T21:57:38.165421+02:00",
-      "time": "19:18",
-      "artist": "Turntable Hype",
-      "title": "Turntable Hype",
-      "uri": "spotify:track:4qIWnceAlZL0aw7eVbB0pG"
+      "timestamp": "2026-08-02T23:04:22.624205+02:00",
+      "time": "20:15",
+      "artist": "Green Velvet",
+      "title": "Answering Machine",
+      "uri": "spotify:track:1hhJshGUTlwrke0pIT1F2O"
     },
     {
-      "timestamp": "2026-08-02T21:57:42.401988+02:00",
-      "time": "19:22",
-      "artist": "Freaks",
-      "title": "Where Were You When The Lights Went Out",
-      "uri": "spotify:track:1lzAMtc1v2gFmLvkMmJwgi"
+      "timestamp": "2026-08-02T23:04:23.280327+02:00",
+      "time": "20:19",
+      "artist": "Blaze",
+      "title": "Lovelee Dae",
+      "uri": "spotify:track:0sN8rCY6AuZFsDto4AlLOh"
     },
     {
-      "timestamp": "2026-08-02T21:57:43.050606+02:00",
-      "time": "19:26",
-      "artist": "La Bush Team",
-      "title": "Renaissance",
-      "uri": "spotify:track:347POKDXpNnk3poc7WWLSI"
+      "timestamp": "2026-08-02T23:04:23.885700+02:00",
+      "time": "20:22",
+      "artist": "Humate",
+      "title": "Love Stimulation",
+      "uri": "spotify:track:0lr3tWqXKWGZOfEbNdNArR"
     },
     {
-      "timestamp": "2026-08-02T21:57:43.769233+02:00",
-      "time": "19:30",
-      "artist": "Funny F.",
-      "title": "Funky",
-      "uri": "spotify:track:7E8kIvETEbDgbjwSaqt1pu"
+      "timestamp": "2026-08-02T23:04:24.593805+02:00",
+      "time": "20:26",
+      "artist": "Amnesia",
+      "title": "Ibiza",
+      "uri": "spotify:track:5jIjaergXm1U4HP491rCQ3"
     },
     {
-      "timestamp": "2026-08-02T21:57:44.773754+02:00",
-      "time": "19:34",
-      "artist": "DJ Rush",
-      "title": "One Two Zero",
-      "uri": "spotify:track:2WyLyygONxNBVtXCRLMjFY"
+      "timestamp": "2026-08-02T23:04:25.583906+02:00",
+      "time": "20:30",
+      "artist": "Cherry Moon Trax",
+      "title": "Welcome To My House",
+      "uri": "spotify:track:3byHmc9MVltJUBvNJJf4ew"
     },
     {
-      "timestamp": "2026-08-02T21:57:45.381755+02:00",
-      "time": "19:37",
-      "artist": "Le Park",
-      "title": "Litchies",
-      "uri": "spotify:track:6uchFgQIOqt1JaFSkn6Cj4"
+      "timestamp": "2026-08-02T23:04:26.262415+02:00",
+      "time": "20:34",
+      "artist": "Vitalic",
+      "title": "La Rock 01",
+      "uri": "spotify:track:3V0hacSJj9idqFmeEKCGH3"
     },
     {
-      "timestamp": "2026-08-02T21:57:46.334395+02:00",
-      "time": "19:41",
-      "artist": "Saucermen",
-      "title": "Aquarius (Club Mix)",
-      "uri": "spotify:track:1FJOSimO5hdf1TigRDwCPU"
+      "timestamp": "2026-08-02T23:04:26.938642+02:00",
+      "time": "20:38",
+      "artist": "The Operator",
+      "title": "This Is The Ultimate",
+      "uri": "spotify:track:2OlIdSk2hZKJPgpyQl8P0l"
     },
     {
-      "timestamp": "2026-08-02T21:57:47.383897+02:00",
-      "time": "19:45",
-      "artist": "Ida Engberg",
-      "title": "Disco Volante (Sébastien Léger Radio Mix)",
-      "uri": "spotify:track:15bHCbfvKztQN4yUtmgao1"
+      "timestamp": "2026-08-02T23:04:27.663389+02:00",
+      "time": "20:41",
+      "artist": "Extreme Trax",
+      "title": "Final Fantasy",
+      "uri": "spotify:track:32FfVlpMpetvb4faIoeNbP"
     },
     {
-      "timestamp": "2026-08-02T21:57:48.290728+02:00",
-      "time": "19:48",
-      "artist": "Vibrations Inc",
-      "title": "Dr Drum",
-      "uri": "spotify:track:51dzG4IpBp1usoKBZ5qldb"
+      "timestamp": "2026-08-02T23:04:28.196821+02:00",
+      "time": "20:45",
+      "artist": "Get Far",
+      "title": "Shining Star (Gianluca Motta Edit)",
+      "uri": "spotify:track:3shPyqaRtM5pisiQMjsx0I"
     },
     {
-      "timestamp": "2026-08-02T21:57:49.219454+02:00",
-      "time": "19:52",
-      "artist": "Da Rick & Da Boy Tommy",
-      "title": "Bill & Monica",
-      "uri": "spotify:track:3T9YlwattcnBUavFOjmThx"
+      "timestamp": "2026-08-02T23:04:28.766129+02:00",
+      "time": "20:48",
+      "artist": "Fairmont",
+      "title": "Gazebo",
+      "uri": "spotify:track:5vNEzlDJegD3CyBbhQ0AAv"
+    },
+    {
+      "timestamp": "2026-08-02T23:04:29.490738+02:00",
+      "time": "20:56",
+      "artist": "Zsa Zsa Deluxe",
+      "title": "Lekker High",
+      "uri": "spotify:track:70erpwbrAkxPn6QIsvTPLC"
+    },
+    {
+      "timestamp": "2026-08-02T23:04:30.180050+02:00",
+      "time": "21:00",
+      "artist": "Space Frog",
+      "title": "Follow Me",
+      "uri": "spotify:track:1SRZGlXELF0rpaZ6rVURCp"
     }
   ],
   "skipped_tracks": [],

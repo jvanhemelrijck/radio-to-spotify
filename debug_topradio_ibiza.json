@@ -1,51 +1,51 @@
 {
-  "timestamp": "2026-08-02T21:57:32.475445+02:00",
+  "timestamp": "2026-08-02T23:04:16.978750+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T21:57:30.447540+02:00",
-      "artist": "Hobes & Sem",
-      "title": "Wishing You Were Here",
+      "timestamp": "2026-08-02T23:04:15.376975+02:00",
+      "artist": "goodlife",
+      "title": "Good Life (feat. Elderbrook)",
       "result": "primary_match",
-      "uri": "spotify:track:0V6l9Z9VjxfKNZ6700zMms"
+      "uri": "spotify:track:7FJVrTfU5eWPQowHttM4Rp"
     },
     {
-      "timestamp": "2026-08-02T21:57:31.522001+02:00",
-      "artist": "Phillippe B",
-      "title": "Ibiza Mi Amor",
-      "result": "fallback_match",
-      "uri": "spotify:track:1Bhm5HNO1cq8olDbBmokyL"
+      "timestamp": "2026-08-02T23:04:16.000935+02:00",
+      "artist": "WestCoast",
+      "title": "Older Now",
+      "result": "primary_match",
+      "uri": "spotify:track:3DUNIGXgwpvbV38TiVnqat"
     },
     {
-      "timestamp": "2026-08-02T21:57:32.158441+02:00",
-      "artist": "Rules & Bandit",
-      "title": "Could Have Been So Good",
+      "timestamp": "2026-08-02T23:04:16.655006+02:00",
+      "artist": "Lilly Wood & The Prick & Robin Schulz",
+      "title": "Prayer In C",
       "result": "primary_match",
-      "uri": "spotify:track:4QOi1ZUOxZzDXvKn7nm0Ro"
+      "uri": "spotify:track:0uVyZywUNOp6S0dU5r8TS8"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T21:57:30.695614+02:00",
-      "time": "18:39",
-      "artist": "Hobes & Sem",
-      "title": "Wishing You Were Here",
-      "uri": "spotify:track:0V6l9Z9VjxfKNZ6700zMms"
+      "timestamp": "2026-08-02T23:04:15.581892+02:00",
+      "time": "20:21",
+      "artist": "goodlife",
+      "title": "Good Life (feat. Elderbrook)",
+      "uri": "spotify:track:7FJVrTfU5eWPQowHttM4Rp"
     },
     {
-      "timestamp": "2026-08-02T21:57:31.788851+02:00",
-      "time": "19:14",
-      "artist": "Phillippe B",
-      "title": "Ibiza Mi Amor",
-      "uri": "spotify:track:1Bhm5HNO1cq8olDbBmokyL"
+      "timestamp": "2026-08-02T23:04:16.184982+02:00",
+      "time": "20:43",
+      "artist": "WestCoast",
+      "title": "Older Now",
+      "uri": "spotify:track:3DUNIGXgwpvbV38TiVnqat"
     },
     {
-      "timestamp": "2026-08-02T21:57:32.374703+02:00",
-      "time": "19:49",
-      "artist": "Rules & Bandit",
-      "title": "Could Have Been So Good",
-      "uri": "spotify:track:4QOi1ZUOxZzDXvKn7nm0Ro"
+      "timestamp": "2026-08-02T23:04:16.877588+02:00",
+      "time": "20:51",
+      "artist": "Lilly Wood & The Prick & Robin Schulz",
+      "title": "Prayer In C",
+      "uri": "spotify:track:0uVyZywUNOp6S0dU5r8TS8"
     }
   ],
   "skipped_tracks": [],

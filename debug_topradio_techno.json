@@ -1,79 +1,79 @@
 {
-  "timestamp": "2026-08-02T21:57:54.293665+02:00",
+  "timestamp": "2026-08-02T23:04:35.301097+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T21:57:50.650396+02:00",
-      "artist": "Enrico Sangiuliano",
-      "title": "Blooming Era",
+      "timestamp": "2026-08-02T23:04:31.517935+02:00",
+      "artist": "VanNood & OVY",
+      "title": "Sonar",
       "result": "primary_match",
-      "uri": "spotify:track:0bBNxGsfou7N2n41EmYiE5"
+      "uri": "spotify:track:7pQEdXtKcqMEY7hXYnXPt3"
     },
     {
-      "timestamp": "2026-08-02T21:57:51.392315+02:00",
-      "artist": "BEAUZ & Kevu",
-      "title": "Ocho (Beauz & Kevu Vip) [Radio Edit]",
-      "result": "primary_match",
-      "uri": "spotify:track:1C6qHaeF0l9RHAgAztu61C"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:52.468769+02:00",
-      "artist": "Space 92",
-      "title": "Offbeat (Edit)",
+      "timestamp": "2026-08-02T23:04:32.434974+02:00",
+      "artist": "HI-LO & Oliver Heldens & Temper",
+      "title": "Work That Body (Edit)",
       "result": "fallback_match",
-      "uri": "spotify:track:4rGkLTgvTSnxAPy2wv3YRW"
+      "uri": "spotify:track:20NQhs8KmLKBXmPJXB7jn9"
     },
     {
-      "timestamp": "2026-08-02T21:57:53.091817+02:00",
-      "artist": "Pan-Pot",
-      "title": "Funke",
-      "result": "primary_match",
-      "uri": "spotify:track:6sv1q2utRCPcocPvpdb9pC"
+      "timestamp": "2026-08-02T23:04:33.268795+02:00",
+      "artist": "Spektre & Juliet Fox",
+      "title": "Spektre & Juliet Fox - Thinking About You",
+      "result": "fallback_match",
+      "uri": "spotify:track:12bO6fs3RtcZgC3MSJEhSu"
     },
     {
-      "timestamp": "2026-08-02T21:57:53.975227+02:00",
-      "artist": "Key4050 & John O'Callaghan & Bryan Kearney",
-      "title": "Feel Less",
+      "timestamp": "2026-08-02T23:04:33.981743+02:00",
+      "artist": "Ben Klock",
+      "title": "Subzero",
       "result": "primary_match",
-      "uri": "spotify:track:2ZwNtDDMxoOXMsQWv7ycfF"
+      "uri": "spotify:track:7p6oXzBSPAXXz8Xb8gBPki"
+    },
+    {
+      "timestamp": "2026-08-02T23:04:34.971584+02:00",
+      "artist": "Enrico Sangiuliano",
+      "title": "Hidden T",
+      "result": "primary_match",
+      "uri": "spotify:track:5rF0vS8heSwpbTiPkjBbUQ"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T21:57:50.952647+02:00",
-      "time": "19:03",
+      "timestamp": "2026-08-02T23:04:31.708340+02:00",
+      "time": "20:11",
+      "artist": "VanNood & OVY",
+      "title": "Sonar",
+      "uri": "spotify:track:7pQEdXtKcqMEY7hXYnXPt3"
+    },
+    {
+      "timestamp": "2026-08-02T23:04:32.615740+02:00",
+      "time": "20:34",
+      "artist": "HI-LO & Oliver Heldens & Temper",
+      "title": "Work That Body (Edit)",
+      "uri": "spotify:track:20NQhs8KmLKBXmPJXB7jn9"
+    },
+    {
+      "timestamp": "2026-08-02T23:04:33.493569+02:00",
+      "time": "20:36",
+      "artist": "Spektre & Juliet Fox",
+      "title": "Spektre & Juliet Fox - Thinking About You",
+      "uri": "spotify:track:12bO6fs3RtcZgC3MSJEhSu"
+    },
+    {
+      "timestamp": "2026-08-02T23:04:34.314994+02:00",
+      "time": "20:51",
+      "artist": "Ben Klock",
+      "title": "Subzero",
+      "uri": "spotify:track:7p6oXzBSPAXXz8Xb8gBPki"
+    },
+    {
+      "timestamp": "2026-08-02T23:04:35.199752+02:00",
+      "time": "20:57",
       "artist": "Enrico Sangiuliano",
-      "title": "Blooming Era",
-      "uri": "spotify:track:0bBNxGsfou7N2n41EmYiE5"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:51.610964+02:00",
-      "time": "19:17",
-      "artist": "BEAUZ & Kevu",
-      "title": "Ocho (Beauz & Kevu Vip) [Radio Edit]",
-      "uri": "spotify:track:1C6qHaeF0l9RHAgAztu61C"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:52.712628+02:00",
-      "time": "19:30",
-      "artist": "Space 92",
-      "title": "Offbeat (Edit)",
-      "uri": "spotify:track:4rGkLTgvTSnxAPy2wv3YRW"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:53.521634+02:00",
-      "time": "19:39",
-      "artist": "Pan-Pot",
-      "title": "Funke",
-      "uri": "spotify:track:6sv1q2utRCPcocPvpdb9pC"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:54.192776+02:00",
-      "time": "19:48",
-      "artist": "Key4050 & John O'Callaghan & Bryan Kearney",
-      "title": "Feel Less",
-      "uri": "spotify:track:2ZwNtDDMxoOXMsQWv7ycfF"
+      "title": "Hidden T",
+      "uri": "spotify:track:5rF0vS8heSwpbTiPkjBbUQ"
     }
   ],
   "skipped_tracks": [],

@@ -1,219 +1,149 @@
 {
-  "timestamp": "2026-08-02T21:57:20.944248+02:00",
+  "timestamp": "2026-08-02T23:04:04.616848+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T21:57:10.998727+02:00",
-      "artist": "Capricorn",
-      "title": "20Hz",
+      "timestamp": "2026-08-02T23:03:57.623411+02:00",
+      "artist": "Timbaland & Nelly Furtado & Justin timberlake",
+      "title": "Give It To Me",
       "result": "primary_match",
-      "uri": "spotify:track:1ndmrtMTVTFLRYb0RPo36k"
+      "uri": "spotify:track:0wbDgMuAoy7O7pL3a69uZx"
     },
     {
-      "timestamp": "2026-08-02T21:57:11.713613+02:00",
-      "artist": "2 Fabiola",
-      "title": "She's After My Piano",
+      "timestamp": "2026-08-02T23:03:58.242749+02:00",
+      "artist": "Pitbull & Ne-Yo & Nayer & Afrojack",
+      "title": "Give Me Everything",
       "result": "primary_match",
-      "uri": "spotify:track:6wWQRiRvMmtNgWBNcOZik0"
+      "uri": "spotify:track:4QNpBfC0zvjKqPJcyqBy9W"
     },
     {
-      "timestamp": "2026-08-02T21:57:12.422551+02:00",
-      "artist": "Gregor Salto & Kaoma",
-      "title": "Lambada 3000",
+      "timestamp": "2026-08-02T23:03:58.931210+02:00",
+      "artist": "Armand Van Helden & Duane Harden",
+      "title": "You Don't Know Me",
       "result": "primary_match",
-      "uri": "spotify:track:6dysoEf9Y45WzK3AP56Kkg"
+      "uri": "spotify:track:7BpyfQEmvi0sUmOq29plEE"
     },
     {
-      "timestamp": "2026-08-02T21:57:13.023893+02:00",
-      "artist": "Mousse T. & Hot 'n' Juicy",
-      "title": "Horny '98",
+      "timestamp": "2026-08-02T23:03:59.518138+02:00",
+      "artist": "The Chainsmokers",
+      "title": "Paris",
       "result": "primary_match",
-      "uri": "spotify:track:3FNgEedEvHvkqvdklT9hKz"
+      "uri": "spotify:track:72jbDTw1piOOj770jWNeaG"
     },
     {
-      "timestamp": "2026-08-02T21:57:13.684124+02:00",
-      "artist": "Alan Walker",
-      "title": "Diamond Heart (Syn Cole Remix)",
+      "timestamp": "2026-08-02T23:04:00.244952+02:00",
+      "artist": "Marshmello & Farruko",
+      "title": "Esta Vida",
       "result": "primary_match",
-      "uri": "spotify:track:3EV46WLD97uco1MAiTLsNu"
+      "uri": "spotify:track:5OSGdSxtulzlzdPdK2MQJC"
     },
     {
-      "timestamp": "2026-08-02T21:57:14.337917+02:00",
-      "artist": "Martin Solveig",
-      "title": "The Night Out",
-      "result": "primary_match",
-      "uri": "spotify:track:7gFR3k7sHJ7Ba8YG5mXU0F"
+      "timestamp": "2026-08-02T23:04:01.336080+02:00",
+      "artist": "Maurizzio",
+      "title": "New Emotion (Here Comes The Rain Again)",
+      "result": "fallback_match",
+      "uri": "spotify:track:78RIER8V6EhrqVPOBi2GYa"
     },
     {
-      "timestamp": "2026-08-02T21:57:15.090523+02:00",
-      "artist": "Fatboy Slim",
-      "title": "Praise You",
+      "timestamp": "2026-08-02T23:04:01.997596+02:00",
+      "artist": "Mau P",
+      "title": "neck",
       "result": "primary_match",
-      "uri": "spotify:track:1FS21kclHQ2vVi3U1ZxETc"
+      "uri": "spotify:track:6KrrcOQiX7NQ4h038wKTUy"
     },
     {
-      "timestamp": "2026-08-02T21:57:15.678651+02:00",
-      "artist": "Axwell & Ingrosso",
-      "title": "Sun Is Shining",
+      "timestamp": "2026-08-02T23:04:02.718650+02:00",
+      "artist": "Flo rida",
+      "title": "Good Feeling",
       "result": "primary_match",
-      "uri": "spotify:track:4b2tcjrG1qUkSdsqEFP2dB"
+      "uri": "spotify:track:2LEF1A8DOZ9wRYikWgVlZ8"
     },
     {
-      "timestamp": "2026-08-02T21:57:16.275825+02:00",
-      "artist": "Craig David",
-      "title": "Insomnia",
+      "timestamp": "2026-08-02T23:04:03.436415+02:00",
+      "artist": "The Chemical Brothers",
+      "title": "Galvanize",
       "result": "primary_match",
-      "uri": "spotify:track:6YUUQapDEqBF1yP3iHlsut"
+      "uri": "spotify:track:4bz7uB4edifWKJXSDxwHcs"
     },
     {
-      "timestamp": "2026-08-02T21:57:16.891763+02:00",
-      "artist": "Anyma & Ellie Goulding",
-      "title": "Hypnotized",
+      "timestamp": "2026-08-02T23:04:04.177009+02:00",
+      "artist": "James Hype & Kim Petras",
+      "title": "Drums",
       "result": "primary_match",
-      "uri": "spotify:track:6mAIXsvt8eEIKSskw3YPth"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:17.687513+02:00",
-      "artist": "Kygo & Khalid & Gryffin",
-      "title": "Save My Love",
-      "result": "primary_match",
-      "uri": "spotify:track:5ObyGDxNWH0Uuuk3NvC5r8"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:18.346328+02:00",
-      "artist": "Riton",
-      "title": "Rinse & Repeat",
-      "result": "primary_match",
-      "uri": "spotify:track:6lo7WipynUbiHfmmcpn3Qa"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:19.259477+02:00",
-      "artist": "Tiësto",
-      "title": "Traffic",
-      "result": "primary_match",
-      "uri": "spotify:track:2LzEuRdNWNiHdGI1m5ALc5"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:19.971713+02:00",
-      "artist": "Black Eyed Peas",
-      "title": "Boom Boom Pow",
-      "result": "primary_match",
-      "uri": "spotify:track:3oDFtOhcN08qeDPAK6MEQG"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:20.614532+02:00",
-      "artist": "Lost Frequencies & The Temper Trap",
-      "title": "Sweet Disposition (A Moment A Love)",
-      "result": "primary_match",
-      "uri": "spotify:track:0D57lQnn110jGaup4NguSI"
+      "uri": "spotify:track:4AFlChQQJbB1MOCgOiiyYc"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T21:57:11.251422+02:00",
-      "time": "18:36",
-      "artist": "Capricorn",
-      "title": "20Hz",
-      "uri": "spotify:track:1ndmrtMTVTFLRYb0RPo36k"
+      "timestamp": "2026-08-02T23:03:57.806774+02:00",
+      "time": "19:57",
+      "artist": "Timbaland & Nelly Furtado & Justin timberlake",
+      "title": "Give It To Me",
+      "uri": "spotify:track:0wbDgMuAoy7O7pL3a69uZx"
     },
     {
-      "timestamp": "2026-08-02T21:57:12.019443+02:00",
-      "time": "18:40",
-      "artist": "2 Fabiola",
-      "title": "She's After My Piano",
-      "uri": "spotify:track:6wWQRiRvMmtNgWBNcOZik0"
+      "timestamp": "2026-08-02T23:03:58.476904+02:00",
+      "time": "20:03",
+      "artist": "Pitbull & Ne-Yo & Nayer & Afrojack",
+      "title": "Give Me Everything",
+      "uri": "spotify:track:4QNpBfC0zvjKqPJcyqBy9W"
     },
     {
-      "timestamp": "2026-08-02T21:57:12.615770+02:00",
-      "time": "18:43",
-      "artist": "Gregor Salto & Kaoma",
-      "title": "Lambada 3000",
-      "uri": "spotify:track:6dysoEf9Y45WzK3AP56Kkg"
+      "timestamp": "2026-08-02T23:03:59.117159+02:00",
+      "time": "20:13",
+      "artist": "Armand Van Helden & Duane Harden",
+      "title": "You Don't Know Me",
+      "uri": "spotify:track:7BpyfQEmvi0sUmOq29plEE"
     },
     {
-      "timestamp": "2026-08-02T21:57:13.290358+02:00",
-      "time": "18:46",
-      "artist": "Mousse T. & Hot 'n' Juicy",
-      "title": "Horny '98",
-      "uri": "spotify:track:3FNgEedEvHvkqvdklT9hKz"
+      "timestamp": "2026-08-02T23:03:59.724611+02:00",
+      "time": "20:23",
+      "artist": "The Chainsmokers",
+      "title": "Paris",
+      "uri": "spotify:track:72jbDTw1piOOj770jWNeaG"
     },
     {
-      "timestamp": "2026-08-02T21:57:13.876413+02:00",
-      "time": "18:49",
-      "artist": "Alan Walker",
-      "title": "Diamond Heart (Syn Cole Remix)",
-      "uri": "spotify:track:3EV46WLD97uco1MAiTLsNu"
+      "timestamp": "2026-08-02T23:04:00.434496+02:00",
+      "time": "20:30",
+      "artist": "Marshmello & Farruko",
+      "title": "Esta Vida",
+      "uri": "spotify:track:5OSGdSxtulzlzdPdK2MQJC"
     },
     {
-      "timestamp": "2026-08-02T21:57:14.637474+02:00",
-      "time": "18:53",
-      "artist": "Martin Solveig",
-      "title": "The Night Out",
-      "uri": "spotify:track:7gFR3k7sHJ7Ba8YG5mXU0F"
+      "timestamp": "2026-08-02T23:04:01.517966+02:00",
+      "time": "20:33",
+      "artist": "Maurizzio",
+      "title": "New Emotion (Here Comes The Rain Again)",
+      "uri": "spotify:track:78RIER8V6EhrqVPOBi2GYa"
     },
     {
-      "timestamp": "2026-08-02T21:57:15.303599+02:00",
-      "time": "18:57",
-      "artist": "Fatboy Slim",
-      "title": "Praise You",
-      "uri": "spotify:track:1FS21kclHQ2vVi3U1ZxETc"
+      "timestamp": "2026-08-02T23:04:02.290667+02:00",
+      "time": "20:37",
+      "artist": "Mau P",
+      "title": "neck",
+      "uri": "spotify:track:6KrrcOQiX7NQ4h038wKTUy"
     },
     {
-      "timestamp": "2026-08-02T21:57:15.871161+02:00",
-      "time": "19:07",
-      "artist": "Axwell & Ingrosso",
-      "title": "Sun Is Shining",
-      "uri": "spotify:track:4b2tcjrG1qUkSdsqEFP2dB"
+      "timestamp": "2026-08-02T23:04:02.944737+02:00",
+      "time": "20:44",
+      "artist": "Flo rida",
+      "title": "Good Feeling",
+      "uri": "spotify:track:2LEF1A8DOZ9wRYikWgVlZ8"
     },
     {
-      "timestamp": "2026-08-02T21:57:16.470366+02:00",
-      "time": "19:17",
-      "artist": "Craig David",
-      "title": "Insomnia",
-      "uri": "spotify:track:6YUUQapDEqBF1yP3iHlsut"
+      "timestamp": "2026-08-02T23:04:03.637315+02:00",
+      "time": "20:54",
+      "artist": "The Chemical Brothers",
+      "title": "Galvanize",
+      "uri": "spotify:track:4bz7uB4edifWKJXSDxwHcs"
     },
     {
-      "timestamp": "2026-08-02T21:57:17.205847+02:00",
-      "time": "19:21",
-      "artist": "Anyma & Ellie Goulding",
-      "title": "Hypnotized",
-      "uri": "spotify:track:6mAIXsvt8eEIKSskw3YPth"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:17.912940+02:00",
-      "time": "19:24",
-      "artist": "Kygo & Khalid & Gryffin",
-      "title": "Save My Love",
-      "uri": "spotify:track:5ObyGDxNWH0Uuuk3NvC5r8"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:18.609494+02:00",
-      "time": "19:27",
-      "artist": "Riton",
-      "title": "Rinse & Repeat",
-      "uri": "spotify:track:6lo7WipynUbiHfmmcpn3Qa"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:19.551139+02:00",
-      "time": "19:37",
-      "artist": "Tiësto",
-      "title": "Traffic",
-      "uri": "spotify:track:2LzEuRdNWNiHdGI1m5ALc5"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:20.224532+02:00",
-      "time": "19:46",
-      "artist": "Black Eyed Peas",
-      "title": "Boom Boom Pow",
-      "uri": "spotify:track:3oDFtOhcN08qeDPAK6MEQG"
-    },
-    {
-      "timestamp": "2026-08-02T21:57:20.843358+02:00",
-      "time": "19:49",
-      "artist": "Lost Frequencies & The Temper Trap",
-      "title": "Sweet Disposition (A Moment A Love)",
-      "uri": "spotify:track:0D57lQnn110jGaup4NguSI"
+      "timestamp": "2026-08-02T23:04:04.515297+02:00",
+      "time": "20:57",
+      "artist": "James Hype & Kim Petras",
+      "title": "Drums",
+      "uri": "spotify:track:4AFlChQQJbB1MOCgOiiyYc"
     }
   ],
   "skipped_tracks": [],
