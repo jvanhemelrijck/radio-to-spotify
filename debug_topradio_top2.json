@@ -1,135 +1,191 @@
 {
-  "timestamp": "2026-08-03T00:12:17.413527+02:00",
+  "timestamp": "2026-08-03T01:15:28.798686+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-03T00:12:11.157649+02:00",
-      "artist": "Chase & Status",
-      "title": "Liquor & Cigarettes",
+      "timestamp": "2026-08-03T01:15:20.150811+02:00",
+      "artist": "Eelke Kleijn",
+      "title": "Transmission (Joris Voorn Remix)",
       "result": "primary_match",
-      "uri": "spotify:track:5etN0BsaiQlp0D6ltU4BX7"
+      "uri": "spotify:track:6ziqWx82jgkQYhyIALoraH"
     },
     {
-      "timestamp": "2026-08-03T00:12:11.815162+02:00",
-      "artist": "Kolsch",
-      "title": "Loreley",
+      "timestamp": "2026-08-03T01:15:20.844776+02:00",
+      "artist": "Nadia Ali",
+      "title": "Rapture (Avicii New Generation Mix)",
       "result": "primary_match",
-      "uri": "spotify:track:5plDcIUqvmCsbc1rvJRfk1"
+      "uri": "spotify:track:2bcYHFk3XWcPnDXYY3tdJX"
     },
     {
-      "timestamp": "2026-08-03T00:12:12.409440+02:00",
-      "artist": "Purple Disco Machine",
-      "title": "Dished (Male Stripper)",
+      "timestamp": "2026-08-03T01:15:21.567332+02:00",
+      "artist": "Teddy Pendergrass",
+      "title": "Life Is A Song Worth Singing (Jamie Jones Remix)",
       "result": "primary_match",
-      "uri": "spotify:track:09k2AILtAhprlB7VZmw5n3"
+      "uri": "spotify:track:3MN8hmy8vFs0GcZhVxWLlh"
     },
     {
-      "timestamp": "2026-08-03T00:12:13.134413+02:00",
-      "artist": "MGMT",
-      "title": "Kids",
+      "timestamp": "2026-08-03T01:15:22.155276+02:00",
+      "artist": "NOVAH",
+      "title": "ACID",
       "result": "primary_match",
-      "uri": "spotify:track:1jJci4qxiYcOHhQR247rEU"
+      "uri": "spotify:track:0iI3QPTdmMzXf7dMApinMG"
     },
     {
-      "timestamp": "2026-08-03T00:12:13.742390+02:00",
-      "artist": "M83",
-      "title": "Midnight City (Eric Prydz Remix)",
+      "timestamp": "2026-08-03T01:15:22.866770+02:00",
+      "artist": "Lovebirds & Stee Downes",
+      "title": "Want You In My Soul",
       "result": "primary_match",
-      "uri": "spotify:track:0FoSiffuAmaJ3VyPaebY6I"
+      "uri": "spotify:track:125ABiFu87TxipoWAMK8LR"
     },
     {
-      "timestamp": "2026-08-03T00:12:14.887646+02:00",
-      "artist": "Massh & Adam Port & Keinemusik",
-      "title": "All I Got (feat. NINAE)",
-      "result": "fallback_match",
-      "uri": "spotify:track:2LMK2xLfWLKbfjZgtBWByM"
-    },
-    {
-      "timestamp": "2026-08-03T00:12:15.621486+02:00",
-      "artist": "Paul Kalkbrenner",
-      "title": "Cloud Rider",
+      "timestamp": "2026-08-03T01:15:23.550868+02:00",
+      "artist": "Peggy Gou & Ayra Starr",
+      "title": "Wo,man",
       "result": "primary_match",
-      "uri": "spotify:track:42iMXyOvLeD2vKu7ZlREVh"
+      "uri": "spotify:track:1SF8DK4wmqKcxehSfheLPS"
     },
     {
-      "timestamp": "2026-08-03T00:12:16.261506+02:00",
-      "artist": "Afrojack & Gil Glaze",
-      "title": "Allein",
+      "timestamp": "2026-08-03T01:15:24.241304+02:00",
+      "artist": "99 Souls & Destiny's Child & Brandy",
+      "title": "The Girl Is Mine",
       "result": "primary_match",
-      "uri": "spotify:track:4B1qnuNGtFSwuCUg7U7FCI"
+      "uri": "spotify:track:1zbTIdIbLYlXjtOqlHALh4"
     },
     {
-      "timestamp": "2026-08-03T00:12:17.123833+02:00",
-      "artist": "Swedish House Mafia & Lykke Li",
-      "title": "Happiness Is So Sad (TOPtune Of The Week)",
-      "result": "fallback_match",
-      "uri": "spotify:track:5Vz9XUiw2emOIRLobTMEkD"
+      "timestamp": "2026-08-03T01:15:24.933206+02:00",
+      "artist": "Joel Corry",
+      "title": "Liquor Store",
+      "result": "primary_match",
+      "uri": "spotify:track:6enadQqKDljEVtdAfWga7p"
+    },
+    {
+      "timestamp": "2026-08-03T01:15:25.576138+02:00",
+      "artist": "James Mac & Vall",
+      "title": "Try Again",
+      "result": "primary_match",
+      "uri": "spotify:track:4VdTPiVynDPgumUwyq72Yj"
+    },
+    {
+      "timestamp": "2026-08-03T01:15:26.315917+02:00",
+      "artist": "Tensnake",
+      "title": "Coma Cat",
+      "result": "primary_match",
+      "uri": "spotify:track:32Vuh7h0riEOWW4bNDiJVJ"
+    },
+    {
+      "timestamp": "2026-08-03T01:15:27.031430+02:00",
+      "artist": "Sandy Rivera & Haze",
+      "title": "Freak",
+      "result": "primary_match",
+      "uri": "spotify:track:78508piVujEk5urqvC2Ehh"
+    },
+    {
+      "timestamp": "2026-08-03T01:15:27.713536+02:00",
+      "artist": "Alesso & John Newman",
+      "title": "Call Your Name (Andromedik Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:2ZKB2c2R5pWjRJoRbpL0mR"
+    },
+    {
+      "timestamp": "2026-08-03T01:15:28.475992+02:00",
+      "artist": "Gus Gus",
+      "title": "Need In Me",
+      "result": "primary_match",
+      "uri": "spotify:track:6Lp8inLxU5EHwJPoBxttFd"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-03T00:12:11.361130+02:00",
-      "time": "21:11",
-      "artist": "Chase & Status",
-      "title": "Liquor & Cigarettes",
-      "uri": "spotify:track:5etN0BsaiQlp0D6ltU4BX7"
+      "timestamp": "2026-08-03T01:15:20.380027+02:00",
+      "time": "22:13",
+      "artist": "Eelke Kleijn",
+      "title": "Transmission (Joris Voorn Remix)",
+      "uri": "spotify:track:6ziqWx82jgkQYhyIALoraH"
     },
     {
-      "timestamp": "2026-08-03T00:12:12.031577+02:00",
-      "time": "21:17",
-      "artist": "Kolsch",
-      "title": "Loreley",
-      "uri": "spotify:track:5plDcIUqvmCsbc1rvJRfk1"
+      "timestamp": "2026-08-03T01:15:21.085442+02:00",
+      "time": "22:16",
+      "artist": "Nadia Ali",
+      "title": "Rapture (Avicii New Generation Mix)",
+      "uri": "spotify:track:2bcYHFk3XWcPnDXYY3tdJX"
     },
     {
-      "timestamp": "2026-08-03T00:12:12.681181+02:00",
-      "time": "21:26",
-      "artist": "Purple Disco Machine",
-      "title": "Dished (Male Stripper)",
-      "uri": "spotify:track:09k2AILtAhprlB7VZmw5n3"
+      "timestamp": "2026-08-03T01:15:21.776139+02:00",
+      "time": "22:23",
+      "artist": "Teddy Pendergrass",
+      "title": "Life Is A Song Worth Singing (Jamie Jones Remix)",
+      "uri": "spotify:track:3MN8hmy8vFs0GcZhVxWLlh"
     },
     {
-      "timestamp": "2026-08-03T00:12:13.324058+02:00",
-      "time": "21:36",
-      "artist": "MGMT",
-      "title": "Kids",
-      "uri": "spotify:track:1jJci4qxiYcOHhQR247rEU"
+      "timestamp": "2026-08-03T01:15:22.459022+02:00",
+      "time": "22:26",
+      "artist": "NOVAH",
+      "title": "ACID",
+      "uri": "spotify:track:0iI3QPTdmMzXf7dMApinMG"
     },
     {
-      "timestamp": "2026-08-03T00:12:14.162265+02:00",
-      "time": "21:42",
-      "artist": "M83",
-      "title": "Midnight City (Eric Prydz Remix)",
-      "uri": "spotify:track:0FoSiffuAmaJ3VyPaebY6I"
+      "timestamp": "2026-08-03T01:15:23.086369+02:00",
+      "time": "22:30",
+      "artist": "Lovebirds & Stee Downes",
+      "title": "Want You In My Soul",
+      "uri": "spotify:track:125ABiFu87TxipoWAMK8LR"
     },
     {
-      "timestamp": "2026-08-03T00:12:15.139749+02:00",
-      "time": "21:52",
-      "artist": "Massh & Adam Port & Keinemusik",
-      "title": "All I Got (feat. NINAE)",
-      "uri": "spotify:track:2LMK2xLfWLKbfjZgtBWByM"
+      "timestamp": "2026-08-03T01:15:23.829138+02:00",
+      "time": "22:33",
+      "artist": "Peggy Gou & Ayra Starr",
+      "title": "Wo,man",
+      "uri": "spotify:track:1SF8DK4wmqKcxehSfheLPS"
     },
     {
-      "timestamp": "2026-08-03T00:12:15.803563+02:00",
-      "time": "21:57",
-      "artist": "Paul Kalkbrenner",
-      "title": "Cloud Rider",
-      "uri": "spotify:track:42iMXyOvLeD2vKu7ZlREVh"
+      "timestamp": "2026-08-03T01:15:24.435379+02:00",
+      "time": "22:36",
+      "artist": "99 Souls & Destiny's Child & Brandy",
+      "title": "The Girl Is Mine",
+      "uri": "spotify:track:1zbTIdIbLYlXjtOqlHALh4"
     },
     {
-      "timestamp": "2026-08-03T00:12:16.452242+02:00",
-      "time": "22:06",
-      "artist": "Afrojack & Gil Glaze",
-      "title": "Allein",
-      "uri": "spotify:track:4B1qnuNGtFSwuCUg7U7FCI"
+      "timestamp": "2026-08-03T01:15:25.174883+02:00",
+      "time": "22:39",
+      "artist": "Joel Corry",
+      "title": "Liquor Store",
+      "uri": "spotify:track:6enadQqKDljEVtdAfWga7p"
     },
     {
-      "timestamp": "2026-08-03T00:12:17.312233+02:00",
-      "time": "22:09",
-      "artist": "Swedish House Mafia & Lykke Li",
-      "title": "Happiness Is So Sad (TOPtune Of The Week)",
-      "uri": "spotify:track:5Vz9XUiw2emOIRLobTMEkD"
+      "timestamp": "2026-08-03T01:15:25.890363+02:00",
+      "time": "22:46",
+      "artist": "James Mac & Vall",
+      "title": "Try Again",
+      "uri": "spotify:track:4VdTPiVynDPgumUwyq72Yj"
+    },
+    {
+      "timestamp": "2026-08-03T01:15:26.604489+02:00",
+      "time": "22:52",
+      "artist": "Tensnake",
+      "title": "Coma Cat",
+      "uri": "spotify:track:32Vuh7h0riEOWW4bNDiJVJ"
+    },
+    {
+      "timestamp": "2026-08-03T01:15:27.236620+02:00",
+      "time": "22:57",
+      "artist": "Sandy Rivera & Haze",
+      "title": "Freak",
+      "uri": "spotify:track:78508piVujEk5urqvC2Ehh"
+    },
+    {
+      "timestamp": "2026-08-03T01:15:27.968667+02:00",
+      "time": "23:09",
+      "artist": "Alesso & John Newman",
+      "title": "Call Your Name (Andromedik Remix)",
+      "uri": "spotify:track:2ZKB2c2R5pWjRJoRbpL0mR"
+    },
+    {
+      "timestamp": "2026-08-03T01:15:28.697591+02:00",
+      "time": "23:12",
+      "artist": "Gus Gus",
+      "title": "Need In Me",
+      "uri": "spotify:track:6Lp8inLxU5EHwJPoBxttFd"
     }
   ],
   "skipped_tracks": [],

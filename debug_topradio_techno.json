@@ -1,95 +1,52 @@
 {
-  "timestamp": "2026-08-03T00:12:41.012273+02:00",
+  "timestamp": "2026-08-03T01:15:49.417076+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-03T00:12:37.295525+02:00",
+      "timestamp": "2026-08-03T01:15:47.247984+02:00",
+      "artist": "UMEK",
+      "title": "Vibrancy EP (Vibrancy (Original Mix))",
+      "result": "fallback_match",
+      "uri": "spotify:track:1ElZrz3Mik5PypTlCUkpSZ"
+    },
+    {
+      "timestamp": "2026-08-03T01:15:48.396100+02:00",
       "artist": "Charlotte de Witte",
-      "title": "Time",
-      "result": "primary_match",
-      "uri": "spotify:track:3tOeG7NdcGimVmX2UZKjm1"
+      "title": "Rave On Time (Original Mix)",
+      "result": "fallback_match",
+      "uri": "spotify:track:6R84ZlQF7gGkPB6o3GLZXB"
     },
     {
-      "timestamp": "2026-08-03T00:12:37.914509+02:00",
-      "artist": "Balthazar & JackRock",
-      "title": "Synchronize Your Love",
-      "result": "primary_match",
-      "uri": "spotify:track:30zuTmjdAFAeZJkYAbdLSy"
-    },
-    {
-      "timestamp": "2026-08-03T00:12:38.592388+02:00",
-      "artist": "Space 92",
-      "title": "Phobos",
-      "result": "primary_match",
-      "uri": "spotify:track:5weOq4YmiAgStu1cmSZQuB"
-    },
-    {
-      "timestamp": "2026-08-03T00:12:39.246414+02:00",
-      "artist": "Nostrum",
-      "title": "Blow Back (Remastered)",
-      "result": "primary_match",
-      "uri": "spotify:track:0TrUX8Y5y7Cj8jzBGn9GW3"
-    },
-    {
-      "timestamp": "2026-08-03T00:12:40.132816+02:00",
-      "artist": "VE/RA",
-      "title": "Hypnotized",
-      "result": "primary_match",
-      "uri": "spotify:track:0kXMokAZDS4sJNffwVz6FA"
-    },
-    {
-      "timestamp": "2026-08-03T00:12:40.730018+02:00",
-      "artist": "Maceo Plex",
-      "title": "Conjure Dreams",
-      "result": "primary_match",
-      "uri": "spotify:track:3B82rCeX1aIZGC19Hf85fh"
+      "timestamp": "2026-08-03T01:15:49.315205+02:00",
+      "artist": "Moguai & Kai Tracid",
+      "title": "Dt64 (Original Mix)",
+      "result": "no_match"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-03T00:12:37.531451+02:00",
-      "time": "21:05",
+      "timestamp": "2026-08-03T01:15:47.502819+02:00",
+      "time": "22:40",
+      "artist": "UMEK",
+      "title": "Vibrancy EP (Vibrancy (Original Mix))",
+      "uri": "spotify:track:1ElZrz3Mik5PypTlCUkpSZ"
+    },
+    {
+      "timestamp": "2026-08-03T01:15:48.604920+02:00",
+      "time": "23:04",
       "artist": "Charlotte de Witte",
-      "title": "Time",
-      "uri": "spotify:track:3tOeG7NdcGimVmX2UZKjm1"
-    },
-    {
-      "timestamp": "2026-08-03T00:12:38.133701+02:00",
-      "time": "21:15",
-      "artist": "Balthazar & JackRock",
-      "title": "Synchronize Your Love",
-      "uri": "spotify:track:30zuTmjdAFAeZJkYAbdLSy"
-    },
-    {
-      "timestamp": "2026-08-03T00:12:38.849991+02:00",
-      "time": "21:21",
-      "artist": "Space 92",
-      "title": "Phobos",
-      "uri": "spotify:track:5weOq4YmiAgStu1cmSZQuB"
-    },
-    {
-      "timestamp": "2026-08-03T00:12:39.439165+02:00",
-      "time": "21:34",
-      "artist": "Nostrum",
-      "title": "Blow Back (Remastered)",
-      "uri": "spotify:track:0TrUX8Y5y7Cj8jzBGn9GW3"
-    },
-    {
-      "timestamp": "2026-08-03T00:12:40.382272+02:00",
-      "time": "21:51",
-      "artist": "VE/RA",
-      "title": "Hypnotized",
-      "uri": "spotify:track:0kXMokAZDS4sJNffwVz6FA"
-    },
-    {
-      "timestamp": "2026-08-03T00:12:40.911048+02:00",
-      "time": "21:57",
-      "artist": "Maceo Plex",
-      "title": "Conjure Dreams",
-      "uri": "spotify:track:3B82rCeX1aIZGC19Hf85fh"
+      "title": "Rave On Time (Original Mix)",
+      "uri": "spotify:track:6R84ZlQF7gGkPB6o3GLZXB"
     }
   ],
-  "skipped_tracks": [],
+  "skipped_tracks": [
+    {
+      "timestamp": "2026-08-03T01:15:49.315886+02:00",
+      "artist": "Moguai & Kai Tracid",
+      "title": "Dt64 (Original Mix)",
+      "reason": "spotify_not_found"
+    }
+  ],
   "errors": []
 }

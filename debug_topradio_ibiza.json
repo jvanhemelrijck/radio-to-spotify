@@ -1,51 +1,23 @@
 {
-  "timestamp": "2026-08-03T00:12:21.458978+02:00",
+  "timestamp": "2026-08-03T01:15:30.781522+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-03T00:12:19.783594+02:00",
-      "artist": "CYRIL & Dean Lewis",
-      "title": "Fall At Your Feet",
+      "timestamp": "2026-08-03T01:15:30.433099+02:00",
+      "artist": "C3DRIC & MY PARADE",
+      "title": "Lullaby",
       "result": "primary_match",
-      "uri": "spotify:track:0M0a2E5H8pUmqDHs0A4931"
-    },
-    {
-      "timestamp": "2026-08-03T00:12:20.421412+02:00",
-      "artist": "Karim Naas & Syon",
-      "title": "Temptation",
-      "result": "primary_match",
-      "uri": "spotify:track:2H7DGhi0jujT3PEaqkD2mM"
-    },
-    {
-      "timestamp": "2026-08-03T00:12:21.107240+02:00",
-      "artist": "Andhim & AMÉMÉ & Malou & Avi Snow",
-      "title": "Feel the Love (Hotlap Remix)",
-      "result": "primary_match",
-      "uri": "spotify:track:2bR6kl5tv8SU8Ps0mrH8Wy"
+      "uri": "spotify:track:3dudWvfW6hu6WlBf58M9m2"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-03T00:12:20.003024+02:00",
-      "time": "21:20",
-      "artist": "CYRIL & Dean Lewis",
-      "title": "Fall At Your Feet",
-      "uri": "spotify:track:0M0a2E5H8pUmqDHs0A4931"
-    },
-    {
-      "timestamp": "2026-08-03T00:12:20.705297+02:00",
-      "time": "21:38",
-      "artist": "Karim Naas & Syon",
-      "title": "Temptation",
-      "uri": "spotify:track:2H7DGhi0jujT3PEaqkD2mM"
-    },
-    {
-      "timestamp": "2026-08-03T00:12:21.358021+02:00",
-      "time": "21:56",
-      "artist": "Andhim & AMÉMÉ & Malou & Avi Snow",
-      "title": "Feel the Love (Hotlap Remix)",
-      "uri": "spotify:track:2bR6kl5tv8SU8Ps0mrH8Wy"
+      "timestamp": "2026-08-03T01:15:30.680618+02:00",
+      "time": "22:42",
+      "artist": "C3DRIC & MY PARADE",
+      "title": "Lullaby",
+      "uri": "spotify:track:3dudWvfW6hu6WlBf58M9m2"
     }
   ],
   "skipped_tracks": [],
