@@ -1,158 +1,82 @@
 {
-  "timestamp": "2026-08-02T19:27:59.475374+02:00",
+  "timestamp": "2026-08-02T20:33:52.784440+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-08-02T19:27:56.289170+02:00",
-      "artist": "Freya Skye",
-      "title": "Silent Treatment",
-      "time": "18:30"
+      "timestamp": "2026-08-02T20:33:52.783032+02:00",
+      "artist": "Milk Inc.",
+      "title": "Medicine",
+      "time": "19:43"
     },
     {
-      "timestamp": "2026-08-02T19:27:56.289262+02:00",
-      "artist": "Marshmello & Kelsea Ballerini",
-      "title": "Another Drink",
-      "time": "18:29"
+      "timestamp": "2026-08-02T20:33:52.783209+02:00",
+      "artist": "Bruno Mars",
+      "title": "On My Soul",
+      "time": "19:52"
     },
     {
-      "timestamp": "2026-08-02T19:27:56.289268+02:00",
-      "artist": "K3",
-      "title": "De Zomer Van Oya Lélé",
-      "time": "18:35"
+      "timestamp": "2026-08-02T20:33:52.783216+02:00",
+      "artist": "Kris Kross Amsterdam, Luísa Sonza & Willy William",
+      "title": "My Oh My",
+      "time": "19:55"
     },
     {
-      "timestamp": "2026-08-02T19:27:56.289273+02:00",
-      "artist": "Olivia Dean",
-      "title": "Man I Need",
-      "time": "18:38"
+      "timestamp": "2026-08-02T20:33:52.783218+02:00",
+      "artist": "Peggy Gou",
+      "title": "(it Goes Like) Nanana",
+      "time": "19:59"
     },
     {
-      "timestamp": "2026-08-02T19:27:56.289276+02:00",
-      "artist": "Niels Destadsbader",
-      "title": "Vuur En Vlam",
-      "time": "18:42"
+      "timestamp": "2026-08-02T20:33:52.783221+02:00",
+      "artist": "Topic & Becky G",
+      "title": "Sorry Papi",
+      "time": "20:03"
     },
     {
-      "timestamp": "2026-08-02T19:27:56.289280+02:00",
-      "artist": "Hugel & Solto",
-      "title": "Jamaican (bam Bam)",
-      "time": "18:45"
+      "timestamp": "2026-08-02T20:33:52.783224+02:00",
+      "artist": "Bebe Rexha & Faithless",
+      "title": "New Religion",
+      "time": "20:06"
     },
     {
-      "timestamp": "2026-08-02T19:27:56.289284+02:00",
-      "artist": "Antoon",
-      "title": "De Enige",
-      "time": "18:49"
+      "timestamp": "2026-08-02T20:33:52.783226+02:00",
+      "artist": "Dj Licious X Milow",
+      "title": "Forever Young",
+      "time": "20:09"
     },
     {
-      "timestamp": "2026-08-02T19:27:56.289287+02:00",
-      "artist": "Kygo Feat. Khalid & Gryffin",
-      "title": "Save My Love",
-      "time": "18:51"
+      "timestamp": "2026-08-02T20:33:52.783229+02:00",
+      "artist": "Berre",
+      "title": "Yesterday, Today, Tomorrow",
+      "time": "20:12"
     },
     {
-      "timestamp": "2026-08-02T19:27:56.289291+02:00",
-      "artist": "Kamrad",
-      "title": "Be Mine",
-      "time": "18:56"
+      "timestamp": "2026-08-02T20:33:52.783231+02:00",
+      "artist": "Taylor Swift",
+      "title": "I Knew It, I Knew You",
+      "time": "20:14"
     },
     {
-      "timestamp": "2026-08-02T19:27:56.289295+02:00",
-      "artist": "Shakira",
-      "title": "Zoo",
-      "time": "19:03"
+      "timestamp": "2026-08-02T20:33:52.783234+02:00",
+      "artist": "Metejoor",
+      "title": "Nooduitgang",
+      "time": "20:18"
     },
     {
-      "timestamp": "2026-08-02T19:27:56.289298+02:00",
-      "artist": "Camille",
-      "title": "Nu Dat Je Weg Bent",
-      "time": "19:06"
+      "timestamp": "2026-08-02T20:33:52.783236+02:00",
+      "artist": "Jelly Roll",
+      "title": "I'm Good",
+      "time": "20:21"
     },
     {
-      "timestamp": "2026-08-02T19:27:56.289301+02:00",
-      "artist": "Lost Frequencies",
-      "title": "Live It All",
-      "time": "19:09"
-    },
-    {
-      "timestamp": "2026-08-02T19:27:56.289304+02:00",
-      "artist": "Tomas Grey",
-      "title": "Rumors",
-      "time": "19:12"
-    },
-    {
-      "timestamp": "2026-08-02T19:27:56.289308+02:00",
-      "artist": "Myles Smith & Niall Horan",
-      "title": "Drive Safe",
-      "time": "19:14"
-    },
-    {
-      "timestamp": "2026-08-02T19:27:56.289312+02:00",
-      "artist": "Judith",
-      "title": "I'd Love To Be In Love",
-      "time": "19:18"
+      "timestamp": "2026-08-02T20:33:52.783238+02:00",
+      "artist": "Jonas Blue & Malive",
+      "title": "Edge Of Desire",
+      "time": "20:24"
     }
   ],
-  "search_attempts": [
-    {
-      "timestamp": "2026-08-02T19:27:56.756428+02:00",
-      "artist": "K3",
-      "title": "De Zomer Van Oya Lélé",
-      "result": "primary_match",
-      "uri": "spotify:track:781CYhpS8TdpVN9Uosyu3e"
-    },
-    {
-      "timestamp": "2026-08-02T19:27:57.443869+02:00",
-      "artist": "Olivia Dean",
-      "title": "Man I Need",
-      "result": "primary_match",
-      "uri": "spotify:track:1qbmS6ep2hbBRaEZFpn7BX"
-    },
-    {
-      "timestamp": "2026-08-02T19:27:58.191824+02:00",
-      "artist": "Niels Destadsbader",
-      "title": "Vuur En Vlam",
-      "result": "primary_match",
-      "uri": "spotify:track:0gwK7orYIiM3y20M7zrNq5"
-    },
-    {
-      "timestamp": "2026-08-02T19:27:58.954421+02:00",
-      "artist": "De Romeo's",
-      "title": "Ik Zag Jou Maar Even",
-      "result": "primary_match",
-      "uri": "spotify:track:2qaE6AKD8Geb9D8cu3basS"
-    }
-  ],
-  "added_tracks": [
-    {
-      "timestamp": "2026-08-02T19:27:57.003236+02:00",
-      "time": "18:35",
-      "artist": "K3",
-      "title": "De Zomer Van Oya Lélé",
-      "uri": "spotify:track:781CYhpS8TdpVN9Uosyu3e"
-    },
-    {
-      "timestamp": "2026-08-02T19:27:57.780681+02:00",
-      "time": "18:38",
-      "artist": "Olivia Dean",
-      "title": "Man I Need",
-      "uri": "spotify:track:1qbmS6ep2hbBRaEZFpn7BX"
-    },
-    {
-      "timestamp": "2026-08-02T19:27:58.427656+02:00",
-      "time": "18:42",
-      "artist": "Niels Destadsbader",
-      "title": "Vuur En Vlam",
-      "uri": "spotify:track:0gwK7orYIiM3y20M7zrNq5"
-    },
-    {
-      "timestamp": "2026-08-02T19:27:59.373433+02:00",
-      "time": "18:16",
-      "artist": "De Romeo's",
-      "title": "Ik Zag Jou Maar Even",
-      "uri": "spotify:track:2qaE6AKD8Geb9D8cu3basS"
-    }
-  ],
+  "search_attempts": [],
+  "added_tracks": [],
   "skipped_tracks": [],
   "errors": []
 }

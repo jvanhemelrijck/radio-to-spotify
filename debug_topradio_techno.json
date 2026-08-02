@@ -1,37 +1,107 @@
 {
-  "timestamp": "2026-08-02T19:28:27.515636+02:00",
+  "timestamp": "2026-08-02T20:34:26.664674+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T19:28:26.460444+02:00",
-      "artist": "Dusty Kid",
-      "title": "Kollera",
+      "timestamp": "2026-08-02T20:34:22.155301+02:00",
+      "artist": "T-78 & Roberto Molinaro",
+      "title": "Bombacid",
       "result": "primary_match",
-      "uri": "spotify:track:0ZrXNuryJ6FYjww6jU6RUm"
+      "uri": "spotify:track:1DdByft8QSr5sf8ZhdxcXE"
     },
     {
-      "timestamp": "2026-08-02T19:28:27.268952+02:00",
-      "artist": "Enrico Sangiuliano & Charlotte de Witte",
-      "title": "Reflection (Edit)",
-      "result": "fallback_match",
-      "uri": "spotify:track:6R84ZlQF7gGkPB6o3GLZXB"
+      "timestamp": "2026-08-02T20:34:22.919201+02:00",
+      "artist": "Spektre",
+      "title": "Gates of Dawn",
+      "result": "primary_match",
+      "uri": "spotify:track:56shAaXCI3eYnv1EbrJoob"
+    },
+    {
+      "timestamp": "2026-08-02T20:34:23.546930+02:00",
+      "artist": "Electric Universe",
+      "title": "Lakshmi",
+      "result": "primary_match",
+      "uri": "spotify:track:5CqKqUCdNFokseAt9KhvDg"
+    },
+    {
+      "timestamp": "2026-08-02T20:34:24.242616+02:00",
+      "artist": "Amelie Lens",
+      "title": "In Silence",
+      "result": "primary_match",
+      "uri": "spotify:track:7sovMMhuknCR0PHianjiEq"
+    },
+    {
+      "timestamp": "2026-08-02T20:34:24.990725+02:00",
+      "artist": "VanNood & Dew & Ashes",
+      "title": "Arrival",
+      "result": "primary_match",
+      "uri": "spotify:track:1DvHR6gbV4sRcjd56VHJZB"
+    },
+    {
+      "timestamp": "2026-08-02T20:34:25.689414+02:00",
+      "artist": "Sam Paganini",
+      "title": "Rave (Adam Beyer & Layton Giordani Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:1xcxd5hIP1hkU3IOebJkuo"
+    },
+    {
+      "timestamp": "2026-08-02T20:34:26.339535+02:00",
+      "artist": "Jan Vervloet & Kurt Verheyen",
+      "title": "Open Your Mind",
+      "result": "primary_match",
+      "uri": "spotify:track:5fBR27C7QIDkqiVRNfOA0w"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T19:28:26.636290+02:00",
-      "time": "17:07",
-      "artist": "Dusty Kid",
-      "title": "Kollera",
-      "uri": "spotify:track:0ZrXNuryJ6FYjww6jU6RUm"
+      "timestamp": "2026-08-02T20:34:22.502888+02:00",
+      "time": "17:31",
+      "artist": "T-78 & Roberto Molinaro",
+      "title": "Bombacid",
+      "uri": "spotify:track:1DdByft8QSr5sf8ZhdxcXE"
     },
     {
-      "timestamp": "2026-08-02T19:28:27.414299+02:00",
-      "time": "17:14",
-      "artist": "Enrico Sangiuliano & Charlotte de Witte",
-      "title": "Reflection (Edit)",
-      "uri": "spotify:track:6R84ZlQF7gGkPB6o3GLZXB"
+      "timestamp": "2026-08-02T20:34:23.174706+02:00",
+      "time": "17:40",
+      "artist": "Spektre",
+      "title": "Gates of Dawn",
+      "uri": "spotify:track:56shAaXCI3eYnv1EbrJoob"
+    },
+    {
+      "timestamp": "2026-08-02T20:34:23.840677+02:00",
+      "time": "17:46",
+      "artist": "Electric Universe",
+      "title": "Lakshmi",
+      "uri": "spotify:track:5CqKqUCdNFokseAt9KhvDg"
+    },
+    {
+      "timestamp": "2026-08-02T20:34:24.536428+02:00",
+      "time": "18:00",
+      "artist": "Amelie Lens",
+      "title": "In Silence",
+      "uri": "spotify:track:7sovMMhuknCR0PHianjiEq"
+    },
+    {
+      "timestamp": "2026-08-02T20:34:25.238457+02:00",
+      "time": "18:06",
+      "artist": "VanNood & Dew & Ashes",
+      "title": "Arrival",
+      "uri": "spotify:track:1DvHR6gbV4sRcjd56VHJZB"
+    },
+    {
+      "timestamp": "2026-08-02T20:34:25.926789+02:00",
+      "time": "18:25",
+      "artist": "Sam Paganini",
+      "title": "Rave (Adam Beyer & Layton Giordani Remix)",
+      "uri": "spotify:track:1xcxd5hIP1hkU3IOebJkuo"
+    },
+    {
+      "timestamp": "2026-08-02T20:34:26.563733+02:00",
+      "time": "18:31",
+      "artist": "Jan Vervloet & Kurt Verheyen",
+      "title": "Open Your Mind",
+      "uri": "spotify:track:5fBR27C7QIDkqiVRNfOA0w"
     }
   ],
   "skipped_tracks": [],

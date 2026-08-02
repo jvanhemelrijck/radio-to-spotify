@@ -1,79 +1,37 @@
 {
-  "timestamp": "2026-08-02T19:28:22.102209+02:00",
+  "timestamp": "2026-08-02T20:34:16.745535+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T19:28:19.151482+02:00",
-      "artist": "Alok & Ella Eyre & Kenny Dope & Never Dull",
-      "title": "Deep Down",
+      "timestamp": "2026-08-02T20:34:15.573217+02:00",
+      "artist": "Lindstrom & Christabelle",
+      "title": "Lovesick",
       "result": "primary_match",
-      "uri": "spotify:track:7MIhUdNJtaOnDmC5nBC1fb"
+      "uri": "spotify:track:4XHXSqd2AbcnhnJh8PPWvA"
     },
     {
-      "timestamp": "2026-08-02T19:28:19.699668+02:00",
-      "artist": "Moblack & Salif Keita & Benja & Franc Fala",
-      "title": "Yamore",
+      "timestamp": "2026-08-02T20:34:16.360212+02:00",
+      "artist": "Gavin Moss & RUSSI",
+      "title": "Wicked Game",
       "result": "primary_match",
-      "uri": "spotify:track:480j122Gpi252OIfy4SNzm"
-    },
-    {
-      "timestamp": "2026-08-02T19:28:20.578110+02:00",
-      "artist": "Alon",
-      "title": "Make Me Feel",
-      "result": "primary_match",
-      "uri": "spotify:track:2ogeuuFlYmhSwCwTBYV1Fx"
-    },
-    {
-      "timestamp": "2026-08-02T19:28:21.242908+02:00",
-      "artist": "Arno Cost",
-      "title": "Magenta",
-      "result": "primary_match",
-      "uri": "spotify:track:52YxSd7QXO4gKOJtjN2COS"
-    },
-    {
-      "timestamp": "2026-08-02T19:28:21.848180+02:00",
-      "artist": "Kings Of Tomorrow",
-      "title": "Finally",
-      "result": "primary_match",
-      "uri": "spotify:track:1BeZ3neH8aQioMKccVHdS9"
+      "uri": "spotify:track:4307zEZBVoNEkSuIjG81iM"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T19:28:19.318667+02:00",
-      "time": "16:18",
-      "artist": "Alok & Ella Eyre & Kenny Dope & Never Dull",
-      "title": "Deep Down",
-      "uri": "spotify:track:7MIhUdNJtaOnDmC5nBC1fb"
+      "timestamp": "2026-08-02T20:34:15.869239+02:00",
+      "time": "17:31",
+      "artist": "Lindstrom & Christabelle",
+      "title": "Lovesick",
+      "uri": "spotify:track:4XHXSqd2AbcnhnJh8PPWvA"
     },
     {
-      "timestamp": "2026-08-02T19:28:20.090820+02:00",
-      "time": "16:21",
-      "artist": "Moblack & Salif Keita & Benja & Franc Fala",
-      "title": "Yamore",
-      "uri": "spotify:track:480j122Gpi252OIfy4SNzm"
-    },
-    {
-      "timestamp": "2026-08-02T19:28:20.818633+02:00",
-      "time": "16:39",
-      "artist": "Alon",
-      "title": "Make Me Feel",
-      "uri": "spotify:track:2ogeuuFlYmhSwCwTBYV1Fx"
-    },
-    {
-      "timestamp": "2026-08-02T19:28:21.419328+02:00",
-      "time": "16:48",
-      "artist": "Arno Cost",
-      "title": "Magenta",
-      "uri": "spotify:track:52YxSd7QXO4gKOJtjN2COS"
-    },
-    {
-      "timestamp": "2026-08-02T19:28:22.001002+02:00",
-      "time": "17:08",
-      "artist": "Kings Of Tomorrow",
-      "title": "Finally",
-      "uri": "spotify:track:1BeZ3neH8aQioMKccVHdS9"
+      "timestamp": "2026-08-02T20:34:16.644169+02:00",
+      "time": "17:40",
+      "artist": "Gavin Moss & RUSSI",
+      "title": "Wicked Game",
+      "uri": "spotify:track:4307zEZBVoNEkSuIjG81iM"
     }
   ],
   "skipped_tracks": [],

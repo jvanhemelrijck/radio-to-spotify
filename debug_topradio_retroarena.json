@@ -1,38 +1,53 @@
 {
-  "timestamp": "2026-08-02T19:28:24.894594+02:00",
+  "timestamp": "2026-08-02T20:34:20.749700+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T19:28:23.603068+02:00",
-      "artist": "Mr.JB",
-      "title": "Mr.JB in the mix 109.2",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T19:28:24.585678+02:00",
+      "timestamp": "2026-08-02T20:34:18.444908+02:00",
       "artist": "DJ Jason",
-      "title": "DJ Jason in the mix 85.1",
+      "title": "DJ Jason in the mix 85.2",
       "result": "fallback_match",
       "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
+    },
+    {
+      "timestamp": "2026-08-02T20:34:19.420265+02:00",
+      "artist": "Steve & Raff",
+      "title": "Steve & Raff in the mix 89.1",
+      "result": "fallback_match",
+      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
+    },
+    {
+      "timestamp": "2026-08-02T20:34:20.405201+02:00",
+      "artist": "Steve & Raff",
+      "title": "Steve & Raff in the mix 89.2",
+      "result": "fallback_match",
+      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T19:28:24.793786+02:00",
-      "time": "17:00",
+      "timestamp": "2026-08-02T20:34:18.691712+02:00",
+      "time": "17:30",
       "artist": "DJ Jason",
-      "title": "DJ Jason in the mix 85.1",
+      "title": "DJ Jason in the mix 85.2",
       "uri": "spotify:track:6NSqiyQWIyZLouviktad9X"
-    }
-  ],
-  "skipped_tracks": [
+    },
     {
-      "timestamp": "2026-08-02T19:28:23.604147+02:00",
-      "artist": "Mr.JB",
-      "title": "Mr.JB in the mix 109.2",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-02T20:34:19.631737+02:00",
+      "time": "18:00",
+      "artist": "Steve & Raff",
+      "title": "Steve & Raff in the mix 89.1",
+      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
+    },
+    {
+      "timestamp": "2026-08-02T20:34:20.648604+02:00",
+      "time": "18:30",
+      "artist": "Steve & Raff",
+      "title": "Steve & Raff in the mix 89.2",
+      "uri": "spotify:track:3PkdDGD3Ej1TbbkOdS3NXx"
     }
   ],
+  "skipped_tracks": [],
   "errors": []
 }
