@@ -1,82 +1,266 @@
 {
-  "timestamp": "2026-08-02T20:33:52.784440+02:00",
+  "timestamp": "2026-08-02T21:57:08.960254+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-08-02T20:33:52.783032+02:00",
-      "artist": "Milk Inc.",
-      "title": "Medicine",
-      "time": "19:43"
-    },
-    {
-      "timestamp": "2026-08-02T20:33:52.783209+02:00",
-      "artist": "Bruno Mars",
-      "title": "On My Soul",
-      "time": "19:52"
-    },
-    {
-      "timestamp": "2026-08-02T20:33:52.783216+02:00",
-      "artist": "Kris Kross Amsterdam, Luísa Sonza & Willy William",
-      "title": "My Oh My",
-      "time": "19:55"
-    },
-    {
-      "timestamp": "2026-08-02T20:33:52.783218+02:00",
-      "artist": "Peggy Gou",
-      "title": "(it Goes Like) Nanana",
-      "time": "19:59"
-    },
-    {
-      "timestamp": "2026-08-02T20:33:52.783221+02:00",
-      "artist": "Topic & Becky G",
-      "title": "Sorry Papi",
-      "time": "20:03"
-    },
-    {
-      "timestamp": "2026-08-02T20:33:52.783224+02:00",
-      "artist": "Bebe Rexha & Faithless",
-      "title": "New Religion",
-      "time": "20:06"
-    },
-    {
-      "timestamp": "2026-08-02T20:33:52.783226+02:00",
-      "artist": "Dj Licious X Milow",
-      "title": "Forever Young",
-      "time": "20:09"
-    },
-    {
-      "timestamp": "2026-08-02T20:33:52.783229+02:00",
-      "artist": "Berre",
-      "title": "Yesterday, Today, Tomorrow",
-      "time": "20:12"
-    },
-    {
-      "timestamp": "2026-08-02T20:33:52.783231+02:00",
-      "artist": "Taylor Swift",
-      "title": "I Knew It, I Knew You",
-      "time": "20:14"
-    },
-    {
-      "timestamp": "2026-08-02T20:33:52.783234+02:00",
-      "artist": "Metejoor",
-      "title": "Nooduitgang",
-      "time": "20:18"
-    },
-    {
-      "timestamp": "2026-08-02T20:33:52.783236+02:00",
+      "timestamp": "2026-08-02T21:57:07.908093+02:00",
       "artist": "Jelly Roll",
       "title": "I'm Good",
       "time": "20:21"
     },
     {
-      "timestamp": "2026-08-02T20:33:52.783238+02:00",
+      "timestamp": "2026-08-02T21:57:07.908108+02:00",
       "artist": "Jonas Blue & Malive",
       "title": "Edge Of Desire",
       "time": "20:24"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908111+02:00",
+      "artist": "Alex Warren",
+      "title": "Fever Dream",
+      "time": "20:26"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908112+02:00",
+      "artist": "Olivia Dean",
+      "title": "So Easy (to Fall In Love)",
+      "time": "20:29"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908114+02:00",
+      "artist": "The Bausa",
+      "title": "Magnetic",
+      "time": "20:31"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908115+02:00",
+      "artist": "Anotr Feat. 54 Ultra",
+      "title": "Talk To You",
+      "time": "20:35"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908117+02:00",
+      "artist": "Maksim & Babet",
+      "title": "Hoe Dan Ook",
+      "time": "20:38"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908118+02:00",
+      "artist": "Teddy Swims",
+      "title": "Mr. Know It All",
+      "time": "20:40"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908119+02:00",
+      "artist": "Cameron Whitcomb",
+      "title": "Kingdom Of Fear",
+      "time": "20:44"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908121+02:00",
+      "artist": "Aaron Blommaert & Zoë Livay",
+      "title": "Tranen Van Goud",
+      "time": "20:46"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908122+02:00",
+      "artist": "Shakira X Burna Boy",
+      "title": "Dai Dai",
+      "time": "20:49"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908124+02:00",
+      "artist": "Haven. Feat. Kaitlin Aragon",
+      "title": "I Run",
+      "time": "20:52"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908126+02:00",
+      "artist": "Jelly Roll",
+      "title": "I'm Good",
+      "time": "20:21"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908127+02:00",
+      "artist": "Jonas Blue & Malive",
+      "title": "Edge Of Desire",
+      "time": "20:24"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908128+02:00",
+      "artist": "Alex Warren",
+      "title": "Fever Dream",
+      "time": "20:26"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908129+02:00",
+      "artist": "Olivia Dean",
+      "title": "So Easy (to Fall In Love)",
+      "time": "20:29"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908131+02:00",
+      "artist": "The Bausa",
+      "title": "Magnetic",
+      "time": "20:31"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908132+02:00",
+      "artist": "Anotr Feat. 54 Ultra",
+      "title": "Talk To You",
+      "time": "20:35"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908133+02:00",
+      "artist": "Maksim & Babet",
+      "title": "Hoe Dan Ook",
+      "time": "20:38"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908135+02:00",
+      "artist": "Teddy Swims",
+      "title": "Mr. Know It All",
+      "time": "20:40"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908136+02:00",
+      "artist": "Cameron Whitcomb",
+      "title": "Kingdom Of Fear",
+      "time": "20:44"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908137+02:00",
+      "artist": "Aaron Blommaert & Zoë Livay",
+      "title": "Tranen Van Goud",
+      "time": "20:46"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908139+02:00",
+      "artist": "Shakira X Burna Boy",
+      "title": "Dai Dai",
+      "time": "20:49"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908140+02:00",
+      "artist": "Haven. Feat. Kaitlin Aragon",
+      "title": "I Run",
+      "time": "20:52"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908142+02:00",
+      "artist": "Post Malone Feat. Swae Lee",
+      "title": "Sunflower",
+      "time": "20:55"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908143+02:00",
+      "artist": "Clean Bandit, Anne-marie & David Guetta",
+      "title": "Cry Baby",
+      "time": "20:57"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908183+02:00",
+      "artist": "Jelly Roll",
+      "title": "I'm Good",
+      "time": "20:21"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908186+02:00",
+      "artist": "Jonas Blue & Malive",
+      "title": "Edge Of Desire",
+      "time": "20:24"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908188+02:00",
+      "artist": "Alex Warren",
+      "title": "Fever Dream",
+      "time": "20:26"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908190+02:00",
+      "artist": "Olivia Dean",
+      "title": "So Easy (to Fall In Love)",
+      "time": "20:29"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908192+02:00",
+      "artist": "The Bausa",
+      "title": "Magnetic",
+      "time": "20:31"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908193+02:00",
+      "artist": "Anotr Feat. 54 Ultra",
+      "title": "Talk To You",
+      "time": "20:35"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908195+02:00",
+      "artist": "Maksim & Babet",
+      "title": "Hoe Dan Ook",
+      "time": "20:38"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908196+02:00",
+      "artist": "Teddy Swims",
+      "title": "Mr. Know It All",
+      "time": "20:40"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908198+02:00",
+      "artist": "Cameron Whitcomb",
+      "title": "Kingdom Of Fear",
+      "time": "20:44"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908200+02:00",
+      "artist": "Aaron Blommaert & Zoë Livay",
+      "title": "Tranen Van Goud",
+      "time": "20:46"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908201+02:00",
+      "artist": "Shakira X Burna Boy",
+      "title": "Dai Dai",
+      "time": "20:49"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908203+02:00",
+      "artist": "Haven. Feat. Kaitlin Aragon",
+      "title": "I Run",
+      "time": "20:52"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908205+02:00",
+      "artist": "Post Malone Feat. Swae Lee",
+      "title": "Sunflower",
+      "time": "20:55"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:07.908207+02:00",
+      "artist": "Clean Bandit, Anne-marie & David Guetta",
+      "title": "Cry Baby",
+      "time": "20:57"
     }
   ],
-  "search_attempts": [],
-  "added_tracks": [],
+  "search_attempts": [
+    {
+      "timestamp": "2026-08-02T21:57:08.620438+02:00",
+      "artist": "Post Malone Feat. Swae Lee",
+      "title": "Sunflower",
+      "result": "fallback_match",
+      "uri": "spotify:track:3KkXRkHbMCARz0aVfEt68P"
+    }
+  ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-08-02T21:57:08.859250+02:00",
+      "time": "20:55",
+      "artist": "Post Malone Feat. Swae Lee",
+      "title": "Sunflower",
+      "uri": "spotify:track:3KkXRkHbMCARz0aVfEt68P"
+    }
+  ],
   "skipped_tracks": [],
   "errors": []
 }

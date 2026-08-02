@@ -1,107 +1,79 @@
 {
-  "timestamp": "2026-08-02T20:34:26.664674+02:00",
+  "timestamp": "2026-08-02T21:57:54.293665+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T20:34:22.155301+02:00",
-      "artist": "T-78 & Roberto Molinaro",
-      "title": "Bombacid",
+      "timestamp": "2026-08-02T21:57:50.650396+02:00",
+      "artist": "Enrico Sangiuliano",
+      "title": "Blooming Era",
       "result": "primary_match",
-      "uri": "spotify:track:1DdByft8QSr5sf8ZhdxcXE"
+      "uri": "spotify:track:0bBNxGsfou7N2n41EmYiE5"
     },
     {
-      "timestamp": "2026-08-02T20:34:22.919201+02:00",
-      "artist": "Spektre",
-      "title": "Gates of Dawn",
+      "timestamp": "2026-08-02T21:57:51.392315+02:00",
+      "artist": "BEAUZ & Kevu",
+      "title": "Ocho (Beauz & Kevu Vip) [Radio Edit]",
       "result": "primary_match",
-      "uri": "spotify:track:56shAaXCI3eYnv1EbrJoob"
+      "uri": "spotify:track:1C6qHaeF0l9RHAgAztu61C"
     },
     {
-      "timestamp": "2026-08-02T20:34:23.546930+02:00",
-      "artist": "Electric Universe",
-      "title": "Lakshmi",
-      "result": "primary_match",
-      "uri": "spotify:track:5CqKqUCdNFokseAt9KhvDg"
+      "timestamp": "2026-08-02T21:57:52.468769+02:00",
+      "artist": "Space 92",
+      "title": "Offbeat (Edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:4rGkLTgvTSnxAPy2wv3YRW"
     },
     {
-      "timestamp": "2026-08-02T20:34:24.242616+02:00",
-      "artist": "Amelie Lens",
-      "title": "In Silence",
+      "timestamp": "2026-08-02T21:57:53.091817+02:00",
+      "artist": "Pan-Pot",
+      "title": "Funke",
       "result": "primary_match",
-      "uri": "spotify:track:7sovMMhuknCR0PHianjiEq"
+      "uri": "spotify:track:6sv1q2utRCPcocPvpdb9pC"
     },
     {
-      "timestamp": "2026-08-02T20:34:24.990725+02:00",
-      "artist": "VanNood & Dew & Ashes",
-      "title": "Arrival",
+      "timestamp": "2026-08-02T21:57:53.975227+02:00",
+      "artist": "Key4050 & John O'Callaghan & Bryan Kearney",
+      "title": "Feel Less",
       "result": "primary_match",
-      "uri": "spotify:track:1DvHR6gbV4sRcjd56VHJZB"
-    },
-    {
-      "timestamp": "2026-08-02T20:34:25.689414+02:00",
-      "artist": "Sam Paganini",
-      "title": "Rave (Adam Beyer & Layton Giordani Remix)",
-      "result": "primary_match",
-      "uri": "spotify:track:1xcxd5hIP1hkU3IOebJkuo"
-    },
-    {
-      "timestamp": "2026-08-02T20:34:26.339535+02:00",
-      "artist": "Jan Vervloet & Kurt Verheyen",
-      "title": "Open Your Mind",
-      "result": "primary_match",
-      "uri": "spotify:track:5fBR27C7QIDkqiVRNfOA0w"
+      "uri": "spotify:track:2ZwNtDDMxoOXMsQWv7ycfF"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T20:34:22.502888+02:00",
-      "time": "17:31",
-      "artist": "T-78 & Roberto Molinaro",
-      "title": "Bombacid",
-      "uri": "spotify:track:1DdByft8QSr5sf8ZhdxcXE"
+      "timestamp": "2026-08-02T21:57:50.952647+02:00",
+      "time": "19:03",
+      "artist": "Enrico Sangiuliano",
+      "title": "Blooming Era",
+      "uri": "spotify:track:0bBNxGsfou7N2n41EmYiE5"
     },
     {
-      "timestamp": "2026-08-02T20:34:23.174706+02:00",
-      "time": "17:40",
-      "artist": "Spektre",
-      "title": "Gates of Dawn",
-      "uri": "spotify:track:56shAaXCI3eYnv1EbrJoob"
+      "timestamp": "2026-08-02T21:57:51.610964+02:00",
+      "time": "19:17",
+      "artist": "BEAUZ & Kevu",
+      "title": "Ocho (Beauz & Kevu Vip) [Radio Edit]",
+      "uri": "spotify:track:1C6qHaeF0l9RHAgAztu61C"
     },
     {
-      "timestamp": "2026-08-02T20:34:23.840677+02:00",
-      "time": "17:46",
-      "artist": "Electric Universe",
-      "title": "Lakshmi",
-      "uri": "spotify:track:5CqKqUCdNFokseAt9KhvDg"
+      "timestamp": "2026-08-02T21:57:52.712628+02:00",
+      "time": "19:30",
+      "artist": "Space 92",
+      "title": "Offbeat (Edit)",
+      "uri": "spotify:track:4rGkLTgvTSnxAPy2wv3YRW"
     },
     {
-      "timestamp": "2026-08-02T20:34:24.536428+02:00",
-      "time": "18:00",
-      "artist": "Amelie Lens",
-      "title": "In Silence",
-      "uri": "spotify:track:7sovMMhuknCR0PHianjiEq"
+      "timestamp": "2026-08-02T21:57:53.521634+02:00",
+      "time": "19:39",
+      "artist": "Pan-Pot",
+      "title": "Funke",
+      "uri": "spotify:track:6sv1q2utRCPcocPvpdb9pC"
     },
     {
-      "timestamp": "2026-08-02T20:34:25.238457+02:00",
-      "time": "18:06",
-      "artist": "VanNood & Dew & Ashes",
-      "title": "Arrival",
-      "uri": "spotify:track:1DvHR6gbV4sRcjd56VHJZB"
-    },
-    {
-      "timestamp": "2026-08-02T20:34:25.926789+02:00",
-      "time": "18:25",
-      "artist": "Sam Paganini",
-      "title": "Rave (Adam Beyer & Layton Giordani Remix)",
-      "uri": "spotify:track:1xcxd5hIP1hkU3IOebJkuo"
-    },
-    {
-      "timestamp": "2026-08-02T20:34:26.563733+02:00",
-      "time": "18:31",
-      "artist": "Jan Vervloet & Kurt Verheyen",
-      "title": "Open Your Mind",
-      "uri": "spotify:track:5fBR27C7QIDkqiVRNfOA0w"
+      "timestamp": "2026-08-02T21:57:54.192776+02:00",
+      "time": "19:48",
+      "artist": "Key4050 & John O'Callaghan & Bryan Kearney",
+      "title": "Feel Less",
+      "uri": "spotify:track:2ZwNtDDMxoOXMsQWv7ycfF"
     }
   ],
   "skipped_tracks": [],

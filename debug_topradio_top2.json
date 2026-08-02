@@ -1,93 +1,149 @@
 {
-  "timestamp": "2026-08-02T20:34:13.934713+02:00",
+  "timestamp": "2026-08-02T21:57:28.888569+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T20:34:09.728373+02:00",
-      "artist": "Mason & Princess Superstar",
-      "title": "Perfect (Exceeder)",
+      "timestamp": "2026-08-02T21:57:22.336803+02:00",
+      "artist": "Breach",
+      "title": "Jack",
       "result": "primary_match",
-      "uri": "spotify:track:0whmIaItqkT8e5PVuPyhvT"
+      "uri": "spotify:track:27gHB9ZOrpKuAY9YGJOmR3"
     },
     {
-      "timestamp": "2026-08-02T20:34:10.557509+02:00",
-      "artist": "Eric Prydz",
-      "title": "Call On Me",
+      "timestamp": "2026-08-02T21:57:23.070220+02:00",
+      "artist": "Belters Only & Jazzy",
+      "title": "Make Me Feel Good",
       "result": "primary_match",
-      "uri": "spotify:track:1xNcBAoUw8Hz6LqK2jt4Ff"
+      "uri": "spotify:track:4CUX44NA1CPEzd0ibMLQsL"
     },
     {
-      "timestamp": "2026-08-02T20:34:11.371658+02:00",
-      "artist": "Andain",
-      "title": "Beautiful Things",
+      "timestamp": "2026-08-02T21:57:23.752071+02:00",
+      "artist": "Ninetoes",
+      "title": "Finder",
       "result": "primary_match",
-      "uri": "spotify:track:1WOCm5zJr1opYMnej9qaBQ"
+      "uri": "spotify:track:2DNO2h1Qsc0vPAyLGReDvN"
     },
     {
-      "timestamp": "2026-08-02T20:34:12.015258+02:00",
-      "artist": "Disclosure",
-      "title": "Douha (Mali Mali)",
+      "timestamp": "2026-08-02T21:57:24.435209+02:00",
+      "artist": "Drove",
+      "title": "All Along",
       "result": "primary_match",
-      "uri": "spotify:track:1supkf9D4Obm2yTHqug3m8"
+      "uri": "spotify:track:4u3zC8pDhLrd2oHZlZUVox"
     },
     {
-      "timestamp": "2026-08-02T20:34:12.657806+02:00",
-      "artist": "MORTEN & David Guetta",
-      "title": "Night In Detroit",
+      "timestamp": "2026-08-02T21:57:25.170117+02:00",
+      "artist": "Avicii & Lenny Kravitz",
+      "title": "Superlove",
       "result": "primary_match",
-      "uri": "spotify:track:0HsXfYwVE21j9LGQuV7Tvp"
+      "uri": "spotify:track:0kXJNqmYdjwb31QLWGkNb7"
     },
     {
-      "timestamp": "2026-08-02T20:34:13.511616+02:00",
-      "artist": "Mau P",
-      "title": "The Less I Know The Better",
+      "timestamp": "2026-08-02T21:57:26.118913+02:00",
+      "artist": "The Shapeshifters",
+      "title": "Lola's Theme (Tripolism Club Edit)",
+      "result": "fallback_match",
+      "uri": "spotify:track:4tDDGi78yN261vDDaOQlGD"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:26.720573+02:00",
+      "artist": "Bvrnout",
+      "title": "Hypnotized",
       "result": "primary_match",
-      "uri": "spotify:track:7lDGg8CFySbkKUrjgzcLlY"
+      "uri": "spotify:track:7a2HTKxzGhbYceiEdiD8bI"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:27.279871+02:00",
+      "artist": "Creeds",
+      "title": "Closer",
+      "result": "primary_match",
+      "uri": "spotify:track:4dibWyQq6IHkuelC7aDSSP"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:27.904439+02:00",
+      "artist": "Candi Staton",
+      "title": "Hallelujah Anyway (Larse Vocal Radio Edit)",
+      "result": "primary_match",
+      "uri": "spotify:track:2JltWMDeZjtetm5PoeJoj3"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:28.574472+02:00",
+      "artist": "Groove Armada",
+      "title": "Easy",
+      "result": "primary_match",
+      "uri": "spotify:track:1cra6YOV4ZnSPqTP8JXmHl"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-02T20:34:09.991630+02:00",
-      "time": "17:36",
-      "artist": "Mason & Princess Superstar",
-      "title": "Perfect (Exceeder)",
-      "uri": "spotify:track:0whmIaItqkT8e5PVuPyhvT"
+      "timestamp": "2026-08-02T21:57:22.615474+02:00",
+      "time": "18:34",
+      "artist": "Breach",
+      "title": "Jack",
+      "uri": "spotify:track:27gHB9ZOrpKuAY9YGJOmR3"
     },
     {
-      "timestamp": "2026-08-02T20:34:10.913346+02:00",
-      "time": "17:38",
-      "artist": "Eric Prydz",
-      "title": "Call On Me",
-      "uri": "spotify:track:1xNcBAoUw8Hz6LqK2jt4Ff"
+      "timestamp": "2026-08-02T21:57:23.269382+02:00",
+      "time": "18:43",
+      "artist": "Belters Only & Jazzy",
+      "title": "Make Me Feel Good",
+      "uri": "spotify:track:4CUX44NA1CPEzd0ibMLQsL"
     },
     {
-      "timestamp": "2026-08-02T20:34:11.608826+02:00",
-      "time": "17:49",
-      "artist": "Andain",
-      "title": "Beautiful Things",
-      "uri": "spotify:track:1WOCm5zJr1opYMnej9qaBQ"
+      "timestamp": "2026-08-02T21:57:24.047097+02:00",
+      "time": "19:04",
+      "artist": "Ninetoes",
+      "title": "Finder",
+      "uri": "spotify:track:2DNO2h1Qsc0vPAyLGReDvN"
     },
     {
-      "timestamp": "2026-08-02T20:34:12.216548+02:00",
-      "time": "17:55",
-      "artist": "Disclosure",
-      "title": "Douha (Mali Mali)",
-      "uri": "spotify:track:1supkf9D4Obm2yTHqug3m8"
+      "timestamp": "2026-08-02T21:57:24.726096+02:00",
+      "time": "19:08",
+      "artist": "Drove",
+      "title": "All Along",
+      "uri": "spotify:track:4u3zC8pDhLrd2oHZlZUVox"
     },
     {
-      "timestamp": "2026-08-02T20:34:13.045290+02:00",
-      "time": "18:12",
-      "artist": "MORTEN & David Guetta",
-      "title": "Night In Detroit",
-      "uri": "spotify:track:0HsXfYwVE21j9LGQuV7Tvp"
+      "timestamp": "2026-08-02T21:57:25.440787+02:00",
+      "time": "19:10",
+      "artist": "Avicii & Lenny Kravitz",
+      "title": "Superlove",
+      "uri": "spotify:track:0kXJNqmYdjwb31QLWGkNb7"
     },
     {
-      "timestamp": "2026-08-02T20:34:13.833364+02:00",
-      "time": "18:27",
-      "artist": "Mau P",
-      "title": "The Less I Know The Better",
-      "uri": "spotify:track:7lDGg8CFySbkKUrjgzcLlY"
+      "timestamp": "2026-08-02T21:57:26.332707+02:00",
+      "time": "19:22",
+      "artist": "The Shapeshifters",
+      "title": "Lola's Theme (Tripolism Club Edit)",
+      "uri": "spotify:track:4tDDGi78yN261vDDaOQlGD"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:26.917176+02:00",
+      "time": "19:26",
+      "artist": "Bvrnout",
+      "title": "Hypnotized",
+      "uri": "spotify:track:7a2HTKxzGhbYceiEdiD8bI"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:27.495046+02:00",
+      "time": "19:37",
+      "artist": "Creeds",
+      "title": "Closer",
+      "uri": "spotify:track:4dibWyQq6IHkuelC7aDSSP"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:28.200778+02:00",
+      "time": "19:39",
+      "artist": "Candi Staton",
+      "title": "Hallelujah Anyway (Larse Vocal Radio Edit)",
+      "uri": "spotify:track:2JltWMDeZjtetm5PoeJoj3"
+    },
+    {
+      "timestamp": "2026-08-02T21:57:28.787823+02:00",
+      "time": "19:49",
+      "artist": "Groove Armada",
+      "title": "Easy",
+      "uri": "spotify:track:1cra6YOV4ZnSPqTP8JXmHl"
     }
   ],
   "skipped_tracks": [],
