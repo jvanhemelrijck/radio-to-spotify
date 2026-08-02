@@ -1,9 +1,67 @@
 {
-  "timestamp": "2026-08-02T17:10:27.792915+02:00",
+  "timestamp": "2026-08-02T18:14:47.892729+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
-  "search_attempts": [],
-  "added_tracks": [],
+  "search_attempts": [
+    {
+      "timestamp": "2026-08-02T18:14:45.427839+02:00",
+      "artist": "Regi",
+      "title": "Summer Life",
+      "result": "primary_match",
+      "uri": "spotify:track:6Atv0sayukqWWM8vZHfZIB"
+    },
+    {
+      "timestamp": "2026-08-02T18:14:46.083894+02:00",
+      "artist": "Freemasons & Amanda Wilson",
+      "title": "Watchin'",
+      "result": "primary_match",
+      "uri": "spotify:track:6g61SBYVSs5kM3okvZnDm8"
+    },
+    {
+      "timestamp": "2026-08-02T18:14:46.736266+02:00",
+      "artist": "Dave McCullen",
+      "title": "B*tch",
+      "result": "primary_match",
+      "uri": "spotify:track:3iiTbxBrK0tl80rwji85nQ"
+    },
+    {
+      "timestamp": "2026-08-02T18:14:47.570173+02:00",
+      "artist": "Justice",
+      "title": "D.A.N.C.E.",
+      "result": "primary_match",
+      "uri": "spotify:track:33yAEqzKXexYM3WlOYtTfQ"
+    }
+  ],
+  "added_tracks": [
+    {
+      "timestamp": "2026-08-02T18:14:45.669143+02:00",
+      "time": "16:02",
+      "artist": "Regi",
+      "title": "Summer Life",
+      "uri": "spotify:track:6Atv0sayukqWWM8vZHfZIB"
+    },
+    {
+      "timestamp": "2026-08-02T18:14:46.307931+02:00",
+      "time": "16:05",
+      "artist": "Freemasons & Amanda Wilson",
+      "title": "Watchin'",
+      "uri": "spotify:track:6g61SBYVSs5kM3okvZnDm8"
+    },
+    {
+      "timestamp": "2026-08-02T18:14:47.205968+02:00",
+      "time": "16:08",
+      "artist": "Dave McCullen",
+      "title": "B*tch",
+      "uri": "spotify:track:3iiTbxBrK0tl80rwji85nQ"
+    },
+    {
+      "timestamp": "2026-08-02T18:14:47.791375+02:00",
+      "time": "16:11",
+      "artist": "Justice",
+      "title": "D.A.N.C.E.",
+      "uri": "spotify:track:33yAEqzKXexYM3WlOYtTfQ"
+    }
+  ],
   "skipped_tracks": [],
   "errors": []
 }

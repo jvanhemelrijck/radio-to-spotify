@@ -1,59 +1,95 @@
 {
-  "timestamp": "2026-08-02T17:10:32.301011+02:00",
+  "timestamp": "2026-08-02T18:15:00.464262+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T17:10:31.516621+02:00",
-      "artist": "SecondCity",
-      "title": "I Wanna Feel",
-      "result": "no_match"
+      "timestamp": "2026-08-02T18:14:56.661198+02:00",
+      "artist": "Superfunk & Ron Carroll",
+      "title": "Lucky Star",
+      "result": "primary_match",
+      "uri": "spotify:track:18nfehYgwp7UvlshiRP5jD"
     },
     {
-      "timestamp": "2026-08-02T17:10:31.740154+02:00",
-      "artist": "Naarly & Daytona & Lews & FIRSTCLASS",
-      "title": "Addicted (feat. TIMID.)",
-      "result": "no_match"
+      "timestamp": "2026-08-02T18:14:57.451433+02:00",
+      "artist": "Teddy Swims",
+      "title": "The Door (CYRIL Remix)",
+      "result": "primary_match",
+      "uri": "spotify:track:6VD3T09spn64tjPcBih64P"
     },
     {
-      "timestamp": "2026-08-02T17:10:31.968542+02:00",
-      "artist": "Mkaya",
-      "title": "Umuntu",
-      "result": "no_match"
+      "timestamp": "2026-08-02T18:14:58.112134+02:00",
+      "artist": "PAWSA",
+      "title": "Too Cool To Be Careless",
+      "result": "primary_match",
+      "uri": "spotify:track:6KqM3xmPIDonsTjCSGrrr5"
     },
     {
-      "timestamp": "2026-08-02T17:10:32.198653+02:00",
-      "artist": "Afro Medusa",
-      "title": "Pasilda",
-      "result": "no_match"
+      "timestamp": "2026-08-02T18:14:58.737983+02:00",
+      "artist": "Mecdoux & Chill Covers",
+      "title": "Am  I Wrong?",
+      "result": "primary_match",
+      "uri": "spotify:track:7EVXquOqzdcb7cBLnRrHR0"
+    },
+    {
+      "timestamp": "2026-08-02T18:14:59.325293+02:00",
+      "artist": "Dennis Lloyd",
+      "title": "Mad World",
+      "result": "primary_match",
+      "uri": "spotify:track:2HdsjF5PGHPllVTSpjg4zJ"
+    },
+    {
+      "timestamp": "2026-08-02T18:15:00.169034+02:00",
+      "artist": "Foínix & Rolipso & Jordan Grace",
+      "title": "Another Love",
+      "result": "primary_match",
+      "uri": "spotify:track:3XoNXct7zTtKFoExkw2yhw"
     }
   ],
-  "added_tracks": [],
-  "skipped_tracks": [
+  "added_tracks": [
     {
-      "timestamp": "2026-08-02T17:10:31.517636+02:00",
-      "artist": "SecondCity",
-      "title": "I Wanna Feel",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-02T18:14:56.946645+02:00",
+      "time": "15:14",
+      "artist": "Superfunk & Ron Carroll",
+      "title": "Lucky Star",
+      "uri": "spotify:track:18nfehYgwp7UvlshiRP5jD"
     },
     {
-      "timestamp": "2026-08-02T17:10:31.741115+02:00",
-      "artist": "Naarly & Daytona & Lews & FIRSTCLASS",
-      "title": "Addicted (feat. TIMID.)",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-02T18:14:57.736635+02:00",
+      "time": "15:18",
+      "artist": "Teddy Swims",
+      "title": "The Door (CYRIL Remix)",
+      "uri": "spotify:track:6VD3T09spn64tjPcBih64P"
     },
     {
-      "timestamp": "2026-08-02T17:10:31.969529+02:00",
-      "artist": "Mkaya",
-      "title": "Umuntu",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-02T18:14:58.301103+02:00",
+      "time": "15:33",
+      "artist": "PAWSA",
+      "title": "Too Cool To Be Careless",
+      "uri": "spotify:track:6KqM3xmPIDonsTjCSGrrr5"
     },
     {
-      "timestamp": "2026-08-02T17:10:32.199591+02:00",
-      "artist": "Afro Medusa",
-      "title": "Pasilda",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-02T18:14:58.940987+02:00",
+      "time": "15:37",
+      "artist": "Mecdoux & Chill Covers",
+      "title": "Am  I Wrong?",
+      "uri": "spotify:track:7EVXquOqzdcb7cBLnRrHR0"
+    },
+    {
+      "timestamp": "2026-08-02T18:14:59.670906+02:00",
+      "time": "15:55",
+      "artist": "Dennis Lloyd",
+      "title": "Mad World",
+      "uri": "spotify:track:2HdsjF5PGHPllVTSpjg4zJ"
+    },
+    {
+      "timestamp": "2026-08-02T18:15:00.363208+02:00",
+      "time": "15:58",
+      "artist": "Foínix & Rolipso & Jordan Grace",
+      "title": "Another Love",
+      "uri": "spotify:track:3XoNXct7zTtKFoExkw2yhw"
     }
   ],
+  "skipped_tracks": [],
   "errors": []
 }

@@ -1,33 +1,21 @@
 {
-  "timestamp": "2026-08-02T17:10:35.873358+02:00",
+  "timestamp": "2026-08-02T18:15:06.087561+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T17:10:35.545416+02:00",
-      "artist": "Adam Beyer & Layton Giordani & Green Velvet",
-      "title": "Space Date (edit)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T17:10:35.770834+02:00",
-      "artist": "Zimmz",
-      "title": "Reverie (edit)",
+      "timestamp": "2026-08-02T18:15:05.985918+02:00",
+      "artist": "VanNood & OVY",
+      "title": "Sonar (edit)",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T17:10:35.546226+02:00",
-      "artist": "Adam Beyer & Layton Giordani & Green Velvet",
-      "title": "Space Date (edit)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T17:10:35.771690+02:00",
-      "artist": "Zimmz",
-      "title": "Reverie (edit)",
+      "timestamp": "2026-08-02T18:15:05.986813+02:00",
+      "artist": "VanNood & OVY",
+      "title": "Sonar (edit)",
       "reason": "spotify_not_found"
     }
   ],

@@ -1,119 +1,137 @@
 {
-  "timestamp": "2026-08-02T17:10:30.593087+02:00",
+  "timestamp": "2026-08-02T18:14:55.082864+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T17:10:28.639859+02:00",
-      "artist": "Butch",
-      "title": "Amelie",
-      "result": "no_match"
+      "timestamp": "2026-08-02T18:14:49.335525+02:00",
+      "artist": "Pickle",
+      "title": "Get Silly",
+      "result": "primary_match",
+      "uri": "spotify:track:7que6KGImzpzFfW6jWARLF"
     },
     {
-      "timestamp": "2026-08-02T17:10:28.868890+02:00",
-      "artist": "FISHER & Tones And I",
-      "title": "Favour",
-      "result": "no_match"
+      "timestamp": "2026-08-02T18:14:50.281872+02:00",
+      "artist": "Driver Seed",
+      "title": "You Don't Really Matter",
+      "result": "fallback_match",
+      "uri": "spotify:track:59fyCmcNW52IWXNfMjvl5h"
     },
     {
-      "timestamp": "2026-08-02T17:10:29.102662+02:00",
-      "artist": "Freeform Five",
-      "title": "No More Conversations (Mylo Radio 2007 Re-Edit)",
-      "result": "no_match"
+      "timestamp": "2026-08-02T18:14:51.013993+02:00",
+      "artist": "Dr. Kucho!",
+      "title": "Lies To Yourself",
+      "result": "primary_match",
+      "uri": "spotify:track:08qnc1hv5hAcyA0A9Z9vO2"
     },
     {
-      "timestamp": "2026-08-02T17:10:29.330706+02:00",
-      "artist": "Slam",
-      "title": "Lifetimes",
-      "result": "no_match"
+      "timestamp": "2026-08-02T18:14:51.564983+02:00",
+      "artist": "Tom Novy",
+      "title": "Your Body",
+      "result": "primary_match",
+      "uri": "spotify:track:0jwYW50Xctkw18syigz5il"
     },
     {
-      "timestamp": "2026-08-02T17:10:29.557121+02:00",
-      "artist": "Tiesto & Mathame",
-      "title": "Everlight",
-      "result": "no_match"
+      "timestamp": "2026-08-02T18:14:52.210963+02:00",
+      "artist": "Swedish House Mafia",
+      "title": "Wait So Long",
+      "result": "primary_match",
+      "uri": "spotify:track:1UlkpIKiVchDMB03AN6LmT"
     },
     {
-      "timestamp": "2026-08-02T17:10:29.787357+02:00",
-      "artist": "Latex",
-      "title": "Encore Ep",
-      "result": "no_match"
+      "timestamp": "2026-08-02T18:14:52.847252+02:00",
+      "artist": "Matt Guy",
+      "title": "Set My Mind Free",
+      "result": "primary_match",
+      "uri": "spotify:track:6YG9ny9p9PmMjIyJ0B1pVw"
     },
     {
-      "timestamp": "2026-08-02T17:10:30.041235+02:00",
-      "artist": "Silva Bumpa & Riordan",
-      "title": "Lifting",
-      "result": "no_match"
+      "timestamp": "2026-08-02T18:14:53.440449+02:00",
+      "artist": "Chocolate Puma & Kris Kiss",
+      "title": "Step Back",
+      "result": "primary_match",
+      "uri": "spotify:track:4FHcNutMJhxInRn3gZFpV5"
     },
     {
-      "timestamp": "2026-08-02T17:10:30.264354+02:00",
-      "artist": "Harry Hayes",
-      "title": "I Did You Wrong",
-      "result": "no_match"
+      "timestamp": "2026-08-02T18:14:54.103328+02:00",
+      "artist": "PAWSA & The Adventures of Stevie V",
+      "title": "Dirty Cash (Money Talks)",
+      "result": "primary_match",
+      "uri": "spotify:track:2VyvDGdcVY04cNYou9MFVX"
     },
     {
-      "timestamp": "2026-08-02T17:10:30.490930+02:00",
-      "artist": "Armand Van Helden",
-      "title": "I Want Your Soul",
-      "result": "no_match"
+      "timestamp": "2026-08-02T18:14:54.755269+02:00",
+      "artist": "Burns",
+      "title": "Talamanca",
+      "result": "primary_match",
+      "uri": "spotify:track:7dDLAQ1y0qOq3E4DhNh8FS"
     }
   ],
-  "added_tracks": [],
-  "skipped_tracks": [
+  "added_tracks": [
     {
-      "timestamp": "2026-08-02T17:10:28.640835+02:00",
-      "artist": "Butch",
-      "title": "Amelie",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-02T18:14:49.588986+02:00",
+      "time": "15:11",
+      "artist": "Pickle",
+      "title": "Get Silly",
+      "uri": "spotify:track:7que6KGImzpzFfW6jWARLF"
     },
     {
-      "timestamp": "2026-08-02T17:10:28.869826+02:00",
-      "artist": "FISHER & Tones And I",
-      "title": "Favour",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-02T18:14:50.584197+02:00",
+      "time": "15:17",
+      "artist": "Driver Seed",
+      "title": "You Don't Really Matter",
+      "uri": "spotify:track:59fyCmcNW52IWXNfMjvl5h"
     },
     {
-      "timestamp": "2026-08-02T17:10:29.103668+02:00",
-      "artist": "Freeform Five",
-      "title": "No More Conversations (Mylo Radio 2007 Re-Edit)",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-02T18:14:51.202091+02:00",
+      "time": "15:24",
+      "artist": "Dr. Kucho!",
+      "title": "Lies To Yourself",
+      "uri": "spotify:track:08qnc1hv5hAcyA0A9Z9vO2"
     },
     {
-      "timestamp": "2026-08-02T17:10:29.332011+02:00",
-      "artist": "Slam",
-      "title": "Lifetimes",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-02T18:14:51.805503+02:00",
+      "time": "15:34",
+      "artist": "Tom Novy",
+      "title": "Your Body",
+      "uri": "spotify:track:0jwYW50Xctkw18syigz5il"
     },
     {
-      "timestamp": "2026-08-02T17:10:29.558110+02:00",
-      "artist": "Tiesto & Mathame",
-      "title": "Everlight",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-02T18:14:52.418552+02:00",
+      "time": "15:49",
+      "artist": "Swedish House Mafia",
+      "title": "Wait So Long",
+      "uri": "spotify:track:1UlkpIKiVchDMB03AN6LmT"
     },
     {
-      "timestamp": "2026-08-02T17:10:29.788291+02:00",
-      "artist": "Latex",
-      "title": "Encore Ep",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-02T18:14:53.038793+02:00",
+      "time": "15:52",
+      "artist": "Matt Guy",
+      "title": "Set My Mind Free",
+      "uri": "spotify:track:6YG9ny9p9PmMjIyJ0B1pVw"
     },
     {
-      "timestamp": "2026-08-02T17:10:30.042228+02:00",
-      "artist": "Silva Bumpa & Riordan",
-      "title": "Lifting",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-02T18:14:53.695503+02:00",
+      "time": "15:57",
+      "artist": "Chocolate Puma & Kris Kiss",
+      "title": "Step Back",
+      "uri": "spotify:track:4FHcNutMJhxInRn3gZFpV5"
     },
     {
-      "timestamp": "2026-08-02T17:10:30.265431+02:00",
-      "artist": "Harry Hayes",
-      "title": "I Did You Wrong",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-02T18:14:54.310898+02:00",
+      "time": "16:10",
+      "artist": "PAWSA & The Adventures of Stevie V",
+      "title": "Dirty Cash (Money Talks)",
+      "uri": "spotify:track:2VyvDGdcVY04cNYou9MFVX"
     },
     {
-      "timestamp": "2026-08-02T17:10:30.491985+02:00",
-      "artist": "Armand Van Helden",
-      "title": "I Want Your Soul",
-      "reason": "spotify_not_found"
+      "timestamp": "2026-08-02T18:14:54.981377+02:00",
+      "time": "16:13",
+      "artist": "Burns",
+      "title": "Talamanca",
+      "uri": "spotify:track:7dDLAQ1y0qOq3E4DhNh8FS"
     }
   ],
+  "skipped_tracks": [],
   "errors": []
 }
