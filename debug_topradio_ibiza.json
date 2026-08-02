@@ -1,33 +1,57 @@
 {
-  "timestamp": "2026-08-02T12:52:27.388354+02:00",
+  "timestamp": "2026-08-02T14:06:23.748825+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T12:52:26.974888+02:00",
-      "artist": "Mecdoux & Chill Covers",
-      "title": "Ordinary",
+      "timestamp": "2026-08-02T14:06:22.854009+02:00",
+      "artist": "Danny Tenaglia & Celeda",
+      "title": "Music Is The Answer (Dancin' & Prancin')",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T12:52:27.286003+02:00",
-      "artist": "joki & Thierry Von Der Warth & Mugisho",
-      "title": "Yahweh",
+      "timestamp": "2026-08-02T14:06:23.118215+02:00",
+      "artist": "Jonas Dufrasne",
+      "title": "Only Wanna Talk",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T14:06:23.382970+02:00",
+      "artist": "Zerb & Sofiya Nzau",
+      "title": "Mwaki",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T14:06:23.646702+02:00",
+      "artist": "Caribou",
+      "title": "Can't Do Without You",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T12:52:26.975683+02:00",
-      "artist": "Mecdoux & Chill Covers",
-      "title": "Ordinary",
+      "timestamp": "2026-08-02T14:06:22.855050+02:00",
+      "artist": "Danny Tenaglia & Celeda",
+      "title": "Music Is The Answer (Dancin' & Prancin')",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T12:52:27.286956+02:00",
-      "artist": "joki & Thierry Von Der Warth & Mugisho",
-      "title": "Yahweh",
+      "timestamp": "2026-08-02T14:06:23.119778+02:00",
+      "artist": "Jonas Dufrasne",
+      "title": "Only Wanna Talk",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T14:06:23.383846+02:00",
+      "artist": "Zerb & Sofiya Nzau",
+      "title": "Mwaki",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T14:06:23.647630+02:00",
+      "artist": "Caribou",
+      "title": "Can't Do Without You",
       "reason": "spotify_not_found"
     }
   ],

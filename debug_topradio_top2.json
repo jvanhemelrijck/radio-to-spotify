@@ -1,129 +1,81 @@
 {
-  "timestamp": "2026-08-02T12:52:25.421261+02:00",
+  "timestamp": "2026-08-02T14:06:21.468756+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T12:52:22.526930+02:00",
-      "artist": "Hayla",
-      "title": "Embers",
+      "timestamp": "2026-08-02T14:06:20.020955+02:00",
+      "artist": "Kölsch",
+      "title": "Grey",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T12:52:22.836770+02:00",
-      "artist": "Dom Dolla",
-      "title": "Girl$",
+      "timestamp": "2026-08-02T14:06:20.286864+02:00",
+      "artist": "P.O.U & Scott Forshaw",
+      "title": "Castles In The Sky",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T12:52:23.142768+02:00",
-      "artist": "Cloonee",
-      "title": "Sun Goes Down",
+      "timestamp": "2026-08-02T14:06:20.564537+02:00",
+      "artist": "Oliver $ & Jimi Jules",
+      "title": "Pushing On",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T12:52:23.450803+02:00",
-      "artist": "Ferreck Dawn & Redondo",
-      "title": "Love Too Deep",
+      "timestamp": "2026-08-02T14:06:20.827790+02:00",
+      "artist": "Claptone & Jaw",
+      "title": "No Eyes",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T12:52:23.757515+02:00",
-      "artist": "Amber Broos & The MacKenzie & Jessy",
-      "title": "Arpegia (Without You)",
+      "timestamp": "2026-08-02T14:06:21.100969+02:00",
+      "artist": "Michael Forzza",
+      "title": "Kahana",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T12:52:24.070407+02:00",
-      "artist": "Âme",
-      "title": "Rej",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T12:52:24.382663+02:00",
-      "artist": "Tobiahs",
-      "title": "Angel of Mine",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T12:52:24.694943+02:00",
-      "artist": "Peggy Gou",
-      "title": "It Makes You Forget",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T12:52:25.007547+02:00",
-      "artist": "A'Studio",
-      "title": "SOS (Skylark Remix - Nic Fanciulli Edit)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-02T12:52:25.319136+02:00",
-      "artist": "Jamiroquai & Enzo is Burning",
-      "title": "Little L",
+      "timestamp": "2026-08-02T14:06:21.366756+02:00",
+      "artist": "SKIY",
+      "title": "I Love the Way",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T12:52:22.527827+02:00",
-      "artist": "Hayla",
-      "title": "Embers",
+      "timestamp": "2026-08-02T14:06:20.021975+02:00",
+      "artist": "Kölsch",
+      "title": "Grey",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T12:52:22.837653+02:00",
-      "artist": "Dom Dolla",
-      "title": "Girl$",
+      "timestamp": "2026-08-02T14:06:20.287783+02:00",
+      "artist": "P.O.U & Scott Forshaw",
+      "title": "Castles In The Sky",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T12:52:23.143644+02:00",
-      "artist": "Cloonee",
-      "title": "Sun Goes Down",
+      "timestamp": "2026-08-02T14:06:20.565461+02:00",
+      "artist": "Oliver $ & Jimi Jules",
+      "title": "Pushing On",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T12:52:23.451674+02:00",
-      "artist": "Ferreck Dawn & Redondo",
-      "title": "Love Too Deep",
+      "timestamp": "2026-08-02T14:06:20.828889+02:00",
+      "artist": "Claptone & Jaw",
+      "title": "No Eyes",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T12:52:23.758506+02:00",
-      "artist": "Amber Broos & The MacKenzie & Jessy",
-      "title": "Arpegia (Without You)",
+      "timestamp": "2026-08-02T14:06:21.101853+02:00",
+      "artist": "Michael Forzza",
+      "title": "Kahana",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T12:52:24.071579+02:00",
-      "artist": "Âme",
-      "title": "Rej",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T12:52:24.383618+02:00",
-      "artist": "Tobiahs",
-      "title": "Angel of Mine",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T12:52:24.695946+02:00",
-      "artist": "Peggy Gou",
-      "title": "It Makes You Forget",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T12:52:25.008668+02:00",
-      "artist": "A'Studio",
-      "title": "SOS (Skylark Remix - Nic Fanciulli Edit)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-02T12:52:25.320074+02:00",
-      "artist": "Jamiroquai & Enzo is Burning",
-      "title": "Little L",
+      "timestamp": "2026-08-02T14:06:21.367862+02:00",
+      "artist": "SKIY",
+      "title": "I Love the Way",
       "reason": "spotify_not_found"
     }
   ],
