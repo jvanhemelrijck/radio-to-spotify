@@ -1,57 +1,81 @@
 {
-  "timestamp": "2026-08-02T14:06:23.748825+02:00",
+  "timestamp": "2026-08-02T15:58:10.809492+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T14:06:22.854009+02:00",
-      "artist": "Danny Tenaglia & Celeda",
-      "title": "Music Is The Answer (Dancin' & Prancin')",
+      "timestamp": "2026-08-02T15:58:09.141241+02:00",
+      "artist": "Klangkarussell & GIVVEN & SENES",
+      "title": "Sun Went Down, Sky Went Dark",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:23.118215+02:00",
-      "artist": "Jonas Dufrasne",
-      "title": "Only Wanna Talk",
+      "timestamp": "2026-08-02T15:58:09.442467+02:00",
+      "artist": "WizTheMc & bees & honey",
+      "title": "Show Me Love",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:23.382970+02:00",
-      "artist": "Zerb & Sofiya Nzau",
-      "title": "Mwaki",
+      "timestamp": "2026-08-02T15:58:09.759545+02:00",
+      "artist": "Tchami",
+      "title": "Untrue (Edit)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:23.646702+02:00",
-      "artist": "Caribou",
-      "title": "Can't Do Without You",
+      "timestamp": "2026-08-02T15:58:10.080893+02:00",
+      "artist": "Acer's Eleven",
+      "title": "Lovers Walk",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:10.394532+02:00",
+      "artist": "Calvin Harris & Clementine Douglas",
+      "title": "Blessings (THEMBA Remix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:10.707104+02:00",
+      "artist": "Horizon Blue",
+      "title": "Summer Nights",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T14:06:22.855050+02:00",
-      "artist": "Danny Tenaglia & Celeda",
-      "title": "Music Is The Answer (Dancin' & Prancin')",
+      "timestamp": "2026-08-02T15:58:09.142345+02:00",
+      "artist": "Klangkarussell & GIVVEN & SENES",
+      "title": "Sun Went Down, Sky Went Dark",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:23.119778+02:00",
-      "artist": "Jonas Dufrasne",
-      "title": "Only Wanna Talk",
+      "timestamp": "2026-08-02T15:58:09.443513+02:00",
+      "artist": "WizTheMc & bees & honey",
+      "title": "Show Me Love",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:23.383846+02:00",
-      "artist": "Zerb & Sofiya Nzau",
-      "title": "Mwaki",
+      "timestamp": "2026-08-02T15:58:09.760563+02:00",
+      "artist": "Tchami",
+      "title": "Untrue (Edit)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:23.647630+02:00",
-      "artist": "Caribou",
-      "title": "Can't Do Without You",
+      "timestamp": "2026-08-02T15:58:10.081945+02:00",
+      "artist": "Acer's Eleven",
+      "title": "Lovers Walk",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:10.395959+02:00",
+      "artist": "Calvin Harris & Clementine Douglas",
+      "title": "Blessings (THEMBA Remix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:10.708252+02:00",
+      "artist": "Horizon Blue",
+      "title": "Summer Nights",
       "reason": "spotify_not_found"
     }
   ],

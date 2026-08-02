@@ -1,81 +1,189 @@
 {
-  "timestamp": "2026-08-02T14:06:21.468756+02:00",
+  "timestamp": "2026-08-02T15:58:07.717099+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T14:06:20.020955+02:00",
-      "artist": "Kölsch",
-      "title": "Grey",
+      "timestamp": "2026-08-02T15:58:03.174524+02:00",
+      "artist": "Chapter & Verse",
+      "title": "I Got 5 On It",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:20.286864+02:00",
-      "artist": "P.O.U & Scott Forshaw",
-      "title": "Castles In The Sky",
+      "timestamp": "2026-08-02T15:58:03.481512+02:00",
+      "artist": "Roger Sanchez",
+      "title": "You Can't Change Me",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:20.564537+02:00",
-      "artist": "Oliver $ & Jimi Jules",
-      "title": "Pushing On",
+      "timestamp": "2026-08-02T15:58:03.788897+02:00",
+      "artist": "Jengi",
+      "title": "Bel Mercy",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:20.827790+02:00",
-      "artist": "Claptone & Jaw",
-      "title": "No Eyes",
+      "timestamp": "2026-08-02T15:58:04.101509+02:00",
+      "artist": "The Blessed Madonna & The Joy",
+      "title": "Shades Of Love",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:21.100969+02:00",
-      "artist": "Michael Forzza",
-      "title": "Kahana",
+      "timestamp": "2026-08-02T15:58:04.423034+02:00",
+      "artist": "DJ Licious & Mingue",
+      "title": "911",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:21.366756+02:00",
-      "artist": "SKIY",
-      "title": "I Love the Way",
+      "timestamp": "2026-08-02T15:58:04.735103+02:00",
+      "artist": "Prince",
+      "title": "When Doves Cry (Freemasons Remix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:05.040782+02:00",
+      "artist": "Artemas",
+      "title": "I like the way you kiss me (Marlon Hofstadt Remix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:05.359919+02:00",
+      "artist": "Bicep",
+      "title": "Water",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:05.688268+02:00",
+      "artist": "Alan Braxe & Fred Falke",
+      "title": "Intro",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:06.004207+02:00",
+      "artist": "Disclosure & Anderson .Paak",
+      "title": "NO CAP",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:06.332273+02:00",
+      "artist": "Dennis Ferrer",
+      "title": "Sinfonia Della Notte",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:06.650628+02:00",
+      "artist": "Pryda",
+      "title": "Rakfunk",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:06.974710+02:00",
+      "artist": "Zerb & The Chainsmokers",
+      "title": "Addicted",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:07.298358+02:00",
+      "artist": "Crüpo",
+      "title": "Get Low",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:07.614712+02:00",
+      "artist": "Luvstruck",
+      "title": "What's A Girl To Do",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T14:06:20.021975+02:00",
-      "artist": "Kölsch",
-      "title": "Grey",
+      "timestamp": "2026-08-02T15:58:03.175565+02:00",
+      "artist": "Chapter & Verse",
+      "title": "I Got 5 On It",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:20.287783+02:00",
-      "artist": "P.O.U & Scott Forshaw",
-      "title": "Castles In The Sky",
+      "timestamp": "2026-08-02T15:58:03.483183+02:00",
+      "artist": "Roger Sanchez",
+      "title": "You Can't Change Me",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:20.565461+02:00",
-      "artist": "Oliver $ & Jimi Jules",
-      "title": "Pushing On",
+      "timestamp": "2026-08-02T15:58:03.789963+02:00",
+      "artist": "Jengi",
+      "title": "Bel Mercy",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:20.828889+02:00",
-      "artist": "Claptone & Jaw",
-      "title": "No Eyes",
+      "timestamp": "2026-08-02T15:58:04.102512+02:00",
+      "artist": "The Blessed Madonna & The Joy",
+      "title": "Shades Of Love",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:21.101853+02:00",
-      "artist": "Michael Forzza",
-      "title": "Kahana",
+      "timestamp": "2026-08-02T15:58:04.424095+02:00",
+      "artist": "DJ Licious & Mingue",
+      "title": "911",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:21.367862+02:00",
-      "artist": "SKIY",
-      "title": "I Love the Way",
+      "timestamp": "2026-08-02T15:58:04.736316+02:00",
+      "artist": "Prince",
+      "title": "When Doves Cry (Freemasons Remix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:05.041877+02:00",
+      "artist": "Artemas",
+      "title": "I like the way you kiss me (Marlon Hofstadt Remix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:05.360956+02:00",
+      "artist": "Bicep",
+      "title": "Water",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:05.689337+02:00",
+      "artist": "Alan Braxe & Fred Falke",
+      "title": "Intro",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:06.005418+02:00",
+      "artist": "Disclosure & Anderson .Paak",
+      "title": "NO CAP",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:06.333333+02:00",
+      "artist": "Dennis Ferrer",
+      "title": "Sinfonia Della Notte",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:06.651752+02:00",
+      "artist": "Pryda",
+      "title": "Rakfunk",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:06.975893+02:00",
+      "artist": "Zerb & The Chainsmokers",
+      "title": "Addicted",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:07.300040+02:00",
+      "artist": "Crüpo",
+      "title": "Get Low",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:07.615824+02:00",
+      "artist": "Luvstruck",
+      "title": "What's A Girl To Do",
       "reason": "spotify_not_found"
     }
   ],

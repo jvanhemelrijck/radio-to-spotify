@@ -1,45 +1,45 @@
 {
-  "timestamp": "2026-08-02T14:06:30.490517+02:00",
+  "timestamp": "2026-08-02T15:58:21.521614+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T14:06:29.861408+02:00",
-      "artist": "A*S*Y*S",
-      "title": "The Acid (edit)",
+      "timestamp": "2026-08-02T15:58:20.801125+02:00",
+      "artist": "Luciid",
+      "title": "Era Of Us",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:30.128833+02:00",
-      "artist": "Adam Beyer & Bart Skils",
-      "title": "Your Mind (edit)",
+      "timestamp": "2026-08-02T15:58:21.109667+02:00",
+      "artist": "Liam Wilson",
+      "title": "Attention",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:30.388113+02:00",
-      "artist": "Joyhauser",
-      "title": "Elements (edit)",
+      "timestamp": "2026-08-02T15:58:21.419522+02:00",
+      "artist": "The YellowHeads & Space 92",
+      "title": "Planet X (edit)",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T14:06:29.862225+02:00",
-      "artist": "A*S*Y*S",
-      "title": "The Acid (edit)",
+      "timestamp": "2026-08-02T15:58:20.802231+02:00",
+      "artist": "Luciid",
+      "title": "Era Of Us",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:30.129718+02:00",
-      "artist": "Adam Beyer & Bart Skils",
-      "title": "Your Mind (edit)",
+      "timestamp": "2026-08-02T15:58:21.110982+02:00",
+      "artist": "Liam Wilson",
+      "title": "Attention",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:30.389392+02:00",
-      "artist": "Joyhauser",
-      "title": "Elements (edit)",
+      "timestamp": "2026-08-02T15:58:21.420535+02:00",
+      "artist": "The YellowHeads & Space 92",
+      "title": "Planet X (edit)",
       "reason": "spotify_not_found"
     }
   ],

@@ -1,105 +1,201 @@
 {
-  "timestamp": "2026-08-02T14:06:18.406894+02:00",
+  "timestamp": "2026-08-02T15:58:01.574514+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T14:06:16.439481+02:00",
-      "artist": "Chase & Status & Delilah",
-      "title": "Time",
+      "timestamp": "2026-08-02T15:57:56.542219+02:00",
+      "artist": "Yves Larock & Roland Richards",
+      "title": "Zookey",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:16.704100+02:00",
-      "artist": "Tiga & Zyntherius",
-      "title": "Sunglasses At Night",
+      "timestamp": "2026-08-02T15:57:56.861326+02:00",
+      "artist": "Carlita & Malive & Jasper.wav",
+      "title": "Solar Skin",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:16.977968+02:00",
-      "artist": "FISHER",
-      "title": "Stay",
+      "timestamp": "2026-08-02T15:57:57.185969+02:00",
+      "artist": "Lilly Wood & The Prick & Robin Schulz",
+      "title": "Prayer In C",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:17.243806+02:00",
-      "artist": "Rema",
-      "title": "Calm Down",
+      "timestamp": "2026-08-02T15:57:57.616964+02:00",
+      "artist": "Calvin Harris & Rag'n'Bone Man",
+      "title": "Giant",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:17.511760+02:00",
-      "artist": "CHRYSTAL & NOTION",
-      "title": "The Days (NOTION Remix)",
+      "timestamp": "2026-08-02T15:57:57.928156+02:00",
+      "artist": "Supermode",
+      "title": "Tell Me Why",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:17.771779+02:00",
-      "artist": "Jonas Blue & JP.Cooper",
-      "title": "Perfect Strangers",
+      "timestamp": "2026-08-02T15:57:58.250614+02:00",
+      "artist": "Phunk-A-Delic",
+      "title": "Rockin",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:18.043439+02:00",
-      "artist": "Billy Gillies & Hannah Boleyn",
-      "title": "DNA (Loving You)",
+      "timestamp": "2026-08-02T15:57:58.593420+02:00",
+      "artist": "Tiësto",
+      "title": "The Business",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:18.304782+02:00",
-      "artist": "The Supermen Lovers",
-      "title": "Starlight",
+      "timestamp": "2026-08-02T15:57:58.903076+02:00",
+      "artist": "Purple Disco Machine & Duke Dumont & Nothing But Thieves",
+      "title": "Something On My Mind",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:59.223231+02:00",
+      "artist": "Disclosure & Sam Smith",
+      "title": "Latch",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:59.542765+02:00",
+      "artist": "Elton John & Dua Lipa",
+      "title": "Cold Heart (Claptone Remix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:59.864109+02:00",
+      "artist": "Armin van Buuren & Josh Cumbee",
+      "title": "Sunny Days",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:00.182511+02:00",
+      "artist": "Zara Larsson",
+      "title": "Lush Life",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:00.508977+02:00",
+      "artist": "Lucas & Steve & Alida",
+      "title": "Careful What You Wish For",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:00.825107+02:00",
+      "artist": "Joel Corry & Nathan Dawe & Ella Henderson",
+      "title": "0800 HEAVEN",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:01.152063+02:00",
+      "artist": "Netsky",
+      "title": "Téquila Limonada",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:01.471969+02:00",
+      "artist": "Kavinsky & Angèle & Phoenix",
+      "title": "Nightcall",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T14:06:16.440455+02:00",
-      "artist": "Chase & Status & Delilah",
-      "title": "Time",
+      "timestamp": "2026-08-02T15:57:56.543262+02:00",
+      "artist": "Yves Larock & Roland Richards",
+      "title": "Zookey",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:16.704813+02:00",
-      "artist": "Tiga & Zyntherius",
-      "title": "Sunglasses At Night",
+      "timestamp": "2026-08-02T15:57:56.862649+02:00",
+      "artist": "Carlita & Malive & Jasper.wav",
+      "title": "Solar Skin",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:16.979399+02:00",
-      "artist": "FISHER",
-      "title": "Stay",
+      "timestamp": "2026-08-02T15:57:57.186821+02:00",
+      "artist": "Lilly Wood & The Prick & Robin Schulz",
+      "title": "Prayer In C",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:17.244871+02:00",
-      "artist": "Rema",
-      "title": "Calm Down",
+      "timestamp": "2026-08-02T15:57:57.617992+02:00",
+      "artist": "Calvin Harris & Rag'n'Bone Man",
+      "title": "Giant",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:17.512620+02:00",
-      "artist": "CHRYSTAL & NOTION",
-      "title": "The Days (NOTION Remix)",
+      "timestamp": "2026-08-02T15:57:57.929465+02:00",
+      "artist": "Supermode",
+      "title": "Tell Me Why",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:17.772655+02:00",
-      "artist": "Jonas Blue & JP.Cooper",
-      "title": "Perfect Strangers",
+      "timestamp": "2026-08-02T15:57:58.251777+02:00",
+      "artist": "Phunk-A-Delic",
+      "title": "Rockin",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:18.044174+02:00",
-      "artist": "Billy Gillies & Hannah Boleyn",
-      "title": "DNA (Loving You)",
+      "timestamp": "2026-08-02T15:57:58.594645+02:00",
+      "artist": "Tiësto",
+      "title": "The Business",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:18.305692+02:00",
-      "artist": "The Supermen Lovers",
-      "title": "Starlight",
+      "timestamp": "2026-08-02T15:57:58.904190+02:00",
+      "artist": "Purple Disco Machine & Duke Dumont & Nothing But Thieves",
+      "title": "Something On My Mind",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:59.224546+02:00",
+      "artist": "Disclosure & Sam Smith",
+      "title": "Latch",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:59.543823+02:00",
+      "artist": "Elton John & Dua Lipa",
+      "title": "Cold Heart (Claptone Remix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:59.865336+02:00",
+      "artist": "Armin van Buuren & Josh Cumbee",
+      "title": "Sunny Days",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:00.183583+02:00",
+      "artist": "Zara Larsson",
+      "title": "Lush Life",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:00.510073+02:00",
+      "artist": "Lucas & Steve & Alida",
+      "title": "Careful What You Wish For",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:00.826208+02:00",
+      "artist": "Joel Corry & Nathan Dawe & Ella Henderson",
+      "title": "0800 HEAVEN",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:01.153138+02:00",
+      "artist": "Netsky",
+      "title": "Téquila Limonada",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:58:01.473054+02:00",
+      "artist": "Kavinsky & Angèle & Phoenix",
+      "title": "Nightcall",
       "reason": "spotify_not_found"
     }
   ],

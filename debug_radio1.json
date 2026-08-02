@@ -1,310 +1,406 @@
 {
-  "timestamp": "2026-08-02T14:06:05.805132+02:00",
+  "timestamp": "2026-08-02T15:57:38.172249+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-08-02T14:06:02.310035+02:00",
-      "artist": "Daniil Trifonov",
-      "title": "Die Kunst Der Fuge, Bwv 1080",
-      "time": "11:56"
-    },
-    {
-      "timestamp": "2026-08-02T14:06:02.310051+02:00",
-      "artist": "Alabama 3",
-      "title": "Woke Up This Morning",
-      "time": "12:07"
-    },
-    {
-      "timestamp": "2026-08-02T14:06:02.310055+02:00",
-      "artist": "Rosalía, Björk & Yves Tumor",
-      "title": "Berghain",
-      "time": "12:19"
-    },
-    {
-      "timestamp": "2026-08-02T14:06:02.310057+02:00",
-      "artist": "Francis Lai (algemene Uitvoerder)",
-      "title": "Promedae",
-      "time": "12:23"
-    },
-    {
-      "timestamp": "2026-08-02T14:06:02.310059+02:00",
-      "artist": "Toontje Lager",
-      "title": "Stiekem Gedanst",
-      "time": "12:27"
-    },
-    {
-      "timestamp": "2026-08-02T14:06:02.310062+02:00",
-      "artist": "Ão",
-      "title": "Cada Vez",
-      "time": "12:42"
-    },
-    {
-      "timestamp": "2026-08-02T14:06:02.310065+02:00",
-      "artist": "Marvin Gaye",
-      "title": "Sexual Healing",
-      "time": "12:56"
-    },
-    {
-      "timestamp": "2026-08-02T14:06:02.310067+02:00",
-      "artist": "Arsenal",
-      "title": "Lotuk",
-      "time": "13:06"
-    },
-    {
-      "timestamp": "2026-08-02T14:06:02.310069+02:00",
-      "artist": "Dillinger",
-      "title": "Cocaine In My Brain",
-      "time": "13:16"
-    },
-    {
-      "timestamp": "2026-08-02T14:06:02.310072+02:00",
-      "artist": "Tove Lo Feat. Stromae",
-      "title": "Des Fleurs",
-      "time": "13:24"
-    },
-    {
-      "timestamp": "2026-08-02T14:06:02.310074+02:00",
-      "artist": "Frank Boeijen",
-      "title": "Koud In Mijn Hart",
-      "time": "13:31"
-    },
-    {
-      "timestamp": "2026-08-02T14:06:02.310077+02:00",
+      "timestamp": "2026-08-02T15:57:32.499477+02:00",
       "artist": "America",
       "title": "A Horse With No Name",
       "time": "13:48"
     },
     {
-      "timestamp": "2026-08-02T14:06:02.310079+02:00",
+      "timestamp": "2026-08-02T15:57:32.499495+02:00",
       "artist": "Bryan Adams",
       "title": "Summer Of '69",
       "time": "14:02"
     },
     {
-      "timestamp": "2026-08-02T14:06:02.310127+02:00",
-      "artist": "Daniil Trifonov",
-      "title": "Die Kunst Der Fuge, Bwv 1080",
-      "time": "11:56"
+      "timestamp": "2026-08-02T15:57:32.499498+02:00",
+      "artist": "Tash Sultana",
+      "title": "Pretty Lady",
+      "time": "14:14"
     },
     {
-      "timestamp": "2026-08-02T14:06:02.310131+02:00",
-      "artist": "Alabama 3",
-      "title": "Woke Up This Morning",
-      "time": "12:07"
+      "timestamp": "2026-08-02T15:57:32.499501+02:00",
+      "artist": "Noordkaap",
+      "title": "Zoals Een Mooi Verhaal",
+      "time": "14:23"
     },
     {
-      "timestamp": "2026-08-02T14:06:02.310135+02:00",
-      "artist": "Rosalía, Björk & Yves Tumor",
-      "title": "Berghain",
-      "time": "12:19"
+      "timestamp": "2026-08-02T15:57:32.499504+02:00",
+      "artist": "Phoebe Bridgers",
+      "title": "Lost Boys",
+      "time": "14:32"
     },
     {
-      "timestamp": "2026-08-02T14:06:02.310138+02:00",
-      "artist": "Francis Lai (algemene Uitvoerder)",
-      "title": "Promedae",
-      "time": "12:23"
+      "timestamp": "2026-08-02T15:57:32.499506+02:00",
+      "artist": "The Alan Parsons Project",
+      "title": "Eye In The Sky",
+      "time": "14:38"
     },
     {
-      "timestamp": "2026-08-02T14:06:02.310141+02:00",
-      "artist": "Toontje Lager",
-      "title": "Stiekem Gedanst",
-      "time": "12:27"
+      "timestamp": "2026-08-02T15:57:32.499508+02:00",
+      "artist": "Kate And Anna Mcgarrigle",
+      "title": "La Complainte Pour Sainte Catherine",
+      "time": "14:48"
     },
     {
-      "timestamp": "2026-08-02T14:06:02.310145+02:00",
-      "artist": "Ão",
-      "title": "Cada Vez",
-      "time": "12:42"
+      "timestamp": "2026-08-02T15:57:32.499511+02:00",
+      "artist": "Jungle",
+      "title": "Someday, Somewhere",
+      "time": "14:54"
     },
     {
-      "timestamp": "2026-08-02T14:06:02.310148+02:00",
-      "artist": "Marvin Gaye",
-      "title": "Sexual Healing",
-      "time": "12:56"
+      "timestamp": "2026-08-02T15:57:32.499515+02:00",
+      "artist": "Noordkaap",
+      "title": "Zoals Een Mooi Verhaal",
+      "time": "14:23"
     },
     {
-      "timestamp": "2026-08-02T14:06:02.310151+02:00",
-      "artist": "Arsenal",
-      "title": "Lotuk",
-      "time": "13:06"
+      "timestamp": "2026-08-02T15:57:32.499517+02:00",
+      "artist": "Phoebe Bridgers",
+      "title": "Lost Boys",
+      "time": "14:32"
     },
     {
-      "timestamp": "2026-08-02T14:06:02.310155+02:00",
-      "artist": "Dillinger",
-      "title": "Cocaine In My Brain",
-      "time": "13:16"
+      "timestamp": "2026-08-02T15:57:32.499519+02:00",
+      "artist": "The Alan Parsons Project",
+      "title": "Eye In The Sky",
+      "time": "14:38"
     },
     {
-      "timestamp": "2026-08-02T14:06:02.310158+02:00",
-      "artist": "Tove Lo Feat. Stromae",
-      "title": "Des Fleurs",
-      "time": "13:24"
+      "timestamp": "2026-08-02T15:57:32.499522+02:00",
+      "artist": "Kate And Anna Mcgarrigle",
+      "title": "La Complainte Pour Sainte Catherine",
+      "time": "14:48"
     },
     {
-      "timestamp": "2026-08-02T14:06:02.310162+02:00",
-      "artist": "Frank Boeijen",
-      "title": "Koud In Mijn Hart",
-      "time": "13:31"
+      "timestamp": "2026-08-02T15:57:32.499524+02:00",
+      "artist": "Jungle",
+      "title": "Someday, Somewhere",
+      "time": "14:54"
     },
     {
-      "timestamp": "2026-08-02T14:06:02.310165+02:00",
-      "artist": "America",
-      "title": "A Horse With No Name",
-      "time": "13:48"
+      "timestamp": "2026-08-02T15:57:32.499526+02:00",
+      "artist": "Empire Of The Sun",
+      "title": "Walking On A Dream",
+      "time": "14:56"
     },
     {
-      "timestamp": "2026-08-02T14:06:02.310169+02:00",
-      "artist": "Bryan Adams",
-      "title": "Summer Of '69",
-      "time": "14:02"
+      "timestamp": "2026-08-02T15:57:32.499529+02:00",
+      "artist": "Admiral Freebee",
+      "title": "Q&a With Myself",
+      "time": "15:03"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:32.499531+02:00",
+      "artist": "Froukje",
+      "title": "Jaar Na Jaar",
+      "time": "15:13"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:32.499533+02:00",
+      "artist": "Bruno Mars",
+      "title": "On My Soul",
+      "time": "15:18"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:32.499535+02:00",
+      "artist": "The Sugarhill Gang",
+      "title": "Rapper's Delight",
+      "time": "15:25"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:32.499769+02:00",
+      "artist": "Noordkaap",
+      "title": "Zoals Een Mooi Verhaal",
+      "time": "14:23"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:32.499776+02:00",
+      "artist": "Phoebe Bridgers",
+      "title": "Lost Boys",
+      "time": "14:32"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:32.499779+02:00",
+      "artist": "The Alan Parsons Project",
+      "title": "Eye In The Sky",
+      "time": "14:38"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:32.499783+02:00",
+      "artist": "Kate And Anna Mcgarrigle",
+      "title": "La Complainte Pour Sainte Catherine",
+      "time": "14:48"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:32.499787+02:00",
+      "artist": "Jungle",
+      "title": "Someday, Somewhere",
+      "time": "14:54"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:32.499791+02:00",
+      "artist": "Empire Of The Sun",
+      "title": "Walking On A Dream",
+      "time": "14:56"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:32.499795+02:00",
+      "artist": "Admiral Freebee",
+      "title": "Q&a With Myself",
+      "time": "15:03"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:32.499799+02:00",
+      "artist": "Froukje",
+      "title": "Jaar Na Jaar",
+      "time": "15:13"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:32.499803+02:00",
+      "artist": "Bruno Mars",
+      "title": "On My Soul",
+      "time": "15:18"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:32.499807+02:00",
+      "artist": "The Sugarhill Gang",
+      "title": "Rapper's Delight",
+      "time": "15:25"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:32.499810+02:00",
+      "artist": "Shawn Colvin",
+      "title": "Sunny Came Home",
+      "time": "15:32"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:32.499814+02:00",
+      "artist": "U2",
+      "title": "Street Of Dreams",
+      "time": "15:37"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:32.499818+02:00",
+      "artist": "Carla Bruni",
+      "title": "Le Plus Beau Du Quartier",
+      "time": "15:43"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:32.499821+02:00",
+      "artist": "Zwangere Guy",
+      "title": "Gorik Pt. 2",
+      "time": "15:50"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T14:06:02.646859+02:00",
-      "artist": "Daniil Trifonov",
-      "title": "Die Kunst Der Fuge, Bwv 1080",
+      "timestamp": "2026-08-02T15:57:32.931113+02:00",
+      "artist": "Noordkaap",
+      "title": "Zoals Een Mooi Verhaal",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:03.033815+02:00",
-      "artist": "Alabama 3",
-      "title": "Woke Up This Morning",
+      "timestamp": "2026-08-02T15:57:33.236910+02:00",
+      "artist": "The Alan Parsons Project",
+      "title": "Eye In The Sky",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:03.299919+02:00",
-      "artist": "Rosalía, Björk & Yves Tumor",
-      "title": "Berghain",
+      "timestamp": "2026-08-02T15:57:33.566633+02:00",
+      "artist": "Kate And Anna Mcgarrigle",
+      "title": "La Complainte Pour Sainte Catherine",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:03.565862+02:00",
-      "artist": "Francis Lai (algemene Uitvoerder)",
-      "title": "Promedae",
+      "timestamp": "2026-08-02T15:57:33.925543+02:00",
+      "artist": "Empire Of The Sun",
+      "title": "Walking On A Dream",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:03.835479+02:00",
-      "artist": "Toontje Lager",
-      "title": "Stiekem Gedanst",
+      "timestamp": "2026-08-02T15:57:34.250774+02:00",
+      "artist": "Admiral Freebee",
+      "title": "Q&a With Myself",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:04.100561+02:00",
+      "timestamp": "2026-08-02T15:57:34.565258+02:00",
+      "artist": "The Sugarhill Gang",
+      "title": "Rapper's Delight",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:34.883344+02:00",
+      "artist": "Shawn Colvin",
+      "title": "Sunny Came Home",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:35.207447+02:00",
+      "artist": "Carla Bruni",
+      "title": "Le Plus Beau Du Quartier",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:35.524411+02:00",
+      "artist": "Zwangere Guy",
+      "title": "Gorik Pt. 2",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:35.834279+02:00",
       "artist": "Marvin Gaye",
       "title": "Sexual Healing",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:04.370973+02:00",
+      "timestamp": "2026-08-02T15:57:36.144283+02:00",
       "artist": "Arsenal",
       "title": "Lotuk",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:04.644105+02:00",
+      "timestamp": "2026-08-02T15:57:36.460009+02:00",
       "artist": "Dillinger",
       "title": "Cocaine In My Brain",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:04.907390+02:00",
+      "timestamp": "2026-08-02T15:57:36.796919+02:00",
       "artist": "Tove Lo Feat. Stromae",
       "title": "Des Fleurs",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:05.173923+02:00",
+      "timestamp": "2026-08-02T15:57:37.120234+02:00",
       "artist": "Frank Boeijen",
       "title": "Koud In Mijn Hart",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:05.440162+02:00",
+      "timestamp": "2026-08-02T15:57:37.432868+02:00",
       "artist": "America",
       "title": "A Horse With No Name",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T14:06:05.702000+02:00",
+      "timestamp": "2026-08-02T15:57:37.762317+02:00",
       "artist": "Bryan Adams",
       "title": "Summer Of '69",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:38.069277+02:00",
+      "artist": "Tash Sultana",
+      "title": "Pretty Lady",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T14:06:02.647733+02:00",
-      "artist": "Daniil Trifonov",
-      "title": "Die Kunst Der Fuge, Bwv 1080",
+      "timestamp": "2026-08-02T15:57:32.932131+02:00",
+      "artist": "Noordkaap",
+      "title": "Zoals Een Mooi Verhaal",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:03.034712+02:00",
-      "artist": "Alabama 3",
-      "title": "Woke Up This Morning",
+      "timestamp": "2026-08-02T15:57:33.237814+02:00",
+      "artist": "The Alan Parsons Project",
+      "title": "Eye In The Sky",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:03.301022+02:00",
-      "artist": "Rosalía, Björk & Yves Tumor",
-      "title": "Berghain",
+      "timestamp": "2026-08-02T15:57:33.567956+02:00",
+      "artist": "Kate And Anna Mcgarrigle",
+      "title": "La Complainte Pour Sainte Catherine",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:03.566791+02:00",
-      "artist": "Francis Lai (algemene Uitvoerder)",
-      "title": "Promedae",
+      "timestamp": "2026-08-02T15:57:33.926570+02:00",
+      "artist": "Empire Of The Sun",
+      "title": "Walking On A Dream",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:03.836748+02:00",
-      "artist": "Toontje Lager",
-      "title": "Stiekem Gedanst",
+      "timestamp": "2026-08-02T15:57:34.251923+02:00",
+      "artist": "Admiral Freebee",
+      "title": "Q&a With Myself",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:04.101621+02:00",
+      "timestamp": "2026-08-02T15:57:34.566600+02:00",
+      "artist": "The Sugarhill Gang",
+      "title": "Rapper's Delight",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:34.884708+02:00",
+      "artist": "Shawn Colvin",
+      "title": "Sunny Came Home",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:35.208541+02:00",
+      "artist": "Carla Bruni",
+      "title": "Le Plus Beau Du Quartier",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:35.525779+02:00",
+      "artist": "Zwangere Guy",
+      "title": "Gorik Pt. 2",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:35.835546+02:00",
       "artist": "Marvin Gaye",
       "title": "Sexual Healing",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:04.372129+02:00",
+      "timestamp": "2026-08-02T15:57:36.145464+02:00",
       "artist": "Arsenal",
       "title": "Lotuk",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:04.645438+02:00",
+      "timestamp": "2026-08-02T15:57:36.461110+02:00",
       "artist": "Dillinger",
       "title": "Cocaine In My Brain",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:04.908268+02:00",
+      "timestamp": "2026-08-02T15:57:36.798007+02:00",
       "artist": "Tove Lo Feat. Stromae",
       "title": "Des Fleurs",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:05.174847+02:00",
+      "timestamp": "2026-08-02T15:57:37.121494+02:00",
       "artist": "Frank Boeijen",
       "title": "Koud In Mijn Hart",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:05.441047+02:00",
+      "timestamp": "2026-08-02T15:57:37.434006+02:00",
       "artist": "America",
       "title": "A Horse With No Name",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T14:06:05.703179+02:00",
+      "timestamp": "2026-08-02T15:57:37.763352+02:00",
       "artist": "Bryan Adams",
       "title": "Summer Of '69",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T15:57:38.070550+02:00",
+      "artist": "Tash Sultana",
+      "title": "Pretty Lady",
       "reason": "spotify_not_found"
     }
   ],
