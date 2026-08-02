@@ -1,105 +1,381 @@
 {
-  "timestamp": "2026-08-02T02:16:04.977029+02:00",
+  "timestamp": "2026-08-02T06:06:13.371866+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T02:16:02.576626+02:00",
-      "artist": "Young Marco",
-      "title": "What You Say?",
+      "timestamp": "2026-08-02T06:06:04.241402+02:00",
+      "artist": "D*Note",
+      "title": "Shed My Skin",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:16:02.911531+02:00",
-      "artist": "Joris Voorn",
-      "title": "Ryo",
+      "timestamp": "2026-08-02T06:06:04.528195+02:00",
+      "artist": "Disclosure",
+      "title": "You & Me (Rivo Remix)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:16:03.224778+02:00",
-      "artist": "Venbee & goddard.",
-      "title": "Messy In Heaven",
+      "timestamp": "2026-08-02T06:06:04.830221+02:00",
+      "artist": "Claptone",
+      "title": "Calabria",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:16:03.540718+02:00",
-      "artist": "The Prodigy",
-      "title": "No Good (Start The Dance) (Edit)",
+      "timestamp": "2026-08-02T06:06:05.138965+02:00",
+      "artist": "Steve Aoki & B Jones",
+      "title": "Beautiful",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:16:03.893358+02:00",
-      "artist": "Jaden Bojsen",
-      "title": "In The Air Magenta",
+      "timestamp": "2026-08-02T06:06:05.430033+02:00",
+      "artist": "Tiësto",
+      "title": "Adagio For Strings",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:16:04.206703+02:00",
-      "artist": "Fred Again & Swedish House Mafia",
-      "title": "Turn On The Lights Again",
+      "timestamp": "2026-08-02T06:06:05.721749+02:00",
+      "artist": "Nic Fanciulli & Rob Courtois",
+      "title": "Set Me Free",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:16:04.530433+02:00",
-      "artist": "Harry Hayes",
-      "title": "I Did You Wrong",
+      "timestamp": "2026-08-02T06:06:06.023626+02:00",
+      "artist": "James Hype",
+      "title": "Don't Wake Me Up",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:16:04.874787+02:00",
-      "artist": "Sebastian Ingrosso",
-      "title": "New Day (feat. Celine Dion)",
+      "timestamp": "2026-08-02T06:06:06.323681+02:00",
+      "artist": "Netsky",
+      "title": "We Can Only Live Today (Puppy)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:06.618638+02:00",
+      "artist": "Chicane",
+      "title": "Offshore (Kryder Remix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:06.913575+02:00",
+      "artist": "Dimitri Vegas & Vin & Zion",
+      "title": "Don't Stop The Music",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:07.204663+02:00",
+      "artist": "Fedde Le Grand",
+      "title": "Back & Forth",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:07.494750+02:00",
+      "artist": "Rudimental & Khalid",
+      "title": "All I Know",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:07.789495+02:00",
+      "artist": "Odymel",
+      "title": "My Favourite Game",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:08.113400+02:00",
+      "artist": "Wamdue Project",
+      "title": "King Of My Castle",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:08.440438+02:00",
+      "artist": "Keinemusik & Adam Port & &ME & Rampa",
+      "title": "Say What feat. Chuala",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:08.731301+02:00",
+      "artist": "Armand Van Helden & Duane Harden",
+      "title": "You Don't Know Me",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:09.043747+02:00",
+      "artist": "Kolsch & Gregor Schwellenbach",
+      "title": "Cassiopeia",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:09.348461+02:00",
+      "artist": "John Summit & CLOVES",
+      "title": "Focus",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:09.663800+02:00",
+      "artist": "Benjamin Bates",
+      "title": "Whole",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:09.951848+02:00",
+      "artist": "The Source & Candi Staton",
+      "title": "You Got The Love (Shapeshifters Remix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:10.254968+02:00",
+      "artist": "ANYMA",
+      "title": "Pictures Of You",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:10.543689+02:00",
+      "artist": "Nneka",
+      "title": "Shining Star (Joe Goddard Remix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:10.844324+02:00",
+      "artist": "Silva Bumpa & Riordan",
+      "title": "Lifting",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:11.145063+02:00",
+      "artist": "Different Gear & Sia",
+      "title": "Drink To Get Drunk",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:11.457303+02:00",
+      "artist": "Andromedik",
+      "title": "Oblivion",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:11.747011+02:00",
+      "artist": "Matroda & Martin Ikin & Sian-Lee",
+      "title": "4u",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:12.050069+02:00",
+      "artist": "Caribou",
+      "title": "Never Come Back",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:12.353981+02:00",
+      "artist": "Calvin Harris & Clementine Douglas",
+      "title": "Blessings",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:12.679045+02:00",
+      "artist": "Billy Gillies & Hannah Boleyn",
+      "title": "DNA (Loving You)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:12.979223+02:00",
+      "artist": "Sammy Virji & Skepta",
+      "title": "Cops & Robbers",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:13.269108+02:00",
+      "artist": "Noir & Haze",
+      "title": "Around (Solomun Vox Mix)",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T02:16:02.577572+02:00",
-      "artist": "Young Marco",
-      "title": "What You Say?",
+      "timestamp": "2026-08-02T06:06:04.242137+02:00",
+      "artist": "D*Note",
+      "title": "Shed My Skin",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:16:02.912435+02:00",
-      "artist": "Joris Voorn",
-      "title": "Ryo",
+      "timestamp": "2026-08-02T06:06:04.529178+02:00",
+      "artist": "Disclosure",
+      "title": "You & Me (Rivo Remix)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:16:03.225763+02:00",
-      "artist": "Venbee & goddard.",
-      "title": "Messy In Heaven",
+      "timestamp": "2026-08-02T06:06:04.831034+02:00",
+      "artist": "Claptone",
+      "title": "Calabria",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:16:03.541738+02:00",
-      "artist": "The Prodigy",
-      "title": "No Good (Start The Dance) (Edit)",
+      "timestamp": "2026-08-02T06:06:05.139944+02:00",
+      "artist": "Steve Aoki & B Jones",
+      "title": "Beautiful",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:16:03.894338+02:00",
-      "artist": "Jaden Bojsen",
-      "title": "In The Air Magenta",
+      "timestamp": "2026-08-02T06:06:05.430968+02:00",
+      "artist": "Tiësto",
+      "title": "Adagio For Strings",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:16:04.207567+02:00",
-      "artist": "Fred Again & Swedish House Mafia",
-      "title": "Turn On The Lights Again",
+      "timestamp": "2026-08-02T06:06:05.722585+02:00",
+      "artist": "Nic Fanciulli & Rob Courtois",
+      "title": "Set Me Free",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:16:04.531437+02:00",
-      "artist": "Harry Hayes",
-      "title": "I Did You Wrong",
+      "timestamp": "2026-08-02T06:06:06.024460+02:00",
+      "artist": "James Hype",
+      "title": "Don't Wake Me Up",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:16:04.875883+02:00",
-      "artist": "Sebastian Ingrosso",
-      "title": "New Day (feat. Celine Dion)",
+      "timestamp": "2026-08-02T06:06:06.324540+02:00",
+      "artist": "Netsky",
+      "title": "We Can Only Live Today (Puppy)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:06.619487+02:00",
+      "artist": "Chicane",
+      "title": "Offshore (Kryder Remix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:06.914487+02:00",
+      "artist": "Dimitri Vegas & Vin & Zion",
+      "title": "Don't Stop The Music",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:07.205535+02:00",
+      "artist": "Fedde Le Grand",
+      "title": "Back & Forth",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:07.495446+02:00",
+      "artist": "Rudimental & Khalid",
+      "title": "All I Know",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:07.790287+02:00",
+      "artist": "Odymel",
+      "title": "My Favourite Game",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:08.114314+02:00",
+      "artist": "Wamdue Project",
+      "title": "King Of My Castle",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:08.441267+02:00",
+      "artist": "Keinemusik & Adam Port & &ME & Rampa",
+      "title": "Say What feat. Chuala",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:08.732031+02:00",
+      "artist": "Armand Van Helden & Duane Harden",
+      "title": "You Don't Know Me",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:09.044640+02:00",
+      "artist": "Kolsch & Gregor Schwellenbach",
+      "title": "Cassiopeia",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:09.349307+02:00",
+      "artist": "John Summit & CLOVES",
+      "title": "Focus",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:09.664653+02:00",
+      "artist": "Benjamin Bates",
+      "title": "Whole",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:09.952639+02:00",
+      "artist": "The Source & Candi Staton",
+      "title": "You Got The Love (Shapeshifters Remix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:10.255811+02:00",
+      "artist": "ANYMA",
+      "title": "Pictures Of You",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:10.544518+02:00",
+      "artist": "Nneka",
+      "title": "Shining Star (Joe Goddard Remix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:10.845187+02:00",
+      "artist": "Silva Bumpa & Riordan",
+      "title": "Lifting",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:11.146101+02:00",
+      "artist": "Different Gear & Sia",
+      "title": "Drink To Get Drunk",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:11.458197+02:00",
+      "artist": "Andromedik",
+      "title": "Oblivion",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:11.747917+02:00",
+      "artist": "Matroda & Martin Ikin & Sian-Lee",
+      "title": "4u",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:12.050899+02:00",
+      "artist": "Caribou",
+      "title": "Never Come Back",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:12.354792+02:00",
+      "artist": "Calvin Harris & Clementine Douglas",
+      "title": "Blessings",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:12.679952+02:00",
+      "artist": "Billy Gillies & Hannah Boleyn",
+      "title": "DNA (Loving You)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:12.980136+02:00",
+      "artist": "Sammy Virji & Skepta",
+      "title": "Cops & Robbers",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:13.270095+02:00",
+      "artist": "Noir & Haze",
+      "title": "Around (Solomun Vox Mix)",
       "reason": "spotify_not_found"
     }
   ],

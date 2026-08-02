@@ -1,33 +1,129 @@
 {
-  "timestamp": "2026-08-02T02:16:17.852137+02:00",
+  "timestamp": "2026-08-02T06:06:41.933067+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T02:16:17.379669+02:00",
-      "artist": "Pan-Pot",
-      "title": "Funke",
+      "timestamp": "2026-08-02T06:06:39.134739+02:00",
+      "artist": "The Chemical Brothers",
+      "title": "Hey Boy Hey Girl (ARTBAT Remix)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:16:17.749896+02:00",
-      "artist": "Spektre & Juliet Fox",
-      "title": "Spektre & Juliet Fox - Thinking About You",
+      "timestamp": "2026-08-02T06:06:39.428720+02:00",
+      "artist": "Crossbow",
+      "title": "Delusion (Original Mix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:39.719374+02:00",
+      "artist": "Ignacio Arfeli & Tommahawk",
+      "title": "The Unknown",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:40.010955+02:00",
+      "artist": "Key4050 & John O'Callaghan & Bryan Kearney",
+      "title": "Feel Less",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:40.311895+02:00",
+      "artist": "Ben Klock",
+      "title": "Subzero",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:40.608880+02:00",
+      "artist": "Maceo Plex",
+      "title": "Conjure Dreams",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:40.935432+02:00",
+      "artist": "VE/RA",
+      "title": "Hypnotized",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:41.229305+02:00",
+      "artist": "Airod & Amelie Lens",
+      "title": "Adrenaline (edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:41.524254+02:00",
+      "artist": "Layton Giordani & Bart Skils",
+      "title": "Deadly Valentine",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:41.830596+02:00",
+      "artist": "A*S*Y*S",
+      "title": "The Acid (edit)",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T02:16:17.380398+02:00",
-      "artist": "Pan-Pot",
-      "title": "Funke",
+      "timestamp": "2026-08-02T06:06:39.135949+02:00",
+      "artist": "The Chemical Brothers",
+      "title": "Hey Boy Hey Girl (ARTBAT Remix)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:16:17.751007+02:00",
-      "artist": "Spektre & Juliet Fox",
-      "title": "Spektre & Juliet Fox - Thinking About You",
+      "timestamp": "2026-08-02T06:06:39.429579+02:00",
+      "artist": "Crossbow",
+      "title": "Delusion (Original Mix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:39.720207+02:00",
+      "artist": "Ignacio Arfeli & Tommahawk",
+      "title": "The Unknown",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:40.011809+02:00",
+      "artist": "Key4050 & John O'Callaghan & Bryan Kearney",
+      "title": "Feel Less",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:40.312716+02:00",
+      "artist": "Ben Klock",
+      "title": "Subzero",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:40.609690+02:00",
+      "artist": "Maceo Plex",
+      "title": "Conjure Dreams",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:40.936285+02:00",
+      "artist": "VE/RA",
+      "title": "Hypnotized",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:41.230095+02:00",
+      "artist": "Airod & Amelie Lens",
+      "title": "Adrenaline (edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:41.525035+02:00",
+      "artist": "Layton Giordani & Bart Skils",
+      "title": "Deadly Valentine",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:41.831493+02:00",
+      "artist": "A*S*Y*S",
+      "title": "The Acid (edit)",
       "reason": "spotify_not_found"
     }
   ],

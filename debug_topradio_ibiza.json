@@ -1,81 +1,165 @@
 {
-  "timestamp": "2026-08-02T02:16:08.846794+02:00",
+  "timestamp": "2026-08-02T06:06:18.787008+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T02:16:06.695654+02:00",
-      "artist": "Tom Odell",
-      "title": "Another Love (Zwette Edit)",
+      "timestamp": "2026-08-02T06:06:14.829049+02:00",
+      "artist": "Jordan Dux",
+      "title": "Million Dollar Smile",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:16:07.205520+02:00",
-      "artist": "Superfunk & Ron Carroll",
-      "title": "Lucky Star",
+      "timestamp": "2026-08-02T06:06:15.135280+02:00",
+      "artist": "PAWSA",
+      "title": "Too Cool To Be Careless",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:16:07.547449+02:00",
-      "artist": "SHAUN & Conor Maynard",
-      "title": "Way Back Home [Sam Feldt Edit]",
+      "timestamp": "2026-08-02T06:06:15.441765+02:00",
+      "artist": "oskar med k",
+      "title": "Spellbound",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:16:08.056437+02:00",
-      "artist": "Bob Sinclar & Shine TTW",
-      "title": "I Go",
+      "timestamp": "2026-08-02T06:06:15.748504+02:00",
+      "artist": "Alok & Ella Eyre & Kenny Dope & Never Dull",
+      "title": "Deep Down",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:16:08.408380+02:00",
-      "artist": "SecondCity",
-      "title": "I Wanna Feel",
+      "timestamp": "2026-08-02T06:06:16.252476+02:00",
+      "artist": "Tyron Dixon & Viva La Panda & Her Majesty",
+      "title": "Walking On A Dream",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:16:08.744661+02:00",
-      "artist": "Mecdoux",
-      "title": "Make Me Feel",
+      "timestamp": "2026-08-02T06:06:16.545562+02:00",
+      "artist": "Kings Of Tomorrow",
+      "title": "Finally",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:16.842061+02:00",
+      "artist": "Arno Cost",
+      "title": "Magenta",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:17.182255+02:00",
+      "artist": "Miguel Campbell",
+      "title": "Wanting More",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:17.487558+02:00",
+      "artist": "WizTheMc & bees & honey",
+      "title": "Show Me Love",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:17.774131+02:00",
+      "artist": "Jorden Dux & Séb Mont",
+      "title": "The One",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:18.061844+02:00",
+      "artist": "Lindstrom & Christabelle",
+      "title": "Lovesick",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:18.387366+02:00",
+      "artist": "Calvin Harris & Clementine Douglas",
+      "title": "Blessings (THEMBA Remix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:18.684692+02:00",
+      "artist": "Mecdoux & Chill Covers",
+      "title": "That's So True",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T02:16:06.696485+02:00",
-      "artist": "Tom Odell",
-      "title": "Another Love (Zwette Edit)",
+      "timestamp": "2026-08-02T06:06:14.830206+02:00",
+      "artist": "Jordan Dux",
+      "title": "Million Dollar Smile",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:16:07.206473+02:00",
-      "artist": "Superfunk & Ron Carroll",
-      "title": "Lucky Star",
+      "timestamp": "2026-08-02T06:06:15.136116+02:00",
+      "artist": "PAWSA",
+      "title": "Too Cool To Be Careless",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:16:07.548580+02:00",
-      "artist": "SHAUN & Conor Maynard",
-      "title": "Way Back Home [Sam Feldt Edit]",
+      "timestamp": "2026-08-02T06:06:15.442987+02:00",
+      "artist": "oskar med k",
+      "title": "Spellbound",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:16:08.057461+02:00",
-      "artist": "Bob Sinclar & Shine TTW",
-      "title": "I Go",
+      "timestamp": "2026-08-02T06:06:15.749684+02:00",
+      "artist": "Alok & Ella Eyre & Kenny Dope & Never Dull",
+      "title": "Deep Down",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:16:08.409141+02:00",
-      "artist": "SecondCity",
-      "title": "I Wanna Feel",
+      "timestamp": "2026-08-02T06:06:16.253454+02:00",
+      "artist": "Tyron Dixon & Viva La Panda & Her Majesty",
+      "title": "Walking On A Dream",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:16:08.745480+02:00",
-      "artist": "Mecdoux",
-      "title": "Make Me Feel",
+      "timestamp": "2026-08-02T06:06:16.546583+02:00",
+      "artist": "Kings Of Tomorrow",
+      "title": "Finally",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:16.843064+02:00",
+      "artist": "Arno Cost",
+      "title": "Magenta",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:17.183016+02:00",
+      "artist": "Miguel Campbell",
+      "title": "Wanting More",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:17.488556+02:00",
+      "artist": "WizTheMc & bees & honey",
+      "title": "Show Me Love",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:17.775116+02:00",
+      "artist": "Jorden Dux & Séb Mont",
+      "title": "The One",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:18.062842+02:00",
+      "artist": "Lindstrom & Christabelle",
+      "title": "Lovesick",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:18.388439+02:00",
+      "artist": "Calvin Harris & Clementine Douglas",
+      "title": "Blessings (THEMBA Remix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:18.685692+02:00",
+      "artist": "Mecdoux & Chill Covers",
+      "title": "That's So True",
       "reason": "spotify_not_found"
     }
   ],

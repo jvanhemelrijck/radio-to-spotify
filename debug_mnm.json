@@ -1,208 +1,514 @@
 {
-  "timestamp": "2026-08-02T02:15:55.711509+02:00",
+  "timestamp": "2026-08-02T06:05:50.004008+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-08-02T02:15:52.432563+02:00",
-      "artist": "Alex Warren",
-      "title": "Fever Dream",
-      "time": "01:25"
+      "timestamp": "2026-08-02T06:05:39.893458+02:00",
+      "artist": "Judith",
+      "title": "I'd Love To Be In Love",
+      "time": "02:30"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432579+02:00",
-      "artist": "Dasha",
-      "title": "Not At This Party",
-      "time": "01:28"
+      "timestamp": "2026-08-02T06:05:39.893478+02:00",
+      "artist": "Bruce Springsteen",
+      "title": "Dancing In The Dark",
+      "time": "02:33"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432582+02:00",
-      "artist": "Martin Garrix & Ed Sheeran",
-      "title": "Repeat It",
-      "time": "01:31"
+      "timestamp": "2026-08-02T06:05:39.893673+02:00",
+      "artist": "Wheatus",
+      "title": "Teenage Dirtbag",
+      "time": "03:09"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432585+02:00",
-      "artist": "U2",
-      "title": "With Or Without You",
-      "time": "01:35"
+      "timestamp": "2026-08-02T06:05:39.893676+02:00",
+      "artist": "Jennifer Lopez & David Guetta",
+      "title": "Save Me Tonight",
+      "time": "03:13"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432680+02:00",
-      "artist": "Alex Warren",
-      "title": "Fever Dream",
-      "time": "01:25"
+      "timestamp": "2026-08-02T06:05:39.893690+02:00",
+      "artist": "Shaboozey & Myles Smith",
+      "title": "Blink Twice",
+      "time": "03:53"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432687+02:00",
-      "artist": "Dasha",
-      "title": "Not At This Party",
-      "time": "01:28"
+      "timestamp": "2026-08-02T06:05:39.893693+02:00",
+      "artist": "Freya Skye",
+      "title": "Silent Treatment",
+      "time": "03:56"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432692+02:00",
-      "artist": "Martin Garrix & Ed Sheeran",
-      "title": "Repeat It",
-      "time": "01:31"
+      "timestamp": "2026-08-02T06:05:39.893713+02:00",
+      "artist": "Pommelien Thijs",
+      "title": "Ongewoon",
+      "time": "04:28"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432902+02:00",
-      "artist": "U2",
-      "title": "With Or Without You",
-      "time": "01:35"
+      "timestamp": "2026-08-02T06:05:39.893718+02:00",
+      "artist": "Justė Feat. Sam Harper",
+      "title": "Just A Little",
+      "time": "04:31"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432908+02:00",
-      "artist": "Sienna Spiro",
-      "title": "Material Lover",
-      "time": "01:39"
+      "timestamp": "2026-08-02T06:05:39.893721+02:00",
+      "artist": "Queen",
+      "title": "Bohemian Rhapsody",
+      "time": "04:33"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432912+02:00",
-      "artist": "One Direction",
-      "title": "Perfect",
-      "time": "01:42"
+      "timestamp": "2026-08-02T06:05:39.893729+02:00",
+      "artist": "Alicia Keys",
+      "title": "No One",
+      "time": "05:10"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432916+02:00",
-      "artist": "The Bausa",
-      "title": "Magnetic",
-      "time": "01:46"
+      "timestamp": "2026-08-02T06:05:39.893733+02:00",
+      "artist": "Bas Serra",
+      "title": "All Because Of You",
+      "time": "05:14"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432920+02:00",
-      "artist": "Jamelia",
-      "title": "Superstar",
-      "time": "01:49"
+      "timestamp": "2026-08-02T06:05:39.894165+02:00",
+      "artist": "Oscar And The Wolf",
+      "title": "Somebody Without U",
+      "time": "05:17"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432924+02:00",
-      "artist": "Dua Lipa",
-      "title": "Illusion",
-      "time": "01:52"
+      "timestamp": "2026-08-02T06:05:39.894176+02:00",
+      "artist": "Martin Garrix & Jex",
+      "title": "Told You So",
+      "time": "05:20"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432928+02:00",
-      "artist": "Stella Lefty",
-      "title": "Boston",
-      "time": "01:56"
+      "timestamp": "2026-08-02T06:05:39.894181+02:00",
+      "artist": "Tom Dice",
+      "title": "Me And My Guitar",
+      "time": "05:24"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432933+02:00",
-      "artist": "Dj Licious Feat. Armen Paul",
-      "title": "Hope",
-      "time": "01:59"
+      "timestamp": "2026-08-02T06:05:39.894186+02:00",
+      "artist": "Jonas Blue & Malive",
+      "title": "Edge Of Desire",
+      "time": "05:27"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432936+02:00",
-      "artist": "Taylor Swift",
-      "title": "Opalite",
-      "time": "02:03"
+      "timestamp": "2026-08-02T06:05:39.894190+02:00",
+      "artist": "Lady Gaga",
+      "title": "Abracadabra",
+      "time": "05:29"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432940+02:00",
-      "artist": "Cameron Whitcomb",
-      "title": "Kingdom Of Fear",
-      "time": "02:07"
+      "timestamp": "2026-08-02T06:05:39.894196+02:00",
+      "artist": "Mauvais Djo & Kano Choir",
+      "title": "Pilé",
+      "time": "05:32"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432944+02:00",
-      "artist": "Atomic Kitten",
-      "title": "Whole Again",
-      "time": "02:09"
+      "timestamp": "2026-08-02T06:05:39.894200+02:00",
+      "artist": "Dire Straits",
+      "title": "Sultans Of Swing",
+      "time": "05:34"
     },
     {
-      "timestamp": "2026-08-02T02:15:52.432948+02:00",
-      "artist": "Henri Pfr",
-      "title": "Sola",
-      "time": "02:12"
+      "timestamp": "2026-08-02T06:05:39.894205+02:00",
+      "artist": "Dj Licious X Milow",
+      "title": "Forever Young",
+      "time": "05:40"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:39.894209+02:00",
+      "artist": "Rag'n'bone Man",
+      "title": "Human",
+      "time": "05:43"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:39.894213+02:00",
+      "artist": "Bebe Rexha & Faithless",
+      "title": "New Religion",
+      "time": "05:46"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:39.894218+02:00",
+      "artist": "Destiny's Child",
+      "title": "Bootylicious",
+      "time": "05:49"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:39.894222+02:00",
+      "artist": "Gracie Abrams",
+      "title": "I Love You, I'm Sorry",
+      "time": "05:52"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:39.894227+02:00",
+      "artist": "Laura Tesoro",
+      "title": "Plastic Paradise",
+      "time": "05:55"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T02:15:53.647078+02:00",
-      "artist": "U2",
-      "title": "With Or Without You",
+      "timestamp": "2026-08-02T06:05:40.820348+02:00",
+      "artist": "Oscar And The Wolf",
+      "title": "Somebody Without U",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:15:53.971247+02:00",
-      "artist": "One Direction",
-      "title": "Perfect",
+      "timestamp": "2026-08-02T06:05:41.121791+02:00",
+      "artist": "Tom Dice",
+      "title": "Me And My Guitar",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:15:54.324765+02:00",
-      "artist": "Jamelia",
-      "title": "Superstar",
+      "timestamp": "2026-08-02T06:05:41.428031+02:00",
+      "artist": "Dire Straits",
+      "title": "Sultans Of Swing",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:15:54.641575+02:00",
+      "timestamp": "2026-08-02T06:05:41.720132+02:00",
+      "artist": "Rag'n'bone Man",
+      "title": "Human",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:42.017884+02:00",
+      "artist": "Meduza Feat. Dermot Kennedy",
+      "title": "Paradise",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:42.321861+02:00",
       "artist": "Dj Licious Feat. Armen Paul",
       "title": "Hope",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:15:54.965688+02:00",
+      "timestamp": "2026-08-02T06:05:42.633830+02:00",
       "artist": "Taylor Swift",
       "title": "Opalite",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:15:55.292098+02:00",
+      "timestamp": "2026-08-02T06:05:42.945880+02:00",
       "artist": "Atomic Kitten",
       "title": "Whole Again",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:15:55.608620+02:00",
-      "artist": "Major Lazer & Dj Snake Feat. Mø",
-      "title": "Lean On",
+      "timestamp": "2026-08-02T06:05:43.245697+02:00",
+      "artist": "Sigma",
+      "title": "Nobody To Love",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:43.539646+02:00",
+      "artist": "Bruce Springsteen",
+      "title": "Dancing In The Dark",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:43.905845+02:00",
+      "artist": "Jason Derulo Feat. 2 Chainz",
+      "title": "Talk Dirty",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:44.207889+02:00",
+      "artist": "Zerb, Tiesto & Sofiya Nzau",
+      "title": "Mwaki",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:44.510750+02:00",
+      "artist": "Leona Lewis",
+      "title": "Bleeding Love",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:44.804463+02:00",
+      "artist": "Douwe Bob & Meau",
+      "title": "Nog Even Blijven",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:45.105825+02:00",
+      "artist": "Marshmello Feat. Khalid",
+      "title": "Silence",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:45.445015+02:00",
+      "artist": "Calvin Harris Feat. Ellie Goulding",
+      "title": "Miracle",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:45.740006+02:00",
+      "artist": "Wheatus",
+      "title": "Teenage Dirtbag",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:46.098802+02:00",
+      "artist": "Sam Smith Feat. Kim Petras",
+      "title": "Unholy",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:46.490772+02:00",
+      "artist": "Niall Horan",
+      "title": "This Town",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:46.785555+02:00",
+      "artist": "Madonna",
+      "title": "Like A Prayer",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:47.077517+02:00",
+      "artist": "Passenger",
+      "title": "Let Her Go",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:47.385922+02:00",
+      "artist": "Usher Feat. Young Jeezy, Lil' Jon And Ludacris",
+      "title": "Yeah",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:47.672117+02:00",
+      "artist": "Shaboozey & Myles Smith",
+      "title": "Blink Twice",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:47.974791+02:00",
+      "artist": "Kelly Clarkson",
+      "title": "Because Of You",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:48.389551+02:00",
+      "artist": "Robin Schulz Feat. Erika Sirola",
+      "title": "Speechless",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:48.707743+02:00",
+      "artist": "Queen",
+      "title": "Bohemian Rhapsody",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:49.019639+02:00",
+      "artist": "Tourist Lemc Feat. Spiritually Wally",
+      "title": "Horizon",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:49.313328+02:00",
+      "artist": "Kaiser Chiefs",
+      "title": "Ruby",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:49.612845+02:00",
+      "artist": "Ed Sheeran",
+      "title": "Sapphire",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:49.901175+02:00",
+      "artist": "Alicia Keys",
+      "title": "No One",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T02:15:53.648075+02:00",
-      "artist": "U2",
-      "title": "With Or Without You",
+      "timestamp": "2026-08-02T06:05:40.821549+02:00",
+      "artist": "Oscar And The Wolf",
+      "title": "Somebody Without U",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:15:53.972130+02:00",
-      "artist": "One Direction",
-      "title": "Perfect",
+      "timestamp": "2026-08-02T06:05:41.122962+02:00",
+      "artist": "Tom Dice",
+      "title": "Me And My Guitar",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:15:54.325696+02:00",
-      "artist": "Jamelia",
-      "title": "Superstar",
+      "timestamp": "2026-08-02T06:05:41.429125+02:00",
+      "artist": "Dire Straits",
+      "title": "Sultans Of Swing",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:15:54.642511+02:00",
+      "timestamp": "2026-08-02T06:05:41.721271+02:00",
+      "artist": "Rag'n'bone Man",
+      "title": "Human",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:42.018985+02:00",
+      "artist": "Meduza Feat. Dermot Kennedy",
+      "title": "Paradise",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:42.322934+02:00",
       "artist": "Dj Licious Feat. Armen Paul",
       "title": "Hope",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:15:54.966398+02:00",
+      "timestamp": "2026-08-02T06:05:42.634709+02:00",
       "artist": "Taylor Swift",
       "title": "Opalite",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:15:55.293114+02:00",
+      "timestamp": "2026-08-02T06:05:42.946896+02:00",
       "artist": "Atomic Kitten",
       "title": "Whole Again",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:15:55.609596+02:00",
-      "artist": "Major Lazer & Dj Snake Feat. Mø",
-      "title": "Lean On",
+      "timestamp": "2026-08-02T06:05:43.246648+02:00",
+      "artist": "Sigma",
+      "title": "Nobody To Love",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:43.540657+02:00",
+      "artist": "Bruce Springsteen",
+      "title": "Dancing In The Dark",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:43.907043+02:00",
+      "artist": "Jason Derulo Feat. 2 Chainz",
+      "title": "Talk Dirty",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:44.208887+02:00",
+      "artist": "Zerb, Tiesto & Sofiya Nzau",
+      "title": "Mwaki",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:44.511733+02:00",
+      "artist": "Leona Lewis",
+      "title": "Bleeding Love",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:44.805537+02:00",
+      "artist": "Douwe Bob & Meau",
+      "title": "Nog Even Blijven",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:45.106948+02:00",
+      "artist": "Marshmello Feat. Khalid",
+      "title": "Silence",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:45.446040+02:00",
+      "artist": "Calvin Harris Feat. Ellie Goulding",
+      "title": "Miracle",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:45.741082+02:00",
+      "artist": "Wheatus",
+      "title": "Teenage Dirtbag",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:46.099788+02:00",
+      "artist": "Sam Smith Feat. Kim Petras",
+      "title": "Unholy",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:46.491771+02:00",
+      "artist": "Niall Horan",
+      "title": "This Town",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:46.786729+02:00",
+      "artist": "Madonna",
+      "title": "Like A Prayer",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:47.078509+02:00",
+      "artist": "Passenger",
+      "title": "Let Her Go",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:47.386916+02:00",
+      "artist": "Usher Feat. Young Jeezy, Lil' Jon And Ludacris",
+      "title": "Yeah",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:47.673106+02:00",
+      "artist": "Shaboozey & Myles Smith",
+      "title": "Blink Twice",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:47.975956+02:00",
+      "artist": "Kelly Clarkson",
+      "title": "Because Of You",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:48.390497+02:00",
+      "artist": "Robin Schulz Feat. Erika Sirola",
+      "title": "Speechless",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:48.708935+02:00",
+      "artist": "Queen",
+      "title": "Bohemian Rhapsody",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:49.020827+02:00",
+      "artist": "Tourist Lemc Feat. Spiritually Wally",
+      "title": "Horizon",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:49.314676+02:00",
+      "artist": "Kaiser Chiefs",
+      "title": "Ruby",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:49.613874+02:00",
+      "artist": "Ed Sheeran",
+      "title": "Sapphire",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:49.902096+02:00",
+      "artist": "Alicia Keys",
+      "title": "No One",
       "reason": "spotify_not_found"
     }
   ],

@@ -1,129 +1,429 @@
 {
-  "timestamp": "2026-08-02T02:16:00.932072+02:00",
+  "timestamp": "2026-08-02T06:06:02.633511+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-02T02:15:57.746495+02:00",
-      "artist": "Slam",
-      "title": "Lifetimes",
+      "timestamp": "2026-08-02T06:05:52.160315+02:00",
+      "artist": "Coldplay & BTS",
+      "title": "My Universe (Galantis Remix)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:15:58.064181+02:00",
-      "artist": "Parachute Youth",
-      "title": "Can’t Get Better Than This",
+      "timestamp": "2026-08-02T06:05:52.463467+02:00",
+      "artist": "Mike Posner & Seeb",
+      "title": "I Took A Pill In Ibiza",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:15:58.399463+02:00",
-      "artist": "Moby",
-      "title": "Lift Me Up",
+      "timestamp": "2026-08-02T06:05:52.760015+02:00",
+      "artist": "Myles Smith",
+      "title": "Stay (If You Wanna Dance)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:15:58.722386+02:00",
-      "artist": "BL3SS",
-      "title": "Terms and conditions",
+      "timestamp": "2026-08-02T06:05:53.054732+02:00",
+      "artist": "Robin Schulz",
+      "title": "Better Times",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:15:59.074642+02:00",
-      "artist": "DJ Licious",
-      "title": "I Hear You Calling",
+      "timestamp": "2026-08-02T06:05:53.371845+02:00",
+      "artist": "Delerium",
+      "title": "Innocente",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:15:59.403722+02:00",
-      "artist": "Acraze & Cherish",
-      "title": "Do It To It",
+      "timestamp": "2026-08-02T06:05:53.697989+02:00",
+      "artist": "Soul Central",
+      "title": "Strings Of Life",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:15:59.761890+02:00",
-      "artist": "Rihanna",
-      "title": "Pon De Replay",
+      "timestamp": "2026-08-02T06:05:53.994949+02:00",
+      "artist": "Hollis P. Monroe",
+      "title": "I'm Lonely",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:16:00.111653+02:00",
-      "artist": "Naughty Boy & Arrow Benjamin & Beyoncé",
-      "title": "Runnin' (Lose It All)",
+      "timestamp": "2026-08-02T06:05:54.289499+02:00",
+      "artist": "Cloonee & Groove Theory",
+      "title": "One Question",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:16:00.495129+02:00",
-      "artist": "Kane Brown & Marshmello",
-      "title": "Miles on It",
+      "timestamp": "2026-08-02T06:05:54.592747+02:00",
+      "artist": "Avicii & Rita Ora",
+      "title": "Lonely Together",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-02T02:16:00.829696+02:00",
-      "artist": "Camelphat & Elderbrook",
-      "title": "Cola",
+      "timestamp": "2026-08-02T06:05:54.884733+02:00",
+      "artist": "The Kid Laroi & Justin Bieber",
+      "title": "Stay",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:55.183585+02:00",
+      "artist": "Harry Styles",
+      "title": "Aperture",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:55.476821+02:00",
+      "artist": "Kygo & Khalid & Gryffin",
+      "title": "Save My Love",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:55.778967+02:00",
+      "artist": "Katy Perry",
+      "title": "Chained To The Rhythm",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:56.080033+02:00",
+      "artist": "Starley",
+      "title": "Call On Me (Ryan Riback Remix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:56.386052+02:00",
+      "artist": "John Newman",
+      "title": "Love Me Again",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:56.693705+02:00",
+      "artist": "Milk Inc.",
+      "title": "Blackout",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:57.045349+02:00",
+      "artist": "Mnek & Zara Larsson",
+      "title": "Never Forget You",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:57.340606+02:00",
+      "artist": "Alok & The Chainsmokers",
+      "title": "Jungle",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:57.643501+02:00",
+      "artist": "Florence & The Machine",
+      "title": "Spectrum (Say My Name)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:57.937324+02:00",
+      "artist": "Ella Henderson & Rudimental",
+      "title": "Alibi",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:58.233672+02:00",
+      "artist": "Carlita & Malive & Jasper.wav",
+      "title": "Solar Skin",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:58.523048+02:00",
+      "artist": "Mabel",
+      "title": "Don't Call Me Up",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:58.827510+02:00",
+      "artist": "Sam Smith & Kim Petras",
+      "title": "Unholy",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:59.131415+02:00",
+      "artist": "Taio Cruz",
+      "title": "Dynamite",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:59.429226+02:00",
+      "artist": "Kelis",
+      "title": "Acapella",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:59.748360+02:00",
+      "artist": "Eelke Kleijn",
+      "title": "Transmission (Joris Voorn Remix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:00.042608+02:00",
+      "artist": "Maite Dedecker",
+      "title": "Allein Allein",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:00.345409+02:00",
+      "artist": "Ed Sheeran",
+      "title": "Bad habits",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:00.651810+02:00",
+      "artist": "Tiesto & Dzeko & Preme & Post Malone",
+      "title": "Jackie Chan",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:00.962770+02:00",
+      "artist": "Axwell & Max' C",
+      "title": "I Found You",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:01.262393+02:00",
+      "artist": "DJ Snake & Justin Bieber",
+      "title": "Let Me Love You",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:01.627007+02:00",
+      "artist": "Burns",
+      "title": "Lies (Otto Knows Remix)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:01.920677+02:00",
+      "artist": "Ofenbach & Quarterhead",
+      "title": "Head Shoulders Knees & Toes",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:02.214603+02:00",
+      "artist": "Milky & Mall Grab",
+      "title": "Just The Way You Are",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:02.530811+02:00",
+      "artist": "Ariana Grande & Zedd",
+      "title": "Break Free",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-02T02:15:57.747608+02:00",
-      "artist": "Slam",
-      "title": "Lifetimes",
+      "timestamp": "2026-08-02T06:05:52.161453+02:00",
+      "artist": "Coldplay & BTS",
+      "title": "My Universe (Galantis Remix)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:15:58.064993+02:00",
-      "artist": "Parachute Youth",
-      "title": "Can’t Get Better Than This",
+      "timestamp": "2026-08-02T06:05:52.464596+02:00",
+      "artist": "Mike Posner & Seeb",
+      "title": "I Took A Pill In Ibiza",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:15:58.400207+02:00",
-      "artist": "Moby",
-      "title": "Lift Me Up",
+      "timestamp": "2026-08-02T06:05:52.761204+02:00",
+      "artist": "Myles Smith",
+      "title": "Stay (If You Wanna Dance)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:15:58.723300+02:00",
-      "artist": "BL3SS",
-      "title": "Terms and conditions",
+      "timestamp": "2026-08-02T06:05:53.055872+02:00",
+      "artist": "Robin Schulz",
+      "title": "Better Times",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:15:59.075524+02:00",
-      "artist": "DJ Licious",
-      "title": "I Hear You Calling",
+      "timestamp": "2026-08-02T06:05:53.372982+02:00",
+      "artist": "Delerium",
+      "title": "Innocente",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:15:59.405140+02:00",
-      "artist": "Acraze & Cherish",
-      "title": "Do It To It",
+      "timestamp": "2026-08-02T06:05:53.699135+02:00",
+      "artist": "Soul Central",
+      "title": "Strings Of Life",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:15:59.762576+02:00",
-      "artist": "Rihanna",
-      "title": "Pon De Replay",
+      "timestamp": "2026-08-02T06:05:53.996010+02:00",
+      "artist": "Hollis P. Monroe",
+      "title": "I'm Lonely",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:16:00.112610+02:00",
-      "artist": "Naughty Boy & Arrow Benjamin & Beyoncé",
-      "title": "Runnin' (Lose It All)",
+      "timestamp": "2026-08-02T06:05:54.290496+02:00",
+      "artist": "Cloonee & Groove Theory",
+      "title": "One Question",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:16:00.496264+02:00",
-      "artist": "Kane Brown & Marshmello",
-      "title": "Miles on It",
+      "timestamp": "2026-08-02T06:05:54.593787+02:00",
+      "artist": "Avicii & Rita Ora",
+      "title": "Lonely Together",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-02T02:16:00.831032+02:00",
-      "artist": "Camelphat & Elderbrook",
-      "title": "Cola",
+      "timestamp": "2026-08-02T06:05:54.885813+02:00",
+      "artist": "The Kid Laroi & Justin Bieber",
+      "title": "Stay",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:55.184703+02:00",
+      "artist": "Harry Styles",
+      "title": "Aperture",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:55.477865+02:00",
+      "artist": "Kygo & Khalid & Gryffin",
+      "title": "Save My Love",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:55.779949+02:00",
+      "artist": "Katy Perry",
+      "title": "Chained To The Rhythm",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:56.081034+02:00",
+      "artist": "Starley",
+      "title": "Call On Me (Ryan Riback Remix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:56.387261+02:00",
+      "artist": "John Newman",
+      "title": "Love Me Again",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:56.694710+02:00",
+      "artist": "Milk Inc.",
+      "title": "Blackout",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:57.046416+02:00",
+      "artist": "Mnek & Zara Larsson",
+      "title": "Never Forget You",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:57.341649+02:00",
+      "artist": "Alok & The Chainsmokers",
+      "title": "Jungle",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:57.644674+02:00",
+      "artist": "Florence & The Machine",
+      "title": "Spectrum (Say My Name)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:57.938328+02:00",
+      "artist": "Ella Henderson & Rudimental",
+      "title": "Alibi",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:58.234823+02:00",
+      "artist": "Carlita & Malive & Jasper.wav",
+      "title": "Solar Skin",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:58.524059+02:00",
+      "artist": "Mabel",
+      "title": "Don't Call Me Up",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:58.828585+02:00",
+      "artist": "Sam Smith & Kim Petras",
+      "title": "Unholy",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:59.132435+02:00",
+      "artist": "Taio Cruz",
+      "title": "Dynamite",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:59.430163+02:00",
+      "artist": "Kelis",
+      "title": "Acapella",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:05:59.749515+02:00",
+      "artist": "Eelke Kleijn",
+      "title": "Transmission (Joris Voorn Remix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:00.043815+02:00",
+      "artist": "Maite Dedecker",
+      "title": "Allein Allein",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:00.346506+02:00",
+      "artist": "Ed Sheeran",
+      "title": "Bad habits",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:00.652925+02:00",
+      "artist": "Tiesto & Dzeko & Preme & Post Malone",
+      "title": "Jackie Chan",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:00.963834+02:00",
+      "artist": "Axwell & Max' C",
+      "title": "I Found You",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:01.263493+02:00",
+      "artist": "DJ Snake & Justin Bieber",
+      "title": "Let Me Love You",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:01.628270+02:00",
+      "artist": "Burns",
+      "title": "Lies (Otto Knows Remix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:01.921772+02:00",
+      "artist": "Ofenbach & Quarterhead",
+      "title": "Head Shoulders Knees & Toes",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:02.215793+02:00",
+      "artist": "Milky & Mall Grab",
+      "title": "Just The Way You Are",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-02T06:06:02.531982+02:00",
+      "artist": "Ariana Grande & Zedd",
+      "title": "Break Free",
       "reason": "spotify_not_found"
     }
   ],
