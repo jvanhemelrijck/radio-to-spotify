@@ -1,249 +1,228 @@
 {
-  "timestamp": "2026-08-03T01:15:45.098033+02:00",
+  "timestamp": "2026-08-03T02:17:32.888367+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-03T01:15:32.315388+02:00",
-      "artist": "West & Storm",
-      "title": "Moose",
+      "timestamp": "2026-08-03T02:17:23.894454+02:00",
+      "artist": "Paperclip People",
+      "title": "Throw",
       "result": "primary_match",
-      "uri": "spotify:track:1faBa4Kqkq42Fs2RPXFObJ"
+      "uri": "spotify:track:5Az5ZI6idNY1JbcIGVoBKE"
     },
     {
-      "timestamp": "2026-08-03T01:15:33.012076+02:00",
-      "artist": "Moloko",
-      "title": "Indigo (Robbie Rivera's Dark Mix)",
+      "timestamp": "2026-08-03T02:17:24.712606+02:00",
+      "artist": "Jack The Ripper",
+      "title": "Whores In Da House",
       "result": "primary_match",
-      "uri": "spotify:track:14yV1stSzw7BzHSLCvkvTV"
+      "uri": "spotify:track:0cJMy8TyCmP9AUhP0rZWKK"
     },
     {
-      "timestamp": "2026-08-03T01:15:34.123659+02:00",
-      "artist": "Laurent Wery",
-      "title": "Hear My Sound (Vocal Mix)",
+      "timestamp": "2026-08-03T02:17:25.744398+02:00",
+      "artist": "Green Velvet",
+      "title": "Coitus",
       "result": "fallback_match",
-      "uri": "spotify:track:3B3NRTWHq6y60VHGiDgFrR"
+      "uri": "spotify:track:5o86zWm0MZAY9yu5TPWRbP"
     },
     {
-      "timestamp": "2026-08-03T01:15:34.865813+02:00",
-      "artist": "Persistence Of Vision",
-      "title": "Sanctuary (After On Sunday George Mix)",
+      "timestamp": "2026-08-03T02:17:26.557978+02:00",
+      "artist": "Format",
+      "title": "Solid Session",
       "result": "primary_match",
-      "uri": "spotify:track:368xCSrOj9MDD1RdyZym9w"
+      "uri": "spotify:track:1SfYPB5V9LNTkCJn73u0Ua"
     },
     {
-      "timestamp": "2026-08-03T01:15:35.494132+02:00",
-      "artist": "Sash!",
-      "title": "It's My Life (Natural Born Grooves Remix)",
+      "timestamp": "2026-08-03T02:17:27.238479+02:00",
+      "artist": "DJ Kicken & Mc Q",
+      "title": "Ain't No Party (Like An Alcoholic Party)",
       "result": "primary_match",
-      "uri": "spotify:track:2qgHtJx4NOQBUq0BERVnpA"
+      "uri": "spotify:track:07LnVSZf5O66vojcJohg2l"
     },
     {
-      "timestamp": "2026-08-03T01:15:36.197178+02:00",
-      "artist": "Rudy Sunders",
-      "title": "Pump Up My Pussy",
+      "timestamp": "2026-08-03T02:17:28.145525+02:00",
+      "artist": "DJ Vince",
+      "title": "The Next",
       "result": "primary_match",
-      "uri": "spotify:track:2fiGxreQAFO62c9yuSsOty"
+      "uri": "spotify:track:7K2GO3NBSfxUDxp58YDfWU"
     },
     {
-      "timestamp": "2026-08-03T01:15:36.799861+02:00",
-      "artist": "Emmanuel Top",
-      "title": "Turkish Bazar",
-      "result": "primary_match",
-      "uri": "spotify:track:2DdmiHiejOUZfCnMLDl7ER"
+      "timestamp": "2026-08-03T02:17:29.054093+02:00",
+      "artist": "Human Resources",
+      "title": "Dominator",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T01:15:37.559473+02:00",
-      "artist": "The Ultimate Seduction",
-      "title": "The ultimate seduction",
-      "result": "primary_match",
-      "uri": "spotify:track:3IXT1r6WAJudYs4ffGcxFI"
+      "timestamp": "2026-08-03T02:17:29.478706+02:00",
+      "artist": "Half Pint",
+      "title": "Green Light",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T01:15:38.201913+02:00",
-      "artist": "Kai Tracid",
-      "title": "Your Own Reality",
-      "result": "primary_match",
-      "uri": "spotify:track:1sDesAUsYOaaxcBU8rPQMa"
+      "timestamp": "2026-08-03T02:17:29.883844+02:00",
+      "artist": "Twister",
+      "title": "Metamorphosis Of Narcotics",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T01:15:39.216895+02:00",
-      "artist": "Inaya Day",
-      "title": "Keep Pushin' (Mousse T Remix)",
-      "result": "fallback_match",
-      "uri": "spotify:track:0UN5OvKlbg06LnZyVk48ll"
+      "timestamp": "2026-08-03T02:17:30.319363+02:00",
+      "artist": "Anonymous",
+      "title": "Stop Wake Up!",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T01:15:40.072020+02:00",
-      "artist": "Ramirez",
-      "title": "Hablando (Accordeon Mix)",
-      "result": "fallback_match",
-      "uri": "spotify:track:51YMztGdzB4fT4BybOMLW2"
+      "timestamp": "2026-08-03T02:17:30.676265+02:00",
+      "artist": "Eternal Bliss Traxx",
+      "title": "Anthem 2005 (feat. Nikoel) [Radio Edit]",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T01:15:41.012833+02:00",
-      "artist": "Jeff Mills",
-      "title": "Step To Enchantment",
-      "result": "fallback_match",
-      "uri": "spotify:track:4I94Cff2RnXjDQt8xab1gK"
+      "timestamp": "2026-08-03T02:17:30.989489+02:00",
+      "artist": "Taiko",
+      "title": "Die Blechtrommel",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T01:15:41.696777+02:00",
-      "artist": "Bazz",
-      "title": "House of Pax (Sanchid Mix)",
-      "result": "primary_match",
-      "uri": "spotify:track:641QZ75BGd2DfqZ0GW1WMJ"
+      "timestamp": "2026-08-03T02:17:31.423157+02:00",
+      "artist": "Dave Swayze",
+      "title": "Goldwave (24K)",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T01:15:42.496275+02:00",
-      "artist": "U96",
-      "title": "Das Boot",
-      "result": "primary_match",
-      "uri": "spotify:track:5A3IdgGphzKS2etiGFB73S"
+      "timestamp": "2026-08-03T02:17:31.744773+02:00",
+      "artist": "Kissogram & Woody",
+      "title": "If I Had Know This Before",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T01:15:43.392105+02:00",
-      "artist": "Yves Deruyter",
-      "title": "Sexy Animals",
-      "result": "primary_match",
-      "uri": "spotify:track:6vGwSWsVeawt6lYAl0Iza6"
+      "timestamp": "2026-08-03T02:17:32.102810+02:00",
+      "artist": "Moby",
+      "title": "Go",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T01:15:44.073881+02:00",
-      "artist": "Dave Clarke",
-      "title": "Southside",
-      "result": "primary_match",
-      "uri": "spotify:track:2Mhc2J3rtQvjIwlBfyK8pm"
+      "timestamp": "2026-08-03T02:17:32.472433+02:00",
+      "artist": "DJ Glenn & The Voltage Club",
+      "title": "Silent Six",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T01:15:44.732555+02:00",
-      "artist": "Urban Electro Squad",
-      "title": "Ex Girlfriends (Mr. Sam Sunset Remix)",
-      "result": "primary_match",
-      "uri": "spotify:track:6GYKrk2aorAzDoclvWVwCz"
+      "timestamp": "2026-08-03T02:17:32.785993+02:00",
+      "artist": "Daft Punk",
+      "title": "Alive",
+      "result": "no_match"
     }
   ],
   "added_tracks": [
     {
-      "timestamp": "2026-08-03T01:15:32.583876+02:00",
-      "time": "22:11",
-      "artist": "West & Storm",
-      "title": "Moose",
-      "uri": "spotify:track:1faBa4Kqkq42Fs2RPXFObJ"
+      "timestamp": "2026-08-03T02:17:24.129274+02:00",
+      "time": "00:00",
+      "artist": "Paperclip People",
+      "title": "Throw",
+      "uri": "spotify:track:5Az5ZI6idNY1JbcIGVoBKE"
     },
     {
-      "timestamp": "2026-08-03T01:15:33.328305+02:00",
-      "time": "22:15",
-      "artist": "Moloko",
-      "title": "Indigo (Robbie Rivera's Dark Mix)",
-      "uri": "spotify:track:14yV1stSzw7BzHSLCvkvTV"
+      "timestamp": "2026-08-03T02:17:24.937688+02:00",
+      "time": "00:04",
+      "artist": "Jack The Ripper",
+      "title": "Whores In Da House",
+      "uri": "spotify:track:0cJMy8TyCmP9AUhP0rZWKK"
     },
     {
-      "timestamp": "2026-08-03T01:15:34.406479+02:00",
-      "time": "22:19",
-      "artist": "Laurent Wery",
-      "title": "Hear My Sound (Vocal Mix)",
-      "uri": "spotify:track:3B3NRTWHq6y60VHGiDgFrR"
+      "timestamp": "2026-08-03T02:17:25.965941+02:00",
+      "time": "00:07",
+      "artist": "Green Velvet",
+      "title": "Coitus",
+      "uri": "spotify:track:5o86zWm0MZAY9yu5TPWRbP"
     },
     {
-      "timestamp": "2026-08-03T01:15:35.104471+02:00",
-      "time": "22:23",
-      "artist": "Persistence Of Vision",
-      "title": "Sanctuary (After On Sunday George Mix)",
-      "uri": "spotify:track:368xCSrOj9MDD1RdyZym9w"
+      "timestamp": "2026-08-03T02:17:26.763479+02:00",
+      "time": "00:10",
+      "artist": "Format",
+      "title": "Solid Session",
+      "uri": "spotify:track:1SfYPB5V9LNTkCJn73u0Ua"
     },
     {
-      "timestamp": "2026-08-03T01:15:35.708532+02:00",
-      "time": "22:29",
-      "artist": "Sash!",
-      "title": "It's My Life (Natural Born Grooves Remix)",
-      "uri": "spotify:track:2qgHtJx4NOQBUq0BERVnpA"
+      "timestamp": "2026-08-03T02:17:27.562929+02:00",
+      "time": "00:14",
+      "artist": "DJ Kicken & Mc Q",
+      "title": "Ain't No Party (Like An Alcoholic Party)",
+      "uri": "spotify:track:07LnVSZf5O66vojcJohg2l"
     },
     {
-      "timestamp": "2026-08-03T01:15:36.404429+02:00",
-      "time": "22:33",
-      "artist": "Rudy Sunders",
-      "title": "Pump Up My Pussy",
-      "uri": "spotify:track:2fiGxreQAFO62c9yuSsOty"
-    },
-    {
-      "timestamp": "2026-08-03T01:15:37.051097+02:00",
-      "time": "22:36",
-      "artist": "Emmanuel Top",
-      "title": "Turkish Bazar",
-      "uri": "spotify:track:2DdmiHiejOUZfCnMLDl7ER"
-    },
-    {
-      "timestamp": "2026-08-03T01:15:37.803023+02:00",
-      "time": "22:39",
-      "artist": "The Ultimate Seduction",
-      "title": "The ultimate seduction",
-      "uri": "spotify:track:3IXT1r6WAJudYs4ffGcxFI"
-    },
-    {
-      "timestamp": "2026-08-03T01:15:38.421986+02:00",
-      "time": "22:43",
-      "artist": "Kai Tracid",
-      "title": "Your Own Reality",
-      "uri": "spotify:track:1sDesAUsYOaaxcBU8rPQMa"
-    },
-    {
-      "timestamp": "2026-08-03T01:15:39.421725+02:00",
-      "time": "22:45",
-      "artist": "Inaya Day",
-      "title": "Keep Pushin' (Mousse T Remix)",
-      "uri": "spotify:track:0UN5OvKlbg06LnZyVk48ll"
-    },
-    {
-      "timestamp": "2026-08-03T01:15:40.313266+02:00",
-      "time": "22:49",
-      "artist": "Ramirez",
-      "title": "Hablando (Accordeon Mix)",
-      "uri": "spotify:track:51YMztGdzB4fT4BybOMLW2"
-    },
-    {
-      "timestamp": "2026-08-03T01:15:41.263476+02:00",
-      "time": "22:53",
-      "artist": "Jeff Mills",
-      "title": "Step To Enchantment",
-      "uri": "spotify:track:4I94Cff2RnXjDQt8xab1gK"
-    },
-    {
-      "timestamp": "2026-08-03T01:15:42.133025+02:00",
-      "time": "22:56",
-      "artist": "Bazz",
-      "title": "House of Pax (Sanchid Mix)",
-      "uri": "spotify:track:641QZ75BGd2DfqZ0GW1WMJ"
-    },
-    {
-      "timestamp": "2026-08-03T01:15:42.726098+02:00",
-      "time": "23:00",
-      "artist": "U96",
-      "title": "Das Boot",
-      "uri": "spotify:track:5A3IdgGphzKS2etiGFB73S"
-    },
-    {
-      "timestamp": "2026-08-03T01:15:43.623180+02:00",
-      "time": "23:03",
-      "artist": "Yves Deruyter",
-      "title": "Sexy Animals",
-      "uri": "spotify:track:6vGwSWsVeawt6lYAl0Iza6"
-    },
-    {
-      "timestamp": "2026-08-03T01:15:44.263142+02:00",
-      "time": "23:07",
-      "artist": "Dave Clarke",
-      "title": "Southside",
-      "uri": "spotify:track:2Mhc2J3rtQvjIwlBfyK8pm"
-    },
-    {
-      "timestamp": "2026-08-03T01:15:44.996990+02:00",
-      "time": "23:11",
-      "artist": "Urban Electro Squad",
-      "title": "Ex Girlfriends (Mr. Sam Sunset Remix)",
-      "uri": "spotify:track:6GYKrk2aorAzDoclvWVwCz"
+      "timestamp": "2026-08-03T02:17:28.502665+02:00",
+      "time": "23:16",
+      "artist": "DJ Vince",
+      "title": "The Next",
+      "uri": "spotify:track:7K2GO3NBSfxUDxp58YDfWU"
     }
   ],
-  "skipped_tracks": [],
+  "skipped_tracks": [
+    {
+      "timestamp": "2026-08-03T02:17:29.055082+02:00",
+      "artist": "Human Resources",
+      "title": "Dominator",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T02:17:29.479302+02:00",
+      "artist": "Half Pint",
+      "title": "Green Light",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T02:17:29.884666+02:00",
+      "artist": "Twister",
+      "title": "Metamorphosis Of Narcotics",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T02:17:30.320167+02:00",
+      "artist": "Anonymous",
+      "title": "Stop Wake Up!",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T02:17:30.677116+02:00",
+      "artist": "Eternal Bliss Traxx",
+      "title": "Anthem 2005 (feat. Nikoel) [Radio Edit]",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T02:17:30.990362+02:00",
+      "artist": "Taiko",
+      "title": "Die Blechtrommel",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T02:17:31.424103+02:00",
+      "artist": "Dave Swayze",
+      "title": "Goldwave (24K)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T02:17:31.745797+02:00",
+      "artist": "Kissogram & Woody",
+      "title": "If I Had Know This Before",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T02:17:32.103906+02:00",
+      "artist": "Moby",
+      "title": "Go",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T02:17:32.473175+02:00",
+      "artist": "DJ Glenn & The Voltage Club",
+      "title": "Silent Six",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T02:17:32.787014+02:00",
+      "artist": "Daft Punk",
+      "title": "Alive",
+      "reason": "spotify_not_found"
+    }
+  ],
   "errors": []
 }

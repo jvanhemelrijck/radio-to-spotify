@@ -1,50 +1,45 @@
 {
-  "timestamp": "2026-08-03T01:15:49.417076+02:00",
+  "timestamp": "2026-08-03T02:17:35.316117+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-03T01:15:47.247984+02:00",
-      "artist": "UMEK",
-      "title": "Vibrancy EP (Vibrancy (Original Mix))",
-      "result": "fallback_match",
-      "uri": "spotify:track:1ElZrz3Mik5PypTlCUkpSZ"
+      "timestamp": "2026-08-03T02:17:34.311458+02:00",
+      "artist": "HYBRD & Alan Fitzpatrick & Theo Nasa",
+      "title": "This Is HYBRD",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T01:15:48.396100+02:00",
-      "artist": "Charlotte de Witte",
-      "title": "Rave On Time (Original Mix)",
-      "result": "fallback_match",
-      "uri": "spotify:track:6R84ZlQF7gGkPB6o3GLZXB"
+      "timestamp": "2026-08-03T02:17:34.834569+02:00",
+      "artist": "Layton Giordani & Bart Skils",
+      "title": "Deadly Valentine",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T01:15:49.315205+02:00",
-      "artist": "Moguai & Kai Tracid",
-      "title": "Dt64 (Original Mix)",
+      "timestamp": "2026-08-03T02:17:35.213533+02:00",
+      "artist": "Monika Kruse",
+      "title": "Flashback 98 (Original Mix)",
       "result": "no_match"
     }
   ],
-  "added_tracks": [
-    {
-      "timestamp": "2026-08-03T01:15:47.502819+02:00",
-      "time": "22:40",
-      "artist": "UMEK",
-      "title": "Vibrancy EP (Vibrancy (Original Mix))",
-      "uri": "spotify:track:1ElZrz3Mik5PypTlCUkpSZ"
-    },
-    {
-      "timestamp": "2026-08-03T01:15:48.604920+02:00",
-      "time": "23:04",
-      "artist": "Charlotte de Witte",
-      "title": "Rave On Time (Original Mix)",
-      "uri": "spotify:track:6R84ZlQF7gGkPB6o3GLZXB"
-    }
-  ],
+  "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-03T01:15:49.315886+02:00",
-      "artist": "Moguai & Kai Tracid",
-      "title": "Dt64 (Original Mix)",
+      "timestamp": "2026-08-03T02:17:34.312331+02:00",
+      "artist": "HYBRD & Alan Fitzpatrick & Theo Nasa",
+      "title": "This Is HYBRD",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T02:17:34.835437+02:00",
+      "artist": "Layton Giordani & Bart Skils",
+      "title": "Deadly Valentine",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T02:17:35.214379+02:00",
+      "artist": "Monika Kruse",
+      "title": "Flashback 98 (Original Mix)",
       "reason": "spotify_not_found"
     }
   ],
