@@ -1,297 +1,93 @@
 {
-  "timestamp": "2026-08-03T09:48:50.142721+02:00",
+  "timestamp": "2026-08-03T10:41:40.468842+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-03T09:48:45.395429+02:00",
-      "artist": "Zhu",
-      "title": "Faded",
+      "timestamp": "2026-08-03T10:41:39.766057+02:00",
+      "artist": "J Balvin & Willy William",
+      "title": "Mi Gente",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:45.597745+02:00",
-      "artist": "Dimitri Vegas & Like Mike & Moguai",
-      "title": "Body Talk (Mammoth)",
+      "timestamp": "2026-08-03T10:41:39.866240+02:00",
+      "artist": "Mylo & Miami Sound Machine",
+      "title": "Doctor Pressure",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:45.798245+02:00",
-      "artist": "Bob Sinclar & Kiesza",
-      "title": "I Can't Wait",
+      "timestamp": "2026-08-03T10:41:39.966452+02:00",
+      "artist": "Martin Solveig",
+      "title": "Jealousy",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:45.995876+02:00",
-      "artist": "Robin Schulz",
-      "title": "Better Times",
+      "timestamp": "2026-08-03T10:41:40.066677+02:00",
+      "artist": "J.C.A.",
+      "title": "I Begin To Wonder",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:46.198778+02:00",
-      "artist": "Bingo Players",
-      "title": "Cry (Just A Little)",
+      "timestamp": "2026-08-03T10:41:40.166909+02:00",
+      "artist": "Daft Punk",
+      "title": "Around The World",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:46.402119+02:00",
-      "artist": "Portugal The Man",
-      "title": "Feel It Still (Ofenbach Remix)",
+      "timestamp": "2026-08-03T10:41:40.267133+02:00",
+      "artist": "CYRIL & Wudhouse",
+      "title": "Feel It (Oh My Days)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:46.605685+02:00",
-      "artist": "DJ Fresh & Sian Evans",
-      "title": "Louder",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:46.807461+02:00",
-      "artist": "The Weeknd",
-      "title": "Take My Breath",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:47.007237+02:00",
-      "artist": "Klangkarussel",
-      "title": "Sonnentanz",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:47.206165+02:00",
-      "artist": "D*Note",
-      "title": "Shed My Skin",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:47.404834+02:00",
-      "artist": "Purple Disco Machine & Sophie And The Giants",
-      "title": "In The Dark",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:47.622519+02:00",
-      "artist": "Calvin Harris & Ne-Yo",
-      "title": "Let's Go",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:47.823180+02:00",
-      "artist": "Armin van Buuren & Sophie Ellis-Bextor",
-      "title": "Not Giving Up On Love",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:48.028105+02:00",
-      "artist": "Fat Joe & Ashanti",
-      "title": "What's Luv",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:48.228649+02:00",
-      "artist": "Chris Brown",
-      "title": "Don't Wake Me Up",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:48.431487+02:00",
-      "artist": "Robin Schulz",
-      "title": "Sugar",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:48.630272+02:00",
-      "artist": "Space Brothers",
-      "title": "Forgiven (I Feel Your Love)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:48.830686+02:00",
-      "artist": "Moloko",
-      "title": "Forever More",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:49.029975+02:00",
-      "artist": "Master KG",
-      "title": "Jerusalema",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:49.229706+02:00",
-      "artist": "Flesh & Bones",
-      "title": "Rigor Mortis (I Love You)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:49.429359+02:00",
-      "artist": "Sigala & Jaxomy",
-      "title": "Riptide",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:49.643671+02:00",
-      "artist": "Ella Henderson & Rudimental",
-      "title": "Alibi",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:49.844795+02:00",
-      "artist": "The Magician",
-      "title": "Sunlight",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:50.040864+02:00",
-      "artist": "September",
-      "title": "Cry For you",
+      "timestamp": "2026-08-03T10:41:40.367339+02:00",
+      "artist": "Camila Cabello & Young Thug",
+      "title": "Havana",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-03T09:48:45.396294+02:00",
-      "artist": "Zhu",
-      "title": "Faded",
+      "timestamp": "2026-08-03T10:41:39.766075+02:00",
+      "artist": "J Balvin & Willy William",
+      "title": "Mi Gente",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:45.598531+02:00",
-      "artist": "Dimitri Vegas & Like Mike & Moguai",
-      "title": "Body Talk (Mammoth)",
+      "timestamp": "2026-08-03T10:41:39.866281+02:00",
+      "artist": "Mylo & Miami Sound Machine",
+      "title": "Doctor Pressure",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:45.798978+02:00",
-      "artist": "Bob Sinclar & Kiesza",
-      "title": "I Can't Wait",
+      "timestamp": "2026-08-03T10:41:39.966495+02:00",
+      "artist": "Martin Solveig",
+      "title": "Jealousy",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:45.996844+02:00",
-      "artist": "Robin Schulz",
-      "title": "Better Times",
+      "timestamp": "2026-08-03T10:41:40.066723+02:00",
+      "artist": "J.C.A.",
+      "title": "I Begin To Wonder",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:46.199533+02:00",
-      "artist": "Bingo Players",
-      "title": "Cry (Just A Little)",
+      "timestamp": "2026-08-03T10:41:40.166955+02:00",
+      "artist": "Daft Punk",
+      "title": "Around The World",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:46.402993+02:00",
-      "artist": "Portugal The Man",
-      "title": "Feel It Still (Ofenbach Remix)",
+      "timestamp": "2026-08-03T10:41:40.267178+02:00",
+      "artist": "CYRIL & Wudhouse",
+      "title": "Feel It (Oh My Days)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:46.606415+02:00",
-      "artist": "DJ Fresh & Sian Evans",
-      "title": "Louder",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:46.808193+02:00",
-      "artist": "The Weeknd",
-      "title": "Take My Breath",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:47.007944+02:00",
-      "artist": "Klangkarussel",
-      "title": "Sonnentanz",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:47.206872+02:00",
-      "artist": "D*Note",
-      "title": "Shed My Skin",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:47.405554+02:00",
-      "artist": "Purple Disco Machine & Sophie And The Giants",
-      "title": "In The Dark",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:47.623249+02:00",
-      "artist": "Calvin Harris & Ne-Yo",
-      "title": "Let's Go",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:47.823921+02:00",
-      "artist": "Armin van Buuren & Sophie Ellis-Bextor",
-      "title": "Not Giving Up On Love",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:48.028934+02:00",
-      "artist": "Fat Joe & Ashanti",
-      "title": "What's Luv",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:48.229370+02:00",
-      "artist": "Chris Brown",
-      "title": "Don't Wake Me Up",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:48.432206+02:00",
-      "artist": "Robin Schulz",
-      "title": "Sugar",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:48.630995+02:00",
-      "artist": "Space Brothers",
-      "title": "Forgiven (I Feel Your Love)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:48.831510+02:00",
-      "artist": "Moloko",
-      "title": "Forever More",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:49.030703+02:00",
-      "artist": "Master KG",
-      "title": "Jerusalema",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:49.230537+02:00",
-      "artist": "Flesh & Bones",
-      "title": "Rigor Mortis (I Love You)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:49.430093+02:00",
-      "artist": "Sigala & Jaxomy",
-      "title": "Riptide",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:49.644347+02:00",
-      "artist": "Ella Henderson & Rudimental",
-      "title": "Alibi",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:49.845427+02:00",
-      "artist": "The Magician",
-      "title": "Sunlight",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:50.041481+02:00",
-      "artist": "September",
-      "title": "Cry For you",
+      "timestamp": "2026-08-03T10:41:40.367414+02:00",
+      "artist": "Camila Cabello & Young Thug",
+      "title": "Havana",
       "reason": "spotify_not_found"
     }
   ],

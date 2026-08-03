@@ -1,525 +1,105 @@
 {
-  "timestamp": "2026-08-03T09:49:07.633476+02:00",
+  "timestamp": "2026-08-03T10:41:45.174816+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-03T09:48:59.059200+02:00",
-      "artist": "Clockx",
-      "title": "Clocks",
+      "timestamp": "2026-08-03T10:41:44.371701+02:00",
+      "artist": "Kadoc",
+      "title": "The Nighttrain",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:59.261237+02:00",
-      "artist": "Green Velvet",
-      "title": "La La Land",
+      "timestamp": "2026-08-03T10:41:44.471885+02:00",
+      "artist": "B.B.E.",
+      "title": "Seven Days and One Week",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:59.460423+02:00",
-      "artist": "Jakatta",
-      "title": "American Dream",
+      "timestamp": "2026-08-03T10:41:44.572161+02:00",
+      "artist": "DJ Furax vs Redshark",
+      "title": "Big Orgus",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:59.659646+02:00",
-      "artist": "Phi Phi & Greg C",
-      "title": "Jesus Trip (Christianity Mix)",
+      "timestamp": "2026-08-03T10:41:44.672434+02:00",
+      "artist": "Lil Louis",
+      "title": "Black Out",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:59.864050+02:00",
-      "artist": "Yves Deruyter",
-      "title": "Yvesday",
+      "timestamp": "2026-08-03T10:41:44.772716+02:00",
+      "artist": "Hardy Hard",
+      "title": "Here Comes That Sound",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:49:00.066851+02:00",
-      "artist": "Vorwerk",
-      "title": "Cambodia",
+      "timestamp": "2026-08-03T10:41:44.872989+02:00",
+      "artist": "Armani & Ghost",
+      "title": "Airport",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:49:00.267111+02:00",
-      "artist": "DJ ESP Woody McBride",
-      "title": "Off the Ceiling",
+      "timestamp": "2026-08-03T10:41:44.973248+02:00",
+      "artist": "Syndicate of Law",
+      "title": "Right On Time (Original '00' Mix)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:49:00.463003+02:00",
-      "artist": "Grooveyard",
-      "title": "Mary Go Wild!",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:00.663055+02:00",
-      "artist": "Hyper Pearl",
-      "title": "Can You Feel The Pain",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:00.862019+02:00",
-      "artist": "Express Of Sound",
-      "title": "Real Vibration",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:01.065282+02:00",
-      "artist": "Jens Lissat",
-      "title": "Energy Flow Eternal",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:01.269185+02:00",
-      "artist": "Acid E.p.",
-      "title": "X-perience",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:01.473649+02:00",
-      "artist": "R.O.O.S.",
-      "title": "Instant Moments",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:01.681455+02:00",
-      "artist": "Interactive",
-      "title": "Dildo",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:01.883706+02:00",
-      "artist": "Da Rick",
-      "title": "Attention",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:02.080983+02:00",
-      "artist": "Channel X",
-      "title": "Rave The Rhythm",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:02.276701+02:00",
-      "artist": "Miss Shiva",
-      "title": "Dreams",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:02.479202+02:00",
-      "artist": "Manu Kenton",
-      "title": "Afrodisiak",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:02.677343+02:00",
-      "artist": "Bob Sinclar",
-      "title": "Save Our Soul",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:02.882161+02:00",
-      "artist": "Space Brothers",
-      "title": "Shine",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:03.082732+02:00",
-      "artist": "Greg Kalas & Fred Baker",
-      "title": "Dark Opera",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:03.281033+02:00",
-      "artist": "Laurent Warin Presents Black Sun Project",
-      "title": "Dark Vision",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:03.482821+02:00",
-      "artist": "Groovezone",
-      "title": "I.C.U.",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:03.684437+02:00",
-      "artist": "Dillinger & Capone",
-      "title": "Trysting Fields (Mafia Remix)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:03.883424+02:00",
-      "artist": "Chab Ft JD Davis",
-      "title": "Closer To Me",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:04.082010+02:00",
-      "artist": "Tranquil Voice",
-      "title": "Acid India",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:04.284722+02:00",
-      "artist": "Da Boy Tommy",
-      "title": "Halloween",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:04.489025+02:00",
-      "artist": "Systematic Parts",
-      "title": "Violin De La Nuit",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:04.692274+02:00",
-      "artist": "Sono",
-      "title": "Keep Control",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:04.899000+02:00",
-      "artist": "Felix Da Housecat",
-      "title": "Silverscreen Shower Scene",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:05.099316+02:00",
-      "artist": "Stephen Brown",
-      "title": "My Drums",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:05.293781+02:00",
-      "artist": "The Mackenzie & Jessy",
-      "title": "Arpegia (Without You)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:05.492989+02:00",
-      "artist": "Digital Boy",
-      "title": "This Is Mutha F**ker",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:05.692851+02:00",
-      "artist": "Johnny Vicious Ft Lula",
-      "title": "Ecstasy (Take Your Shirt Off)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:05.894141+02:00",
-      "artist": "Sunbeam",
-      "title": "Outside World",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:06.093165+02:00",
-      "artist": "Cherry Moon Trax",
-      "title": "Acid Dream",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:06.311832+02:00",
-      "artist": "D*Note",
-      "title": "Shed My Skin",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:06.512412+02:00",
-      "artist": "Mauro Picotto",
-      "title": "Komodo",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:06.718387+02:00",
-      "artist": "Âme",
-      "title": "Rej",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:06.918657+02:00",
-      "artist": "Dream Your Dream",
-      "title": "Soushkin",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:07.126131+02:00",
-      "artist": "Didier Sinclair",
-      "title": "Lovely Flight",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:07.326873+02:00",
-      "artist": "Lunatic House Sounds",
-      "title": "The Day (DJ LB Efficient Mix)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:07.531340+02:00",
-      "artist": "Dave Kane",
-      "title": "Zero Plus (DJ Wout Mix)",
+      "timestamp": "2026-08-03T10:41:45.073546+02:00",
+      "artist": "Drax Ltd2",
+      "title": "Amphetamine",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-03T09:48:59.059866+02:00",
-      "artist": "Clockx",
-      "title": "Clocks",
+      "timestamp": "2026-08-03T10:41:44.371718+02:00",
+      "artist": "Kadoc",
+      "title": "The Nighttrain",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:59.262022+02:00",
-      "artist": "Green Velvet",
-      "title": "La La Land",
+      "timestamp": "2026-08-03T10:41:44.471935+02:00",
+      "artist": "B.B.E.",
+      "title": "Seven Days and One Week",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:59.461181+02:00",
-      "artist": "Jakatta",
-      "title": "American Dream",
+      "timestamp": "2026-08-03T10:41:44.572212+02:00",
+      "artist": "DJ Furax vs Redshark",
+      "title": "Big Orgus",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:59.660364+02:00",
-      "artist": "Phi Phi & Greg C",
-      "title": "Jesus Trip (Christianity Mix)",
+      "timestamp": "2026-08-03T10:41:44.672488+02:00",
+      "artist": "Lil Louis",
+      "title": "Black Out",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:59.864774+02:00",
-      "artist": "Yves Deruyter",
-      "title": "Yvesday",
+      "timestamp": "2026-08-03T10:41:44.772764+02:00",
+      "artist": "Hardy Hard",
+      "title": "Here Comes That Sound",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:49:00.067564+02:00",
-      "artist": "Vorwerk",
-      "title": "Cambodia",
+      "timestamp": "2026-08-03T10:41:44.873035+02:00",
+      "artist": "Armani & Ghost",
+      "title": "Airport",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:49:00.267830+02:00",
-      "artist": "DJ ESP Woody McBride",
-      "title": "Off the Ceiling",
+      "timestamp": "2026-08-03T10:41:44.973298+02:00",
+      "artist": "Syndicate of Law",
+      "title": "Right On Time (Original '00' Mix)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:49:00.463728+02:00",
-      "artist": "Grooveyard",
-      "title": "Mary Go Wild!",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:00.663771+02:00",
-      "artist": "Hyper Pearl",
-      "title": "Can You Feel The Pain",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:00.863004+02:00",
-      "artist": "Express Of Sound",
-      "title": "Real Vibration",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:01.066117+02:00",
-      "artist": "Jens Lissat",
-      "title": "Energy Flow Eternal",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:01.269921+02:00",
-      "artist": "Acid E.p.",
-      "title": "X-perience",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:01.474397+02:00",
-      "artist": "R.O.O.S.",
-      "title": "Instant Moments",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:01.682175+02:00",
-      "artist": "Interactive",
-      "title": "Dildo",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:01.884442+02:00",
-      "artist": "Da Rick",
-      "title": "Attention",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:02.081725+02:00",
-      "artist": "Channel X",
-      "title": "Rave The Rhythm",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:02.277421+02:00",
-      "artist": "Miss Shiva",
-      "title": "Dreams",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:02.479919+02:00",
-      "artist": "Manu Kenton",
-      "title": "Afrodisiak",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:02.678044+02:00",
-      "artist": "Bob Sinclar",
-      "title": "Save Our Soul",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:02.882919+02:00",
-      "artist": "Space Brothers",
-      "title": "Shine",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:03.083461+02:00",
-      "artist": "Greg Kalas & Fred Baker",
-      "title": "Dark Opera",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:03.281776+02:00",
-      "artist": "Laurent Warin Presents Black Sun Project",
-      "title": "Dark Vision",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:03.483519+02:00",
-      "artist": "Groovezone",
-      "title": "I.C.U.",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:03.685183+02:00",
-      "artist": "Dillinger & Capone",
-      "title": "Trysting Fields (Mafia Remix)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:03.884147+02:00",
-      "artist": "Chab Ft JD Davis",
-      "title": "Closer To Me",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:04.082516+02:00",
-      "artist": "Tranquil Voice",
-      "title": "Acid India",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:04.285342+02:00",
-      "artist": "Da Boy Tommy",
-      "title": "Halloween",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:04.489753+02:00",
-      "artist": "Systematic Parts",
-      "title": "Violin De La Nuit",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:04.693013+02:00",
-      "artist": "Sono",
-      "title": "Keep Control",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:04.899686+02:00",
-      "artist": "Felix Da Housecat",
-      "title": "Silverscreen Shower Scene",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:05.099965+02:00",
-      "artist": "Stephen Brown",
-      "title": "My Drums",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:05.294450+02:00",
-      "artist": "The Mackenzie & Jessy",
-      "title": "Arpegia (Without You)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:05.493648+02:00",
-      "artist": "Digital Boy",
-      "title": "This Is Mutha F**ker",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:05.693483+02:00",
-      "artist": "Johnny Vicious Ft Lula",
-      "title": "Ecstasy (Take Your Shirt Off)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:05.894778+02:00",
-      "artist": "Sunbeam",
-      "title": "Outside World",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:06.093801+02:00",
-      "artist": "Cherry Moon Trax",
-      "title": "Acid Dream",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:06.312546+02:00",
-      "artist": "D*Note",
-      "title": "Shed My Skin",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:06.513146+02:00",
-      "artist": "Mauro Picotto",
-      "title": "Komodo",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:06.719230+02:00",
-      "artist": "Âme",
-      "title": "Rej",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:06.919353+02:00",
-      "artist": "Dream Your Dream",
-      "title": "Soushkin",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:07.126892+02:00",
-      "artist": "Didier Sinclair",
-      "title": "Lovely Flight",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:07.327737+02:00",
-      "artist": "Lunatic House Sounds",
-      "title": "The Day (DJ LB Efficient Mix)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:49:07.532484+02:00",
-      "artist": "Dave Kane",
-      "title": "Zero Plus (DJ Wout Mix)",
+      "timestamp": "2026-08-03T10:41:45.073594+02:00",
+      "artist": "Drax Ltd2",
+      "title": "Amphetamine",
       "reason": "spotify_not_found"
     }
   ],

@@ -1,225 +1,57 @@
 {
-  "timestamp": "2026-08-03T09:48:54.817125+02:00",
+  "timestamp": "2026-08-03T10:41:41.877504+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-03T09:48:51.300567+02:00",
-      "artist": "Pedro Cazanova & Andrea",
-      "title": "Selfish Love",
+      "timestamp": "2026-08-03T10:41:41.475056+02:00",
+      "artist": "The Chainsmokers & Kim Petras",
+      "title": "Don't Lie",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:51.505696+02:00",
-      "artist": "KAAZE & CERES",
-      "title": "Faded",
+      "timestamp": "2026-08-03T10:41:41.575286+02:00",
+      "artist": "Ben Pearce & Black Orange Juice",
+      "title": "Predictable",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:51.708821+02:00",
-      "artist": "Netsky",
-      "title": "Give And Take",
+      "timestamp": "2026-08-03T10:41:41.675600+02:00",
+      "artist": "Anyma, Solomun",
+      "title": "Til I Die",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:51.907420+02:00",
-      "artist": "Junior Jack",
-      "title": "E Samba",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:52.110466+02:00",
-      "artist": "PAWSA",
-      "title": "Too Cool To Be Careless",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:52.319152+02:00",
-      "artist": "Lost Desert & Arsenal",
-      "title": "Saudade",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:52.523506+02:00",
-      "artist": "The Mackenzie & Jessy",
-      "title": "Arpegia (Without You)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:52.722890+02:00",
-      "artist": "Moby & KING BOOO!",
-      "title": "EVERYTIME YOU TOUCH ME (LOVE SO HIGH)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:52.919417+02:00",
-      "artist": "Paul Kalkbrenner",
-      "title": "No Goodbye",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:53.118183+02:00",
-      "artist": "Disclosure & Gregory Porter",
-      "title": "Holding On",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:53.314162+02:00",
-      "artist": "Samim",
-      "title": "Heater",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:53.510964+02:00",
-      "artist": "Marshall Jefferson & Solardo",
-      "title": "Move Your Body",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:53.712347+02:00",
-      "artist": "Bakermat",
-      "title": "Baianá",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:53.915141+02:00",
-      "artist": "The Prodigy",
-      "title": "No Good (Start The Dance) (Edit)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:54.121495+02:00",
-      "artist": "Ten Walls",
-      "title": "Walking With Elephants",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:54.318126+02:00",
-      "artist": "Shameboy",
-      "title": "Rechoque",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:54.516902+02:00",
-      "artist": "Roachford",
-      "title": "Ride the storm",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:54.715197+02:00",
-      "artist": "FISHER",
-      "title": "Stay",
+      "timestamp": "2026-08-03T10:41:41.775882+02:00",
+      "artist": "Dennis Ferrer",
+      "title": "Hey Hey",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-03T09:48:51.301298+02:00",
-      "artist": "Pedro Cazanova & Andrea",
-      "title": "Selfish Love",
+      "timestamp": "2026-08-03T10:41:41.475073+02:00",
+      "artist": "The Chainsmokers & Kim Petras",
+      "title": "Don't Lie",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:51.506295+02:00",
-      "artist": "KAAZE & CERES",
-      "title": "Faded",
+      "timestamp": "2026-08-03T10:41:41.575368+02:00",
+      "artist": "Ben Pearce & Black Orange Juice",
+      "title": "Predictable",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:51.709462+02:00",
-      "artist": "Netsky",
-      "title": "Give And Take",
+      "timestamp": "2026-08-03T10:41:41.675649+02:00",
+      "artist": "Anyma, Solomun",
+      "title": "Til I Die",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:51.908130+02:00",
-      "artist": "Junior Jack",
-      "title": "E Samba",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:52.111221+02:00",
-      "artist": "PAWSA",
-      "title": "Too Cool To Be Careless",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:52.319887+02:00",
-      "artist": "Lost Desert & Arsenal",
-      "title": "Saudade",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:52.524314+02:00",
-      "artist": "The Mackenzie & Jessy",
-      "title": "Arpegia (Without You)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:52.723653+02:00",
-      "artist": "Moby & KING BOOO!",
-      "title": "EVERYTIME YOU TOUCH ME (LOVE SO HIGH)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:52.920142+02:00",
-      "artist": "Paul Kalkbrenner",
-      "title": "No Goodbye",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:53.118824+02:00",
-      "artist": "Disclosure & Gregory Porter",
-      "title": "Holding On",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:53.314803+02:00",
-      "artist": "Samim",
-      "title": "Heater",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:53.511692+02:00",
-      "artist": "Marshall Jefferson & Solardo",
-      "title": "Move Your Body",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:53.713081+02:00",
-      "artist": "Bakermat",
-      "title": "Baianá",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:53.915926+02:00",
-      "artist": "The Prodigy",
-      "title": "No Good (Start The Dance) (Edit)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:54.122323+02:00",
-      "artist": "Ten Walls",
-      "title": "Walking With Elephants",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:54.318848+02:00",
-      "artist": "Shameboy",
-      "title": "Rechoque",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:54.517667+02:00",
-      "artist": "Roachford",
-      "title": "Ride the storm",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:54.715956+02:00",
-      "artist": "FISHER",
-      "title": "Stay",
+      "timestamp": "2026-08-03T10:41:41.775929+02:00",
+      "artist": "Dennis Ferrer",
+      "title": "Hey Hey",
       "reason": "spotify_not_found"
     }
   ],

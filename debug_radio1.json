@@ -1,658 +1,298 @@
 {
-  "timestamp": "2026-08-03T09:48:31.397360+02:00",
+  "timestamp": "2026-08-03T10:41:35.231605+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-08-03T09:48:25.814176+02:00",
-      "artist": "Run-d.m.c. Vs Jason Nevins",
-      "title": "It's Like That",
-      "time": "05:59"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814193+02:00",
-      "artist": "Mary Wells",
-      "title": "My Guy",
-      "time": "06:03"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814196+02:00",
-      "artist": "Het Zesde Metaal",
-      "title": "Ploegsteert",
-      "time": "06:06"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814199+02:00",
-      "artist": "Olivia Rodrigo",
-      "title": "The Cure",
-      "time": "06:16"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814202+02:00",
-      "artist": "Coldplay",
-      "title": "Yellow",
-      "time": "06:27"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814204+02:00",
-      "artist": "Buena Vista Social Club",
-      "title": "Chan Chan",
-      "time": "06:32"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814207+02:00",
-      "artist": "Roosbeef",
-      "title": "Binnensmonds",
-      "time": "06:40"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814210+02:00",
-      "artist": "Bruce Springsteen",
-      "title": "Brilliant Disguise",
-      "time": "06:53"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814406+02:00",
-      "artist": "Coldplay",
-      "title": "Yellow",
-      "time": "06:27"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814411+02:00",
-      "artist": "Buena Vista Social Club",
-      "title": "Chan Chan",
-      "time": "06:32"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814414+02:00",
-      "artist": "Roosbeef",
-      "title": "Binnensmonds",
-      "time": "06:40"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814416+02:00",
-      "artist": "Bruce Springsteen",
-      "title": "Brilliant Disguise",
-      "time": "06:53"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814419+02:00",
-      "artist": "Dave Edmunds",
-      "title": "Girls Talk",
-      "time": "07:06"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814421+02:00",
-      "artist": "Des'ree",
-      "title": "Feel So High",
-      "time": "07:16"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814424+02:00",
-      "artist": "The Rolling Stones",
-      "title": "Jealous Lover",
-      "time": "07:23"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814427+02:00",
-      "artist": "Wendy And Lisa",
-      "title": "Waterfall",
-      "time": "07:26"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814429+02:00",
-      "artist": "The Ronettes",
-      "title": "Be My Baby",
-      "time": "07:34"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814435+02:00",
-      "artist": "Des'ree",
-      "title": "Feel So High",
-      "time": "07:16"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814437+02:00",
-      "artist": "The Rolling Stones",
-      "title": "Jealous Lover",
-      "time": "07:23"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814440+02:00",
-      "artist": "Wendy And Lisa",
-      "title": "Waterfall",
-      "time": "07:26"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814443+02:00",
-      "artist": "The Ronettes",
-      "title": "Be My Baby",
-      "time": "07:34"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814445+02:00",
-      "artist": "Froukje",
-      "title": "Jaar Na Jaar",
-      "time": "07:42"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814448+02:00",
-      "artist": "The Avalanches Feat. Jamie Xx",
-      "title": "Every Single Weekend",
-      "time": "07:44"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814451+02:00",
-      "artist": "Nelly Furtado",
-      "title": "Maneater",
-      "time": "07:56"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814454+02:00",
-      "artist": "Tom Helsen",
-      "title": "Sun In Her Eyes",
-      "time": "08:06"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814460+02:00",
-      "artist": "The Avalanches Feat. Jamie Xx",
-      "title": "Every Single Weekend",
-      "time": "07:44"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814462+02:00",
-      "artist": "Nelly Furtado",
-      "title": "Maneater",
-      "time": "07:56"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814464+02:00",
-      "artist": "Tom Helsen",
-      "title": "Sun In Her Eyes",
-      "time": "08:06"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814467+02:00",
-      "artist": "Phoebe Bridgers",
-      "title": "Lost Boys",
-      "time": "08:17"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814469+02:00",
-      "artist": "Wings",
-      "title": "Live And Let Die",
-      "time": "08:26"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814472+02:00",
-      "artist": "Spinvis",
-      "title": "Voor Ik Vergeet",
-      "time": "08:33"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814474+02:00",
-      "artist": "The Doors",
-      "title": "Touch Me",
-      "time": "08:46"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814476+02:00",
-      "artist": "Norah Jones",
-      "title": "Tragedy",
-      "time": "08:55"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814482+02:00",
-      "artist": "The Doors",
-      "title": "Touch Me",
-      "time": "08:46"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814485+02:00",
-      "artist": "Norah Jones",
-      "title": "Tragedy",
-      "time": "08:55"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814487+02:00",
-      "artist": "Odyssey",
-      "title": "Going Back To My Roots",
-      "time": "09:03"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814490+02:00",
-      "artist": "Bruno Berle",
-      "title": "Manhã",
-      "time": "09:06"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814492+02:00",
-      "artist": "Richard Hawley",
-      "title": "The Ocean",
-      "time": "09:09"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814495+02:00",
-      "artist": "Fela Kuti",
-      "title": "Water No Get Enemy",
-      "time": "09:14"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814497+02:00",
-      "artist": "Crystal Waters",
-      "title": "Gypsy Woman",
-      "time": "09:20"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814565+02:00",
-      "artist": "The Doors",
-      "title": "Touch Me",
-      "time": "08:46"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814572+02:00",
-      "artist": "Norah Jones",
-      "title": "Tragedy",
-      "time": "08:55"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814577+02:00",
-      "artist": "Odyssey",
-      "title": "Going Back To My Roots",
-      "time": "09:03"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814582+02:00",
-      "artist": "Bruno Berle",
-      "title": "Manhã",
-      "time": "09:06"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814587+02:00",
-      "artist": "Richard Hawley",
-      "title": "The Ocean",
-      "time": "09:09"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814591+02:00",
-      "artist": "Fela Kuti",
-      "title": "Water No Get Enemy",
-      "time": "09:14"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814616+02:00",
-      "artist": "Crystal Waters",
-      "title": "Gypsy Woman",
-      "time": "09:20"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814621+02:00",
-      "artist": "Rhye",
-      "title": "Fatal",
-      "time": "09:23"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814625+02:00",
-      "artist": "Nina Simone",
-      "title": "Work Song",
-      "time": "09:27"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814628+02:00",
-      "artist": "Twee Belgen",
-      "title": "Lena",
-      "time": "09:29"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:25.814632+02:00",
+      "timestamp": "2026-08-03T10:41:34.025881+02:00",
       "artist": "Ayra Starr",
       "title": "Tornado",
       "time": "09:33"
     },
     {
-      "timestamp": "2026-08-03T09:48:25.814636+02:00",
+      "timestamp": "2026-08-03T10:41:34.025898+02:00",
       "artist": "Ricky Nelson",
       "title": "Hello Mary Lou",
       "time": "09:36"
     },
     {
-      "timestamp": "2026-08-03T09:48:25.814641+02:00",
+      "timestamp": "2026-08-03T10:41:34.025902+02:00",
       "artist": "Mamas Gun",
       "title": "Joy",
       "time": "09:38"
     },
     {
-      "timestamp": "2026-08-03T09:48:25.814646+02:00",
+      "timestamp": "2026-08-03T10:41:34.025905+02:00",
       "artist": "Elton John And Kiki Dee",
       "title": "Don't Go Breaking My Heart",
       "time": "09:42"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.025907+02:00",
+      "artist": "Elvis Presley",
+      "title": "Hound Dog",
+      "time": "09:47"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.025910+02:00",
+      "artist": "Mauro Pawlowski",
+      "title": "Maintained Love",
+      "time": "09:49"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.025912+02:00",
+      "artist": "Hall And Oates",
+      "title": "Private Eyes",
+      "time": "09:52"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.025914+02:00",
+      "artist": "Vanessa Paradis",
+      "title": "Tandem",
+      "time": "09:55"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.025917+02:00",
+      "artist": "Faisal Feat. Glints",
+      "title": "Some Time Alone",
+      "time": "10:03"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.025919+02:00",
+      "artist": "M.i.a.",
+      "title": "Paper Planes",
+      "time": "10:16"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.025969+02:00",
+      "artist": "Ayra Starr",
+      "title": "Tornado",
+      "time": "09:33"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.025975+02:00",
+      "artist": "Ricky Nelson",
+      "title": "Hello Mary Lou",
+      "time": "09:36"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.025979+02:00",
+      "artist": "Mamas Gun",
+      "title": "Joy",
+      "time": "09:38"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.025982+02:00",
+      "artist": "Elton John And Kiki Dee",
+      "title": "Don't Go Breaking My Heart",
+      "time": "09:42"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.025986+02:00",
+      "artist": "Elvis Presley",
+      "title": "Hound Dog",
+      "time": "09:47"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.025990+02:00",
+      "artist": "Mauro Pawlowski",
+      "title": "Maintained Love",
+      "time": "09:49"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.025993+02:00",
+      "artist": "Hall And Oates",
+      "title": "Private Eyes",
+      "time": "09:52"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.025997+02:00",
+      "artist": "Vanessa Paradis",
+      "title": "Tandem",
+      "time": "09:55"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.026001+02:00",
+      "artist": "Faisal Feat. Glints",
+      "title": "Some Time Alone",
+      "time": "10:03"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.026005+02:00",
+      "artist": "M.i.a.",
+      "title": "Paper Planes",
+      "time": "10:16"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.026009+02:00",
+      "artist": "Incredible Tabla Band",
+      "title": "Last Bongo In Belgium",
+      "time": "10:26"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.026012+02:00",
+      "artist": "Mountain",
+      "title": "Mississippi Queen",
+      "time": "10:26"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.026016+02:00",
+      "artist": "The Beastie Boys",
+      "title": "Looking Down The Barrel Of A Gun",
+      "time": "10:27"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:34.026020+02:00",
+      "artist": "Magnus",
+      "title": "Summer's Here",
+      "time": "10:34"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-08-03T09:48:26.028887+02:00",
-      "artist": "The Doors",
-      "title": "Touch Me",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:26.230855+02:00",
-      "artist": "Odyssey",
-      "title": "Going Back To My Roots",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:26.437213+02:00",
-      "artist": "Richard Hawley",
-      "title": "The Ocean",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:26.636739+02:00",
-      "artist": "Fela Kuti",
-      "title": "Water No Get Enemy",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:26.845046+02:00",
-      "artist": "Crystal Waters",
-      "title": "Gypsy Woman",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:27.048242+02:00",
-      "artist": "Nina Simone",
-      "title": "Work Song",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:27.254696+02:00",
+      "timestamp": "2026-08-03T10:41:34.026169+02:00",
       "artist": "Ricky Nelson",
       "title": "Hello Mary Lou",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:27.464232+02:00",
+      "timestamp": "2026-08-03T10:41:34.126434+02:00",
       "artist": "Elton John And Kiki Dee",
       "title": "Don't Go Breaking My Heart",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:27.664952+02:00",
-      "artist": "Mahalia",
-      "title": "Square 1",
+      "timestamp": "2026-08-03T10:41:34.226699+02:00",
+      "artist": "Elvis Presley",
+      "title": "Hound Dog",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:27.865388+02:00",
-      "artist": "Kim Carnes",
-      "title": "Draw Of The Cards",
+      "timestamp": "2026-08-03T10:41:34.326942+02:00",
+      "artist": "Hall And Oates",
+      "title": "Private Eyes",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:28.060977+02:00",
-      "artist": "Blackstreet Feat. Dr.dre",
-      "title": "No Diggity",
+      "timestamp": "2026-08-03T10:41:34.427156+02:00",
+      "artist": "Vanessa Paradis",
+      "title": "Tandem",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:28.262079+02:00",
-      "artist": "Sudan Archives",
-      "title": "Confessions",
+      "timestamp": "2026-08-03T10:41:34.527414+02:00",
+      "artist": "Faisal Feat. Glints",
+      "title": "Some Time Alone",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:28.471963+02:00",
-      "artist": "Mason Williams",
-      "title": "Classical Gas",
+      "timestamp": "2026-08-03T10:41:34.627652+02:00",
+      "artist": "M.i.a.",
+      "title": "Paper Planes",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:28.671490+02:00",
-      "artist": "Run-d.m.c. Vs Jason Nevins",
-      "title": "It's Like That",
+      "timestamp": "2026-08-03T10:41:34.727932+02:00",
+      "artist": "Incredible Tabla Band",
+      "title": "Last Bongo In Belgium",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:28.877368+02:00",
-      "artist": "Mary Wells",
-      "title": "My Guy",
+      "timestamp": "2026-08-03T10:41:34.828216+02:00",
+      "artist": "Mountain",
+      "title": "Mississippi Queen",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:29.074535+02:00",
-      "artist": "Coldplay",
-      "title": "Yellow",
+      "timestamp": "2026-08-03T10:41:34.928465+02:00",
+      "artist": "The Beastie Boys",
+      "title": "Looking Down The Barrel Of A Gun",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:29.276470+02:00",
-      "artist": "Buena Vista Social Club",
-      "title": "Chan Chan",
+      "timestamp": "2026-08-03T10:41:35.028696+02:00",
+      "artist": "Crystal Waters",
+      "title": "Gypsy Woman",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:29.476341+02:00",
-      "artist": "Roosbeef",
-      "title": "Binnensmonds",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:29.679416+02:00",
-      "artist": "Bruce Springsteen",
-      "title": "Brilliant Disguise",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:29.878659+02:00",
-      "artist": "Dave Edmunds",
-      "title": "Girls Talk",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:30.079894+02:00",
-      "artist": "Des'ree",
-      "title": "Feel So High",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:30.279402+02:00",
-      "artist": "Wendy And Lisa",
-      "title": "Waterfall",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:30.478125+02:00",
-      "artist": "The Ronettes",
-      "title": "Be My Baby",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:30.680768+02:00",
-      "artist": "Nelly Furtado",
-      "title": "Maneater",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:30.888356+02:00",
-      "artist": "Tom Helsen",
-      "title": "Sun In Her Eyes",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:31.091510+02:00",
-      "artist": "Wings",
-      "title": "Live And Let Die",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:31.294744+02:00",
-      "artist": "Spinvis",
-      "title": "Voor Ik Vergeet",
+      "timestamp": "2026-08-03T10:41:35.128940+02:00",
+      "artist": "Nina Simone",
+      "title": "Work Song",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-03T09:48:26.029885+02:00",
-      "artist": "The Doors",
-      "title": "Touch Me",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:26.231541+02:00",
-      "artist": "Odyssey",
-      "title": "Going Back To My Roots",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:26.438135+02:00",
-      "artist": "Richard Hawley",
-      "title": "The Ocean",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:26.637523+02:00",
-      "artist": "Fela Kuti",
-      "title": "Water No Get Enemy",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:26.845963+02:00",
-      "artist": "Crystal Waters",
-      "title": "Gypsy Woman",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:27.048923+02:00",
-      "artist": "Nina Simone",
-      "title": "Work Song",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:27.255318+02:00",
+      "timestamp": "2026-08-03T10:41:34.026181+02:00",
       "artist": "Ricky Nelson",
       "title": "Hello Mary Lou",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:27.464921+02:00",
+      "timestamp": "2026-08-03T10:41:34.126476+02:00",
       "artist": "Elton John And Kiki Dee",
       "title": "Don't Go Breaking My Heart",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:27.665772+02:00",
-      "artist": "Mahalia",
-      "title": "Square 1",
+      "timestamp": "2026-08-03T10:41:34.226750+02:00",
+      "artist": "Elvis Presley",
+      "title": "Hound Dog",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:27.865940+02:00",
-      "artist": "Kim Carnes",
-      "title": "Draw Of The Cards",
+      "timestamp": "2026-08-03T10:41:34.326987+02:00",
+      "artist": "Hall And Oates",
+      "title": "Private Eyes",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:28.061578+02:00",
-      "artist": "Blackstreet Feat. Dr.dre",
-      "title": "No Diggity",
+      "timestamp": "2026-08-03T10:41:34.427249+02:00",
+      "artist": "Vanessa Paradis",
+      "title": "Tandem",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:28.262703+02:00",
-      "artist": "Sudan Archives",
-      "title": "Confessions",
+      "timestamp": "2026-08-03T10:41:34.527462+02:00",
+      "artist": "Faisal Feat. Glints",
+      "title": "Some Time Alone",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:28.472644+02:00",
-      "artist": "Mason Williams",
-      "title": "Classical Gas",
+      "timestamp": "2026-08-03T10:41:34.627697+02:00",
+      "artist": "M.i.a.",
+      "title": "Paper Planes",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:28.672438+02:00",
-      "artist": "Run-d.m.c. Vs Jason Nevins",
-      "title": "It's Like That",
+      "timestamp": "2026-08-03T10:41:34.727980+02:00",
+      "artist": "Incredible Tabla Band",
+      "title": "Last Bongo In Belgium",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:28.878038+02:00",
-      "artist": "Mary Wells",
-      "title": "My Guy",
+      "timestamp": "2026-08-03T10:41:34.828266+02:00",
+      "artist": "Mountain",
+      "title": "Mississippi Queen",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:29.075173+02:00",
-      "artist": "Coldplay",
-      "title": "Yellow",
+      "timestamp": "2026-08-03T10:41:34.928507+02:00",
+      "artist": "The Beastie Boys",
+      "title": "Looking Down The Barrel Of A Gun",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:29.277141+02:00",
-      "artist": "Buena Vista Social Club",
-      "title": "Chan Chan",
+      "timestamp": "2026-08-03T10:41:35.028743+02:00",
+      "artist": "Crystal Waters",
+      "title": "Gypsy Woman",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:29.476991+02:00",
-      "artist": "Roosbeef",
-      "title": "Binnensmonds",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:29.680335+02:00",
-      "artist": "Bruce Springsteen",
-      "title": "Brilliant Disguise",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:29.879547+02:00",
-      "artist": "Dave Edmunds",
-      "title": "Girls Talk",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:30.080507+02:00",
-      "artist": "Des'ree",
-      "title": "Feel So High",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:30.280109+02:00",
-      "artist": "Wendy And Lisa",
-      "title": "Waterfall",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:30.478760+02:00",
-      "artist": "The Ronettes",
-      "title": "Be My Baby",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:30.681524+02:00",
-      "artist": "Nelly Furtado",
-      "title": "Maneater",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:30.889146+02:00",
-      "artist": "Tom Helsen",
-      "title": "Sun In Her Eyes",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:31.092114+02:00",
-      "artist": "Wings",
-      "title": "Live And Let Die",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:31.295346+02:00",
-      "artist": "Spinvis",
-      "title": "Voor Ik Vergeet",
+      "timestamp": "2026-08-03T10:41:35.128985+02:00",
+      "artist": "Nina Simone",
+      "title": "Work Song",
       "reason": "spotify_not_found"
     }
   ],

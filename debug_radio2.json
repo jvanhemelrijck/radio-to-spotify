@@ -1,532 +1,250 @@
 {
-  "timestamp": "2026-08-03T09:48:38.565787+02:00",
+  "timestamp": "2026-08-03T10:41:37.015597+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-08-03T09:48:34.108489+02:00",
-      "artist": "Simply Red",
-      "title": "Something Got Me Started",
-      "time": "06:14"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108501+02:00",
-      "artist": "Roxy Dekker",
-      "title": "Sugardaddy",
-      "time": "06:18"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108506+02:00",
-      "artist": "Shakira",
-      "title": "Zoo",
-      "time": "06:21"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108560+02:00",
-      "artist": "Ike & Tina Turner",
-      "title": "Nutbush City Limits",
-      "time": "06:56"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108563+02:00",
-      "artist": "Jennifer Lopez",
-      "title": "Let's Get Loud",
-      "time": "07:07"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108565+02:00",
-      "artist": "Laura Tesoro",
-      "title": "Plastic Paradise",
-      "time": "07:11"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108568+02:00",
-      "artist": "Kris Kross Amsterdam X Antoon X Sigourney K",
-      "title": "Vluchtstrook",
-      "time": "07:11"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108574+02:00",
-      "artist": "Sixpence None The Richer",
-      "title": "Kiss Me",
-      "time": "07:19"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108576+02:00",
-      "artist": "Suzan & Freek",
-      "title": "Ken Je Dat Gevoel",
-      "time": "07:25"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108579+02:00",
-      "artist": "Bas Serra",
-      "title": "All Because Of You",
-      "time": "07:28"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108581+02:00",
-      "artist": "Spice Girls",
-      "title": "Who Do You Think You Are",
-      "time": "07:35"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108583+02:00",
-      "artist": "Silk City Feat. Dua Lipa",
-      "title": "Electricity",
-      "time": "07:42"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108589+02:00",
-      "artist": "John Paul Young",
-      "title": "Love Is In The Air",
-      "time": "07:46"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108592+02:00",
-      "artist": "Bazart",
-      "title": "Nacht In Amsterdam",
-      "time": "07:49"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108623+02:00",
-      "artist": "The Pointer Sisters",
-      "title": "Jump (for My Love)",
-      "time": "08:07"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108633+02:00",
-      "artist": "The Pointer Sisters",
-      "title": "Jump (for My Love)",
-      "time": "08:07"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108638+02:00",
-      "artist": "Laura Tesoro",
-      "title": "Plastic Paradise",
-      "time": "08:12"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108644+02:00",
-      "artist": "Celien Hermans, Siska Schoeters, Niels Destadsbader & Zita Wauters",
-      "title": "Niets Houdt Me Tegen (live Op Vrt Zomerhit 2026)",
-      "time": "08:15"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108649+02:00",
-      "artist": "Robbie Williams",
-      "title": "Supreme",
-      "time": "08:20"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108652+02:00",
-      "artist": "Jaap Reesema & Lea Rue",
-      "title": "Code Rood",
-      "time": "08:34"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108654+02:00",
-      "artist": "Stan Van Samang",
-      "title": "Hot Shot",
-      "time": "08:37"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108656+02:00",
-      "artist": "Kris Kross Amsterdam, Antoon, Sigourney K",
-      "title": "Vluchtstrook",
-      "time": "08:44"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108661+02:00",
-      "artist": "The Stranglers",
-      "title": "Golden Brown",
-      "time": "08:46"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108664+02:00",
-      "artist": "De Kreuners",
-      "title": "Layla",
-      "time": "08:51"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108670+02:00",
-      "artist": "Alex Warren",
-      "title": "Fever Dream",
-      "time": "08:56"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108672+02:00",
-      "artist": "David Bowie",
-      "title": "Let's Dance",
-      "time": "09:04"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108675+02:00",
-      "artist": "Gert & James",
-      "title": "Madiwodo",
-      "time": "09:09"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108677+02:00",
-      "artist": "Emilia",
-      "title": "Big Big World",
-      "time": "09:12"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108728+02:00",
-      "artist": "Metejoor",
-      "title": "Nooduitgang",
-      "time": "05:50"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108743+02:00",
-      "artist": "Aaron Blommaert & Zoë Livay",
-      "title": "Tranen Van Goud",
-      "time": "06:28"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108749+02:00",
-      "artist": "Maksim & Babet",
-      "title": "Hoe Dan Ook",
-      "time": "06:39"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108773+02:00",
-      "artist": "K3",
-      "title": "De Zomer Van Oya Lélé",
-      "time": "07:14"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108781+02:00",
-      "artist": "Laura Tesoro",
-      "title": "Plastic Paradise",
-      "time": "08:12"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108788+02:00",
-      "artist": "The Stranglers",
-      "title": "Golden Brown",
-      "time": "08:46"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108792+02:00",
-      "artist": "De Kreuners",
-      "title": "Layla",
-      "time": "08:51"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108796+02:00",
-      "artist": "Alex Warren",
-      "title": "Fever Dream",
-      "time": "08:56"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108799+02:00",
-      "artist": "David Bowie",
-      "title": "Let's Dance",
-      "time": "09:04"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108803+02:00",
-      "artist": "Gert & James",
-      "title": "Madiwodo",
-      "time": "09:09"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108807+02:00",
-      "artist": "Emilia",
-      "title": "Big Big World",
-      "time": "09:12"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108811+02:00",
-      "artist": "Onerepublic",
-      "title": "Runaway",
-      "time": "09:15"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108814+02:00",
-      "artist": "Pommelien Thijs",
-      "title": "Ongewoon",
-      "time": "09:19"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108818+02:00",
-      "artist": "Red Box",
-      "title": "For America",
-      "time": "09:21"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108822+02:00",
-      "artist": "Coldplay Feat Bts",
-      "title": "My Universe",
-      "time": "09:25"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108825+02:00",
-      "artist": "Steps",
-      "title": "Last Thing On My Mind",
-      "time": "09:34"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.108829+02:00",
+      "timestamp": "2026-08-03T10:41:36.110742+02:00",
       "artist": "Metejoor",
       "title": "Nooduitgang",
       "time": "09:37"
     },
     {
-      "timestamp": "2026-08-03T09:48:34.108832+02:00",
+      "timestamp": "2026-08-03T10:41:36.110758+02:00",
       "artist": "Supertramp",
       "title": "Dreamer",
       "time": "09:40"
     },
     {
-      "timestamp": "2026-08-03T09:48:34.108836+02:00",
+      "timestamp": "2026-08-03T10:41:36.110762+02:00",
       "artist": "Cameron Whitcomb",
       "title": "Kingdom Of Fear",
       "time": "09:45"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.110765+02:00",
+      "artist": "Beyonce",
+      "title": "Single Ladies",
+      "time": "09:48"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.110767+02:00",
+      "artist": "Münchener Freiheit",
+      "title": "Tausendmal Du",
+      "time": "09:51"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.110770+02:00",
+      "artist": "Gorky",
+      "title": "Lieve Kleine Piranha",
+      "time": "09:55"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.110772+02:00",
+      "artist": "Bruno Mars",
+      "title": "Treasure",
+      "time": "10:04"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.110775+02:00",
+      "artist": "Niels Destadsbader",
+      "title": "Vuur En Vlam",
+      "time": "10:08"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.111003+02:00",
+      "artist": "Metejoor",
+      "title": "Nooduitgang",
+      "time": "09:37"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.111009+02:00",
+      "artist": "Supertramp",
+      "title": "Dreamer",
+      "time": "09:40"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.111013+02:00",
+      "artist": "Cameron Whitcomb",
+      "title": "Kingdom Of Fear",
+      "time": "09:45"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.111018+02:00",
+      "artist": "Beyonce",
+      "title": "Single Ladies",
+      "time": "09:48"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.111022+02:00",
+      "artist": "Münchener Freiheit",
+      "title": "Tausendmal Du",
+      "time": "09:51"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.111026+02:00",
+      "artist": "Gorky",
+      "title": "Lieve Kleine Piranha",
+      "time": "09:55"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.111029+02:00",
+      "artist": "Bruno Mars",
+      "title": "Treasure",
+      "time": "10:04"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.111034+02:00",
+      "artist": "Niels Destadsbader",
+      "title": "Vuur En Vlam",
+      "time": "10:08"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.111038+02:00",
+      "artist": "Wet Wet Wet",
+      "title": "Love Is All Around",
+      "time": "10:11"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.111042+02:00",
+      "artist": "Teddy Swims",
+      "title": "The Door",
+      "time": "10:19"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.111046+02:00",
+      "artist": "Madonna",
+      "title": "Papa Don't Preach",
+      "time": "10:23"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.111049+02:00",
+      "artist": "Antoon",
+      "title": "De Enige",
+      "time": "10:28"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.111053+02:00",
+      "artist": "Dr.alban",
+      "title": "It's My Life",
+      "time": "10:31"
+    },
+    {
+      "timestamp": "2026-08-03T10:41:36.111057+02:00",
+      "artist": "Camille & Impact",
+      "title": "Vuurwerk (a Capella La)",
+      "time": "10:35"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-08-03T09:48:34.619505+02:00",
-      "artist": "David Bowie",
-      "title": "Let's Dance",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.815754+02:00",
-      "artist": "Emilia",
-      "title": "Big Big World",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:35.014862+02:00",
-      "artist": "Red Box",
-      "title": "For America",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:35.218645+02:00",
+      "timestamp": "2026-08-03T10:41:36.111161+02:00",
       "artist": "Supertramp",
       "title": "Dreamer",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:35.416549+02:00",
-      "artist": "Focus",
-      "title": "House Of The King",
+      "timestamp": "2026-08-03T10:41:36.211330+02:00",
+      "artist": "Beyonce",
+      "title": "Single Ladies",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:35.619982+02:00",
-      "artist": "Simply Red",
-      "title": "Something Got Me Started",
+      "timestamp": "2026-08-03T10:41:36.311644+02:00",
+      "artist": "Münchener Freiheit",
+      "title": "Tausendmal Du",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:35.819299+02:00",
-      "artist": "Enrique Iglesias",
-      "title": "Escape",
+      "timestamp": "2026-08-03T10:41:36.411918+02:00",
+      "artist": "Gorky",
+      "title": "Lieve Kleine Piranha",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:36.021458+02:00",
-      "artist": "Shocking Blue",
-      "title": "Venus",
+      "timestamp": "2026-08-03T10:41:36.512170+02:00",
+      "artist": "Bruno Mars",
+      "title": "Treasure",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:36.229136+02:00",
-      "artist": "Toto Cutugno",
-      "title": "L'italiano",
+      "timestamp": "2026-08-03T10:41:36.612419+02:00",
+      "artist": "Madonna",
+      "title": "Papa Don't Preach",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:36.435187+02:00",
-      "artist": "Rihanna",
-      "title": "Don't Stop The Music",
+      "timestamp": "2026-08-03T10:41:36.712683+02:00",
+      "artist": "Camille & Impact",
+      "title": "Vuurwerk (a Capella La)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:36.642187+02:00",
-      "artist": "Ike & Tina Turner",
-      "title": "Nutbush City Limits",
+      "timestamp": "2026-08-03T10:41:36.812961+02:00",
+      "artist": "Emilia",
+      "title": "Big Big World",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T09:48:36.843657+02:00",
-      "artist": "Jennifer Lopez",
-      "title": "Let's Get Loud",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:37.042584+02:00",
-      "artist": "Kris Kross Amsterdam X Antoon X Sigourney K",
-      "title": "Vluchtstrook",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:37.244237+02:00",
-      "artist": "Sixpence None The Richer",
-      "title": "Kiss Me",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:37.448805+02:00",
-      "artist": "Silk City Feat. Dua Lipa",
-      "title": "Electricity",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:37.657670+02:00",
-      "artist": "John Paul Young",
-      "title": "Love Is In The Air",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:37.858586+02:00",
-      "artist": "The Pointer Sisters",
-      "title": "Jump (for My Love)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:38.059032+02:00",
-      "artist": "Celien Hermans, Siska Schoeters, Niels Destadsbader & Zita Wauters",
-      "title": "Niets Houdt Me Tegen (live Op Vrt Zomerhit 2026)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:38.260080+02:00",
-      "artist": "Robbie Williams",
-      "title": "Supreme",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:38.463101+02:00",
-      "artist": "Kris Kross Amsterdam, Antoon, Sigourney K",
-      "title": "Vluchtstrook",
+      "timestamp": "2026-08-03T10:41:36.913232+02:00",
+      "artist": "Red Box",
+      "title": "For America",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-03T09:48:34.620444+02:00",
-      "artist": "David Bowie",
-      "title": "Let's Dance",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:34.816351+02:00",
-      "artist": "Emilia",
-      "title": "Big Big World",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:35.015693+02:00",
-      "artist": "Red Box",
-      "title": "For America",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:35.219323+02:00",
+      "timestamp": "2026-08-03T10:41:36.111168+02:00",
       "artist": "Supertramp",
       "title": "Dreamer",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:35.417385+02:00",
-      "artist": "Focus",
-      "title": "House Of The King",
+      "timestamp": "2026-08-03T10:41:36.211400+02:00",
+      "artist": "Beyonce",
+      "title": "Single Ladies",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:35.620889+02:00",
-      "artist": "Simply Red",
-      "title": "Something Got Me Started",
+      "timestamp": "2026-08-03T10:41:36.311691+02:00",
+      "artist": "Münchener Freiheit",
+      "title": "Tausendmal Du",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:35.820094+02:00",
-      "artist": "Enrique Iglesias",
-      "title": "Escape",
+      "timestamp": "2026-08-03T10:41:36.411968+02:00",
+      "artist": "Gorky",
+      "title": "Lieve Kleine Piranha",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:36.022406+02:00",
-      "artist": "Shocking Blue",
-      "title": "Venus",
+      "timestamp": "2026-08-03T10:41:36.512217+02:00",
+      "artist": "Bruno Mars",
+      "title": "Treasure",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:36.230043+02:00",
-      "artist": "Toto Cutugno",
-      "title": "L'italiano",
+      "timestamp": "2026-08-03T10:41:36.612465+02:00",
+      "artist": "Madonna",
+      "title": "Papa Don't Preach",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:36.435896+02:00",
-      "artist": "Rihanna",
-      "title": "Don't Stop The Music",
+      "timestamp": "2026-08-03T10:41:36.712731+02:00",
+      "artist": "Camille & Impact",
+      "title": "Vuurwerk (a Capella La)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:36.643087+02:00",
-      "artist": "Ike & Tina Turner",
-      "title": "Nutbush City Limits",
+      "timestamp": "2026-08-03T10:41:36.813009+02:00",
+      "artist": "Emilia",
+      "title": "Big Big World",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T09:48:36.844430+02:00",
-      "artist": "Jennifer Lopez",
-      "title": "Let's Get Loud",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:37.043427+02:00",
-      "artist": "Kris Kross Amsterdam X Antoon X Sigourney K",
-      "title": "Vluchtstrook",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:37.245015+02:00",
-      "artist": "Sixpence None The Richer",
-      "title": "Kiss Me",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:37.449784+02:00",
-      "artist": "Silk City Feat. Dua Lipa",
-      "title": "Electricity",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:37.658281+02:00",
-      "artist": "John Paul Young",
-      "title": "Love Is In The Air",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:37.859398+02:00",
-      "artist": "The Pointer Sisters",
-      "title": "Jump (for My Love)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:38.059670+02:00",
-      "artist": "Celien Hermans, Siska Schoeters, Niels Destadsbader & Zita Wauters",
-      "title": "Niets Houdt Me Tegen (live Op Vrt Zomerhit 2026)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:38.260769+02:00",
-      "artist": "Robbie Williams",
-      "title": "Supreme",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T09:48:38.463464+02:00",
-      "artist": "Kris Kross Amsterdam, Antoon, Sigourney K",
-      "title": "Vluchtstrook",
+      "timestamp": "2026-08-03T10:41:36.913280+02:00",
+      "artist": "Red Box",
+      "title": "For America",
       "reason": "spotify_not_found"
     }
   ],
