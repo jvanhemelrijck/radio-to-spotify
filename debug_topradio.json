@@ -1,165 +1,383 @@
 {
-  "timestamp": "2026-08-03T02:17:11.490224+02:00",
+  "timestamp": "2026-08-03T06:08:26.439504+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-03T02:17:03.238674+02:00",
-      "artist": "Maite Dedecker",
-      "title": "Allein Allein",
-      "result": "primary_match",
-      "uri": "spotify:track:1sk6Iai78R9FHDZKbskoBi"
+      "timestamp": "2026-08-03T06:08:16.619117+02:00",
+      "artist": "Lost Frequencies",
+      "title": "The Feeling",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:04.033649+02:00",
-      "artist": "Kid Cudi & MGMT & Ratatat",
-      "title": "Pursuit of Happiness (Steve Aoki Remix)",
-      "result": "primary_match",
-      "uri": "spotify:track:5PX4uS1LqlWEPL69phPVQQ"
+      "timestamp": "2026-08-03T06:08:16.988798+02:00",
+      "artist": "Cobra Starship & Sabi",
+      "title": "You Make Me Feel",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:04.759942+02:00",
-      "artist": "Nalin & Kane",
-      "title": "Beachball",
-      "result": "primary_match",
-      "uri": "spotify:track:6iyxF36JnQYzqMbpQD861R"
+      "timestamp": "2026-08-03T06:08:17.305796+02:00",
+      "artist": "Dimitri Vegas & Like Mike & Regard",
+      "title": "Say My Name",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:05.434194+02:00",
-      "artist": "Madonna",
-      "title": "Danceteria",
-      "result": "primary_match",
-      "uri": "spotify:track:3a49TEtsbeAgzZAQH9WiDZ"
+      "timestamp": "2026-08-03T06:08:17.624081+02:00",
+      "artist": "Tensnake",
+      "title": "Coma Cat",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:06.094633+02:00",
-      "artist": "Eric Prydz",
-      "title": "Call On Me",
-      "result": "primary_match",
-      "uri": "spotify:track:1xNcBAoUw8Hz6LqK2jt4Ff"
+      "timestamp": "2026-08-03T06:08:17.934102+02:00",
+      "artist": "FISHER",
+      "title": "Stay",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:06.855920+02:00",
-      "artist": "Glass Animals",
-      "title": "Heat Waves (Sonny Fodera Remix)",
-      "result": "primary_match",
-      "uri": "spotify:track:4yLtGWKbjiCKbmZkGA0z3m"
+      "timestamp": "2026-08-03T06:08:18.250409+02:00",
+      "artist": "P!nk",
+      "title": "Trustfall",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:07.827738+02:00",
-      "artist": "David Guetta & Akon",
-      "title": "Sexy B*tch",
-      "result": "fallback_match",
-      "uri": "spotify:track:0pBMFlAy7mQeUMQKaN4y8x"
+      "timestamp": "2026-08-03T06:08:18.562303+02:00",
+      "artist": "Ownboss & Sevek",
+      "title": "Move Your Body",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:08.623440+02:00",
-      "artist": "Gregory Porter",
-      "title": "Liquid Spirit (Claptone Remix)",
-      "result": "primary_match",
-      "uri": "spotify:track:6wp5tGVNQYpKJPo1s3WUEY"
+      "timestamp": "2026-08-03T06:08:18.871076+02:00",
+      "artist": "Flo rida & Sia",
+      "title": "Wild Ones",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:09.407100+02:00",
-      "artist": "Ariana Grande",
-      "title": "Yes, and",
-      "result": "primary_match",
-      "uri": "spotify:track:7gaA3wERFkFkgivjwbSvkG"
+      "timestamp": "2026-08-03T06:08:19.204981+02:00",
+      "artist": "Rihanna",
+      "title": "Rude Boy",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:10.202256+02:00",
-      "artist": "James Hype",
-      "title": "More Than Friends",
-      "result": "primary_match",
-      "uri": "spotify:track:53SnCRcGrB2UCqNGyYZhJD"
+      "timestamp": "2026-08-03T06:08:19.531199+02:00",
+      "artist": "Swedish House Mafia",
+      "title": "Save The World",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:11.030261+02:00",
-      "artist": "Armin van Buuren & Billen Ted & JC Stewart",
-      "title": "Come Around Again",
-      "result": "primary_match",
-      "uri": "spotify:track:55Y4oE6oE6XBT2e71vK2yA"
+      "timestamp": "2026-08-03T06:08:19.897374+02:00",
+      "artist": "Purple Disco Machine & Duke Dumont & Nothing But Thieves",
+      "title": "Something On My Mind",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:20.261602+02:00",
+      "artist": "DJ Licious & Alex Germys & Alex Lucas",
+      "title": "Magic With You",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:20.598003+02:00",
+      "artist": "Ellie Goulding",
+      "title": "Burn",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:20.911102+02:00",
+      "artist": "Basement Jaxx",
+      "title": "Red Alert",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:21.237506+02:00",
+      "artist": "Ian Carey",
+      "title": "Keep On Rising",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:21.549477+02:00",
+      "artist": "Madcon",
+      "title": "Don't Worry",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:21.867478+02:00",
+      "artist": "Cloonee & Groove Theory",
+      "title": "One Question",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:22.241475+02:00",
+      "artist": "Felix Jaehn & Ray Dalton",
+      "title": "Call It Love",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:22.548084+02:00",
+      "artist": "Marshall Jefferson & Solardo",
+      "title": "Move Your Body",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:22.856083+02:00",
+      "artist": "Lucas & Steve & Alida",
+      "title": "Careful What You Wish For",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:23.171585+02:00",
+      "artist": "Luude & Colin Hay",
+      "title": "Down Under",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:23.486820+02:00",
+      "artist": "AJR",
+      "title": "Weak",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:23.812496+02:00",
+      "artist": "Lady Gaga & Ariana Grande",
+      "title": "Rain On Me",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:24.119282+02:00",
+      "artist": "Gusto & Freemasons",
+      "title": "Disco's Revenge 2008",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:24.430956+02:00",
+      "artist": "Kygo",
+      "title": "Chasing Paradise",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:24.741505+02:00",
+      "artist": "Alvaro Soler & Topic",
+      "title": "Solo Para Ti",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:25.059341+02:00",
+      "artist": "HUGEL & El Profesor",
+      "title": "Bella Ciao",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:25.369175+02:00",
+      "artist": "Black Eyed Peas",
+      "title": "Let's Get It Started",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:25.692510+02:00",
+      "artist": "Joel Corry & Nathan Dawe & Ella Henderson",
+      "title": "0800 HEAVEN",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:26.020634+02:00",
+      "artist": "Regi & Laura Tesoro",
+      "title": "Bound To Be",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:26.336920+02:00",
+      "artist": "Motorcycle",
+      "title": "As The Rush Comes",
+      "result": "no_match"
     }
   ],
-  "added_tracks": [
+  "added_tracks": [],
+  "skipped_tracks": [
     {
-      "timestamp": "2026-08-03T02:17:03.527252+02:00",
-      "time": "00:02",
-      "artist": "Maite Dedecker",
-      "title": "Allein Allein",
-      "uri": "spotify:track:1sk6Iai78R9FHDZKbskoBi"
+      "timestamp": "2026-08-03T06:08:16.620163+02:00",
+      "artist": "Lost Frequencies",
+      "title": "The Feeling",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:04.241601+02:00",
-      "time": "00:12",
-      "artist": "Kid Cudi & MGMT & Ratatat",
-      "title": "Pursuit of Happiness (Steve Aoki Remix)",
-      "uri": "spotify:track:5PX4uS1LqlWEPL69phPVQQ"
+      "timestamp": "2026-08-03T06:08:16.989814+02:00",
+      "artist": "Cobra Starship & Sabi",
+      "title": "You Make Me Feel",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:05.002581+02:00",
-      "time": "23:23",
-      "artist": "Nalin & Kane",
-      "title": "Beachball",
-      "uri": "spotify:track:6iyxF36JnQYzqMbpQD861R"
+      "timestamp": "2026-08-03T06:08:17.306801+02:00",
+      "artist": "Dimitri Vegas & Like Mike & Regard",
+      "title": "Say My Name",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:05.648374+02:00",
-      "time": "23:27",
-      "artist": "Madonna",
-      "title": "Danceteria",
-      "uri": "spotify:track:3a49TEtsbeAgzZAQH9WiDZ"
+      "timestamp": "2026-08-03T06:08:17.625089+02:00",
+      "artist": "Tensnake",
+      "title": "Coma Cat",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:06.399017+02:00",
-      "time": "23:31",
-      "artist": "Eric Prydz",
-      "title": "Call On Me",
-      "uri": "spotify:track:1xNcBAoUw8Hz6LqK2jt4Ff"
+      "timestamp": "2026-08-03T06:08:17.935052+02:00",
+      "artist": "FISHER",
+      "title": "Stay",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:07.052327+02:00",
-      "time": "23:36",
-      "artist": "Glass Animals",
-      "title": "Heat Waves (Sonny Fodera Remix)",
-      "uri": "spotify:track:4yLtGWKbjiCKbmZkGA0z3m"
+      "timestamp": "2026-08-03T06:08:18.251457+02:00",
+      "artist": "P!nk",
+      "title": "Trustfall",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:08.089289+02:00",
-      "time": "23:39",
-      "artist": "David Guetta & Akon",
-      "title": "Sexy B*tch",
-      "uri": "spotify:track:0pBMFlAy7mQeUMQKaN4y8x"
+      "timestamp": "2026-08-03T06:08:18.563312+02:00",
+      "artist": "Ownboss & Sevek",
+      "title": "Move Your Body",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:08.900703+02:00",
-      "time": "23:45",
-      "artist": "Gregory Porter",
-      "title": "Liquid Spirit (Claptone Remix)",
-      "uri": "spotify:track:6wp5tGVNQYpKJPo1s3WUEY"
+      "timestamp": "2026-08-03T06:08:18.871983+02:00",
+      "artist": "Flo rida & Sia",
+      "title": "Wild Ones",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:09.698543+02:00",
-      "time": "23:48",
-      "artist": "Ariana Grande",
-      "title": "Yes, and",
-      "uri": "spotify:track:7gaA3wERFkFkgivjwbSvkG"
+      "timestamp": "2026-08-03T06:08:19.206149+02:00",
+      "artist": "Rihanna",
+      "title": "Rude Boy",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:10.518741+02:00",
-      "time": "23:54",
-      "artist": "James Hype",
-      "title": "More Than Friends",
-      "uri": "spotify:track:53SnCRcGrB2UCqNGyYZhJD"
+      "timestamp": "2026-08-03T06:08:19.532158+02:00",
+      "artist": "Swedish House Mafia",
+      "title": "Save The World",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:11.388701+02:00",
-      "time": "23:57",
-      "artist": "Armin van Buuren & Billen Ted & JC Stewart",
-      "title": "Come Around Again",
-      "uri": "spotify:track:55Y4oE6oE6XBT2e71vK2yA"
+      "timestamp": "2026-08-03T06:08:19.898392+02:00",
+      "artist": "Purple Disco Machine & Duke Dumont & Nothing But Thieves",
+      "title": "Something On My Mind",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:20.262687+02:00",
+      "artist": "DJ Licious & Alex Germys & Alex Lucas",
+      "title": "Magic With You",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:20.598993+02:00",
+      "artist": "Ellie Goulding",
+      "title": "Burn",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:20.912001+02:00",
+      "artist": "Basement Jaxx",
+      "title": "Red Alert",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:21.238361+02:00",
+      "artist": "Ian Carey",
+      "title": "Keep On Rising",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:21.550564+02:00",
+      "artist": "Madcon",
+      "title": "Don't Worry",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:21.868130+02:00",
+      "artist": "Cloonee & Groove Theory",
+      "title": "One Question",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:22.242394+02:00",
+      "artist": "Felix Jaehn & Ray Dalton",
+      "title": "Call It Love",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:22.548892+02:00",
+      "artist": "Marshall Jefferson & Solardo",
+      "title": "Move Your Body",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:22.856958+02:00",
+      "artist": "Lucas & Steve & Alida",
+      "title": "Careful What You Wish For",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:23.172621+02:00",
+      "artist": "Luude & Colin Hay",
+      "title": "Down Under",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:23.487773+02:00",
+      "artist": "AJR",
+      "title": "Weak",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:23.813425+02:00",
+      "artist": "Lady Gaga & Ariana Grande",
+      "title": "Rain On Me",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:24.120407+02:00",
+      "artist": "Gusto & Freemasons",
+      "title": "Disco's Revenge 2008",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:24.431953+02:00",
+      "artist": "Kygo",
+      "title": "Chasing Paradise",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:24.742426+02:00",
+      "artist": "Alvaro Soler & Topic",
+      "title": "Solo Para Ti",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:25.060446+02:00",
+      "artist": "HUGEL & El Profesor",
+      "title": "Bella Ciao",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:25.370079+02:00",
+      "artist": "Black Eyed Peas",
+      "title": "Let's Get It Started",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:25.693455+02:00",
+      "artist": "Joel Corry & Nathan Dawe & Ella Henderson",
+      "title": "0800 HEAVEN",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:26.021620+02:00",
+      "artist": "Regi & Laura Tesoro",
+      "title": "Bound To Be",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:26.337927+02:00",
+      "artist": "Motorcycle",
+      "title": "As The Rush Comes",
+      "reason": "spotify_not_found"
     }
   ],
-  "skipped_tracks": [],
   "errors": []
 }

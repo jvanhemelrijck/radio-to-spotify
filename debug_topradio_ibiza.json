@@ -1,25 +1,143 @@
 {
-  "timestamp": "2026-08-03T02:17:21.587749+02:00",
+  "timestamp": "2026-08-03T06:08:41.147571+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-03T02:17:21.229057+02:00",
-      "artist": "Paul Kalkbrenner",
-      "title": "Sky And Sand",
-      "result": "primary_match",
-      "uri": "spotify:track:3ZSqMer9RLSglvi18bWXYV"
-    }
-  ],
-  "added_tracks": [
+      "timestamp": "2026-08-03T06:08:37.787660+02:00",
+      "artist": "Afro Medusa",
+      "title": "Pasilda (Knee Deep Mix)",
+      "result": "no_match"
+    },
     {
-      "timestamp": "2026-08-03T02:17:21.486663+02:00",
-      "time": "23:20",
-      "artist": "Paul Kalkbrenner",
-      "title": "Sky And Sand",
-      "uri": "spotify:track:3ZSqMer9RLSglvi18bWXYV"
+      "timestamp": "2026-08-03T06:08:38.156430+02:00",
+      "artist": "Caribou",
+      "title": "Can't Do Without You",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:38.487915+02:00",
+      "artist": "Danny Tenaglia & Celeda",
+      "title": "Music Is The Answer (Dancin' & Prancin')",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:38.798798+02:00",
+      "artist": "Tchami",
+      "title": "Untrue (Edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:39.134595+02:00",
+      "artist": "Jordan Arts x Sickluv",
+      "title": "Run Slow",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:39.458493+02:00",
+      "artist": "Kungs",
+      "title": "Never Going Home",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:39.769012+02:00",
+      "artist": "Rampa & Adam Port & &ME & Boys Noize & Vinson & Keinemusik",
+      "title": "Crazy for It",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:40.077289+02:00",
+      "artist": "Joki & Ridges",
+      "title": "Don't Let Me Down",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:40.388526+02:00",
+      "artist": "Lost Frequencies",
+      "title": "Reality",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:40.704344+02:00",
+      "artist": "SecondCity",
+      "title": "I Wanna Feel",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:41.045258+02:00",
+      "artist": "Felix Jaehn",
+      "title": "Without You (feat. Jasmine Thompson)",
+      "result": "no_match"
     }
   ],
-  "skipped_tracks": [],
+  "added_tracks": [],
+  "skipped_tracks": [
+    {
+      "timestamp": "2026-08-03T06:08:37.788912+02:00",
+      "artist": "Afro Medusa",
+      "title": "Pasilda (Knee Deep Mix)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:38.157451+02:00",
+      "artist": "Caribou",
+      "title": "Can't Do Without You",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:38.488637+02:00",
+      "artist": "Danny Tenaglia & Celeda",
+      "title": "Music Is The Answer (Dancin' & Prancin')",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:38.799687+02:00",
+      "artist": "Tchami",
+      "title": "Untrue (Edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:39.135569+02:00",
+      "artist": "Jordan Arts x Sickluv",
+      "title": "Run Slow",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:39.459433+02:00",
+      "artist": "Kungs",
+      "title": "Never Going Home",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:39.770012+02:00",
+      "artist": "Rampa & Adam Port & &ME & Boys Noize & Vinson & Keinemusik",
+      "title": "Crazy for It",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:40.078145+02:00",
+      "artist": "Joki & Ridges",
+      "title": "Don't Let Me Down",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:40.389533+02:00",
+      "artist": "Lost Frequencies",
+      "title": "Reality",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:40.705176+02:00",
+      "artist": "SecondCity",
+      "title": "I Wanna Feel",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:41.046215+02:00",
+      "artist": "Felix Jaehn",
+      "title": "Without You (feat. Jasmine Thompson)",
+      "reason": "spotify_not_found"
+    }
+  ],
   "errors": []
 }

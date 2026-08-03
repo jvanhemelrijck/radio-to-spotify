@@ -1,45 +1,33 @@
 {
-  "timestamp": "2026-08-03T02:17:35.316117+02:00",
+  "timestamp": "2026-08-03T06:09:02.678158+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-03T02:17:34.311458+02:00",
-      "artist": "HYBRD & Alan Fitzpatrick & Theo Nasa",
-      "title": "This Is HYBRD",
+      "timestamp": "2026-08-03T06:09:02.252616+02:00",
+      "artist": "Astrix",
+      "title": "Coolio (Darwish Remix)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:34.834569+02:00",
-      "artist": "Layton Giordani & Bart Skils",
-      "title": "Deadly Valentine",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T02:17:35.213533+02:00",
-      "artist": "Monika Kruse",
-      "title": "Flashback 98 (Original Mix)",
+      "timestamp": "2026-08-03T06:09:02.575602+02:00",
+      "artist": "DJ Furax & Maite Dedecker",
+      "title": "Sex & Pills",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-03T02:17:34.312331+02:00",
-      "artist": "HYBRD & Alan Fitzpatrick & Theo Nasa",
-      "title": "This Is HYBRD",
+      "timestamp": "2026-08-03T06:09:02.253527+02:00",
+      "artist": "Astrix",
+      "title": "Coolio (Darwish Remix)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:34.835437+02:00",
-      "artist": "Layton Giordani & Bart Skils",
-      "title": "Deadly Valentine",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T02:17:35.214379+02:00",
-      "artist": "Monika Kruse",
-      "title": "Flashback 98 (Original Mix)",
+      "timestamp": "2026-08-03T06:09:02.576512+02:00",
+      "artist": "DJ Furax & Maite Dedecker",
+      "title": "Sex & Pills",
       "reason": "spotify_not_found"
     }
   ],

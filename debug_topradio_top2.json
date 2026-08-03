@@ -1,123 +1,287 @@
 {
-  "timestamp": "2026-08-03T02:17:19.263379+02:00",
+  "timestamp": "2026-08-03T06:08:35.908642+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [],
   "search_attempts": [
     {
-      "timestamp": "2026-08-03T02:17:13.711437+02:00",
-      "artist": "AVAION & Sofiya Nzau",
-      "title": "Wacuka",
-      "result": "primary_match",
-      "uri": "spotify:track:7hb5jmdxk9qOwZeSkYJpqb"
+      "timestamp": "2026-08-03T06:08:28.656509+02:00",
+      "artist": "Alex Wann & Route 94 & Jess Glynne",
+      "title": "My Love",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:14.504932+02:00",
-      "artist": "Tocadisco",
-      "title": "Morumbi",
-      "result": "primary_match",
-      "uri": "spotify:track:5WVf0NhzUJlXASdLgjb6vh"
+      "timestamp": "2026-08-03T06:08:28.983286+02:00",
+      "artist": "M.A.N.D.Y. & Booka Shade",
+      "title": "Body Language",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:15.332918+02:00",
-      "artist": "Red Carpet",
-      "title": "Alright",
-      "result": "primary_match",
-      "uri": "spotify:track:4jOQUOxagdmjfaLl9pdM8V"
+      "timestamp": "2026-08-03T06:08:29.293094+02:00",
+      "artist": "Vintage Culture & Three Drives",
+      "title": "Greece 2000",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:16.017834+02:00",
-      "artist": "Devault",
-      "title": "Feels Like Us",
-      "result": "primary_match",
-      "uri": "spotify:track:23Hxd8ph2vJWlXngubtyuO"
+      "timestamp": "2026-08-03T06:08:29.636658+02:00",
+      "artist": "Format",
+      "title": "Solid Sessions (Joris Voorn Remix)",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:16.706962+02:00",
-      "artist": "Disciples",
-      "title": "They Don't Know",
-      "result": "primary_match",
-      "uri": "spotify:track:3ddsRCIG5TcpytqsfTOnX1"
+      "timestamp": "2026-08-03T06:08:29.951819+02:00",
+      "artist": "Fred Again & Anderson .Paak",
+      "title": "Places To Be",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:17.488943+02:00",
-      "artist": "OSCAR AND THE WOLF",
-      "title": "Breathing",
-      "result": "primary_match",
-      "uri": "spotify:track:5bzDWaYC3FPQ4qjWh4GQOv"
+      "timestamp": "2026-08-03T06:08:30.289094+02:00",
+      "artist": "Tiësto & Tears For Fears & Niiko x Swae & GUDFELLA",
+      "title": "Rule The World (Everybody)",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:18.149385+02:00",
-      "artist": "Amber Broos",
-      "title": "Acid Thunderdome",
-      "result": "primary_match",
-      "uri": "spotify:track:7ihnfFj39aNhGyOPufQnWy"
+      "timestamp": "2026-08-03T06:08:30.601211+02:00",
+      "artist": "Swedish House Mafia & Knife Party",
+      "title": "Antidote",
+      "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T02:17:18.740334+02:00",
-      "artist": "Argy & Omnya",
-      "title": "Aria",
-      "result": "primary_match",
-      "uri": "spotify:track:1o2WYr42HrIoR38WhMy4p6"
+      "timestamp": "2026-08-03T06:08:30.939111+02:00",
+      "artist": "Charlotte de Witte",
+      "title": "Pria",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:31.256222+02:00",
+      "artist": "D.O.D & Calvin Harris",
+      "title": "Sweet Nothing (2025 Edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:31.573939+02:00",
+      "artist": "Oliver $ & Jimi Jules",
+      "title": "Pushing On",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:31.905825+02:00",
+      "artist": "Sonny Fodera & Clementine Douglas",
+      "title": "Tell Me",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:32.226467+02:00",
+      "artist": "CamelPhat",
+      "title": "Panic Room",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:32.537105+02:00",
+      "artist": "Ferreck Dawn & Redondo",
+      "title": "Love Too Deep",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:32.860706+02:00",
+      "artist": "MK & CHRYSTAL",
+      "title": "Dior",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:33.177046+02:00",
+      "artist": "SKIY",
+      "title": "I Love the Way",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:33.504658+02:00",
+      "artist": "Bicep",
+      "title": "Water",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:33.824010+02:00",
+      "artist": "Nic Fanciulli & Black Circle",
+      "title": "Blessed",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:34.209829+02:00",
+      "artist": "Harry Hayes",
+      "title": "I Did You Wrong",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:34.559823+02:00",
+      "artist": "Dombresky",
+      "title": "IRLY (I Really Love You)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:34.870491+02:00",
+      "artist": "Finnebassen",
+      "title": "If You Only Knew",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:35.183683+02:00",
+      "artist": "Push",
+      "title": "Universal Nation",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:35.498721+02:00",
+      "artist": "Wankelmut & Emma Louise",
+      "title": "My Head Is A Jungle (MK Edit)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:35.806100+02:00",
+      "artist": "Philip George",
+      "title": "Wish You Were Mine",
+      "result": "no_match"
     }
   ],
-  "added_tracks": [
+  "added_tracks": [],
+  "skipped_tracks": [
     {
-      "timestamp": "2026-08-03T02:17:14.017292+02:00",
-      "time": "00:10",
-      "artist": "AVAION & Sofiya Nzau",
-      "title": "Wacuka",
-      "uri": "spotify:track:7hb5jmdxk9qOwZeSkYJpqb"
+      "timestamp": "2026-08-03T06:08:28.657484+02:00",
+      "artist": "Alex Wann & Route 94 & Jess Glynne",
+      "title": "My Love",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:14.860656+02:00",
-      "time": "00:13",
-      "artist": "Tocadisco",
-      "title": "Morumbi",
-      "uri": "spotify:track:5WVf0NhzUJlXASdLgjb6vh"
+      "timestamp": "2026-08-03T06:08:28.983990+02:00",
+      "artist": "M.A.N.D.Y. & Booka Shade",
+      "title": "Body Language",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:15.560209+02:00",
-      "time": "23:19",
-      "artist": "Red Carpet",
-      "title": "Alright",
-      "uri": "spotify:track:4jOQUOxagdmjfaLl9pdM8V"
+      "timestamp": "2026-08-03T06:08:29.293689+02:00",
+      "artist": "Vintage Culture & Three Drives",
+      "title": "Greece 2000",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:16.320955+02:00",
-      "time": "23:22",
-      "artist": "Devault",
-      "title": "Feels Like Us",
-      "uri": "spotify:track:23Hxd8ph2vJWlXngubtyuO"
+      "timestamp": "2026-08-03T06:08:29.637456+02:00",
+      "artist": "Format",
+      "title": "Solid Sessions (Joris Voorn Remix)",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:16.922811+02:00",
-      "time": "23:25",
-      "artist": "Disciples",
-      "title": "They Don't Know",
-      "uri": "spotify:track:3ddsRCIG5TcpytqsfTOnX1"
+      "timestamp": "2026-08-03T06:08:29.952537+02:00",
+      "artist": "Fred Again & Anderson .Paak",
+      "title": "Places To Be",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:17.701505+02:00",
-      "time": "23:31",
-      "artist": "OSCAR AND THE WOLF",
-      "title": "Breathing",
-      "uri": "spotify:track:5bzDWaYC3FPQ4qjWh4GQOv"
+      "timestamp": "2026-08-03T06:08:30.289953+02:00",
+      "artist": "Tiësto & Tears For Fears & Niiko x Swae & GUDFELLA",
+      "title": "Rule The World (Everybody)",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:18.369730+02:00",
-      "time": "23:34",
-      "artist": "Amber Broos",
-      "title": "Acid Thunderdome",
-      "uri": "spotify:track:7ihnfFj39aNhGyOPufQnWy"
+      "timestamp": "2026-08-03T06:08:30.601974+02:00",
+      "artist": "Swedish House Mafia & Knife Party",
+      "title": "Antidote",
+      "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T02:17:19.162010+02:00",
-      "time": "23:57",
-      "artist": "Argy & Omnya",
-      "title": "Aria",
-      "uri": "spotify:track:1o2WYr42HrIoR38WhMy4p6"
+      "timestamp": "2026-08-03T06:08:30.939858+02:00",
+      "artist": "Charlotte de Witte",
+      "title": "Pria",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:31.257039+02:00",
+      "artist": "D.O.D & Calvin Harris",
+      "title": "Sweet Nothing (2025 Edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:31.574815+02:00",
+      "artist": "Oliver $ & Jimi Jules",
+      "title": "Pushing On",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:31.906625+02:00",
+      "artist": "Sonny Fodera & Clementine Douglas",
+      "title": "Tell Me",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:32.227351+02:00",
+      "artist": "CamelPhat",
+      "title": "Panic Room",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:32.537963+02:00",
+      "artist": "Ferreck Dawn & Redondo",
+      "title": "Love Too Deep",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:32.861572+02:00",
+      "artist": "MK & CHRYSTAL",
+      "title": "Dior",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:33.177932+02:00",
+      "artist": "SKIY",
+      "title": "I Love the Way",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:33.505472+02:00",
+      "artist": "Bicep",
+      "title": "Water",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:33.824862+02:00",
+      "artist": "Nic Fanciulli & Black Circle",
+      "title": "Blessed",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:34.210640+02:00",
+      "artist": "Harry Hayes",
+      "title": "I Did You Wrong",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:34.560610+02:00",
+      "artist": "Dombresky",
+      "title": "IRLY (I Really Love You)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:34.871312+02:00",
+      "artist": "Finnebassen",
+      "title": "If You Only Knew",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:35.184552+02:00",
+      "artist": "Push",
+      "title": "Universal Nation",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:35.499537+02:00",
+      "artist": "Wankelmut & Emma Louise",
+      "title": "My Head Is A Jungle (MK Edit)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T06:08:35.807030+02:00",
+      "artist": "Philip George",
+      "title": "Wish You Were Mine",
+      "reason": "spotify_not_found"
     }
   ],
-  "skipped_tracks": [],
   "errors": []
 }
