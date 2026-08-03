@@ -40,7 +40,8 @@ days; the old 300-item cap cannot represent that.
   negative-cache period.
 - Fails a station when its scraper returns no tracks; it does not silently move
   the checkpoint forwards.
-- Requires every playlist name to end in `(BE)`.
+- Requires every playlist name to end in `(BE)` and includes TOPbam using the
+  official `topbam` station slug.
 - Saves state/cache in one commit and uploads diagnostics as a seven-day Actions
   artifact instead of committing changing debug logs on every run.
 - Updates the workflow actions to Node 24-compatible major versions.
@@ -50,6 +51,8 @@ days; the old 300-item cap cannot represent that.
 1. Copy `radio_to_spotify.py`, `stations.yaml`, `requirements.txt` and the
    workflow into the same locations in the repository.
 2. Keep the current `scrapers/nuopderadio.py` and `scrapers/topradio.py` files.
+   Copy the included `tests/` directory too. If it is absent, the workflow now
+   skips that optional validation step instead of blocking the live sync.
 3. Run `python -m pip install -r requirements.txt` and then
    `python -m unittest discover -s tests -v`.
 4. Commit the replacement once. The first live run bootstraps v2 state from each
