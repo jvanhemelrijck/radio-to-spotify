@@ -1,724 +1,601 @@
 {
-  "timestamp": "2026-08-03T06:07:34.067365+02:00",
+  "timestamp": "2026-08-03T09:48:23.247934+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-08-03T06:07:18.529267+02:00",
-      "artist": "Tensnake",
-      "title": "Coma Cat",
-      "time": "02:31"
+      "timestamp": "2026-08-03T09:48:16.616886+02:00",
+      "artist": "Billie Eilish",
+      "title": "Bad Guy",
+      "time": "06:11"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529284+02:00",
-      "artist": "Keo",
-      "title": "That's Me",
-      "time": "02:34"
+      "timestamp": "2026-08-03T09:48:16.616901+02:00",
+      "artist": "The Bausa",
+      "title": "Magnetic (samm Remix)",
+      "time": "06:17"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529288+02:00",
-      "artist": "Miles Kane",
-      "title": "Rearrange",
-      "time": "02:36"
+      "timestamp": "2026-08-03T09:48:16.616905+02:00",
+      "artist": "Foo Fighters",
+      "title": "Walk",
+      "time": "06:22"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529470+02:00",
-      "artist": "Ise",
-      "title": "Kid",
-      "time": "03:06"
+      "timestamp": "2026-08-03T09:48:16.616908+02:00",
+      "artist": "Tame Impala",
+      "title": "Loser",
+      "time": "06:27"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529474+02:00",
-      "artist": "Daft Punk",
-      "title": "Digital Love",
-      "time": "03:09"
+      "timestamp": "2026-08-03T09:48:16.616911+02:00",
+      "artist": "David Bowie",
+      "title": "Rebel Rebel",
+      "time": "06:31"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529477+02:00",
-      "artist": "Arcade Fire",
-      "title": "Everything Now",
-      "time": "03:13"
+      "timestamp": "2026-08-03T09:48:16.616914+02:00",
+      "artist": "Gener8ion & Yung Lean",
+      "title": "Storm Ii",
+      "time": "06:36"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529486+02:00",
-      "artist": "Bluai",
-      "title": "Alive",
-      "time": "03:50"
+      "timestamp": "2026-08-03T09:48:16.617102+02:00",
+      "artist": "Froukje",
+      "title": "Ik Wil Dansen",
+      "time": "06:56"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529491+02:00",
-      "artist": "Brihang",
-      "title": "Steentje",
-      "time": "03:53"
+      "timestamp": "2026-08-03T09:48:16.617108+02:00",
+      "artist": "Twenty One Pilots",
+      "title": "Drum Show",
+      "time": "07:03"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529501+02:00",
-      "artist": "Black Box Revelation",
-      "title": "Stronger",
-      "time": "04:30"
+      "timestamp": "2026-08-03T09:48:16.617111+02:00",
+      "artist": "Editors",
+      "title": "The Rush",
+      "time": "07:08"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529504+02:00",
-      "artist": "Junior Jack",
-      "title": "Stupidisco",
-      "time": "04:33"
+      "timestamp": "2026-08-03T09:48:16.617120+02:00",
+      "artist": "Bruce Springsteen",
+      "title": "Born To Run",
+      "time": "07:36"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529507+02:00",
-      "artist": "Imagine Dragons",
-      "title": "Natural",
-      "time": "04:36"
+      "timestamp": "2026-08-03T09:48:16.617123+02:00",
+      "artist": "Dj Fresh Feat Rita Ora",
+      "title": "Hot Right Now",
+      "time": "07:41"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529509+02:00",
-      "artist": "Zwangere Guy",
-      "title": "Kim Clijsters",
-      "time": "04:40"
+      "timestamp": "2026-08-03T09:48:16.617126+02:00",
+      "artist": "Matt Berninger",
+      "title": "Martini Me Fatso",
+      "time": "07:45"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529512+02:00",
-      "artist": "Gorillaz Feat Mos Def & Bobby Womack",
-      "title": "Stylo",
-      "time": "04:42"
+      "timestamp": "2026-08-03T09:48:16.617128+02:00",
+      "artist": "Bazart",
+      "title": "Begin Opnieuw",
+      "time": "07:49"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529518+02:00",
-      "artist": "Oscar And The Wolf & S10",
-      "title": "Safe And Sound",
-      "time": "05:06"
+      "timestamp": "2026-08-03T09:48:16.617131+02:00",
+      "artist": "Jonas Blue & Malive",
+      "title": "Edge Of Desire",
+      "time": "07:53"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529520+02:00",
-      "artist": "Hozier",
-      "title": "Take Me To Church",
-      "time": "05:09"
+      "timestamp": "2026-08-03T09:48:16.617133+02:00",
+      "artist": "3 Doors Down",
+      "title": "Kryptonite",
+      "time": "07:55"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529523+02:00",
-      "artist": "Justice & Simian",
-      "title": "We Are Your Friends",
-      "time": "05:13"
+      "timestamp": "2026-08-03T09:48:16.617141+02:00",
+      "artist": "Editors",
+      "title": "Papillon",
+      "time": "08:13"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529618+02:00",
-      "artist": "Justice & Simian",
-      "title": "We Are Your Friends",
-      "time": "05:13"
+      "timestamp": "2026-08-03T09:48:16.617144+02:00",
+      "artist": "Reinier Zonneveld & Gordo",
+      "title": "Loco Loco",
+      "time": "08:17"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529626+02:00",
-      "artist": "Violet Grohl",
-      "title": "Bug In The Cake",
-      "time": "05:17"
+      "timestamp": "2026-08-03T09:48:16.617146+02:00",
+      "artist": "Arctic Monkeys",
+      "title": "R U Mine?",
+      "time": "08:20"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529631+02:00",
-      "artist": "Snow",
-      "title": "Informer",
-      "time": "05:20"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:18.529634+02:00",
-      "artist": "Bleech 9:3",
-      "title": "Ceiling",
-      "time": "05:24"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:18.529638+02:00",
-      "artist": "The Xx",
-      "title": "Intro",
-      "time": "05:27"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:18.529642+02:00",
-      "artist": "Eefje De Visser",
-      "title": "Bitterzoet",
-      "time": "05:30"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:18.529645+02:00",
-      "artist": "Lenny Lenny",
-      "title": "She Only Loves You (in The Summertime)",
-      "time": "05:33"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:18.529649+02:00",
-      "artist": "Disciples",
-      "title": "On My Mind",
-      "time": "05:36"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:18.529653+02:00",
-      "artist": "Muse",
-      "title": "Cryogen",
-      "time": "05:39"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:18.529657+02:00",
-      "artist": "Radiohead",
-      "title": "Street Spirit (fade Out)",
-      "time": "05:44"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:18.529661+02:00",
+      "timestamp": "2026-08-03T09:48:16.617149+02:00",
       "artist": "Angèle",
-      "title": "Dis-le",
-      "time": "05:49"
+      "title": "Dis-le (acoustic)",
+      "time": "08:24"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529666+02:00",
-      "artist": "Papa Roach",
-      "title": "Last Resort",
-      "time": "05:52"
+      "timestamp": "2026-08-03T09:48:16.617151+02:00",
+      "artist": "Metallica",
+      "title": "Nothing Else Matters",
+      "time": "08:29"
     },
     {
-      "timestamp": "2026-08-03T06:07:18.529670+02:00",
-      "artist": "Christine And The Queens",
-      "title": "Christine",
-      "time": "05:55"
+      "timestamp": "2026-08-03T09:48:16.617154+02:00",
+      "artist": "Prospa & Cloonee",
+      "title": "Free Your Mind",
+      "time": "08:34"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617160+02:00",
+      "artist": "Lizzo",
+      "title": "About Damn Time",
+      "time": "08:53"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617162+02:00",
+      "artist": "Sombr",
+      "title": "My Body Isn't Ready",
+      "time": "08:56"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617165+02:00",
+      "artist": "The Killers",
+      "title": "Mr. Brightside",
+      "time": "09:03"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617167+02:00",
+      "artist": "Charli Xcx",
+      "title": "Camera",
+      "time": "09:06"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617170+02:00",
+      "artist": "Major Lazer Feat Mø",
+      "title": "Lean On",
+      "time": "09:09"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617259+02:00",
+      "artist": "Lizzo",
+      "title": "About Damn Time",
+      "time": "08:53"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617267+02:00",
+      "artist": "Sombr",
+      "title": "My Body Isn't Ready",
+      "time": "08:56"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617271+02:00",
+      "artist": "The Killers",
+      "title": "Mr. Brightside",
+      "time": "09:03"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617274+02:00",
+      "artist": "Charli Xcx",
+      "title": "Camera",
+      "time": "09:06"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617279+02:00",
+      "artist": "Major Lazer Feat Mø",
+      "title": "Lean On",
+      "time": "09:09"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617283+02:00",
+      "artist": "Sam Fender & Olivia Dean",
+      "title": "Rein Me In",
+      "time": "09:12"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617287+02:00",
+      "artist": "Glints & Daan",
+      "title": "(not A) Housewife",
+      "time": "09:17"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617291+02:00",
+      "artist": "Kings Of Leon",
+      "title": "Sex On Fire",
+      "time": "09:21"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617295+02:00",
+      "artist": "Deus",
+      "title": "Suds And Soda (live)",
+      "time": "09:27"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617299+02:00",
+      "artist": "Kitschkrieg Feat Blumengarten & Shirin David",
+      "title": "Gut Genug",
+      "time": "09:33"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617303+02:00",
+      "artist": "Empire Of The Sun",
+      "title": "We Are The People",
+      "time": "09:36"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617306+02:00",
+      "artist": "Bruno Mars",
+      "title": "Locked Out Of Heaven",
+      "time": "09:41"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617310+02:00",
+      "artist": "Mall Grab & Milky",
+      "title": "Just The Way You Are",
+      "time": "09:44"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:16.617314+02:00",
+      "artist": "Foo Fighters",
+      "title": "Learn To Fly",
+      "time": "09:47"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-08-03T06:07:19.564175+02:00",
-      "artist": "Justice & Simian",
-      "title": "We Are Your Friends",
+      "timestamp": "2026-08-03T09:48:17.259456+02:00",
+      "artist": "The Killers",
+      "title": "Mr. Brightside",
+      "result": "primary_match",
+      "uri": "spotify:track:3n3Ppam7vgaVa1iaRUc9Lp"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:17.649327+02:00",
+      "artist": "Major Lazer Feat Mø",
+      "title": "Lean On",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T06:07:19.893903+02:00",
-      "artist": "Snow",
-      "title": "Informer",
+      "timestamp": "2026-08-03T09:48:17.854295+02:00",
+      "artist": "Glints & Daan",
+      "title": "(not A) Housewife",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T06:07:20.222051+02:00",
-      "artist": "The Xx",
-      "title": "Intro",
+      "timestamp": "2026-08-03T09:48:18.057697+02:00",
+      "artist": "Kings Of Leon",
+      "title": "Sex On Fire",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T06:07:20.548938+02:00",
-      "artist": "Eefje De Visser",
-      "title": "Bitterzoet",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:20.857263+02:00",
-      "artist": "Radiohead",
-      "title": "Street Spirit (fade Out)",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:21.191426+02:00",
-      "artist": "Papa Roach",
-      "title": "Last Resort",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:21.523019+02:00",
-      "artist": "Nothing But Thieves",
-      "title": "Tomorrow Is Closed",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:21.853432+02:00",
-      "artist": "Disclosure Feat Eko Roosevelt",
-      "title": "Tondo",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:22.168890+02:00",
-      "artist": "Netsky",
-      "title": "Love Has Gone",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:22.490786+02:00",
-      "artist": "Eels",
-      "title": "That Look You Give That Guy",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:22.820634+02:00",
-      "artist": "Rhea",
-      "title": "Under My Skin",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:23.148663+02:00",
-      "artist": "Will Smith",
-      "title": "Gettin' Jiggy With It",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:23.461984+02:00",
-      "artist": "Arsenal",
-      "title": "Lotuk",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:23.954409+02:00",
-      "artist": "Tensnake",
-      "title": "Coma Cat",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:24.269594+02:00",
-      "artist": "Miles Kane",
-      "title": "Rearrange",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:24.591167+02:00",
-      "artist": "De Mens",
-      "title": "Irene",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:24.973162+02:00",
-      "artist": "Arctic Monkeys",
-      "title": "My Propeller",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:25.292818+02:00",
-      "artist": "Robyn",
-      "title": "Dancing On My Own",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:25.602036+02:00",
-      "artist": "Brandon Flowers",
-      "title": "Plans",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:25.911184+02:00",
-      "artist": "The Prodigy",
-      "title": "Firestarter",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:26.219449+02:00",
-      "artist": "Cee Lo Green",
-      "title": "Fuck You",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:26.542523+02:00",
-      "artist": "Ise",
-      "title": "Kid",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:26.881081+02:00",
-      "artist": "Daft Punk",
-      "title": "Digital Love",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:27.182582+02:00",
-      "artist": "Paul Kalkbrenner",
-      "title": "Parachute",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:27.510413+02:00",
-      "artist": "Gorki",
-      "title": "Soms Vraagt Een Mens Zich Af",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:27.831936+02:00",
-      "artist": "Bruno Mars",
-      "title": "On My Soul",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:28.141908+02:00",
-      "artist": "Balthazar",
-      "title": "I'm Never Gonna Let You Down Again",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:28.465523+02:00",
-      "artist": "Charli Xcx",
-      "title": "Ss26",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:28.784072+02:00",
-      "artist": "Daan",
-      "title": "Icon",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:29.095288+02:00",
-      "artist": "Edward Sharpe & The Magnetic Zeros",
-      "title": "Home",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:29.412492+02:00",
-      "artist": "Paul Johnson",
-      "title": "Get Get Down",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:29.722920+02:00",
-      "artist": "Bomfunk Mc's",
-      "title": "Freestyler",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:30.039697+02:00",
-      "artist": "Bluai",
-      "title": "Alive",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:30.372231+02:00",
+      "timestamp": "2026-08-03T09:48:18.256261+02:00",
       "artist": "Deus",
-      "title": "Nothing Really Ends",
+      "title": "Suds And Soda (live)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T06:07:30.692939+02:00",
-      "artist": "Tourist Lemc Feat Meskerem Mees",
-      "title": "Niemandsland",
+      "timestamp": "2026-08-03T09:48:18.454917+02:00",
+      "artist": "Empire Of The Sun",
+      "title": "We Are The People",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T06:07:30.999467+02:00",
-      "artist": "The 1975",
-      "title": "Chocolate",
+      "timestamp": "2026-08-03T09:48:18.658055+02:00",
+      "artist": "Bruno Mars",
+      "title": "Locked Out Of Heaven",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T06:07:31.319034+02:00",
-      "artist": "Laurent Garnier",
-      "title": "The Man With The Red Face",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:31.644851+02:00",
-      "artist": "Lorde",
-      "title": "Solar Power",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:31.962972+02:00",
-      "artist": "Imagine Dragons",
-      "title": "Natural",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:32.271329+02:00",
-      "artist": "Bush",
-      "title": "Glycerine",
-      "result": "no_match"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:32.696556+02:00",
+      "timestamp": "2026-08-03T09:48:18.870107+02:00",
       "artist": "Mall Grab & Milky",
       "title": "Just The Way You Are",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T06:07:33.000542+02:00",
-      "artist": "Franz Ferdinand",
-      "title": "This Fire",
+      "timestamp": "2026-08-03T09:48:19.068460+02:00",
+      "artist": "Foo Fighters",
+      "title": "Learn To Fly",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T06:07:33.321179+02:00",
-      "artist": "Au/ra & Camelphat",
-      "title": "Panic Room",
+      "timestamp": "2026-08-03T09:48:19.268723+02:00",
+      "artist": "Radiohead",
+      "title": "Street Spirit (fade Out)",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T06:07:33.634870+02:00",
-      "artist": "Dua Lipa",
-      "title": "Levitating",
+      "timestamp": "2026-08-03T09:48:19.467931+02:00",
+      "artist": "Papa Roach",
+      "title": "Last Resort",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T06:07:33.964909+02:00",
-      "artist": "Hozier",
-      "title": "Take Me To Church",
+      "timestamp": "2026-08-03T09:48:19.673493+02:00",
+      "artist": "Nothing But Thieves",
+      "title": "Tomorrow Is Closed",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:19.880481+02:00",
+      "artist": "Disclosure Feat Eko Roosevelt",
+      "title": "Tondo",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:20.087748+02:00",
+      "artist": "Foo Fighters",
+      "title": "Walk",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:20.299135+02:00",
+      "artist": "David Bowie",
+      "title": "Rebel Rebel",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:20.496892+02:00",
+      "artist": "Netsky Feat Billie",
+      "title": "We Can Only Live Today (puppy)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:20.701399+02:00",
+      "artist": "George Ezra",
+      "title": "Shotgun",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:20.906800+02:00",
+      "artist": "Froukje",
+      "title": "Ik Wil Dansen",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:21.108130+02:00",
+      "artist": "Twenty One Pilots",
+      "title": "Drum Show",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:21.308578+02:00",
+      "artist": "Joost",
+      "title": "Europapa",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:21.507884+02:00",
+      "artist": "Bruce Springsteen",
+      "title": "Born To Run",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:21.706797+02:00",
+      "artist": "Dj Fresh Feat Rita Ora",
+      "title": "Hot Right Now",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:21.910806+02:00",
+      "artist": "Bazart",
+      "title": "Begin Opnieuw",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:22.116385+02:00",
+      "artist": "3 Doors Down",
+      "title": "Kryptonite",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:22.322485+02:00",
+      "artist": "Florence + The Machine",
+      "title": "Ship To Wreck",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:22.528677+02:00",
+      "artist": "Editors",
+      "title": "Papillon",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:22.732361+02:00",
+      "artist": "Metallica",
+      "title": "Nothing Else Matters",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:22.936423+02:00",
+      "artist": "Lorde",
+      "title": "Royals",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:23.145351+02:00",
+      "artist": "Coldplay",
+      "title": "Viva La Vida",
       "result": "no_match"
     }
   ],
-  "added_tracks": [],
+  "added_tracks": [
+    {
+      "timestamp": "2026-08-03T09:48:17.449716+02:00",
+      "time": "09:03",
+      "artist": "The Killers",
+      "title": "Mr. Brightside",
+      "uri": "spotify:track:3n3Ppam7vgaVa1iaRUc9Lp"
+    }
+  ],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-03T06:07:19.564990+02:00",
-      "artist": "Justice & Simian",
-      "title": "We Are Your Friends",
+      "timestamp": "2026-08-03T09:48:17.650188+02:00",
+      "artist": "Major Lazer Feat Mø",
+      "title": "Lean On",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T06:07:19.894587+02:00",
-      "artist": "Snow",
-      "title": "Informer",
+      "timestamp": "2026-08-03T09:48:17.855187+02:00",
+      "artist": "Glints & Daan",
+      "title": "(not A) Housewife",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T06:07:20.223289+02:00",
-      "artist": "The Xx",
-      "title": "Intro",
+      "timestamp": "2026-08-03T09:48:18.058497+02:00",
+      "artist": "Kings Of Leon",
+      "title": "Sex On Fire",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T06:07:20.549974+02:00",
-      "artist": "Eefje De Visser",
-      "title": "Bitterzoet",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:20.858097+02:00",
-      "artist": "Radiohead",
-      "title": "Street Spirit (fade Out)",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:21.192357+02:00",
-      "artist": "Papa Roach",
-      "title": "Last Resort",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:21.524177+02:00",
-      "artist": "Nothing But Thieves",
-      "title": "Tomorrow Is Closed",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:21.854651+02:00",
-      "artist": "Disclosure Feat Eko Roosevelt",
-      "title": "Tondo",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:22.169902+02:00",
-      "artist": "Netsky",
-      "title": "Love Has Gone",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:22.491847+02:00",
-      "artist": "Eels",
-      "title": "That Look You Give That Guy",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:22.821907+02:00",
-      "artist": "Rhea",
-      "title": "Under My Skin",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:23.149893+02:00",
-      "artist": "Will Smith",
-      "title": "Gettin' Jiggy With It",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:23.463258+02:00",
-      "artist": "Arsenal",
-      "title": "Lotuk",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:23.955406+02:00",
-      "artist": "Tensnake",
-      "title": "Coma Cat",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:24.270721+02:00",
-      "artist": "Miles Kane",
-      "title": "Rearrange",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:24.592223+02:00",
-      "artist": "De Mens",
-      "title": "Irene",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:24.974242+02:00",
-      "artist": "Arctic Monkeys",
-      "title": "My Propeller",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:25.293696+02:00",
-      "artist": "Robyn",
-      "title": "Dancing On My Own",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:25.603025+02:00",
-      "artist": "Brandon Flowers",
-      "title": "Plans",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:25.912117+02:00",
-      "artist": "The Prodigy",
-      "title": "Firestarter",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:26.220360+02:00",
-      "artist": "Cee Lo Green",
-      "title": "Fuck You",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:26.543629+02:00",
-      "artist": "Ise",
-      "title": "Kid",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:26.882060+02:00",
-      "artist": "Daft Punk",
-      "title": "Digital Love",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:27.183991+02:00",
-      "artist": "Paul Kalkbrenner",
-      "title": "Parachute",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:27.511526+02:00",
-      "artist": "Gorki",
-      "title": "Soms Vraagt Een Mens Zich Af",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:27.832839+02:00",
-      "artist": "Bruno Mars",
-      "title": "On My Soul",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:28.144821+02:00",
-      "artist": "Balthazar",
-      "title": "I'm Never Gonna Let You Down Again",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:28.466560+02:00",
-      "artist": "Charli Xcx",
-      "title": "Ss26",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:28.784971+02:00",
-      "artist": "Daan",
-      "title": "Icon",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:29.096272+02:00",
-      "artist": "Edward Sharpe & The Magnetic Zeros",
-      "title": "Home",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:29.413472+02:00",
-      "artist": "Paul Johnson",
-      "title": "Get Get Down",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:29.723905+02:00",
-      "artist": "Bomfunk Mc's",
-      "title": "Freestyler",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:30.040908+02:00",
-      "artist": "Bluai",
-      "title": "Alive",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:30.373248+02:00",
+      "timestamp": "2026-08-03T09:48:18.256873+02:00",
       "artist": "Deus",
-      "title": "Nothing Really Ends",
+      "title": "Suds And Soda (live)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T06:07:30.693858+02:00",
-      "artist": "Tourist Lemc Feat Meskerem Mees",
-      "title": "Niemandsland",
+      "timestamp": "2026-08-03T09:48:18.455644+02:00",
+      "artist": "Empire Of The Sun",
+      "title": "We Are The People",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T06:07:31.000534+02:00",
-      "artist": "The 1975",
-      "title": "Chocolate",
+      "timestamp": "2026-08-03T09:48:18.658781+02:00",
+      "artist": "Bruno Mars",
+      "title": "Locked Out Of Heaven",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T06:07:31.320133+02:00",
-      "artist": "Laurent Garnier",
-      "title": "The Man With The Red Face",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:31.645868+02:00",
-      "artist": "Lorde",
-      "title": "Solar Power",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:31.963998+02:00",
-      "artist": "Imagine Dragons",
-      "title": "Natural",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:32.272368+02:00",
-      "artist": "Bush",
-      "title": "Glycerine",
-      "reason": "spotify_not_found"
-    },
-    {
-      "timestamp": "2026-08-03T06:07:32.697558+02:00",
+      "timestamp": "2026-08-03T09:48:18.870890+02:00",
       "artist": "Mall Grab & Milky",
       "title": "Just The Way You Are",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T06:07:33.001494+02:00",
-      "artist": "Franz Ferdinand",
-      "title": "This Fire",
+      "timestamp": "2026-08-03T09:48:19.069234+02:00",
+      "artist": "Foo Fighters",
+      "title": "Learn To Fly",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T06:07:33.322028+02:00",
-      "artist": "Au/ra & Camelphat",
-      "title": "Panic Room",
+      "timestamp": "2026-08-03T09:48:19.269531+02:00",
+      "artist": "Radiohead",
+      "title": "Street Spirit (fade Out)",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T06:07:33.635705+02:00",
-      "artist": "Dua Lipa",
-      "title": "Levitating",
+      "timestamp": "2026-08-03T09:48:19.468521+02:00",
+      "artist": "Papa Roach",
+      "title": "Last Resort",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T06:07:33.965917+02:00",
-      "artist": "Hozier",
-      "title": "Take Me To Church",
+      "timestamp": "2026-08-03T09:48:19.674330+02:00",
+      "artist": "Nothing But Thieves",
+      "title": "Tomorrow Is Closed",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:19.881270+02:00",
+      "artist": "Disclosure Feat Eko Roosevelt",
+      "title": "Tondo",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:20.088490+02:00",
+      "artist": "Foo Fighters",
+      "title": "Walk",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:20.299860+02:00",
+      "artist": "David Bowie",
+      "title": "Rebel Rebel",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:20.497488+02:00",
+      "artist": "Netsky Feat Billie",
+      "title": "We Can Only Live Today (puppy)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:20.702110+02:00",
+      "artist": "George Ezra",
+      "title": "Shotgun",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:20.907482+02:00",
+      "artist": "Froukje",
+      "title": "Ik Wil Dansen",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:21.108841+02:00",
+      "artist": "Twenty One Pilots",
+      "title": "Drum Show",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:21.309406+02:00",
+      "artist": "Joost",
+      "title": "Europapa",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:21.508572+02:00",
+      "artist": "Bruce Springsteen",
+      "title": "Born To Run",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:21.707775+02:00",
+      "artist": "Dj Fresh Feat Rita Ora",
+      "title": "Hot Right Now",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:21.911712+02:00",
+      "artist": "Bazart",
+      "title": "Begin Opnieuw",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:22.117380+02:00",
+      "artist": "3 Doors Down",
+      "title": "Kryptonite",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:22.323276+02:00",
+      "artist": "Florence + The Machine",
+      "title": "Ship To Wreck",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:22.530125+02:00",
+      "artist": "Editors",
+      "title": "Papillon",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:22.733355+02:00",
+      "artist": "Metallica",
+      "title": "Nothing Else Matters",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:22.937250+02:00",
+      "artist": "Lorde",
+      "title": "Royals",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T09:48:23.146358+02:00",
+      "artist": "Coldplay",
+      "title": "Viva La Vida",
       "reason": "spotify_not_found"
     }
   ],
