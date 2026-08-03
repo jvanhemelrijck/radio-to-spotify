@@ -79,6 +79,15 @@ stations:
     history_days: 7
     max_lookback_hours: 24
 
+  topradio_bam:
+    type: topradio
+    url_slug: topbam
+    playlist_name: "TOPbam Zonder Praat (BE)"
+    playlist_desc: "Muziek die de voorbije 7 dagen op TOPbam (BE) werd gespeeld. Automatisch bijgewerkt."
+    secret_name: SPOTIFY_PLAYLIST_ID_TOPRADIO_BAM
+    history_days: 7
+    max_lookback_hours: 24
+
   topradio_techno:
     type: topradio
     url_slug: toptechno
