@@ -2,93 +2,88 @@ stations:
   stubru:
     type: nuopderadio
     url_slug: stubru
-    playlist_name: "StuBru Zonder Praat"
-    playlist_desc: "Automatisch bijgewerkte nummers van Studio Brussel."
-    secret_name: "SPOTIFY_PLAYLIST_ID_STUBRU"
-    max_playlist_size: 300
+    playlist_name: "StuBru Zonder Praat (BE)"
+    playlist_desc: "Muziek die de voorbije 7 dagen op Studio Brussel (BE) werd gespeeld. Automatisch bijgewerkt."
+    secret_name: SPOTIFY_PLAYLIST_ID_STUBRU
+    history_days: 7
     safe_gap_minutes: 10
     archive_step_minutes: 40
     max_lookback_hours: 24
-    reseen_after_days: 7
+
   radio1:
     type: nuopderadio
     url_slug: radio1
-    playlist_name: "Radio 1 Zonder Praat"
-    playlist_desc: "Automatisch bijgewerkte nummers van Radio 1."
-    secret_name: "SPOTIFY_PLAYLIST_ID_RADIO1"
-    max_playlist_size: 300
+    playlist_name: "Radio 1 Zonder Praat (BE)"
+    playlist_desc: "Muziek die de voorbije 7 dagen op Radio 1 (BE) werd gespeeld. Automatisch bijgewerkt."
+    secret_name: SPOTIFY_PLAYLIST_ID_RADIO1
+    history_days: 7
     safe_gap_minutes: 10
     archive_step_minutes: 40
     max_lookback_hours: 24
-    reseen_after_days: 7
+
   radio2:
     type: nuopderadio
     url_slug: radio2
-    playlist_name: "Radio 2 Zonder Praat"
-    playlist_desc: "Automatisch bijgewerkte nummers van Radio 2."
-    secret_name: "SPOTIFY_PLAYLIST_ID_RADIO2"
-    max_playlist_size: 300
+    playlist_name: "Radio 2 Zonder Praat (BE)"
+    playlist_desc: "Muziek die de voorbije 7 dagen op Radio 2 (BE) werd gespeeld. Automatisch bijgewerkt."
+    secret_name: SPOTIFY_PLAYLIST_ID_RADIO2
+    history_days: 7
     safe_gap_minutes: 10
     archive_step_minutes: 40
     max_lookback_hours: 24
-    reseen_after_days: 7
+
   mnm:
     type: nuopderadio
     url_slug: mnm
-    playlist_name: "MNM Zonder Praat"
-    playlist_desc: "Automatisch bijgewerkte nummers van MNM."
-    secret_name: "SPOTIFY_PLAYLIST_ID_MNM"
-    max_playlist_size: 300
+    playlist_name: "MNM Zonder Praat (BE)"
+    playlist_desc: "Muziek die de voorbije 7 dagen op MNM (BE) werd gespeeld. Automatisch bijgewerkt."
+    secret_name: SPOTIFY_PLAYLIST_ID_MNM
+    history_days: 7
     safe_gap_minutes: 10
     archive_step_minutes: 40
     max_lookback_hours: 24
-    reseen_after_days: 7
+
   topradio:
     type: topradio
     url_slug: top
-    playlist_name: "TOPradio Zonder Praat"
-    playlist_desc: "Automatisch bijgewerkte nummers van TOPradio."
-    secret_name: "SPOTIFY_PLAYLIST_ID_TOPRADIO"
-    max_playlist_size: 300
-    reseen_after_days: 7
+    playlist_name: "TOPradio Zonder Praat (BE)"
+    playlist_desc: "Muziek die de voorbije 7 dagen op TOPradio (BE) werd gespeeld. Automatisch bijgewerkt."
+    secret_name: SPOTIFY_PLAYLIST_ID_TOPRADIO
+    history_days: 7
+    max_lookback_hours: 24
+
   topradio_top2:
     type: topradio
     url_slug: top2
-    playlist_name: "TOPradio TOP2 Zonder Praat"
-    playlist_desc: "Automatisch bijgewerkte nummers van TOPradio TOP2."
-    secret_name: "SPOTIFY_PLAYLIST_ID_TOPRADIO_TOP2"
-    max_playlist_size: 300
-    reseen_after_days: 7
+    playlist_name: "TOPradio TOP2 Zonder Praat (BE)"
+    playlist_desc: "Muziek die de voorbije 7 dagen op TOPradio TOP2 (BE) werd gespeeld. Automatisch bijgewerkt."
+    secret_name: SPOTIFY_PLAYLIST_ID_TOPRADIO_TOP2
+    history_days: 7
+    max_lookback_hours: 24
+
   topradio_ibiza:
     type: topradio
     url_slug: topibiza
-    playlist_name: "TOPradio Ibiza Zonder Praat"
-    playlist_desc: "Automatisch bijgewerkte nummers van TOPradio Ibiza."
-    secret_name: "SPOTIFY_PLAYLIST_ID_TOPRADIO_IBIZA"
-    max_playlist_size: 300
-    reseen_after_days: 7
+    playlist_name: "TOPradio Ibiza Zonder Praat (BE)"
+    playlist_desc: "Muziek die de voorbije 7 dagen op TOPradio Ibiza (BE) werd gespeeld. Automatisch bijgewerkt."
+    secret_name: SPOTIFY_PLAYLIST_ID_TOPRADIO_IBIZA
+    history_days: 7
+    max_lookback_hours: 24
+
   topradio_retroarena:
     type: topradio
     url_slug: topretroarena
-    playlist_name: "TOPradio Retro Arena Zonder Praat"
-    playlist_desc: "Automatisch bijgewerkte nummers van TOPradio Retro Arena."
-    secret_name: "SPOTIFY_PLAYLIST_ID_TOPRADIO_RETROARENA"
-    max_playlist_size: 300
-    reseen_after_days: 7
+    playlist_name: "TOPradio Retro Arena Zonder Praat (BE)"
+    playlist_desc: "Muziek die de voorbije 7 dagen op TOPradio Retro Arena (BE) werd gespeeld. Automatisch bijgewerkt."
+    secret_name: SPOTIFY_PLAYLIST_ID_TOPRADIO_RETROARENA
+    history_days: 7
+    max_lookback_hours: 24
+
   topradio_techno:
     type: topradio
     url_slug: toptechno
-    playlist_name: "TOPradio Techno Zonder Praat"
-    playlist_desc: "Automatisch bijgewerkte nummers van TOPradio Techno."
-    secret_name: "SPOTIFY_PLAYLIST_ID_TOPRADIO_TECHNO"
-    max_playlist_size: 300
-    reseen_after_days: 7
-  # Bruzz is uitgeschakeld - SPA website die moeilijk te scrapen is
-  # bruzz:
-  #   type: bruzz
-  #   url_slug: bruzz
-  #   playlist_name: "Bruzz Zonder Praat"
-  #   playlist_desc: "Automatisch bijgewerkte nummers van Bruzz."
-  #   secret_name: "SPOTIFY_PLAYLIST_ID_BRUZZ"
-  #   max_playlist_size: 300
-  #   reseen_after_days: 7
+    playlist_name: "TOPradio Techno Zonder Praat (BE)"
+    playlist_desc: "Muziek die de voorbije 7 dagen op TOPradio Techno (BE) werd gespeeld. Automatisch bijgewerkt."
+    secret_name: SPOTIFY_PLAYLIST_ID_TOPRADIO_TECHNO
+    history_days: 7
+    max_lookback_hours: 24

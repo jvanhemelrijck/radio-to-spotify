@@ -1,1169 +1,760 @@
-"""
-Radio -> Spotify Sync (Multi-Station Master Script)
+"""Synchronise Belgian radio play history to Spotify playlists.
 
-Haalt gespeelde nummers op voor meerdere zenders:
-- VRT (StuBru, Radio 1, Radio 2, MNM) via NuOpDeRadio
-- TOPradio (en subzenders) via topradio.be
+Phase 1 semantics:
+- one playlist entry per Spotify recording;
+- a repeat broadcast refreshes that recording's ``last_played_at`` value;
+- recordings not heard for ``history_days`` are removed;
+- an expired recording is added again if it is broadcast later.
 
-Elk nummer wordt uniek toegevoegd (op artiest+titel) via state files per station.
-Dedup gebeurt binnen een rollend venster (reseen_after_days): een nummer dat
-langer dan dat venster geleden voor het laatst werd toegevoegd, mag opnieuw.
-Zo blijft de playlist een "recent gespeeld"-lijst in plaats van een permanent
-groeiend archief.
-
-Configuratie via stations.yaml.
+The station-specific scraper modules remain unchanged and are imported lazily.
 """
 
-import base64
+from __future__ import annotations
+
 import json
 import os
 import re
 import sys
 import time
+import unicodedata
 from datetime import datetime, timedelta
+from difflib import SequenceMatcher
 from pathlib import Path
-from typing import Dict, List, Optional, Any
+from typing import Any, Dict, Iterable, List, Optional, Tuple
 from zoneinfo import ZoneInfo
 
 import requests
 import yaml
-from bs4 import BeautifulSoup
-from nacl import public
 
-# --- CONSTANTEN ---
+
 SPOTIFY_API = "https://api.spotify.com/v1"
-GITHUB_API = "https://api.github.com"
+SPOTIFY_ACCOUNTS = "https://accounts.spotify.com/api/token"
 BRUSSELS_TZ = ZoneInfo("Europe/Brussels")
 
-# Default waarden (kunnen overschreven worden per station in stations.yaml)
-DEFAULT_RESEEN_AFTER_DAYS = 7
-DEFAULT_MAX_PLAYLIST_SIZE = 300
-DEFAULT_SAFE_GAP_MINUTES = 10
-DEFAULT_ARCHIVE_STEP_MINUTES = 40
-DEFAULT_MAX_LOOKBACK_HOURS = 24
-DEFAULT_TIMEOUT = 10
-MAX_RETRY_AFTER_SECONDS = 30  # boven deze duur: niet blind wachten binnen de job
-INTER_REQUEST_PAUSE_SECONDS = 0.1  # kleine pauze tussen Spotify-verzoeken, dempt bursts
-
-# Globale debug logging
-debug_logs: Dict[str, Dict[str, Any]] = {}
-
-# Onthoudt tot wanneer we weten dat Spotify ons blokkeert (binnen deze process-run).
-# Voorkomt honderden nutteloze herhaalde verzoeken zodra we één keer een
-# langdurige lock-out hebben vastgesteld.
-_spotify_backoff_until: Optional[datetime] = None
+STATE_VERSION = 2
+CACHE_VERSION = 1
+DEFAULT_HISTORY_DAYS = 7
+DEFAULT_TIMEOUT_SECONDS = 20
+MAX_SHORT_RETRY_SECONDS = 30
+NEGATIVE_CACHE_HOURS = 24
+SPOTIFY_BATCH_SIZE = 100
+PLAYLIST_PAGE_SIZE = 50
 
 
-class _SkippedRateLimitResponse:
-    """Minimalistische stand-in voor een 429-response. Gebruikt om Spotify-
-    verzoeken lokaal af te wijzen zonder netwerkverkeer, zolang we binnen een
-    gekende langdurige lock-out zitten."""
-    status_code = 429
-    text = "Overgeslagen: nog binnen een eerder vastgestelde langdurige Spotify rate-limit."
-    headers: Dict[str, str] = {}
-
-    def json(self) -> Dict[str, Any]:
-        return {}
-
-
-# --- CUSTOM EXCEPTIONS ---
 class ConfigError(Exception):
-    """Configuratie fout."""
-    pass
-
-
-class SpotifyError(Exception):
-    """Spotify API fout."""
-    pass
+    """Invalid or missing configuration."""
 
 
 class ScraperError(Exception):
-    """Scraper fout."""
-    pass
+    """A station source did not provide a trustworthy result."""
 
 
-# --- CONFIGURATIE LADEN ---
-def load_stations_config() -> Dict[str, Dict[str, Any]]:
-    """
-    Laadt de stations configuratie uit stations.yaml.
-
-    Returns:
-        Dictionary met station configuraties
-    """
-    config_path = Path("stations.yaml")
-    if not config_path.exists():
-        raise ConfigError("stations.yaml niet gevonden in de root directory")
-
-    try:
-        with open(config_path, "r", encoding="utf-8") as f:
-            config = yaml.safe_load(f)
-            if not config or "stations" not in config:
-                raise ConfigError("stations.yaml heeft geen 'stations' sectie")
-            return config["stations"]
-    except yaml.YAMLError as e:
-        raise ConfigError(f"Fout bij parsen van stations.yaml: {e}")
-    except Exception as e:
-        raise ConfigError(f"Fout bij laden van stations.yaml: {e}")
+class SpotifyError(Exception):
+    """A Spotify request failed."""
 
 
-# --- ENVIRONMENT VARIABLES ---
+class SpotifyRateLimitError(SpotifyError):
+    """Spotify rejected a request because a rate or account quota was reached."""
+
+
+def now_brussels() -> datetime:
+    return datetime.now(BRUSSELS_TZ)
+
+
 def env(name: str, required: bool = True) -> str:
+    value = os.environ.get(name, "").strip()
+    if required and not value:
+        raise ConfigError(f"Missing environment variable: {name}")
+    return value
+
+
+def read_json(path: Path, default: Dict[str, Any]) -> Dict[str, Any]:
+    if not path.exists():
+        return default
+    try:
+        with path.open("r", encoding="utf-8") as handle:
+            value = json.load(handle)
+        if not isinstance(value, dict):
+            raise ValueError("top-level value is not an object")
+        return value
+    except (OSError, ValueError, json.JSONDecodeError) as exc:
+        raise ConfigError(f"Cannot read {path}: {exc}") from exc
+
+
+def write_json_atomic(path: Path, value: Dict[str, Any]) -> None:
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    with temporary.open("w", encoding="utf-8", newline="\n") as handle:
+        json.dump(value, handle, ensure_ascii=False, indent=2, sort_keys=True)
+        handle.write("\n")
+    os.replace(temporary, path)
+
+
+def load_stations(path: Path = Path("stations.yaml")) -> Dict[str, Dict[str, Any]]:
+    if not path.exists():
+        raise ConfigError(f"Station configuration not found: {path}")
+    try:
+        with path.open("r", encoding="utf-8") as handle:
+            document = yaml.safe_load(handle)
+    except (OSError, yaml.YAMLError) as exc:
+        raise ConfigError(f"Cannot read {path}: {exc}") from exc
+
+    stations = document.get("stations") if isinstance(document, dict) else None
+    if not isinstance(stations, dict) or not stations:
+        raise ConfigError("stations.yaml must contain a non-empty 'stations' mapping")
+
+    for station_id, config in stations.items():
+        if not isinstance(config, dict):
+            raise ConfigError(f"Station '{station_id}' must be a mapping")
+        for field in ("type", "url_slug", "playlist_name", "secret_name"):
+            if not str(config.get(field, "")).strip():
+                raise ConfigError(f"Station '{station_id}' is missing '{field}'")
+        if not config["playlist_name"].rstrip().endswith("(BE)"):
+            raise ConfigError(
+                f"Station '{station_id}' playlist_name must end with '(BE)'"
+            )
+        history_days = config.get("history_days", DEFAULT_HISTORY_DAYS)
+        if not isinstance(history_days, int) or history_days < 1:
+            raise ConfigError(f"Station '{station_id}' has an invalid history_days")
+    return stations
+
+
+def canonical_text(value: str) -> str:
+    value = unicodedata.normalize("NFKD", value.casefold())
+    value = "".join(character for character in value if not unicodedata.combining(character))
+    value = value.replace("&", " and ")
+    value = re.sub(r"\b(feat|ft|featuring)\.?\b", " ", value)
+    value = re.sub(r"[^a-z0-9]+", " ", value)
+    return " ".join(value.split())
+
+
+def make_track_key(artist: str, title: str) -> str:
+    return f"{canonical_text(artist)}::{canonical_text(title)}"
+
+
+def parse_iso(value: Any) -> Optional[datetime]:
+    if not isinstance(value, str) or not value:
+        return None
+    try:
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=BRUSSELS_TZ)
+        return parsed.astimezone(BRUSSELS_TZ)
+    except ValueError:
+        return None
+
+
+def infer_played_at(track: Dict[str, Any], reference: datetime) -> datetime:
+    """Return the best available broadcast time for a scraper result.
+
+    Scrapers may return a full timestamp or only HH:MM. For a time-only value,
+    choose its most recent occurrence that is not in the future.
     """
-    Haalt environment variable op.
+    for field in ("played_at", "datetime", "timestamp"):
+        parsed = parse_iso(track.get(field))
+        if parsed is not None:
+            return parsed
 
-    Args:
-        name: Naam van de environment variable
-        required: Of de variable verplicht is
+    text = str(track.get("time", "")).strip()
+    match = re.search(r"(?<!\d)([01]?\d|2[0-3]):([0-5]\d)(?::([0-5]\d))?", text)
+    if not match:
+        return reference
 
-    Returns:
-        Waarde van de environment variable
+    candidate = reference.replace(
+        hour=int(match.group(1)),
+        minute=int(match.group(2)),
+        second=int(match.group(3) or 0),
+        microsecond=0,
+    )
+    if candidate > reference + timedelta(minutes=2):
+        candidate -= timedelta(days=1)
+    return candidate
 
-    Raises:
-        ConfigError: Als required=True en variable ontbreekt
-    """
-    val = os.environ.get(name, "").strip()
-    if required and not val:
-        raise ConfigError(f"Ontbrekende environment variable: {name}")
-    return val
+
+def latest_observations(
+    tracks: Iterable[Dict[str, Any]], reference: datetime
+) -> Dict[str, Dict[str, Any]]:
+    latest: Dict[str, Dict[str, Any]] = {}
+    for raw in tracks:
+        artist = str(raw.get("artist", "")).strip()
+        title = str(raw.get("title", "")).strip()
+        if not artist or not title:
+            continue
+        key = make_track_key(artist, title)
+        played_at = infer_played_at(raw, reference)
+        item = {
+            "artist": artist,
+            "title": title,
+            "last_played_at": played_at.isoformat(),
+        }
+        existing = latest.get(key)
+        existing_time = parse_iso(existing.get("last_played_at")) if existing else None
+        if existing_time is None or played_at > existing_time:
+            latest[key] = item
+    return latest
 
 
-# --- DEBUG LOGGING ---
-def init_debug_log(station_id: str) -> None:
-    """Initialiseert debug log voor een station."""
-    debug_logs[station_id] = {
-        "timestamp": None,
-        "parsed_tracks": [],
-        "duplicates_removed": [],
-        "search_attempts": [],
-        "added_tracks": [],
-        "skipped_tracks": [],
-        "errors": [],
+def state_path(station_id: str) -> Path:
+    return Path(f"state_{station_id}.json")
+
+
+def new_state() -> Dict[str, Any]:
+    return {
+        "version": STATE_VERSION,
+        "initialised": False,
+        "last_run_at": None,
+        "tracks": {},
+        "pending": {},
+        "legacy_seen": {},
     }
 
 
-def log_debug(station_id: str, event_type: str, data: Dict[str, Any]) -> None:
-    """Logt een event voor debugging."""
-    if station_id in debug_logs and event_type in debug_logs[station_id]:
-        debug_logs[station_id][event_type].append({
-            "timestamp": datetime.now(BRUSSELS_TZ).isoformat(),
-            **data
-        })
-
-
-def save_debug_log(station_id: str) -> None:
-    """Bewaart debug log naar bestand."""
-    if station_id not in debug_logs:
-        return
-
-    try:
-        debug_logs[station_id]["timestamp"] = datetime.now(BRUSSELS_TZ).isoformat()
-        debug_file = f"debug_{station_id}.json"
-
-        # Limiteer de grootte van de log
-        for key in ["parsed_tracks", "search_attempts", "added_tracks", "skipped_tracks", "errors"]:
-            if key in debug_logs[station_id]:
-                debug_logs[station_id][key] = debug_logs[station_id][key][-1000:]
-
-        with open(debug_file, "w", encoding="utf-8") as f:
-            json.dump(debug_logs[station_id], f, ensure_ascii=False, indent=2)
-    except Exception as e:
-        print(f"⚠️ Kon debug log voor {station_id} niet opslaan: {e}")
-
-
-# --- STATE MANAGEMENT ---
-def get_state_file(station_id: str) -> str:
-    """Geeft het pad naar de state file voor een station."""
-    return f"state_{station_id}.json"
-
-
 def load_state(station_id: str) -> Dict[str, Any]:
-    """
-    Laadt de state voor een station.
+    raw = read_json(state_path(station_id), new_state())
+    if raw.get("version") == STATE_VERSION:
+        raw.setdefault("initialised", False)
+        raw.setdefault("last_run_at", None)
+        raw.setdefault("tracks", {})
+        raw.setdefault("pending", {})
+        return raw
 
-    Args:
-        station_id: ID van het station
-
-    Returns:
-        State dictionary met 'seen' (dict van 'artiest::titel' -> laatst-gezien
-        ISO-tijdstip) en 'last_run_at'
-    """
-    state_file = get_state_file(station_id)
-    if not os.path.exists(state_file):
-        return {"seen": {}, "last_run_at": None}
-
-    try:
-        with open(state_file, "r", encoding="utf-8") as f:
-            data = json.load(f)
-            raw_seen = data.get("seen", {})
-            now_iso = datetime.now(BRUSSELS_TZ).isoformat()
-
-            migrated: Dict[str, str] = {}
-
-            if isinstance(raw_seen, dict):
-                # Al in het nieuwe formaat (key -> ISO-tijdstip)
-                migrated = dict(raw_seen)
-            else:
-                # Oud formaat: platte lijst van '::'- of '|'-sleutels, zonder
-                # tijdstip. Alle gemigreerde sleutels krijgen "nu" als
-                # tijdstip, zodat ze niet meteen na de migratie als "nieuw"
-                # gelden (het venster start dan pas vanaf de migratie).
-                for key in raw_seen:
-                    if "::" in key:
-                        migrated[key] = now_iso
-                    elif "|" in key:
-                        parts = key.split("|")
-                        if len(parts) >= 2:
-                            migrated[f"{parts[-2]}::{parts[-1]}"] = now_iso
-                    else:
-                        migrated[key] = now_iso
-
-            return {
-                "seen": migrated,
-                "last_run_at": data.get("last_run_at"),
-            }
-    except Exception as e:
-        print(f"⚠️ {state_file} onleesbaar ({e}). Start met lege state.")
-        return {"seen": {}, "last_run_at": None}
+    # The old schema only knew when a source title was added, not its Spotify
+    # URI. Preserve usable timestamps so playlist bootstrap can merge them with
+    # Spotify's added_at values rather than losing recent repeat information.
+    migrated = new_state()
+    legacy_seen: Dict[str, str] = {}
+    raw_seen = raw.get("seen", {})
+    if isinstance(raw_seen, dict):
+        for old_key, timestamp in raw_seen.items():
+            if not isinstance(old_key, str) or "::" not in old_key or parse_iso(timestamp) is None:
+                continue
+            artist, title = old_key.split("::", 1)
+            legacy_seen[make_track_key(artist, title)] = timestamp
+    migrated["legacy_seen"] = legacy_seen
+    migrated["last_run_at"] = raw.get("last_run_at")
+    return migrated
 
 
-def save_state(
-    station_id: str,
-    state: Dict[str, Any],
-    reseen_after_days: int = DEFAULT_RESEEN_AFTER_DAYS,
-) -> None:
-    """
-    Bewaart de state voor een station.
+def load_cache(path: Path = Path("spotify_cache.json")) -> Dict[str, Any]:
+    cache = read_json(path, {"version": CACHE_VERSION, "tracks": {}})
+    if cache.get("version") != CACHE_VERSION or not isinstance(cache.get("tracks"), dict):
+        return {"version": CACHE_VERSION, "tracks": {}}
+    return cache
 
-    Args:
-        station_id: ID van het station
-        state: State dictionary
-        reseen_after_days: Rollend venster in dagen. Sleutels ouder dan dit
-            venster worden opgeruimd — ze tellen toch niet meer mee voor dedup,
-            dus het bestand blijft klein zonder aparte entry-limiet.
-    """
-    seen = state.get("seen", {})
-    if seen:
-        cutoff = datetime.now(BRUSSELS_TZ) - timedelta(days=reseen_after_days)
-        pruned: Dict[str, str] = {}
-        for key, ts in seen.items():
+
+def chunks(values: List[Any], size: int) -> Iterable[List[Any]]:
+    for start in range(0, len(values), size):
+        yield values[start : start + size]
+
+
+class SpotifyClient:
+    def __init__(self, access_token: str, session: Optional[requests.Session] = None):
+        self.session = session or requests.Session()
+        self.headers = {
+            "Authorization": f"Bearer {access_token}",
+            "Content-Type": "application/json",
+        }
+
+    def request(
+        self,
+        method: str,
+        path_or_url: str,
+        *,
+        expected: Tuple[int, ...] = (200,),
+        **kwargs: Any,
+    ) -> requests.Response:
+        url = path_or_url if path_or_url.startswith("http") else f"{SPOTIFY_API}{path_or_url}"
+        last_response: Optional[requests.Response] = None
+        for attempt in range(1, 5):
             try:
-                if datetime.fromisoformat(ts) >= cutoff:
-                    pruned[key] = ts
-            except Exception:
-                continue  # onleesbaar tijdstip: sleutel laten vervallen
-        state["seen"] = pruned
+                response = self.session.request(
+                    method,
+                    url,
+                    headers=self.headers,
+                    timeout=DEFAULT_TIMEOUT_SECONDS,
+                    **kwargs,
+                )
+            except (requests.Timeout, requests.ConnectionError) as exc:
+                if attempt == 4:
+                    raise SpotifyError(f"Spotify connection failed: {exc}") from exc
+                time.sleep(2 ** (attempt - 1))
+                continue
 
-    state_file = get_state_file(station_id)
-    try:
-        with open(state_file, "w", encoding="utf-8") as f:
-            json.dump(state, f, ensure_ascii=False, indent=2)
-            f.write("\n")
-    except Exception as e:
-        print(f"❌ Kon state voor {station_id} niet opslaan: {e}")
+            last_response = response
+            if response.status_code in expected:
+                return response
 
-
-# --- UTILITY FUNCTIES ---
-def make_play_key(track: Dict[str, str]) -> str:
-    """
-    Maakt een unieke sleutel voor een track (op artiest+titel).
-
-    Args:
-        track: Track dictionary met 'artist' en 'title'
-
-    Returns:
-        Unieke sleutel string
-    """
-    return f"{track['artist']}::{track['title']}".lower()
-
-
-def is_recently_seen(seen: Dict[str, str], key: str, reseen_after_days: int) -> bool:
-    """
-    Checkt of een track binnen het rollend venster al is toegevoegd.
-
-    Args:
-        seen: Dict van key -> laatst-gezien ISO-tijdstip
-        key: De play-key om te checken
-        reseen_after_days: Grootte van het rollend venster in dagen
-
-    Returns:
-        True als de track binnen het venster valt (dus geblokkeerd is)
-    """
-    ts = seen.get(key)
-    if ts is None:
-        return False
-    try:
-        last_seen = datetime.fromisoformat(ts)
-    except Exception:
-        return False
-    return (datetime.now(BRUSSELS_TZ) - last_seen) <= timedelta(days=reseen_after_days)
-
-
-def request_with_retry(
-    method: str,
-    url: str,
-    headers: Optional[Dict[str, str]] = None,
-    data: Optional[Dict[str, Any]] = None,
-    json_body: Optional[Dict[str, Any]] = None,
-    max_retries: int = 5,
-    params: Optional[Dict[str, Any]] = None,
-    timeout: int = 30
-) -> Optional[requests.Response]:
-    """
-    Voert een HTTP request uit met retry logica.
-
-    Args:
-        method: HTTP methode (GET, POST, DELETE, etc.)
-        url: URL
-        headers: HTTP headers
-        data: Form data
-        json_body: JSON body
-        max_retries: Maximale aantal retries
-        params: URL parameters
-        timeout: Timeout in seconden
-
-    Returns:
-        Response object of None bij falen
-    """
-    global _spotify_backoff_until
-
-    is_spotify_call = "spotify.com" in url
-    if is_spotify_call and _spotify_backoff_until is not None:
-        if datetime.now(BRUSSELS_TZ) < _spotify_backoff_until:
-            return _SkippedRateLimitResponse()
-        _spotify_backoff_until = None  # lock-out is intussen verlopen
-
-    resp = None
-    for attempt in range(1, max_retries + 1):
-        try:
-            resp = requests.request(
-                method,
-                url,
-                headers=headers,
-                data=data,
-                json=json_body,
-                params=params,
-                timeout=timeout
-            )
-
-            if resp.status_code == 429:
-                retry_after = int(resp.headers.get("Retry-After", 2))
-                if retry_after > MAX_RETRY_AFTER_SECONDS:
-                    if is_spotify_call:
-                        _spotify_backoff_until = datetime.now(BRUSSELS_TZ) + timedelta(seconds=retry_after)
-                    print(
-                        f"⛔ Rate limited (429) met Retry-After van {retry_after}s "
-                        f"— te lang om binnen deze job op te wachten. Verzoek wordt "
-                        f"als mislukt beschouwd zodat de run kan doorlopen."
-                    )
-                    return resp
-                print(f"⏳ Rate limited (429). Wacht {retry_after}s...")
+            if response.status_code == 429:
+                try:
+                    body = response.json()
+                except ValueError:
+                    body = {}
+                reason = body.get("reason") or body.get("error", {}).get("reason")
+                retry_text = response.headers.get("Retry-After", "2")
+                try:
+                    retry_after = max(1, int(float(retry_text)))
+                except ValueError:
+                    retry_after = 2
+                message = (
+                    f"Spotify returned 429"
+                    f" (reason={reason or 'RATE_LIMITED'}, Retry-After={retry_after}s)"
+                )
+                if reason == "QUOTA_EXCEEDED" or retry_after > MAX_SHORT_RETRY_SECONDS:
+                    raise SpotifyRateLimitError(message)
                 time.sleep(retry_after)
                 continue
 
-            if resp.status_code >= 500:
-                wait = 2 ** attempt
-                print(f"⚠️ Server fout {resp.status_code}. Retry over {wait}s...")
-                time.sleep(wait)
+            if response.status_code >= 500 and attempt < 4:
+                time.sleep(2 ** (attempt - 1))
                 continue
 
-            return resp
+            detail = response.text[:500].replace("\n", " ")
+            raise SpotifyError(
+                f"Spotify {method} {path_or_url} returned {response.status_code}: {detail}"
+            )
 
-        except requests.exceptions.Timeout:
-            wait = 2 ** attempt
-            print(f"⚠️ Timeout. Retry over {wait}s...")
-            time.sleep(wait)
-            continue
-        except requests.exceptions.ConnectionError as e:
-            wait = 2 ** attempt
-            print(f"⚠️ Verbindingsfout ({e}). Retry over {wait}s...")
-            time.sleep(wait)
-            continue
+        detail = last_response.text[:500] if last_response is not None else "no response"
+        raise SpotifyError(f"Spotify request failed after retries: {detail}")
 
-    if resp is None:
-        print(f"❌ Kon geen verbinding maken na {max_retries} pogingen")
-    return resp
+    def find_playlist(self, name: str) -> Optional[str]:
+        url: Optional[str] = "/me/playlists?limit=50"
+        while url:
+            data = self.request("GET", url).json()
+            for item in data.get("items", []):
+                if item.get("name") == name:
+                    return item.get("id")
+            url = data.get("next")
+        return None
+
+    def ensure_playlist(self, config: Dict[str, Any]) -> str:
+        secret_name = config["secret_name"]
+        configured = os.environ.get(secret_name, "").strip()
+        if configured:
+            return configured
+
+        existing = self.find_playlist(config["playlist_name"])
+        if existing:
+            print(f"Playlist found by name: {config['playlist_name']} ({existing})")
+            return existing
+
+        response = self.request(
+            "POST",
+            "/me/playlists",
+            expected=(200, 201),
+            json={
+                "name": config["playlist_name"],
+                "description": config.get("playlist_desc", ""),
+                "public": True,
+            },
+        )
+        playlist_id = response.json()["id"]
+        print(
+            f"::warning::Created {config['playlist_name']} with ID {playlist_id}. "
+            f"Add it as the {secret_name} repository secret."
+        )
+        return playlist_id
+
+    def playlist_items(self, playlist_id: str) -> List[Dict[str, Any]]:
+        result: List[Dict[str, Any]] = []
+        offset = 0
+        while True:
+            response = self.request(
+                "GET",
+                f"/playlists/{playlist_id}/items",
+                params={"limit": PLAYLIST_PAGE_SIZE, "offset": offset},
+            )
+            data = response.json()
+            items = data.get("items", [])
+            result.extend(items)
+            if not data.get("next") or not items:
+                return result
+            offset += len(items)
+
+    def remove_uris(self, playlist_id: str, uris: List[str]) -> None:
+        for batch in chunks(list(dict.fromkeys(uris)), SPOTIFY_BATCH_SIZE):
+            self.request(
+                "DELETE",
+                f"/playlists/{playlist_id}/items",
+                expected=(200, 201),
+                json={"items": [{"uri": uri} for uri in batch]},
+            )
+
+    def add_uris(self, playlist_id: str, uris: List[str]) -> None:
+        for batch in chunks(uris, SPOTIFY_BATCH_SIZE):
+            self.request(
+                "POST",
+                f"/playlists/{playlist_id}/items",
+                expected=(200, 201),
+                json={"uris": batch},
+            )
+
+    def search_track(self, artist: str, title: str) -> Optional[str]:
+        searches = [f"artist:{artist} track:{title}", f"{artist} {title}"]
+        best: Tuple[float, Optional[str], str] = (0.0, None, "")
+        for query in searches:
+            response = self.request(
+                "GET",
+                "/search",
+                params={"q": query, "type": "track", "limit": 10},
+            )
+            for item in response.json().get("tracks", {}).get("items", []):
+                score = match_score(artist, title, item)
+                label = f"{', '.join(a['name'] for a in item.get('artists', []))} - {item.get('name', '')}"
+                if score > best[0]:
+                    best = (score, item.get("uri"), label)
+            if best[0] >= 0.90:
+                break
+
+        if best[1] and best[0] >= 0.78:
+            print(f"Spotify match {best[0]:.2f}: {artist} - {title} -> {best[2]}")
+            return best[1]
+        print(f"No reliable Spotify match: {artist} - {title} (best score {best[0]:.2f})")
+        return None
 
 
-# --- SPOTIFY AUTHENTICATIE ---
-def get_spotify_access_token() -> str:
-    """
-    Haalt een Spotify access token op via refresh token.
-
-    Returns:
-        Access token string
-
-    Raises:
-        ConfigError: Als credentials ontbreken of token ophalen mislukt
-    """
-    try:
-        payload = {
+def get_access_token(session: Optional[requests.Session] = None) -> str:
+    http = session or requests.Session()
+    response = http.post(
+        SPOTIFY_ACCOUNTS,
+        data={
             "grant_type": "refresh_token",
             "refresh_token": env("SPOTIFY_REFRESH_TOKEN"),
             "client_id": env("SPOTIFY_CLIENT_ID"),
             "client_secret": env("SPOTIFY_CLIENT_SECRET"),
-        }
-
-        resp = request_with_retry(
-            "POST",
-            "https://accounts.spotify.com/api/token",
-            headers={"Content-Type": "application/x-www-form-urlencoded"},
-            data=payload,
-            timeout=30
+        },
+        timeout=DEFAULT_TIMEOUT_SECONDS,
+    )
+    if response.status_code != 200:
+        raise ConfigError(
+            f"Spotify token request returned {response.status_code}: {response.text[:500]}"
         )
-
-        if resp is None or resp.status_code != 200:
-            error_msg = resp.text if resp else "Geen response"
-            raise ConfigError(f"Kon geen access token ophalen: {resp.status_code if resp else 'N/A'} - {error_msg}")
-
-        return resp.json()["access_token"]
-
-    except Exception as e:
-        raise ConfigError(f"Fout bij ophalen Spotify token: {e}")
+    token = response.json().get("access_token")
+    if not token:
+        raise ConfigError("Spotify token response did not contain access_token")
+    return token
 
 
-# --- SPOTIFY PLAYLIST MANAGEMENT ---
-def find_existing_playlist(headers: Dict[str, str], playlist_name: str) -> Optional[str]:
-    """
-    Zoekt een bestaande playlist op naam.
-
-    Args:
-        headers: HTTP headers met authorization
-        playlist_name: Naam van de playlist
-
-    Returns:
-        Playlist ID of None als niet gevonden
-    """
-    try:
-        url = f"{SPOTIFY_API}/me/playlists?limit=50"
-        while url:
-            resp = request_with_retry("GET", url, headers=headers, timeout=30)
-            if resp is None or resp.status_code != 200:
-                return None
-
-            data = resp.json()
-            for item in data.get("items", []):
-                if item.get("name") == playlist_name:
-                    print(f"📌 Playlist '{playlist_name}' gevonden: {item['id']}")
-                    return item["id"]
-
-            url = data.get("next")
-        return None
-    except Exception as e:
-        print(f"⚠️ Fout bij find_existing_playlist: {e}")
-        return None
+def title_without_version(value: str) -> str:
+    return re.sub(
+        r"\s*[\[(].*?\b(remaster(?:ed)?|live|acoustic|radio edit|version|mix).*?[\])]\s*",
+        " ",
+        value,
+        flags=re.IGNORECASE,
+    ).strip()
 
 
-def encrypt_secret(repo_public_key_b64: str, secret_value: str) -> str:
-    """
-    Encrypt een secret waarde voor GitHub Actions secrets.
+def match_score(source_artist: str, source_title: str, candidate: Dict[str, Any]) -> float:
+    candidate_title = str(candidate.get("name", ""))
+    candidate_artists = [str(item.get("name", "")) for item in candidate.get("artists", [])]
+    source_artist_norm = canonical_text(source_artist)
+    candidate_artist_norm = canonical_text(" ".join(candidate_artists))
+    source_title_norm = canonical_text(title_without_version(source_title))
+    candidate_title_norm = canonical_text(title_without_version(candidate_title))
+    artist_score = SequenceMatcher(None, source_artist_norm, candidate_artist_norm).ratio()
+    title_score = SequenceMatcher(None, source_title_norm, candidate_title_norm).ratio()
+    score = 0.62 * title_score + 0.38 * artist_score
 
-    Args:
-        repo_public_key_b64: Base64 encoded public key
-        secret_value: Secret waarde om te encrypten
-
-    Returns:
-        Base64 encoded encrypted secret
-    """
-    public_key_bytes = base64.b64decode(repo_public_key_b64)
-    sealed_box = public.SealedBox(public.PublicKey(public_key_bytes))
-    encrypted = sealed_box.encrypt(secret_value.encode("utf-8"))
-    return base64.b64encode(encrypted).decode("utf-8")
-
-
-def save_playlist_id_to_github_secret(secret_name: str, playlist_id: str) -> None:
-    """
-    Slaat playlist ID op als GitHub Actions secret.
-
-    Args:
-        secret_name: Naam van het secret
-        playlist_id: Spotify playlist ID
-    """
-    gh_token = os.environ.get("GH_PAT", "").strip()
-    repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
-
-    if not gh_token or not repo:
-        print(f"ℹ️ GH_PAT of GITHUB_REPOSITORY niet ingesteld. Playlist ID {playlist_id} wordt niet opgeslagen in secrets.")
-        return
-
-    try:
-        headers = {
-            "Authorization": f"Bearer {gh_token}",
-            "Accept": "application/vnd.github+json",
-        }
-
-        key_resp = requests.get(
-            f"{GITHUB_API}/repos/{repo}/actions/secrets/public-key",
-            headers=headers,
-            timeout=30
-        )
-
-        if key_resp.status_code != 200:
-            print(f"⚠️ Kon GitHub public key niet ophalen: {key_resp.status_code}")
-            return
-
-        key_data = key_resp.json()
-        encrypted_value = encrypt_secret(key_data["key"], playlist_id)
-
-        put_resp = requests.put(
-            f"{GITHUB_API}/repos/{repo}/actions/secrets/{secret_name}",
-            headers=headers,
-            json={"encrypted_value": encrypted_value, "key_id": key_data["key_id"]},
-            timeout=30,
-        )
-
-        if put_resp.status_code not in (200, 201, 204):
-            print(f"⚠️ Kon secret niet opslaan: {put_resp.status_code} - {put_resp.text}")
-        else:
-            print(f"🔑 Playlist ID opgeslagen in GitHub secret: {secret_name}")
-
-    except Exception as e:
-        print(f"⚠️ Kon playlist ID niet opslaan in GitHub secrets: {e}")
+    unwanted = ("live", "acoustic", "karaoke", "tribute")
+    source_words = set(canonical_text(source_title).split())
+    candidate_words = set(canonical_text(candidate_title).split())
+    if any(word in candidate_words and word not in source_words for word in unwanted):
+        score -= 0.20
+    return max(0.0, score)
 
 
-def ensure_target_playlist(
-    headers: Dict[str, str],
-    station_id: str,
-    config: Dict[str, Any]
-) -> str:
-    """
-    Zorgt voor een target playlist (bestaand of nieuw).
-
-    Args:
-        headers: HTTP headers met authorization
-        station_id: ID van het station
-        config: Station configuratie
-
-    Returns:
-        Spotify playlist ID
-
-    Raises:
-        ConfigError: Als playlist aanmaken mislukt
-    """
-    secret_name = config.get("secret_name", f"SPOTIFY_PLAYLIST_ID_{station_id.upper()}")
-    target_playlist_id = os.environ.get(secret_name, "").strip()
-
-    if target_playlist_id:
-        return target_playlist_id
-
-    # Zoek bestaande playlist
-    target_playlist_id = find_existing_playlist(headers, config["playlist_name"])
-    if target_playlist_id:
-        return target_playlist_id
-
-    # Maak nieuwe playlist aan
-    print(f"📌 Playlist '{config['playlist_name']}' aanmaken...")
-
-    try:
-        create_res = request_with_retry(
-            "POST",
-            f"{SPOTIFY_API}/me/playlists",
-            headers=headers,
-            json_body={
-                "name": config["playlist_name"],
-                "public": True,
-                "description": config.get("playlist_desc", ""),
-            },
-            timeout=30
-        )
-
-        if create_res is None or create_res.status_code not in (200, 201):
-            error_msg = create_res.text if create_res else "Geen response"
-            raise ConfigError(f"Playlist aanmaken mislukt: {create_res.status_code if create_res else 'N/A'} - {error_msg}")
-
-        target_playlist_id = create_res.json()["id"]
-        print(f"✅ Publieke playlist aangemaakt (ID: {target_playlist_id})")
-
-        # Sla playlist ID op in GitHub secret
-        save_playlist_id_to_github_secret(secret_name, target_playlist_id)
-
-        return target_playlist_id
-
-    except Exception as e:
-        raise ConfigError(f"Fout bij aanmaken playlist voor {station_id}: {e}")
-
-
-def get_playlist_track_total(
-    headers: Dict[str, str],
-    playlist_id: str
-) -> Optional[int]:
-    """
-    Haalt het totaal aantal nummers in de playlist op.
-
-    Args:
-        headers: HTTP headers met authorization
-        playlist_id: Spotify playlist ID
-
-    Returns:
-        Totaal aantal nummers of None bij fout
-    """
-    try:
-        url = f"{SPOTIFY_API}/playlists/{playlist_id}/items?fields=total&limit=1"
-        resp = request_with_retry("GET", url, headers=headers, timeout=30)
-
-        if resp is None or resp.status_code != 200:
-            print(f"⚠️ Kon totaal aantal nummers niet ophalen: {resp.status_code if resp else 'N/A'}")
+def resolve_track(
+    spotify: SpotifyClient,
+    cache: Dict[str, Any],
+    artist: str,
+    title: str,
+    current_time: datetime,
+) -> Optional[str]:
+    key = make_track_key(artist, title)
+    entries = cache.setdefault("tracks", {})
+    existing = entries.get(key)
+    if isinstance(existing, dict):
+        if existing.get("uri"):
+            return str(existing["uri"])
+        checked_at = parse_iso(existing.get("checked_at"))
+        if checked_at and current_time - checked_at < timedelta(hours=NEGATIVE_CACHE_HOURS):
             return None
 
-        return resp.json().get("total")
-    except Exception as e:
-        print(f"⚠️ Fout bij get_playlist_track_total: {e}")
-        return None
+    uri = spotify.search_track(artist, title)
+    entries[key] = {
+        "artist": artist,
+        "title": title,
+        "uri": uri,
+        "checked_at": current_time.isoformat(),
+    }
+    return uri
 
 
-def get_oldest_track_uris(
-    headers: Dict[str, str],
+def bootstrap_state(
+    spotify: SpotifyClient,
     playlist_id: str,
-    count: int
-) -> List[str]:
-    """
-    Haalt de URI's op van de oudste nummers in de playlist.
-
-    Args:
-        headers: HTTP headers met authorization
-        playlist_id: Spotify playlist ID
-        count: Aantal URI's om op te halen
-
-    Returns:
-        Lijst van track URI's
-    """
-    uris = []
-    offset = 0
-    page_size = 100
-
-    try:
-        while len(uris) < count:
-            remaining = count - len(uris)
-            limit = min(page_size, remaining)
-
-            url = (
-                f"{SPOTIFY_API}/playlists/{playlist_id}/items"
-                f"?fields=items(item(uri))&limit={limit}&offset={offset}"
-            )
-
-            resp = request_with_retry("GET", url, headers=headers, timeout=30)
-
-            if resp is None or resp.status_code != 200:
-                print(f"⚠️ Kon oudste nummers niet ophalen: {resp.status_code if resp else 'N/A'}")
-                break
-
-            items = resp.json().get("items", [])
-            if not items:
-                break
-
-            for entry in items:
-                item = entry.get("item") or {}
-                uri = item.get("uri")
-                if uri:
-                    uris.append(uri)
-
-            offset += limit
-
-        return uris
-
-    except Exception as e:
-        print(f"⚠️ Fout bij get_oldest_track_uris: {e}")
-        return []
-
-
-def trim_playlist_if_needed(
-    headers: Dict[str, str],
-    playlist_id: str,
-    upcoming_additions: int,
-    max_playlist_size: int = DEFAULT_MAX_PLAYLIST_SIZE
+    state: Dict[str, Any],
+    cache: Dict[str, Any],
+    current_time: datetime,
 ) -> None:
-    """
-    Verwijdert de oudste nummers als de playlist de limiet zou overschrijden.
-
-    Args:
-        headers: HTTP headers met authorization
-        playlist_id: Spotify playlist ID
-        upcoming_additions: Aantal nummers dat toegevoegd gaat worden
-        max_playlist_size: Maximale playlist grootte
-    """
-    try:
-        current_total = get_playlist_track_total(headers, playlist_id)
-        if current_total is None:
-            print("⚠️ Trim-check overgeslagen (kon playlist-grootte niet bepalen).")
-            return
-
-        projected_total = current_total + upcoming_additions
-        if projected_total <= max_playlist_size:
-            return
-
-        surplus = projected_total - max_playlist_size
-        print(f"🧹 Playlist zou de limiet overschrijden ({projected_total}/{max_playlist_size}). {surplus} oudste nummer(s) verwijderen...")
-
-        uris_to_remove = get_oldest_track_uris(headers, playlist_id, surplus)
-        if not uris_to_remove:
-            print("⚠️ Geen nummers gevonden om te verwijderen; trim overgeslagen.")
-            return
-
-        for i in range(0, len(uris_to_remove), 100):
-            batch = uris_to_remove[i:i + 100]
-            del_res = request_with_retry(
-                "DELETE",
-                f"{SPOTIFY_API}/playlists/{playlist_id}/items",
-                headers=headers,
-                json_body={"items": [{"uri": u} for u in batch]},
-                timeout=30
-            )
-
-            if del_res is None or del_res.status_code not in (200, 201):
-                print(f"⚠️ Verwijderen van oudste nummers mislukt: {del_res.status_code if del_res else 'N/A'}")
-            else:
-                print(f"🗑️ {len(batch)} oudste nummer(s) verwijderd.")
-
-    except Exception as e:
-        print(f"⚠️ Fout bij trim_playlist_if_needed: {e}")
-
-
-# --- SPOTIFY TRACK SEARCH ---
-def search_spotify_track(
-    station_id: str,
-    headers: Dict[str, str],
-    artist: str,
-    title: str
-) -> Optional[str]:
-    """
-    Zoekt een track op Spotify.
-
-    Args:
-        station_id: ID van het station (voor logging)
-        headers: HTTP headers met authorization
-        artist: Artiest naam
-        title: Track titel
-
-    Returns:
-        Spotify track URI of None als niet gevonden
-    """
-    try:
-        query_primary = f"artist:{artist} track:{title}"
-        url = f"{SPOTIFY_API}/search?q={requests.utils.quote(query_primary)}&type=track&limit=5"
-
-        resp = request_with_retry("GET", url, headers=headers, timeout=30)
-        items = []
-        if resp and resp.status_code == 200:
-            items = resp.json().get("tracks", {}).get("items", [])
-
-        if items:
-            track_uri = items[0]["uri"]
-            track_name = f"{items[0]['artists'][0]['name']} - {items[0]['name']}"
-            log_debug(station_id, "search_attempts", {
-                "artist": artist,
-                "title": title,
-                "result": "primary_match",
-                "uri": track_uri
-            })
-            print(f"🔍 [{station_id}] Spotify Match (primary): {track_name}")
-            return track_uri
-
-        query_fallback = f"{artist} {title}"
-        url = f"{SPOTIFY_API}/search?q={requests.utils.quote(query_fallback)}&type=track&limit=5"
-        resp = request_with_retry("GET", url, headers=headers, timeout=30)
-        items = []
-        if resp and resp.status_code == 200:
-            items = resp.json().get("tracks", {}).get("items", [])
-
-        if items:
-            track_uri = items[0]["uri"]
-            track_name = f"{items[0]['artists'][0]['name']} - {items[0]['name']}"
-            log_debug(station_id, "search_attempts", {
-                "artist": artist,
-                "title": title,
-                "result": "fallback_match",
-                "uri": track_uri
-            })
-            print(f"🔍 [{station_id}] Spotify Match (fallback): {track_name}")
-            return track_uri
-
-        log_debug(station_id, "search_attempts", {
+    tracks: Dict[str, Any] = {}
+    legacy_seen = state.get("legacy_seen", {})
+    for entry in spotify.playlist_items(playlist_id):
+        item = entry.get("item") or entry.get("track") or {}
+        uri = item.get("uri")
+        artists = item.get("artists") or []
+        artist = ", ".join(str(value.get("name", "")) for value in artists).strip(", ")
+        title = str(item.get("name", "")).strip()
+        if not uri or not artist or not title:
+            continue
+        key = make_track_key(artist, title)
+        played_at = parse_iso(entry.get("added_at")) or current_time
+        legacy_played_at = parse_iso(legacy_seen.get(key))
+        if legacy_played_at and legacy_played_at > played_at:
+            played_at = legacy_played_at
+        tracks[key] = {
             "artist": artist,
             "title": title,
-            "result": "no_match"
-        })
-        print(f"⚠️ [{station_id}] Geen Spotify match voor '{artist} - {title}'")
-        return None
-
-    except Exception as e:
-        log_debug(station_id, "errors", {
-            "stage": "search_spotify_track",
+            "uri": uri,
+            "last_played_at": played_at.isoformat(),
+        }
+        cache.setdefault("tracks", {})[key] = {
             "artist": artist,
             "title": title,
-            "error": str(e)
-        })
-        print(f"⚠️ [{station_id}] Fout bij search_spotify_track: {e}")
-        return None
+            "uri": uri,
+            "checked_at": current_time.isoformat(),
+        }
+    state.update(
+        {
+            "version": STATE_VERSION,
+            "initialised": True,
+            "tracks": tracks,
+            "pending": {},
+        }
+    )
+    state.pop("legacy_seen", None)
+    print(f"Bootstrapped state from {len(tracks)} existing playlist items")
 
 
-# --- SCRAPER FUNCTIES ---
-def gather_nuopderadio_tracks(
-    station_slug: str,
-    station_id: str,
-    last_run_local: Optional[datetime],
-    now_local: datetime,
-    config: Dict[str, Any]
-) -> List[Dict[str, str]]:
-    """
-    Verzamelt tracks voor NuOpDeRadio stations.
-
-    Args:
-        station_slug: URL slug voor de station
-        station_id: ID van het station
-        last_run_local: Tijdstip van vorige run
-        now_local: Huidige tijdstip
-        config: Station configuratie
-
-    Returns:
-        Lijst van track dictionaries
-    """
-    from scrapers.nuopderadio import fetch_recent, fetch_archive
-
-    safe_gap = timedelta(minutes=config.get("safe_gap_minutes", DEFAULT_SAFE_GAP_MINUTES))
-    archive_step = timedelta(minutes=config.get("archive_step_minutes", DEFAULT_ARCHIVE_STEP_MINUTES))
-    max_lookback = timedelta(hours=config.get("max_lookback_hours", DEFAULT_MAX_LOOKBACK_HOURS))
-
-    all_tracks = fetch_recent(station_slug, station_id, DEFAULT_TIMEOUT)
-
-    if last_run_local is None:
-        return all_tracks
-
-    gap = now_local - last_run_local
-    if gap <= safe_gap:
-        return all_tracks
-
-    lookback = min(gap, max_lookback)
-    if gap > max_lookback:
-        print(f"⚠️ [{station_id}] Gat van {gap} overschrijdt veiligheidsgrens van {max_lookback}; backfill wordt beperkt.")
-
-    print(f"🕒 [{station_id}] Gat van {gap} sinds vorige run. Archief wordt aangesproken...")
-
-    query_dt = now_local - lookback
-    query_count = 0
-    archive_tracks_raw = []
-
-    while query_dt <= now_local:
-        batch = fetch_archive(station_slug, query_dt, station_id, DEFAULT_TIMEOUT)
-        archive_tracks_raw.extend(batch)
-        query_dt += archive_step
-        query_count += 1
-
-    # Deduplicatie: overlappende archief-windows kunnen dezelfde nummers bevatten
-    seen_in_archive = set()
-    archive_tracks_dedup = []
-
-    for track in archive_tracks_raw:
-        key = f"{track['artist']}::{track['title']}::{track['time']}".lower()
-        if key not in seen_in_archive:
-            seen_in_archive.add(key)
-            archive_tracks_dedup.append(track)
-        else:
-            log_debug(station_id, "duplicates_removed", {
-                "artist": track['artist'],
-                "title": track['title'],
-                "time": track['time'],
-            })
-
-    duplicate_count = len(archive_tracks_raw) - len(archive_tracks_dedup)
-    if duplicate_count > 0:
-        print(f"🔄 [{station_id}] {duplicate_count} archief-duplicaten gefilterd.")
-
-    all_tracks.extend(archive_tracks_dedup)
-    print(f"📚 [{station_id}] {query_count} archief-opvraging(en). {len(archive_tracks_dedup)} unieke tracks verzameld.")
-
-    return all_tracks
-
-
-def gather_topradio_tracks(
+def gather_nuopderadio(
     station_id: str,
     config: Dict[str, Any],
-    last_run_local: Optional[datetime],
-    now_local: datetime
-) -> List[Dict[str, str]]:
-    """
-    Verzamelt tracks voor TOPradio (en subzenders), met backfill sinds
-    de vorige succesvolle run.
+    last_run: Optional[datetime],
+    current_time: datetime,
+) -> List[Dict[str, Any]]:
+    from scrapers.nuopderadio import fetch_archive, fetch_recent
 
-    Args:
-        station_id: ID van het station
-        config: Station configuratie
-        last_run_local: Tijdstip van vorige run
-        now_local: Huidige tijdstip
+    slug = config["url_slug"]
+    timeout = int(config.get("source_timeout_seconds", 10))
+    tracks = list(fetch_recent(slug, station_id, timeout))
+    if last_run is None:
+        return tracks
 
-    Returns:
-        Lijst van track dictionaries
-    """
+    safe_gap = timedelta(minutes=int(config.get("safe_gap_minutes", 10)))
+    gap = current_time - last_run
+    if gap <= safe_gap:
+        return tracks
+
+    max_lookback = timedelta(hours=int(config.get("max_lookback_hours", 24)))
+    archive_step = timedelta(minutes=int(config.get("archive_step_minutes", 40)))
+    lookback = min(max(gap, timedelta()), max_lookback)
+    if gap > max_lookback:
+        print(f"[{station_id}] Backfill capped at {max_lookback}; source gap was {gap}")
+
+    query_time = current_time - lookback
+    while query_time <= current_time:
+        tracks.extend(fetch_archive(slug, query_time, station_id, timeout))
+        query_time += archive_step
+    return tracks
+
+
+def gather_topradio(
+    station_id: str,
+    config: Dict[str, Any],
+    last_run: Optional[datetime],
+    current_time: datetime,
+) -> List[Dict[str, Any]]:
     from scrapers.topradio import fetch_tracks
 
-    station_slug = config.get('url_slug', 'top')
-    max_lookback_hours = config.get("max_lookback_hours", DEFAULT_MAX_LOOKBACK_HOURS)
-
-    return fetch_tracks(
-        station_slug,
-        station_id,
-        last_run_local=last_run_local,
-        now_local=now_local,
-        max_lookback_hours=max_lookback_hours,
-        timeout=DEFAULT_TIMEOUT,
+    return list(
+        fetch_tracks(
+            config["url_slug"],
+            station_id,
+            last_run_local=last_run,
+            now_local=current_time,
+            max_lookback_hours=int(config.get("max_lookback_hours", 24)),
+            timeout=int(config.get("source_timeout_seconds", 10)),
+        )
     )
 
 
-def gather_tracks_for_station(
+def gather_station(
     station_id: str,
     config: Dict[str, Any],
-    last_run_local: Optional[datetime],
-    now_local: datetime
-) -> List[Dict[str, str]]:
-    """
-    Verzamelt tracks voor een station op basis van het type.
-
-    Args:
-        station_id: ID van het station
-        config: Station configuratie
-        last_run_local: Tijdstip van vorige run
-        now_local: Huidige tijdstip
-
-    Returns:
-        Lijst van track dictionaries
-    """
-    station_type = config.get("type", "nuopderadio")
-    station_slug = config.get("url_slug", station_id)
-
-    try:
-        if station_type == "nuopderadio":
-            return gather_nuopderadio_tracks(station_slug, station_id, last_run_local, now_local, config)
-        elif station_type == "topradio":
-            return gather_topradio_tracks(station_id, config, last_run_local, now_local)
-        else:
-            print(f"⚠️ [{station_id}] Onbekend station type: {station_type}")
-            return []
-    except Exception as e:
-        print(f"⚠️ [{station_id}] Fout bij verzamelen tracks: {e}")
-        log_debug(station_id, "errors", {
-            "stage": "gather_tracks_for_station",
-            "error": str(e)
-        })
-        return []
+    last_run: Optional[datetime],
+    current_time: datetime,
+) -> List[Dict[str, Any]]:
+    station_type = config["type"]
+    if station_type == "nuopderadio":
+        tracks = gather_nuopderadio(station_id, config, last_run, current_time)
+    elif station_type == "topradio":
+        tracks = gather_topradio(station_id, config, last_run, current_time)
+    else:
+        raise ConfigError(f"Unknown station type '{station_type}' for {station_id}")
+    if not tracks:
+        raise ScraperError(f"{station_id} returned no tracks; checkpoint was not advanced")
+    return tracks
 
 
 def process_station(
     station_id: str,
     config: Dict[str, Any],
-    headers: Dict[str, str],
-    now_local: datetime
-) -> bool:
-    """
-    Verwerkt één station: haalt tracks op, voegt toe aan Spotify, update state.
+    spotify: SpotifyClient,
+    cache: Dict[str, Any],
+    current_time: datetime,
+) -> Dict[str, Any]:
+    print(f"\n--- {config['playlist_name']} ---")
+    state = load_state(station_id)
+    last_run = parse_iso(state.get("last_run_at"))
+    observations = latest_observations(
+        gather_station(station_id, config, last_run, current_time), current_time
+    )
 
-    Args:
-        station_id: ID van het station
-        config: Station configuratie
-        headers: HTTP headers met authorization
-        now_local: Huidige tijdstip
+    playlist_id: Optional[str] = None
+    if not state.get("initialised"):
+        playlist_id = spotify.ensure_playlist(config)
+        bootstrap_state(spotify, playlist_id, state, cache, current_time)
 
-    Returns:
-        True als succesvol, False bij fout
-    """
-    print(f"\n--- START SYNC: {config['playlist_name']} ---")
+    tracked: Dict[str, Dict[str, Any]] = state.setdefault("tracks", {})
+    pending: Dict[str, Dict[str, Any]] = state.setdefault("pending", {})
 
-    try:
-        init_debug_log(station_id)
-
-        state = load_state(station_id)
-        seen = state.get("seen", {})
-        reseen_after_days = config.get("reseen_after_days", DEFAULT_RESEEN_AFTER_DAYS)
-
-        last_run_local = None
-        if state.get("last_run_at"):
-            try:
-                last_run_local = datetime.fromisoformat(state["last_run_at"]).astimezone(BRUSSELS_TZ)
-            except Exception:
-                print(f"⚠️ [{station_id}] last_run_at kon niet gelezen worden; backfill wordt overgeslagen.")
-
-        all_tracks = gather_tracks_for_station(station_id, config, last_run_local, now_local)
-
-        if not all_tracks:
-            print(f"🛑 [{station_id}] Geen nummers gevonden.")
-            state["last_run_at"] = now_local.isoformat()
-            save_state(station_id, state, reseen_after_days)
-            save_debug_log(station_id)
-            return True
-
-        # Deduplicatie binnen all_tracks (voor overlappende archief windows)
-        seen_in_all = set()
-        all_tracks_dedup = []
-        for track in all_tracks:
-            key = make_play_key(track)
-            if key not in seen_in_all:
-                seen_in_all.add(key)
-                all_tracks_dedup.append(track)
-            else:
-                log_debug(station_id, "duplicates_removed", {
-                    "artist": track["artist"],
-                    "title": track["title"],
-                    "time": track["time"],
-                })
-
-        new_tracks = [
-            t for t in all_tracks_dedup
-            if not is_recently_seen(seen, make_play_key(t), reseen_after_days)
-        ]
-
-        if not new_tracks:
-            print(f"⏭️ [{station_id}] Geen nieuwe nummers.")
-            state["last_run_at"] = now_local.isoformat()
-            save_state(station_id, state, reseen_after_days)
-            save_debug_log(station_id)
-            return True
-
-        print(f"🎧 [{station_id}] {len(all_tracks)} unieke nummers verzameld. 📊 {len(new_tracks)} NIEUW.")
-
-        target_playlist_id = ensure_target_playlist(headers, station_id, config)
-        max_playlist_size = config.get("max_playlist_size", DEFAULT_MAX_PLAYLIST_SIZE)
-
-        trim_playlist_if_needed(headers, target_playlist_id, len(new_tracks), max_playlist_size)
-
-        added_count = 0
-
-        for track in new_tracks:
-            key = make_play_key(track)
-
-            track_uri = search_spotify_track(station_id, headers, track["artist"], track["title"])
-
-            if track_uri:
-                add_res = request_with_retry(
-                    "POST",
-                    f"{SPOTIFY_API}/playlists/{target_playlist_id}/items",
-                    headers=headers,
-                    json_body={"uris": [track_uri]},
-                    timeout=30
-                )
-
-                if add_res and add_res.status_code in (200, 201):
-                    added_count += 1
-                    log_debug(station_id, "added_tracks", {
-                        "time": track["time"],
-                        "artist": track["artist"],
-                        "title": track["title"],
-                        "uri": track_uri,
-                    })
-                    print(f"🎉 [{station_id}] [{track['time']}] '{track['artist']} - {track['title']}' toegevoegd!")
-                    seen[key] = now_local.isoformat()
-                else:
-                    error_msg = add_res.text if add_res else "Geen response"
-                    print(f"❌ [{station_id}] Fout bij toevoegen van '{track['artist']} - {track['title']}': {add_res.status_code if add_res else 'N/A'} - {error_msg}")
-                    log_debug(station_id, "errors", {
-                        "stage": "add_track_to_playlist",
-                        "artist": track["artist"],
-                        "title": track["title"],
-                        "status_code": add_res.status_code if add_res else None,
-                        "response": error_msg
-                    })
-            else:
-                log_debug(station_id, "skipped_tracks", {
-                    "artist": track["artist"],
-                    "title": track["title"],
-                    "reason": "spotify_not_found",
-                })
-
-            time.sleep(INTER_REQUEST_PAUSE_SECONDS)
-
-        state["seen"] = seen
-
-        if _spotify_backoff_until is not None:
-            # Rate-limit lock-out was (op zijn minst deels) actief tijdens het
-            # toevoegen. last_run_at NIET vooruitzetten: zo dekt de volgende
-            # succesvolle run dit hele venster opnieuw af, en gaan tracks die
-            # nu niet toegevoegd raakten niet stil verloren. Reeds toegevoegde
-            # tracks staan al in 'seen' en worden dus niet dubbel toegevoegd.
-            print(
-                f"⏸️ [{station_id}] Rate-limit lock-out was actief tijdens het toevoegen — "
-                f"last_run_at wordt niet vooruitgezet, zodat dit venster bij de volgende "
-                f"succesvolle run opnieuw wordt afgedekt."
-            )
+    # A repeat broadcast refreshes the seven-day lifetime without another
+    # Spotify catalogue lookup or playlist write.
+    for key, observed in observations.items():
+        if key in tracked:
+            tracked[key]["last_played_at"] = observed["last_played_at"]
+            tracked[key]["artist"] = observed["artist"]
+            tracked[key]["title"] = observed["title"]
         else:
-            state["last_run_at"] = now_local.isoformat()
+            previous = pending.get(key)
+            if previous is None or (
+                parse_iso(observed["last_played_at"])
+                > (parse_iso(previous.get("last_played_at")) or datetime.min.replace(tzinfo=BRUSSELS_TZ))
+            ):
+                pending[key] = observed
 
-        save_state(station_id, state, reseen_after_days)
-        save_debug_log(station_id)
-
-        print(f"✅ [{station_id}] {added_count}/{len(new_tracks)} nieuwe nummers toegevoegd.")
-        return True
-
-    except ConfigError as ce:
-        print(f"⚠️ [{station_id}] Configuratie fout: {ce}")
-        log_debug(station_id, "errors", {
-            "stage": "process_station",
-            "error": str(ce),
-            "type": "config_error"
-        })
-        # Bewust GEEN state.json aanpassen: state.json blijft exact zoals na
-        # de vorige succesvolle run. Zo verliezen we geen opgebouwde
-        # geschiedenis, en dekt de archief-backfill bij de volgende
-        # succesvolle run automatisch het gemiste gat door deze fout.
-        try:
-            save_debug_log(station_id)
-        except Exception:
-            pass
-        return False
-
-    except Exception as e:
-        print(f"❌ [{station_id}] Onverwachte fout: {e}")
-        log_debug(station_id, "errors", {
-            "stage": "process_station",
-            "error": str(e),
-            "type": "unexpected_error"
-        })
-        # Zie toelichting hierboven: state.json blijft bewust ongewijzigd.
-        try:
-            save_debug_log(station_id)
-        except Exception:
-            pass
-        return False
-
-
-def main() -> None:
-    """Hoofdprogramma voor multi-station sync."""
-    print("🚀 Start Multi-Station Radio to Spotify Sync...")
-    now_local = datetime.now(BRUSSELS_TZ)
-
-    try:
-        stations = load_stations_config()
-        print(f"✅ {len(stations)} stations geladen uit stations.yaml")
-    except ConfigError as e:
-        print(f"❌ Fatale fout bij laden configuratie: {e}")
-        sys.exit(1)
-
-    try:
-        access_token = get_spotify_access_token()
-    except ConfigError as ce:
-        print(f"❌ Fatale fout bij opstarten: {ce}")
-        sys.exit(1)
-
-    headers = {
-        "Authorization": f"Bearer {access_token}",
-        "Content-Type": "application/json",
+    history_days = int(config.get("history_days", DEFAULT_HISTORY_DAYS))
+    cutoff = current_time - timedelta(days=history_days)
+    expired_keys = [
+        key
+        for key, item in tracked.items()
+        if (parse_iso(item.get("last_played_at")) or datetime.min.replace(tzinfo=BRUSSELS_TZ)) < cutoff
+    ]
+    pending = {
+        key: item
+        for key, item in pending.items()
+        if (parse_iso(item.get("last_played_at")) or datetime.min.replace(tzinfo=BRUSSELS_TZ)) >= cutoff
     }
+    state["pending"] = pending
 
-    success_count = 0
-    failure_count = 0
+    if expired_keys:
+        playlist_id = playlist_id or spotify.ensure_playlist(config)
+        spotify.remove_uris(
+            playlist_id,
+            [tracked[key]["uri"] for key in expired_keys if tracked[key].get("uri")],
+        )
+        for key in expired_keys:
+            tracked.pop(key, None)
 
-    for station_id, config in stations.items():
-        try:
-            if process_station(station_id, config, headers, now_local):
-                success_count += 1
-            else:
-                failure_count += 1
-        except Exception as e:
-            print(f"❌ [{station_id}] Onverwachte fout in process_station: {e}")
-            failure_count += 1
+    uri_to_key = {
+        item.get("uri"): key for key, item in tracked.items() if item.get("uri")
+    }
+    resolved: List[Tuple[str, Dict[str, Any], str]] = []
+    for key, item in sorted(
+        pending.items(), key=lambda pair: pair[1].get("last_played_at", "")
+    ):
+        uri = resolve_track(
+            spotify, cache, item["artist"], item["title"], current_time
+        )
+        if not uri:
+            continue
+        alias_key = uri_to_key.get(uri)
+        if alias_key:
+            tracked[alias_key]["last_played_at"] = item["last_played_at"]
+            pending.pop(key, None)
+            continue
+        resolved.append((key, item, uri))
+        uri_to_key[uri] = key
 
-    print(f"\n🏁 Alle zenders verwerkt. Succes: {success_count}, Fouten: {failure_count}")
+    if resolved:
+        playlist_id = playlist_id or spotify.ensure_playlist(config)
+        spotify.add_uris(playlist_id, [uri for _, _, uri in resolved])
+        for key, item, uri in resolved:
+            tracked[key] = {**item, "uri": uri}
+            pending.pop(key, None)
 
-    if failure_count > 0:
-        sys.exit(1)
-    else:
-        sys.exit(0)
+    state["last_run_at"] = current_time.isoformat()
+    state["tracks"] = tracked
+    state["pending"] = pending
+    write_json_atomic(state_path(station_id), state)
+
+    result = {
+        "station": station_id,
+        "observed": len(observations),
+        "added": len(resolved),
+        "removed": len(expired_keys),
+        "pending": len(pending),
+        "status": "success",
+    }
+    print(
+        f"[{station_id}] observed={result['observed']} added={result['added']} "
+        f"removed={result['removed']} pending={result['pending']}"
+    )
+    return result
+
+
+def main() -> int:
+    started_at = now_brussels()
+    results: List[Dict[str, Any]] = []
+    cache_path = Path("spotify_cache.json")
+    cache = load_cache(cache_path)
+    exit_code = 0
+
+    try:
+        stations = load_stations()
+        spotify = SpotifyClient(get_access_token())
+    except (ConfigError, SpotifyError) as exc:
+        print(f"::error::{exc}")
+        return 1
+
+    try:
+        for station_id, config in stations.items():
+            try:
+                results.append(
+                    process_station(station_id, config, spotify, cache, started_at)
+                )
+            except SpotifyRateLimitError as exc:
+                print(f"::error::Spotify quota/rate limit stopped the run: {exc}")
+                results.append({"station": station_id, "status": "failed", "error": str(exc)})
+                exit_code = 1
+                break
+            except (ConfigError, ScraperError, SpotifyError, OSError) as exc:
+                print(f"::error::[{station_id}] {exc}")
+                results.append({"station": station_id, "status": "failed", "error": str(exc)})
+                exit_code = 1
+            finally:
+                write_json_atomic(cache_path, cache)
+    finally:
+        summary = {
+            "started_at": started_at.isoformat(),
+            "finished_at": now_brussels().isoformat(),
+            "results": results,
+        }
+        write_json_atomic(Path("run_summary.json"), summary)
+
+    successful = sum(item.get("status") == "success" for item in results)
+    failed = sum(item.get("status") == "failed" for item in results)
+    print(f"Finished: {successful} successful, {failed} failed")
+    return exit_code
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
