@@ -34,6 +34,10 @@ days; the old 300-item cap cannot represent that.
 - Caches positive and negative catalogue searches across every station.
 - Batches playlist additions and removals in groups of up to 100.
 - Treats quota/rate failures as failures, not catalogue misses.
+- Persists Spotify's `Retry-After` deadline so scheduled runs make no further
+  Spotify calls during a known quota lock-out.
+- Saves the initial playlist-to-state bootstrap immediately, avoiding repeated
+  playlist reads when a later catalogue search is rate-limited.
 - Stops the run after a long Spotify lock-out and leaves the station checkpoint
   unchanged so the source archive can backfill later.
 - Keeps unresolved songs in `pending` state and retries after the 24-hour

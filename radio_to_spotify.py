@@ -56,6 +56,11 @@ class SpotifyError(Exception):
 class SpotifyRateLimitError(SpotifyError):
     """Spotify rejected a request because a rate or account quota was reached."""
 
+    def __init__(self, message: str, retry_after: int, reason: Optional[str] = None):
+        super().__init__(message)
+        self.retry_after = retry_after
+        self.reason = reason
+
 
 def now_brussels() -> datetime:
     return datetime.now(BRUSSELS_TZ)
@@ -299,7 +304,7 @@ class SpotifyClient:
                     f" (reason={reason or 'RATE_LIMITED'}, Retry-After={retry_after}s)"
                 )
                 if reason == "QUOTA_EXCEEDED" or retry_after > MAX_SHORT_RETRY_SECONDS:
-                    raise SpotifyRateLimitError(message)
+                    raise SpotifyRateLimitError(message, retry_after, reason)
                 time.sleep(retry_after)
                 continue
 
@@ -622,6 +627,10 @@ def process_station(
     if not state.get("initialised"):
         playlist_id = spotify.ensure_playlist(config)
         bootstrap_state(spotify, playlist_id, state, cache, current_time)
+        # This checkpoint only mirrors the existing playlist. It does not move
+        # last_run_at forwards, so it is safe to retain even if a later search
+        # or write is stopped by Spotify's quota.
+        write_json_atomic(state_path(station_id), state)
 
     tracked: Dict[str, Dict[str, Any]] = state.setdefault("tracks", {})
     pending: Dict[str, Dict[str, Any]] = state.setdefault("pending", {})
@@ -718,6 +727,25 @@ def main() -> int:
     cache = load_cache(cache_path)
     exit_code = 0
 
+    blocked_until = parse_iso(cache.get("blocked_until"))
+    if blocked_until and started_at < blocked_until:
+        message = (
+            "Spotify is still inside a previously reported quota lock-out; "
+            f"next allowed attempt is {blocked_until.isoformat()}"
+        )
+        print(f"::error::{message}")
+        results.append({"station": None, "status": "failed", "error": message})
+        write_json_atomic(
+            Path("run_summary.json"),
+            {
+                "started_at": started_at.isoformat(),
+                "finished_at": now_brussels().isoformat(),
+                "results": results,
+            },
+        )
+        return 1
+    cache.pop("blocked_until", None)
+
     try:
         stations = load_stations()
         spotify = SpotifyClient(get_access_token())
@@ -734,6 +762,9 @@ def main() -> int:
             except SpotifyRateLimitError as exc:
                 print(f"::error::Spotify quota/rate limit stopped the run: {exc}")
                 results.append({"station": station_id, "status": "failed", "error": str(exc)})
+                cache["blocked_until"] = (
+                    now_brussels() + timedelta(seconds=exc.retry_after)
+                ).isoformat()
                 exit_code = 1
                 break
             except (ConfigError, ScraperError, SpotifyError, OSError) as exc:
