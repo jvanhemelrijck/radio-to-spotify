@@ -48,6 +48,23 @@ INTER_REQUEST_PAUSE_SECONDS = 0.1  # kleine pauze tussen Spotify-verzoeken, demp
 # Globale debug logging
 debug_logs: Dict[str, Dict[str, Any]] = {}
 
+# Onthoudt tot wanneer we weten dat Spotify ons blokkeert (binnen deze process-run).
+# Voorkomt honderden nutteloze herhaalde verzoeken zodra we één keer een
+# langdurige lock-out hebben vastgesteld.
+_spotify_backoff_until: Optional[datetime] = None
+
+
+class _SkippedRateLimitResponse:
+    """Minimalistische stand-in voor een 429-response. Gebruikt om Spotify-
+    verzoeken lokaal af te wijzen zonder netwerkverkeer, zolang we binnen een
+    gekende langdurige lock-out zitten."""
+    status_code = 429
+    text = "Overgeslagen: nog binnen een eerder vastgestelde langdurige Spotify rate-limit."
+    headers: Dict[str, str] = {}
+
+    def json(self) -> Dict[str, Any]:
+        return {}
+
 
 # --- CUSTOM EXCEPTIONS ---
 class ConfigError(Exception):
@@ -307,6 +324,14 @@ def request_with_retry(
     Returns:
         Response object of None bij falen
     """
+    global _spotify_backoff_until
+
+    is_spotify_call = "spotify.com" in url
+    if is_spotify_call and _spotify_backoff_until is not None:
+        if datetime.now(BRUSSELS_TZ) < _spotify_backoff_until:
+            return _SkippedRateLimitResponse()
+        _spotify_backoff_until = None  # lock-out is intussen verlopen
+
     resp = None
     for attempt in range(1, max_retries + 1):
         try:
@@ -323,6 +348,8 @@ def request_with_retry(
             if resp.status_code == 429:
                 retry_after = int(resp.headers.get("Retry-After", 2))
                 if retry_after > MAX_RETRY_AFTER_SECONDS:
+                    if is_spotify_call:
+                        _spotify_backoff_until = datetime.now(BRUSSELS_TZ) + timedelta(seconds=retry_after)
                     print(
                         f"⛔ Rate limited (429) met Retry-After van {retry_after}s "
                         f"— te lang om binnen deze job op te wachten. Verzoek wordt "
@@ -1041,7 +1068,21 @@ def process_station(
             time.sleep(INTER_REQUEST_PAUSE_SECONDS)
 
         state["seen"] = seen
-        state["last_run_at"] = now_local.isoformat()
+
+        if _spotify_backoff_until is not None:
+            # Rate-limit lock-out was (op zijn minst deels) actief tijdens het
+            # toevoegen. last_run_at NIET vooruitzetten: zo dekt de volgende
+            # succesvolle run dit hele venster opnieuw af, en gaan tracks die
+            # nu niet toegevoegd raakten niet stil verloren. Reeds toegevoegde
+            # tracks staan al in 'seen' en worden dus niet dubbel toegevoegd.
+            print(
+                f"⏸️ [{station_id}] Rate-limit lock-out was actief tijdens het toevoegen — "
+                f"last_run_at wordt niet vooruitgezet, zodat dit venster bij de volgende "
+                f"succesvolle run opnieuw wordt afgedekt."
+            )
+        else:
+            state["last_run_at"] = now_local.isoformat()
+
         save_state(station_id, state, reseen_after_days)
         save_debug_log(station_id)
 
