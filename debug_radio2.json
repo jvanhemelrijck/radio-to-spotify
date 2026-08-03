@@ -1,250 +1,628 @@
 {
-  "timestamp": "2026-08-03T10:41:37.015597+02:00",
+  "timestamp": "2026-08-03T13:30:53.691894+02:00",
   "parsed_tracks": [],
   "duplicates_removed": [
     {
-      "timestamp": "2026-08-03T10:41:36.110742+02:00",
-      "artist": "Metejoor",
-      "title": "Nooduitgang",
-      "time": "09:37"
-    },
-    {
-      "timestamp": "2026-08-03T10:41:36.110758+02:00",
-      "artist": "Supertramp",
-      "title": "Dreamer",
-      "time": "09:40"
-    },
-    {
-      "timestamp": "2026-08-03T10:41:36.110762+02:00",
-      "artist": "Cameron Whitcomb",
-      "title": "Kingdom Of Fear",
-      "time": "09:45"
-    },
-    {
-      "timestamp": "2026-08-03T10:41:36.110765+02:00",
-      "artist": "Beyonce",
-      "title": "Single Ladies",
-      "time": "09:48"
-    },
-    {
-      "timestamp": "2026-08-03T10:41:36.110767+02:00",
+      "timestamp": "2026-08-03T13:30:50.883772+02:00",
       "artist": "Münchener Freiheit",
       "title": "Tausendmal Du",
       "time": "09:51"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.110770+02:00",
+      "timestamp": "2026-08-03T13:30:50.883789+02:00",
       "artist": "Gorky",
       "title": "Lieve Kleine Piranha",
       "time": "09:55"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.110772+02:00",
+      "timestamp": "2026-08-03T13:30:50.883793+02:00",
       "artist": "Bruno Mars",
       "title": "Treasure",
       "time": "10:04"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.110775+02:00",
+      "timestamp": "2026-08-03T13:30:50.883797+02:00",
       "artist": "Niels Destadsbader",
       "title": "Vuur En Vlam",
       "time": "10:08"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.111003+02:00",
-      "artist": "Metejoor",
-      "title": "Nooduitgang",
-      "time": "09:37"
-    },
-    {
-      "timestamp": "2026-08-03T10:41:36.111009+02:00",
-      "artist": "Supertramp",
-      "title": "Dreamer",
-      "time": "09:40"
-    },
-    {
-      "timestamp": "2026-08-03T10:41:36.111013+02:00",
-      "artist": "Cameron Whitcomb",
-      "title": "Kingdom Of Fear",
-      "time": "09:45"
-    },
-    {
-      "timestamp": "2026-08-03T10:41:36.111018+02:00",
-      "artist": "Beyonce",
-      "title": "Single Ladies",
-      "time": "09:48"
-    },
-    {
-      "timestamp": "2026-08-03T10:41:36.111022+02:00",
-      "artist": "Münchener Freiheit",
-      "title": "Tausendmal Du",
-      "time": "09:51"
-    },
-    {
-      "timestamp": "2026-08-03T10:41:36.111026+02:00",
-      "artist": "Gorky",
-      "title": "Lieve Kleine Piranha",
-      "time": "09:55"
-    },
-    {
-      "timestamp": "2026-08-03T10:41:36.111029+02:00",
-      "artist": "Bruno Mars",
-      "title": "Treasure",
-      "time": "10:04"
-    },
-    {
-      "timestamp": "2026-08-03T10:41:36.111034+02:00",
-      "artist": "Niels Destadsbader",
-      "title": "Vuur En Vlam",
-      "time": "10:08"
-    },
-    {
-      "timestamp": "2026-08-03T10:41:36.111038+02:00",
-      "artist": "Wet Wet Wet",
-      "title": "Love Is All Around",
-      "time": "10:11"
-    },
-    {
-      "timestamp": "2026-08-03T10:41:36.111042+02:00",
-      "artist": "Teddy Swims",
-      "title": "The Door",
-      "time": "10:19"
-    },
-    {
-      "timestamp": "2026-08-03T10:41:36.111046+02:00",
-      "artist": "Madonna",
-      "title": "Papa Don't Preach",
-      "time": "10:23"
-    },
-    {
-      "timestamp": "2026-08-03T10:41:36.111049+02:00",
+      "timestamp": "2026-08-03T13:30:50.883850+02:00",
       "artist": "Antoon",
       "title": "De Enige",
       "time": "10:28"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.111053+02:00",
+      "timestamp": "2026-08-03T13:30:50.883853+02:00",
       "artist": "Dr.alban",
       "title": "It's My Life",
       "time": "10:31"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.111057+02:00",
+      "timestamp": "2026-08-03T13:30:50.883856+02:00",
       "artist": "Camille & Impact",
       "title": "Vuurwerk (a Capella La)",
       "time": "10:35"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883859+02:00",
+      "artist": "Diana Ross",
+      "title": "I'm Coming Out",
+      "time": "10:41"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883861+02:00",
+      "artist": "Taylor Swift",
+      "title": "I Knew It, I Knew You",
+      "time": "10:48"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883864+02:00",
+      "artist": "Volumia!",
+      "title": "Afscheid",
+      "time": "10:51"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883866+02:00",
+      "artist": "Andrew Gold",
+      "title": "Lonely Boy",
+      "time": "10:55"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883877+02:00",
+      "artist": "Dj Licious & Milow",
+      "title": "Forever Young",
+      "time": "11:07"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883879+02:00",
+      "artist": "Bart Peeters",
+      "title": "Lepeltjesgewijs",
+      "time": "11:10"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883882+02:00",
+      "artist": "Christina Aguilera",
+      "title": "Candyman",
+      "time": "11:16"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883884+02:00",
+      "artist": "Starship",
+      "title": "We Built This City",
+      "time": "11:20"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883886+02:00",
+      "artist": "Judith",
+      "title": "I'd Love To Be In Love",
+      "time": "11:28"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883889+02:00",
+      "artist": "Clouseau",
+      "title": "Dansen",
+      "time": "11:32"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883895+02:00",
+      "artist": "Abc",
+      "title": "The Look Of Love",
+      "time": "11:49"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883897+02:00",
+      "artist": "Sheppard",
+      "title": "Learning To Fly",
+      "time": "11:52"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883901+02:00",
+      "artist": "Marc Floor & Snelle",
+      "title": "Parkje Biertje Vrienden",
+      "time": "11:56"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883903+02:00",
+      "artist": "Cee-lo Green",
+      "title": "Fuck You",
+      "time": "12:06"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883905+02:00",
+      "artist": "Berre",
+      "title": "Yesterday, Today, Tomorrow",
+      "time": "12:12"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883910+02:00",
+      "artist": "Berre",
+      "title": "Yesterday, Today, Tomorrow",
+      "time": "12:12"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883912+02:00",
+      "artist": "Lionel Richie",
+      "title": "All Night Long",
+      "time": "12:15"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883914+02:00",
+      "artist": "Justen De Wildt",
+      "title": "Cheerio",
+      "time": "12:24"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883917+02:00",
+      "artist": "The Beatles",
+      "title": "Here Comes The Sun",
+      "time": "12:26"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883919+02:00",
+      "artist": "Sergio Mendes & Black Eyed Peas",
+      "title": "Mas Que Nada",
+      "time": "12:34"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883922+02:00",
+      "artist": "Alphaville",
+      "title": "Big In Japan",
+      "time": "12:39"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883924+02:00",
+      "artist": "Line De Dauw",
+      "title": "Plankgas",
+      "time": "12:48"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883926+02:00",
+      "artist": "Noah Kahan",
+      "title": "Stick Season",
+      "time": "12:51"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883928+02:00",
+      "artist": "Loreen",
+      "title": "Euphoria",
+      "time": "12:57"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883930+02:00",
+      "artist": "J. Geils Band",
+      "title": "Centerfold",
+      "time": "13:06"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.883997+02:00",
+      "artist": "Berre",
+      "title": "Yesterday, Today, Tomorrow",
+      "time": "12:12"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.884005+02:00",
+      "artist": "Lionel Richie",
+      "title": "All Night Long",
+      "time": "12:15"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.884009+02:00",
+      "artist": "Justen De Wildt",
+      "title": "Cheerio",
+      "time": "12:24"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.884012+02:00",
+      "artist": "The Beatles",
+      "title": "Here Comes The Sun",
+      "time": "12:26"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.884016+02:00",
+      "artist": "Sergio Mendes & Black Eyed Peas",
+      "title": "Mas Que Nada",
+      "time": "12:34"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.884019+02:00",
+      "artist": "Alphaville",
+      "title": "Big In Japan",
+      "time": "12:39"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.884023+02:00",
+      "artist": "Line De Dauw",
+      "title": "Plankgas",
+      "time": "12:48"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.884026+02:00",
+      "artist": "Noah Kahan",
+      "title": "Stick Season",
+      "time": "12:51"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.884030+02:00",
+      "artist": "Loreen",
+      "title": "Euphoria",
+      "time": "12:57"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.884033+02:00",
+      "artist": "J. Geils Band",
+      "title": "Centerfold",
+      "time": "13:06"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.884037+02:00",
+      "artist": "Harry Styles",
+      "title": "American Girls",
+      "time": "13:10"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.884041+02:00",
+      "artist": "Amy Macdonald",
+      "title": "Mr. Rock & Roll",
+      "time": "13:13"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.884044+02:00",
+      "artist": "Dasha",
+      "title": "Not At This Party",
+      "time": "13:17"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.884048+02:00",
+      "artist": "Dana Winner",
+      "title": "De Stilte Van De Stad",
+      "time": "13:23"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:50.884051+02:00",
+      "artist": "Boyz Ii Men",
+      "title": "End Of The Road",
+      "time": "13:25"
     }
   ],
   "search_attempts": [
     {
-      "timestamp": "2026-08-03T10:41:36.111161+02:00",
-      "artist": "Supertramp",
-      "title": "Dreamer",
+      "timestamp": "2026-08-03T13:30:50.884232+02:00",
+      "artist": "Lionel Richie",
+      "title": "All Night Long",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.211330+02:00",
-      "artist": "Beyonce",
-      "title": "Single Ladies",
+      "timestamp": "2026-08-03T13:30:50.984381+02:00",
+      "artist": "The Beatles",
+      "title": "Here Comes The Sun",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.311644+02:00",
-      "artist": "Münchener Freiheit",
-      "title": "Tausendmal Du",
+      "timestamp": "2026-08-03T13:30:51.084617+02:00",
+      "artist": "Sergio Mendes & Black Eyed Peas",
+      "title": "Mas Que Nada",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.411918+02:00",
-      "artist": "Gorky",
-      "title": "Lieve Kleine Piranha",
+      "timestamp": "2026-08-03T13:30:51.184836+02:00",
+      "artist": "Loreen",
+      "title": "Euphoria",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.512170+02:00",
-      "artist": "Bruno Mars",
-      "title": "Treasure",
+      "timestamp": "2026-08-03T13:30:51.285036+02:00",
+      "artist": "J. Geils Band",
+      "title": "Centerfold",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.612419+02:00",
-      "artist": "Madonna",
-      "title": "Papa Don't Preach",
+      "timestamp": "2026-08-03T13:30:51.385224+02:00",
+      "artist": "Amy Macdonald",
+      "title": "Mr. Rock & Roll",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.712683+02:00",
-      "artist": "Camille & Impact",
-      "title": "Vuurwerk (a Capella La)",
+      "timestamp": "2026-08-03T13:30:51.485445+02:00",
+      "artist": "Dasha",
+      "title": "Not At This Party",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.812961+02:00",
+      "timestamp": "2026-08-03T13:30:51.585699+02:00",
+      "artist": "Boyz Ii Men",
+      "title": "End Of The Road",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:51.685928+02:00",
       "artist": "Emilia",
       "title": "Big Big World",
       "result": "no_match"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.913232+02:00",
+      "timestamp": "2026-08-03T13:30:51.786152+02:00",
       "artist": "Red Box",
       "title": "For America",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:51.886351+02:00",
+      "artist": "Supertramp",
+      "title": "Dreamer",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:51.986529+02:00",
+      "artist": "Beyonce",
+      "title": "Single Ladies",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.086728+02:00",
+      "artist": "Münchener Freiheit",
+      "title": "Tausendmal Du",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.186912+02:00",
+      "artist": "Gorky",
+      "title": "Lieve Kleine Piranha",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.287083+02:00",
+      "artist": "Bruno Mars",
+      "title": "Treasure",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.387268+02:00",
+      "artist": "Madonna",
+      "title": "Papa Don't Preach",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.487440+02:00",
+      "artist": "Camille & Impact",
+      "title": "Vuurwerk (a Capella La)",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.587647+02:00",
+      "artist": "Diana Ross",
+      "title": "I'm Coming Out",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.687848+02:00",
+      "artist": "Volumia!",
+      "title": "Afscheid",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.788127+02:00",
+      "artist": "Andrew Gold",
+      "title": "Lonely Boy",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.888320+02:00",
+      "artist": "Bart Peeters",
+      "title": "Lepeltjesgewijs",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.988488+02:00",
+      "artist": "Christina Aguilera",
+      "title": "Candyman",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:53.088677+02:00",
+      "artist": "Starship",
+      "title": "We Built This City",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:53.188881+02:00",
+      "artist": "Clouseau",
+      "title": "Dansen",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:53.289119+02:00",
+      "artist": "Gibson Brothers",
+      "title": "Non Stop Dance",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:53.389336+02:00",
+      "artist": "Freddie Mercury",
+      "title": "Living On My Own",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:53.489502+02:00",
+      "artist": "Sheppard",
+      "title": "Learning To Fly",
+      "result": "no_match"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:53.589707+02:00",
+      "artist": "Cee-lo Green",
+      "title": "Fuck You",
       "result": "no_match"
     }
   ],
   "added_tracks": [],
   "skipped_tracks": [
     {
-      "timestamp": "2026-08-03T10:41:36.111168+02:00",
-      "artist": "Supertramp",
-      "title": "Dreamer",
+      "timestamp": "2026-08-03T13:30:50.884242+02:00",
+      "artist": "Lionel Richie",
+      "title": "All Night Long",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.211400+02:00",
-      "artist": "Beyonce",
-      "title": "Single Ladies",
+      "timestamp": "2026-08-03T13:30:50.984414+02:00",
+      "artist": "The Beatles",
+      "title": "Here Comes The Sun",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.311691+02:00",
-      "artist": "Münchener Freiheit",
-      "title": "Tausendmal Du",
+      "timestamp": "2026-08-03T13:30:51.084655+02:00",
+      "artist": "Sergio Mendes & Black Eyed Peas",
+      "title": "Mas Que Nada",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.411968+02:00",
-      "artist": "Gorky",
-      "title": "Lieve Kleine Piranha",
+      "timestamp": "2026-08-03T13:30:51.184876+02:00",
+      "artist": "Loreen",
+      "title": "Euphoria",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.512217+02:00",
-      "artist": "Bruno Mars",
-      "title": "Treasure",
+      "timestamp": "2026-08-03T13:30:51.285075+02:00",
+      "artist": "J. Geils Band",
+      "title": "Centerfold",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.612465+02:00",
-      "artist": "Madonna",
-      "title": "Papa Don't Preach",
+      "timestamp": "2026-08-03T13:30:51.385260+02:00",
+      "artist": "Amy Macdonald",
+      "title": "Mr. Rock & Roll",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.712731+02:00",
-      "artist": "Camille & Impact",
-      "title": "Vuurwerk (a Capella La)",
+      "timestamp": "2026-08-03T13:30:51.485514+02:00",
+      "artist": "Dasha",
+      "title": "Not At This Party",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.813009+02:00",
+      "timestamp": "2026-08-03T13:30:51.585747+02:00",
+      "artist": "Boyz Ii Men",
+      "title": "End Of The Road",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:51.685965+02:00",
       "artist": "Emilia",
       "title": "Big Big World",
       "reason": "spotify_not_found"
     },
     {
-      "timestamp": "2026-08-03T10:41:36.913280+02:00",
+      "timestamp": "2026-08-03T13:30:51.786193+02:00",
       "artist": "Red Box",
       "title": "For America",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:51.886381+02:00",
+      "artist": "Supertramp",
+      "title": "Dreamer",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:51.986556+02:00",
+      "artist": "Beyonce",
+      "title": "Single Ladies",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.086759+02:00",
+      "artist": "Münchener Freiheit",
+      "title": "Tausendmal Du",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.186941+02:00",
+      "artist": "Gorky",
+      "title": "Lieve Kleine Piranha",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.287122+02:00",
+      "artist": "Bruno Mars",
+      "title": "Treasure",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.387295+02:00",
+      "artist": "Madonna",
+      "title": "Papa Don't Preach",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.487467+02:00",
+      "artist": "Camille & Impact",
+      "title": "Vuurwerk (a Capella La)",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.587684+02:00",
+      "artist": "Diana Ross",
+      "title": "I'm Coming Out",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.687880+02:00",
+      "artist": "Volumia!",
+      "title": "Afscheid",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.788160+02:00",
+      "artist": "Andrew Gold",
+      "title": "Lonely Boy",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.888349+02:00",
+      "artist": "Bart Peeters",
+      "title": "Lepeltjesgewijs",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:52.988512+02:00",
+      "artist": "Christina Aguilera",
+      "title": "Candyman",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:53.088709+02:00",
+      "artist": "Starship",
+      "title": "We Built This City",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:53.188913+02:00",
+      "artist": "Clouseau",
+      "title": "Dansen",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:53.289160+02:00",
+      "artist": "Gibson Brothers",
+      "title": "Non Stop Dance",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:53.389371+02:00",
+      "artist": "Freddie Mercury",
+      "title": "Living On My Own",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:53.489534+02:00",
+      "artist": "Sheppard",
+      "title": "Learning To Fly",
+      "reason": "spotify_not_found"
+    },
+    {
+      "timestamp": "2026-08-03T13:30:53.589742+02:00",
+      "artist": "Cee-lo Green",
+      "title": "Fuck You",
       "reason": "spotify_not_found"
     }
   ],
