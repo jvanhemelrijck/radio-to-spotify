@@ -201,7 +201,9 @@ def match_score(source_artist: str, source_title: str, candidate: Dict[str, Any]
     return max(0.0, score)
 
 
-def infer_played_at(raw: Dict[str, Any], reference: datetime) -> datetime:
+def infer_played_at(
+    raw: Dict[str, Any], reference: datetime, *, archive_context: bool = False
+) -> datetime:
     explicit = parse_iso(raw.get("played_at"))
     if explicit:
         return explicit
@@ -211,17 +213,32 @@ def infer_played_at(raw: Dict[str, Any], reference: datetime) -> datetime:
     candidate = reference.replace(
         hour=int(match.group(1)), minute=int(match.group(2)), second=0, microsecond=0
     )
+    if archive_context:
+        candidates = [
+            candidate - timedelta(days=1),
+            candidate,
+            candidate + timedelta(days=1),
+        ]
+        return min(candidates, key=lambda value: abs(value - reference))
     if candidate > reference + timedelta(minutes=2):
         candidate -= timedelta(days=1)
     return candidate
 
 
-def add_timestamp(raw: Dict[str, Any], reference: datetime, source_id: str) -> Dict[str, Any]:
+def add_timestamp(
+    raw: Dict[str, Any],
+    reference: datetime,
+    source_id: str,
+    *,
+    archive_context: bool = False,
+) -> Dict[str, Any]:
     return {
         "source": source_id,
         "artist": str(raw.get("artist", "")).strip(),
         "title": str(raw.get("title", "")).strip(),
-        "played_at": infer_played_at(raw, reference).isoformat(),
+        "played_at": infer_played_at(
+            raw, reference, archive_context=archive_context
+        ).isoformat(),
     }
 
 
@@ -271,7 +288,10 @@ def gather_source(
             ) from exc
         coverage["archive_queries"] += 1
         coverage["archive_tracks"] += len(archive_raw)
-        tracks.extend(add_timestamp(item, query_time, source_id) for item in archive_raw)
+        tracks.extend(
+            add_timestamp(item, query_time, source_id, archive_context=True)
+            for item in archive_raw
+        )
         query_time += step
     coverage.update(observation_range(tracks))
     return tracks, coverage
