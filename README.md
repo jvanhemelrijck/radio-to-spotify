@@ -14,11 +14,14 @@ into one Spotify playlist.
 - Spotify search results are cached to reduce API use;
 - an unchanged Spotify snapshot avoids re-reading all playlist pages;
 - a known Spotify quota lock is a controlled skip, not a failed workflow;
+- every required archive request must succeed before a source checkpoint advances;
+- unresolved Spotify matches remain in a persistent pending queue and are retried;
+- each run summary records the requested and observed time coverage per source;
 - dry-run is the default.
 
 The source website `nuopderadio.be` is not an official VRT service. A run fails
-safely and advances no source checkpoint when either current source returns no
-tracks.
+safely and advances no source checkpoint when a current or required archive
+request fails or returns no tracks.
 
 ## Required GitHub Actions secrets
 
@@ -33,7 +36,8 @@ unfollows or deletes playlists.
 
 ## Files maintained by the workflow
 
-- `state_radio_inbox.json`: playlist snapshot/order and source checkpoints;
+- `state_radio_inbox.json`: playlist snapshot/order, source checkpoints and
+  unresolved tracks awaiting a later Spotify retry;
 - `spotify_cache.json`: positive and temporary negative Spotify search results;
 - `run_summary.json`: uploaded as a workflow artefact, not committed.
 
