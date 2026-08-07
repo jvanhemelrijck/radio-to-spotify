@@ -41,6 +41,20 @@ class RadioInboxTests(unittest.TestCase):
         played = infer_played_at({"time": "23:57"}, reference)
         self.assertEqual(played.day, 7)
 
+    def test_archive_time_just_after_query_stays_on_same_day(self):
+        reference = datetime(2026, 8, 7, 18, 3, tzinfo=BRUSSELS)
+        played = infer_played_at(
+            {"time": "18:17"}, reference, archive_context=True
+        )
+        self.assertEqual(played, datetime(2026, 8, 7, 18, 17, tzinfo=BRUSSELS))
+
+    def test_archive_time_near_midnight_uses_closest_day(self):
+        reference = datetime(2026, 8, 8, 0, 5, tzinfo=BRUSSELS)
+        played = infer_played_at(
+            {"time": "23:57"}, reference, archive_context=True
+        )
+        self.assertEqual(played, datetime(2026, 8, 7, 23, 57, tzinfo=BRUSSELS))
+
     def test_duplicate_source_titles_keep_newest_observation(self):
         items = [
             {"artist": "Artist", "title": "Song", "played_at": "2026-08-07T10:00:00+02:00"},
