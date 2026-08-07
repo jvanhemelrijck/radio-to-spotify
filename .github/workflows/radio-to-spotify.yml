@@ -12,10 +12,8 @@ on:
           - dry-run
           - apply
 
-  # Intentionally disabled during migration. Uncomment only after the manual
-  # dry-run and apply tests have both succeeded on main.
-  # schedule:
-  #   - cron: "17 */2 * * *"
+  schedule:
+    - cron: "17 */2 * * *"
 
 concurrency:
   group: radio-inbox-sync
@@ -102,4 +100,3 @@ jobs:
           name: radio-inbox-summary-${{ github.run_id }}
           path: run_summary.json
           if-no-files-found: warn
-          retention-days: 14
