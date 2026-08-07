@@ -133,6 +133,7 @@ def new_state() -> Dict[str, Any]:
         "playlist_id": None,
         "snapshot_id": None,
         "uris": [],
+        "pending": [],
         "sources": {source_id: {"last_success_at": None} for source_id in SOURCES},
     }
 
@@ -143,6 +144,8 @@ def load_state(path: Path) -> Dict[str, Any]:
         return new_state()
     if not isinstance(state.get("uris"), list):
         state["uris"] = []
+    if not isinstance(state.get("pending"), list):
+        state["pending"] = []
     sources = state.setdefault("sources", {})
     for source_id in SOURCES:
         sources.setdefault(source_id, {"last_success_at": None})
@@ -198,7 +201,9 @@ def match_score(source_artist: str, source_title: str, candidate: Dict[str, Any]
     return max(0.0, score)
 
 
-def infer_played_at(raw: Dict[str, Any], reference: datetime) -> datetime:
+def infer_played_at(
+    raw: Dict[str, Any], reference: datetime, *, archive_context: bool = False
+) -> datetime:
     explicit = parse_iso(raw.get("played_at"))
     if explicit:
         return explicit
@@ -208,17 +213,32 @@ def infer_played_at(raw: Dict[str, Any], reference: datetime) -> datetime:
     candidate = reference.replace(
         hour=int(match.group(1)), minute=int(match.group(2)), second=0, microsecond=0
     )
+    if archive_context:
+        candidates = [
+            candidate - timedelta(days=1),
+            candidate,
+            candidate + timedelta(days=1),
+        ]
+        return min(candidates, key=lambda value: abs(value - reference))
     if candidate > reference + timedelta(minutes=2):
         candidate -= timedelta(days=1)
     return candidate
 
 
-def add_timestamp(raw: Dict[str, Any], reference: datetime, source_id: str) -> Dict[str, Any]:
+def add_timestamp(
+    raw: Dict[str, Any],
+    reference: datetime,
+    source_id: str,
+    *,
+    archive_context: bool = False,
+) -> Dict[str, Any]:
     return {
         "source": source_id,
         "artist": str(raw.get("artist", "")).strip(),
         "title": str(raw.get("title", "")).strip(),
-        "played_at": infer_played_at(raw, reference).isoformat(),
+        "played_at": infer_played_at(
+            raw, reference, archive_context=archive_context
+        ).isoformat(),
     }
 
 
@@ -227,21 +247,31 @@ def gather_source(
     config: Dict[str, Any],
     last_success: Optional[datetime],
     current_time: datetime,
-) -> List[Dict[str, Any]]:
-    from scrapers.nuopderadio import fetch_archive, fetch_recent
+) -> Tuple[List[Dict[str, Any]], Dict[str, Any]]:
+    from scrapers.nuopderadio import SourceFetchError, fetch_archive, fetch_recent
 
     slug = config["slug"]
-    current_raw = list(fetch_recent(slug, source_id, REQUEST_TIMEOUT_SECONDS))
-    if not current_raw:
-        raise SourceError(f"{config['name']} returned no current tracks; nothing was changed")
+    try:
+        current_raw = list(fetch_recent(slug, source_id, REQUEST_TIMEOUT_SECONDS))
+    except SourceFetchError as exc:
+        raise SourceError(f"{config['name']} current source failed: {exc}") from exc
     tracks = [add_timestamp(item, current_time, source_id) for item in current_raw]
+    coverage: Dict[str, Any] = {
+        "requested_from": last_success.isoformat() if last_success else None,
+        "requested_to": current_time.isoformat(),
+        "current_tracks": len(current_raw),
+        "archive_queries": 0,
+        "archive_tracks": 0,
+    }
 
     if last_success is None:
-        return tracks
+        coverage.update(observation_range(tracks))
+        return tracks, coverage
     gap = current_time - last_success
     safe_gap = timedelta(minutes=int(config["safe_gap_minutes"]))
     if gap <= safe_gap:
-        return tracks
+        coverage.update(observation_range(tracks))
+        return tracks, coverage
 
     max_lookback = timedelta(hours=int(config["max_lookback_hours"]))
     lookback = min(max(gap, timedelta()), max_lookback)
@@ -250,10 +280,30 @@ def gather_source(
     step = timedelta(minutes=int(config["archive_step_minutes"]))
     query_time = current_time - lookback
     while query_time <= current_time - safe_gap:
-        archive_raw = fetch_archive(slug, query_time, source_id, REQUEST_TIMEOUT_SECONDS)
-        tracks.extend(add_timestamp(item, query_time, source_id) for item in archive_raw)
+        try:
+            archive_raw = fetch_archive(slug, query_time, source_id, REQUEST_TIMEOUT_SECONDS)
+        except SourceFetchError as exc:
+            raise SourceError(
+                f"{config['name']} archive backfill failed; checkpoint was not advanced: {exc}"
+            ) from exc
+        coverage["archive_queries"] += 1
+        coverage["archive_tracks"] += len(archive_raw)
+        tracks.extend(
+            add_timestamp(item, query_time, source_id, archive_context=True)
+            for item in archive_raw
+        )
         query_time += step
-    return tracks
+    coverage.update(observation_range(tracks))
+    return tracks, coverage
+
+
+def observation_range(items: Iterable[Dict[str, Any]]) -> Dict[str, Optional[str]]:
+    """Return the earliest and latest trustworthy timestamps in a source result."""
+    values = [parsed for item in items if (parsed := parse_iso(item.get("played_at")))]
+    return {
+        "earliest_observation": min(values).isoformat() if values else None,
+        "latest_observation": max(values).isoformat() if values else None,
+    }
 
 
 def newest_unique_observations(items: Iterable[Dict[str, Any]]) -> List[Dict[str, Any]]:
@@ -546,14 +596,19 @@ def main() -> int:
         state = load_state(state_path)
         raw_observations: List[Dict[str, Any]] = []
         source_counts: Dict[str, int] = {}
+        source_coverage: Dict[str, Dict[str, Any]] = {}
         for source_id, config in SOURCES.items():
             last_success = parse_iso(
                 state.get("sources", {}).get(source_id, {}).get("last_success_at")
             )
-            observations = gather_source(source_id, config, last_success, started_at)
+            observations, coverage = gather_source(
+                source_id, config, last_success, started_at
+            )
             source_counts[source_id] = len(observations)
+            source_coverage[source_id] = coverage
             raw_observations.extend(observations)
-        observations = newest_unique_observations(raw_observations)
+        pending_before = newest_unique_observations(state.get("pending", []))
+        observations = newest_unique_observations(raw_observations + pending_before)
 
         playlist_id = required_env(PLAYLIST_SECRET)
         spotify = SpotifyClient(get_access_token())
@@ -564,6 +619,7 @@ def main() -> int:
         additions: List[Dict[str, str]] = []
         planned_uris: set[str] = set()
         not_found: List[str] = []
+        pending_after: List[Dict[str, Any]] = []
         for observation in observations:
             uri = resolve_track(
                 spotify,
@@ -574,6 +630,7 @@ def main() -> int:
             )
             if not uri:
                 not_found.append(f"{observation['artist']} - {observation['title']}")
+                pending_after.append(observation)
                 continue
             if uri in existing_set or uri in planned_uris:
                 continue
@@ -591,7 +648,10 @@ def main() -> int:
             "playlist_id": playlist_id,
             "playlist_name": playlist_name,
             "source_counts": source_counts,
+            "source_coverage": source_coverage,
             "unique_observations": len(observations),
+            "pending_before": len(pending_before),
+            "pending_after": pending_after,
             "existing_items": len(existing_uris),
             "additions": additions,
             "removal_uris": removals,
@@ -621,6 +681,7 @@ def main() -> int:
                 "playlist_id": playlist_id,
                 "snapshot_id": final_snapshot,
                 "uris": final_uris,
+                "pending": pending_after,
                 "sources": {
                     source_id: {"last_success_at": started_at.isoformat()}
                     for source_id in SOURCES

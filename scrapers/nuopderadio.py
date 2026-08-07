@@ -8,6 +8,10 @@ import requests
 from bs4 import BeautifulSoup
 
 
+class SourceFetchError(RuntimeError):
+    """A NuOpDeRadio page could not be fetched or parsed safely."""
+
+
 def parse_track_lines(html_text: str, station_id: str) -> List[Dict[str, str]]:
     """Extract time, artist and title entries from a NuOpDeRadio page."""
     try:
@@ -27,7 +31,7 @@ def parse_track_lines(html_text: str, station_id: str) -> List[Dict[str, str]]:
             artist = lines[index + 1].strip()
             separator = lines[index + 2]
             title = lines[index + 3].strip()
-            if separator in ("–", "-") and artist and title and "nieuws" not in title.lower():
+            if separator in ("–", "—", "-") and artist and title and "nieuws" not in title.lower():
                 tracks.append({"time": play_time, "artist": artist, "title": title})
                 index += 4
             else:
@@ -35,8 +39,7 @@ def parse_track_lines(html_text: str, station_id: str) -> List[Dict[str, str]]:
         tracks.reverse()  # The calling code adds an exact timestamp and re-sorts newest first.
         return tracks
     except Exception as exc:
-        print(f"Source parse failed for {station_id}: {exc}")
-        return []
+        raise SourceFetchError(f"Source parse failed for {station_id}: {exc}") from exc
 
 
 def _headers() -> Dict[str, str]:
@@ -52,7 +55,7 @@ def _headers() -> Dict[str, str]:
 def fetch_recent(
     station_slug: str, station_id: str, timeout: int = 10
 ) -> List[Dict[str, str]]:
-    """Fetch the approximately last hour of plays for one station."""
+    """Fetch recent plays, failing closed when the result is not trustworthy."""
     try:
         response = requests.get(
             f"https://nuopderadio.be/{station_slug}/",
@@ -60,10 +63,14 @@ def fetch_recent(
             timeout=timeout,
         )
         response.raise_for_status()
-        return parse_track_lines(response.text, station_id)
+        tracks = parse_track_lines(response.text, station_id)
+        if not tracks:
+            raise SourceFetchError(f"Current source returned no tracks for {station_id}")
+        return tracks
+    except SourceFetchError:
+        raise
     except (requests.RequestException, ValueError) as exc:
-        print(f"Current source unavailable for {station_id}: {exc}")
-        return []
+        raise SourceFetchError(f"Current source unavailable for {station_id}: {exc}") from exc
 
 
 def fetch_archive(
@@ -72,7 +79,7 @@ def fetch_archive(
     station_id: str,
     timeout: int = 10,
 ) -> List[Dict[str, str]]:
-    """Fetch archived plays around a particular local date and time."""
+    """Fetch archived plays, failing closed so checkpoints are not advanced."""
     minute_bucket = (query_dt.minute // 10) * 10
     params = {
         "day": query_dt.day,
@@ -89,10 +96,17 @@ def fetch_archive(
             timeout=timeout,
         )
         response.raise_for_status()
-        return parse_track_lines(response.text, station_id)
+        tracks = parse_track_lines(response.text, station_id)
+        if not tracks:
+            raise SourceFetchError(
+                f"Archive returned no tracks for {station_id} at "
+                f"{query_dt.strftime('%Y-%m-%d %H:%M')}"
+            )
+        return tracks
+    except SourceFetchError:
+        raise
     except (requests.RequestException, ValueError) as exc:
-        print(
+        raise SourceFetchError(
             f"Archive source unavailable for {station_id} at "
             f"{query_dt.strftime('%Y-%m-%d %H:%M')}: {exc}"
-        )
-        return []
+        ) from exc
