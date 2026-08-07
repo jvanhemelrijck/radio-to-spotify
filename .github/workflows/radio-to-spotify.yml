@@ -1,12 +1,24 @@
-name: Radio to Spotify Sync (Multi-Station)
+name: Radio Inbox sync
 
 on:
-  schedule:
-    - cron: "2,17,32,47 * * * *"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry-run changes nothing; apply updates Radio Inbox"
+        required: true
+        default: dry-run
+        type: choice
+        options:
+          - dry-run
+          - apply
+
+  # Intentionally disabled during migration. Uncomment only after the manual
+  # dry-run and apply tests have both succeeded on main.
+  # schedule:
+  #   - cron: "17 */2 * * *"
 
 concurrency:
-  group: radio-to-spotify-sync
+  group: radio-inbox-sync
   cancel-in-progress: false
 
 permissions:
@@ -15,7 +27,7 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 15
 
     steps:
       - name: Check out repository
@@ -31,51 +43,47 @@ jobs:
         run: python -m pip install --requirement requirements.txt
 
       - name: Run unit tests
+        run: python -m unittest discover --start-directory tests --verbose
+
+      - name: Select safe mode
+        id: mode
         shell: bash
         run: |
-          if [[ -d tests ]]; then
-            python -m unittest discover --start-directory tests --verbose
+          if [[ "${{ github.event_name }}" == "schedule" || "${{ inputs.mode }}" == "apply" ]]; then
+            echo "argument=--apply" >> "$GITHUB_OUTPUT"
+            echo "persist=true" >> "$GITHUB_OUTPUT"
           else
-            echo "No tests directory found; skipping repository tests"
+            echo "argument=--dry-run" >> "$GITHUB_OUTPUT"
+            echo "persist=false" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Run radio sync
+      - name: Synchronise Radio Inbox
         env:
           PYTHONUNBUFFERED: "1"
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
           SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
-          SPOTIFY_PLAYLIST_ID_STUBRU: ${{ secrets.SPOTIFY_PLAYLIST_ID_STUBRU }}
-          SPOTIFY_PLAYLIST_ID_RADIO1: ${{ secrets.SPOTIFY_PLAYLIST_ID_RADIO1 }}
-          SPOTIFY_PLAYLIST_ID_RADIO2: ${{ secrets.SPOTIFY_PLAYLIST_ID_RADIO2 }}
-          SPOTIFY_PLAYLIST_ID_MNM: ${{ secrets.SPOTIFY_PLAYLIST_ID_MNM }}
-          SPOTIFY_PLAYLIST_ID_TOPRADIO: ${{ secrets.SPOTIFY_PLAYLIST_ID_TOPRADIO }}
-          SPOTIFY_PLAYLIST_ID_TOPRADIO_TOP2: ${{ secrets.SPOTIFY_PLAYLIST_ID_TOPRADIO_TOP2 }}
-          SPOTIFY_PLAYLIST_ID_TOPRADIO_IBIZA: ${{ secrets.SPOTIFY_PLAYLIST_ID_TOPRADIO_IBIZA }}
-          SPOTIFY_PLAYLIST_ID_TOPRADIO_RETROARENA: ${{ secrets.SPOTIFY_PLAYLIST_ID_TOPRADIO_RETROARENA }}
-          SPOTIFY_PLAYLIST_ID_TOPRADIO_BAM: ${{ secrets.SPOTIFY_PLAYLIST_ID_TOPRADIO_BAM }}
-          SPOTIFY_PLAYLIST_ID_TOPRADIO_TECHNO: ${{ secrets.SPOTIFY_PLAYLIST_ID_TOPRADIO_TECHNO }}
-        run: python radio_to_spotify.py
+          SPOTIFY_PLAYLIST_ID_RADIO_INBOX: ${{ secrets.SPOTIFY_PLAYLIST_ID_RADIO_INBOX }}
+        run: >-
+          python radio_to_spotify.py
+          ${{ steps.mode.outputs.argument }}
+          --state state_radio_inbox.json
+          --cache spotify_cache.json
+          --summary run_summary.json
 
-      - name: Save safe state and Spotify cache
-        if: always()
+      - name: Save persistent state and cache
+        if: steps.mode.outputs.persist == 'true' && success()
         shell: bash
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          for file in spotify_cache.json state_*.json; do
-            if [[ -f "${file}" ]]; then
-              git add -- "${file}"
-            fi
-          done
+          git add -- state_radio_inbox.json spotify_cache.json
           if git diff --cached --quiet; then
-            echo "No state changes to save"
+            echo "No persistent changes to save"
             exit 0
           fi
-
-          git commit -m "Update radio sync state"
+          git commit -m "Update Radio Inbox state"
           pushed=false
           for attempt in 1 2 3; do
             if git push; then
@@ -87,11 +95,11 @@ jobs:
           done
           test "${pushed}" = true
 
-      - name: Upload diagnostic summary
+      - name: Upload run summary
         if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: radio-sync-summary-${{ github.run_id }}
+          name: radio-inbox-summary-${{ github.run_id }}
           path: run_summary.json
           if-no-files-found: warn
-          retention-days: 7
+          retention-days: 14
