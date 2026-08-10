@@ -1,7 +1,8 @@
 """Scrape recent and archived playlists for supported VRT radio stations."""
 
 import re
-from datetime import datetime
+import time
+from datetime import datetime, timedelta
 from typing import Dict, List
 
 import requests
@@ -79,34 +80,36 @@ def fetch_archive(
     station_id: str,
     timeout: int = 10,
 ) -> List[Dict[str, str]]:
-    """Fetch archived plays, failing closed so checkpoints are not advanced."""
-    minute_bucket = (query_dt.minute // 10) * 10
-    params = {
-        "day": query_dt.day,
-        "month": query_dt.month,
-        "year": query_dt.year,
-        "hour": query_dt.hour,
-        "minute": minute_bucket,
-    }
-    try:
-        response = requests.get(
-            f"https://nuopderadio.be/{station_slug}/archive",
-            headers=_headers(),
-            params=params,
-            timeout=timeout,
-        )
-        response.raise_for_status()
-        tracks = parse_track_lines(response.text, station_id)
-        if not tracks:
-            raise SourceFetchError(
-                f"Archive returned no tracks for {station_id} at "
-                f"{query_dt.strftime('%Y-%m-%d %H:%M')}"
+    """Fetch archived plays with short retries around the requested time."""
+    errors: List[str] = []
+    candidates = [query_dt, query_dt + timedelta(minutes=10), query_dt - timedelta(minutes=10)]
+    for index, candidate in enumerate(candidates):
+        minute_bucket = (candidate.minute // 10) * 10
+        params = {
+            "day": candidate.day,
+            "month": candidate.month,
+            "year": candidate.year,
+            "hour": candidate.hour,
+            "minute": minute_bucket,
+        }
+        try:
+            response = requests.get(
+                f"https://nuopderadio.be/{station_slug}/archive",
+                headers=_headers(),
+                params=params,
+                timeout=timeout,
             )
-        return tracks
-    except SourceFetchError:
-        raise
-    except (requests.RequestException, ValueError) as exc:
-        raise SourceFetchError(
-            f"Archive source unavailable for {station_id} at "
-            f"{query_dt.strftime('%Y-%m-%d %H:%M')}: {exc}"
-        ) from exc
+            response.raise_for_status()
+            tracks = parse_track_lines(response.text, station_id)
+            if tracks:
+                return tracks
+            errors.append(f"no tracks at {candidate.strftime('%Y-%m-%d %H:%M')}")
+        except (requests.RequestException, ValueError) as exc:
+            errors.append(f"{candidate.strftime('%Y-%m-%d %H:%M')}: {exc}")
+        if index < len(candidates) - 1:
+            time.sleep(1)
+
+    raise SourceFetchError(
+        f"Archive returned no trustworthy tracks for {station_id}; "
+        + "; ".join(errors)
+    )
