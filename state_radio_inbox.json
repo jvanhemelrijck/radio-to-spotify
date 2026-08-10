@@ -1,6 +1,30 @@
 {
   "pending": [
     {
+      "artist": "The Crusaders Feat. Randy Crawford",
+      "played_at": "2026-08-10T13:06:00+02:00",
+      "source": "radio1",
+      "title": "Street Life"
+    },
+    {
+      "artist": "Artiesten Met Een Hart",
+      "played_at": "2026-08-10T12:40:00+02:00",
+      "source": "radio1",
+      "title": "Ik Geef Om Jou"
+    },
+    {
+      "artist": "Declan Mckenna",
+      "played_at": "2026-08-10T12:28:00+02:00",
+      "source": "stubru",
+      "title": "Brazil (live)"
+    },
+    {
+      "artist": "The Source & Candi Staton",
+      "played_at": "2026-08-10T12:08:00+02:00",
+      "source": "stubru",
+      "title": "You Got The Love"
+    },
+    {
       "artist": "Amy Winehouse",
       "played_at": "2026-08-10T11:24:00+02:00",
       "source": "stubru",
@@ -278,16 +302,44 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAAAErvZgdqI2c2a/tQW20xoXaadMnhB",
+  "snapshot_id": "AAAAE197sseVEwYFaoaehRbPjq1ngIF0",
   "sources": {
     "radio1": {
-      "last_success_at": "2026-08-10T11:49:38.078964+02:00"
+      "archive_gaps": [],
+      "consecutive_failures": 0,
+      "last_success_at": "2026-08-10T13:27:59.010520+02:00"
     },
     "stubru": {
-      "last_success_at": "2026-08-10T11:49:38.078964+02:00"
+      "archive_gaps": [],
+      "consecutive_failures": 0,
+      "last_success_at": "2026-08-10T13:27:59.010520+02:00"
     }
   },
   "uris": [
+    "spotify:track:7DiNSKlP2d7OiiMNlSeBtb",
+    "spotify:track:5pyoxDZ1PX0KxBxiRVxA4U",
+    "spotify:track:6XWjuK5fcyF1Wrb1uE2geG",
+    "spotify:track:2oSpQ7QtIKTNFfA08Cy0ku",
+    "spotify:track:1jJci4qxiYcOHhQR247rEU",
+    "spotify:track:6y4sVRatVOlBRref1xUqTO",
+    "spotify:track:2ojL9cOWfePbVRM4YZYD4B",
+    "spotify:track:0wYHz9rLGFjEyFrD7mpsr3",
+    "spotify:track:30A5B0l4yBknR1UPYZIEU0",
+    "spotify:track:7eIDpnS0pjkhMhEHYzgoT6",
+    "spotify:track:6MG8MR4bieKVuhmrptOtQI",
+    "spotify:track:7MXlTgQeo3IVlMpLnZuhxc",
+    "spotify:track:5YScXJKtefsgdskIy60N7A",
+    "spotify:track:4CeeEOM32jQcH3eN9Q2dGj",
+    "spotify:track:30k0WUGuf3QCotkXbxnrOx",
+    "spotify:track:1B10XgaxSXRLAFq967oMpF",
+    "spotify:track:07n8herweO0s6AmVvWGg38",
+    "spotify:track:4ZmY0D3YJgup0yZb2iReC3",
+    "spotify:track:7IuR13GY471Tbz4lp9DKOZ",
+    "spotify:track:71zVyAO3nkykYTFBfiw1DM",
+    "spotify:track:7fWWbkok99Tvh8aly2Buox",
+    "spotify:track:3pPwJYj1t8pFDC4gYDyokP",
+    "spotify:track:66tkDkPsznE5zIHNt4QkXB",
+    "spotify:track:4LGF2tDg3878bs0mQPByZ4",
     "spotify:track:6YF0dSX2rOeJ8AiqZYRtJd",
     "spotify:track:6V486jCRSNHh0tBAMSLwI0",
     "spotify:track:7rBpjxstrSsuOLqnuOC028",
