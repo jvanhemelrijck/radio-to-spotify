@@ -1,6 +1,42 @@
 {
   "pending": [
     {
+      "artist": "Dj Fresh Feat Rita Ora",
+      "played_at": "2026-08-10T09:41:00+02:00",
+      "source": "stubru",
+      "title": "Hot Right Now"
+    },
+    {
+      "artist": "This Is Lorelei",
+      "played_at": "2026-08-10T09:30:00+02:00",
+      "source": "radio1",
+      "title": "Billy Come Back"
+    },
+    {
+      "artist": "Eurythmics",
+      "played_at": "2026-08-10T08:56:00+02:00",
+      "source": "stubru",
+      "title": "Sweet Dreams"
+    },
+    {
+      "artist": "Mike Oldfield Ft. Maggie Reilly",
+      "played_at": "2026-08-10T08:06:00+02:00",
+      "source": "radio1",
+      "title": "Moonlight Shadow"
+    },
+    {
+      "artist": "Netsky Feat Jenna G",
+      "played_at": "2026-08-10T08:03:00+02:00",
+      "source": "stubru",
+      "title": "Moving With You"
+    },
+    {
+      "artist": "Raffaella Carra",
+      "played_at": "2026-08-10T07:56:00+02:00",
+      "source": "stubru",
+      "title": "Pedro (jaxomy & Agatoni Romero Remix)"
+    },
+    {
       "artist": "Soft Cell",
       "played_at": "2026-08-10T05:54:00+02:00",
       "source": "radio1",
@@ -236,16 +272,56 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAAAEMggBEbiju/tZgTJ5SNQj97xX/m/",
+  "snapshot_id": "AAAAEalKhbmY0gsVJnWknVKvNGXydjYQ",
   "sources": {
     "radio1": {
-      "last_success_at": "2026-08-10T07:45:41.653857+02:00"
+      "last_success_at": "2026-08-10T10:05:57.507668+02:00"
     },
     "stubru": {
-      "last_success_at": "2026-08-10T07:45:41.653857+02:00"
+      "last_success_at": "2026-08-10T10:05:57.507668+02:00"
     }
   },
   "uris": [
+    "spotify:track:0dZP31liofOrl8VTrfbsqv",
+    "spotify:track:5FeSIdgogi42tRgnnpVJED",
+    "spotify:track:7izCjMDfZ3cV5WP02UwkcN",
+    "spotify:track:5uFYYOyT3EclOVhiFzPJSz",
+    "spotify:track:1SRORNqAMHK0mRzSwK5RAT",
+    "spotify:track:4N0TP4Rmj6QQezWV88ARNJ",
+    "spotify:track:3zQvG2eI6Ct1OFIodP35cc",
+    "spotify:track:1jwKdqb7OindD204ocIryP",
+    "spotify:track:373HS9bxPej6AuHBFM5fbX",
+    "spotify:track:5YsyqcewwE0c1ukzHVciS3",
+    "spotify:track:734dz1YaFITwawPpM25fSt",
+    "spotify:track:3RSDGqD1MwPqG0Iayfr7gl",
+    "spotify:track:5vphjLLQoSjcZEmGJ1n6qH",
+    "spotify:track:11rsK9GDZ9UdWsxtDqnMmN",
+    "spotify:track:2YuUy4hBCVm4L5IRHu0iVl",
+    "spotify:track:6Qyc6fS4DsZjB2mRW9DsQs",
+    "spotify:track:38GBNKZUhfBkk3oNlWzRYd",
+    "spotify:track:33SNO8AaciGbNaQFkxvPrW",
+    "spotify:track:43btz2xjMKpcmjkuRsvxyg",
+    "spotify:track:642RyF22YroWoi1rpSd2wg",
+    "spotify:track:2HYFX63wP3otVIvopRS99Z",
+    "spotify:track:7whWyCFOIKTCDmwx3wtLGo",
+    "spotify:track:3rtCZDdLpyeEp556iUzIli",
+    "spotify:track:7tJQ4Ekp2vN3NlI3vJJW3v",
+    "spotify:track:6PwjJ58I4t7Mae9xfZ9l9v",
+    "spotify:track:6s6jmTumtDJGOB725jMJ8z",
+    "spotify:track:2c5K25BaMvcGEVovHGMScS",
+    "spotify:track:4w3tQBXhn5345eUXDGBWZG",
+    "spotify:track:2YWjW3wwQIBLNhxWKBQd16",
+    "spotify:track:4oVO4fGNRRvEn0CRuFO4qv",
+    "spotify:track:518z7AJPjm0oCI8vEN6S5j",
+    "spotify:track:7x8dCjCr0x6x2lXKujYD34",
+    "spotify:track:0uHrMbMv3c78398pIANDqR",
+    "spotify:track:1nduf8eirAAiVLXoC1C7cz",
+    "spotify:track:7FwBtcecmlpc1sLySPXeGE",
+    "spotify:track:1bjeWoagtHmUKputLVyDxQ",
+    "spotify:track:1rHAF33MozJYHIthGtgjRL",
+    "spotify:track:2DrGEaqoruCSn0FffWCf5O",
+    "spotify:track:55lijDD6OAjLFFUHU9tcDm",
+    "spotify:track:1ofhfV90EnYhEr7Un2fWiv",
     "spotify:track:7o7E1nrHWncYY7PY94gCiX",
     "spotify:track:5Hijdt7rmbj9fUJdXEs6Nz",
     "spotify:track:3GfOAdcoc3X5GPiiXmpBjK",
