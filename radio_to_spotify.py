@@ -42,6 +42,9 @@ SPOTIFY_BATCH_SIZE = 100
 REQUEST_TIMEOUT_SECONDS = 20
 MAX_SHORT_RETRY_SECONDS = 30
 NEGATIVE_CACHE_HOURS = 24
+MAX_ARCHIVE_GAP_AGE_HOURS = 48
+MAX_ARCHIVE_GAP_ATTEMPTS = 12
+MAX_ARCHIVE_GAP_RETRIES_PER_RUN = 8
 STATE_VERSION = 1
 CACHE_VERSION = 1
 
@@ -134,7 +137,14 @@ def new_state() -> Dict[str, Any]:
         "snapshot_id": None,
         "uris": [],
         "pending": [],
-        "sources": {source_id: {"last_success_at": None} for source_id in SOURCES},
+        "sources": {
+            source_id: {
+                "last_success_at": None,
+                "archive_gaps": [],
+                "consecutive_failures": 0,
+            }
+            for source_id in SOURCES
+        },
     }
 
 
@@ -148,7 +158,12 @@ def load_state(path: Path) -> Dict[str, Any]:
         state["pending"] = []
     sources = state.setdefault("sources", {})
     for source_id in SOURCES:
-        sources.setdefault(source_id, {"last_success_at": None})
+        source = sources.setdefault(source_id, {})
+        source.setdefault("last_success_at", None)
+        if not isinstance(source.get("archive_gaps"), list):
+            source["archive_gaps"] = []
+        if not isinstance(source.get("consecutive_failures"), int):
+            source["consecutive_failures"] = 0
     return state
 
 
@@ -247,7 +262,8 @@ def gather_source(
     config: Dict[str, Any],
     last_success: Optional[datetime],
     current_time: datetime,
-) -> Tuple[List[Dict[str, Any]], Dict[str, Any]]:
+    pending_gaps: Optional[List[Dict[str, Any]]] = None,
+) -> Tuple[List[Dict[str, Any]], Dict[str, Any], List[Dict[str, Any]]]:
     from scrapers.nuopderadio import SourceFetchError, fetch_archive, fetch_recent
 
     slug = config["slug"]
@@ -261,40 +277,110 @@ def gather_source(
         "requested_to": current_time.isoformat(),
         "current_tracks": len(current_raw),
         "archive_queries": 0,
+        "archive_retry_queries": 0,
         "archive_tracks": 0,
+        "archive_failures": [],
+        "archive_gaps_expired": [],
+        "lookback_truncated": False,
     }
-
-    if last_success is None:
-        coverage.update(observation_range(tracks))
-        return tracks, coverage
-    gap = current_time - last_success
     safe_gap = timedelta(minutes=int(config["safe_gap_minutes"]))
-    if gap <= safe_gap:
-        coverage.update(observation_range(tracks))
-        return tracks, coverage
-
-    max_lookback = timedelta(hours=int(config["max_lookback_hours"]))
-    lookback = min(max(gap, timedelta()), max_lookback)
-    if gap > max_lookback:
-        print(f"[{source_id}] Archive backfill capped at {max_lookback}; gap was {gap}")
     step = timedelta(minutes=int(config["archive_step_minutes"]))
-    query_time = current_time - lookback
-    while query_time <= current_time - safe_gap:
+    max_lookback = timedelta(hours=int(config["max_lookback_hours"]))
+    max_gap_age = timedelta(hours=MAX_ARCHIVE_GAP_AGE_HOURS)
+
+    # Keyed timestamps prevent the normal backfill and the persistent retry
+    # queue from requesting the same archive slice twice in one run.
+    query_queue: Dict[str, Dict[str, Any]] = {}
+    retry_candidates: List[Dict[str, Any]] = []
+    for raw_gap in pending_gaps or []:
+        if not isinstance(raw_gap, dict):
+            continue
+        query_at = parse_iso(raw_gap.get("query_at"))
+        attempts = int(raw_gap.get("attempts", 0) or 0)
+        if query_at is None:
+            continue
+        if current_time - query_at > max_gap_age or attempts >= MAX_ARCHIVE_GAP_ATTEMPTS:
+            coverage["archive_gaps_expired"].append(raw_gap)
+            continue
+        retry_candidates.append({**raw_gap, "query_at": query_at.isoformat()})
+
+    retry_candidates.sort(
+        key=lambda item: parse_iso(item.get("query_at")) or current_time
+    )
+    deferred_gaps = retry_candidates[MAX_ARCHIVE_GAP_RETRIES_PER_RUN:]
+    for raw_gap in retry_candidates[:MAX_ARCHIVE_GAP_RETRIES_PER_RUN]:
+        query_queue[raw_gap["query_at"]] = raw_gap
+
+    if last_success is not None:
+        gap = current_time - last_success
+        if gap > safe_gap:
+            lookback = min(max(gap, timedelta()), max_lookback)
+            if gap > max_lookback:
+                coverage["lookback_truncated"] = True
+                print(
+                    f"::warning title={config['name']} lookback capped::"
+                    f"Archive backfill capped at {max_lookback}; gap was {gap}"
+                )
+            query_time = current_time - lookback
+            while query_time <= current_time - safe_gap:
+                query_queue.setdefault(
+                    query_time.isoformat(),
+                    {"query_at": query_time.isoformat(), "attempts": 0},
+                )
+                query_time += step
+
+    next_gaps: List[Dict[str, Any]] = list(deferred_gaps)
+    for gap_record in sorted(
+        query_queue.values(), key=lambda item: parse_iso(item.get("query_at")) or current_time
+    ):
+        query_time = parse_iso(gap_record.get("query_at"))
+        if query_time is None:
+            continue
+        is_retry = int(gap_record.get("attempts", 0) or 0) > 0
         try:
             archive_raw = fetch_archive(slug, query_time, source_id, REQUEST_TIMEOUT_SECONDS)
         except SourceFetchError as exc:
-            raise SourceError(
-                f"{config['name']} archive backfill failed; checkpoint was not advanced: {exc}"
-            ) from exc
+            attempts = int(gap_record.get("attempts", 0) or 0) + 1
+            failed_gap = {
+                "query_at": query_time.isoformat(),
+                "attempts": attempts,
+                "first_failed_at": gap_record.get("first_failed_at")
+                or current_time.isoformat(),
+                "last_attempt_at": current_time.isoformat(),
+                "last_error": str(exc),
+            }
+            coverage["archive_failures"].append(failed_gap)
+            if attempts < MAX_ARCHIVE_GAP_ATTEMPTS and current_time - query_time <= max_gap_age:
+                next_gaps.append(failed_gap)
+                print(
+                    f"::warning title={config['name']} archive gap queued::"
+                    f"{exc}; retry {attempts}/{MAX_ARCHIVE_GAP_ATTEMPTS} will run later"
+                )
+            else:
+                coverage["archive_gaps_expired"].append(failed_gap)
+                print(
+                    f"::warning title={config['name']} archive gap expired::"
+                    f"{exc}; retry limit or {MAX_ARCHIVE_GAP_AGE_HOURS}h age reached"
+                )
+            continue
         coverage["archive_queries"] += 1
+        if is_retry:
+            coverage["archive_retry_queries"] += 1
         coverage["archive_tracks"] += len(archive_raw)
         tracks.extend(
             add_timestamp(item, query_time, source_id, archive_context=True)
             for item in archive_raw
         )
-        query_time += step
+
+    coverage["archive_gaps_pending"] = len(next_gaps)
+    coverage["archive_gaps_deferred"] = len(deferred_gaps)
+    coverage["degraded"] = bool(
+        next_gaps
+        or coverage["archive_gaps_expired"]
+        or coverage["lookback_truncated"]
+    )
     coverage.update(observation_range(tracks))
-    return tracks, coverage
+    return tracks, coverage, next_gaps
 
 
 def observation_range(items: Iterable[Dict[str, Any]]) -> Dict[str, Optional[str]]:
@@ -597,16 +683,65 @@ def main() -> int:
         raw_observations: List[Dict[str, Any]] = []
         source_counts: Dict[str, int] = {}
         source_coverage: Dict[str, Dict[str, Any]] = {}
+        source_errors: Dict[str, str] = {}
+        source_state_updates: Dict[str, Dict[str, Any]] = {}
+        successful_sources = 0
         for source_id, config in SOURCES.items():
+            previous_source_state = state.get("sources", {}).get(source_id, {})
+            if not isinstance(previous_source_state, dict):
+                previous_source_state = {}
             last_success = parse_iso(
-                state.get("sources", {}).get(source_id, {}).get("last_success_at")
+                previous_source_state.get("last_success_at")
             )
-            observations, coverage = gather_source(
-                source_id, config, last_success, started_at
-            )
+            try:
+                observations, coverage, archive_gaps = gather_source(
+                    source_id,
+                    config,
+                    last_success,
+                    started_at,
+                    previous_source_state.get("archive_gaps", []),
+                )
+            except SourceError as exc:
+                failures = int(previous_source_state.get("consecutive_failures", 0) or 0) + 1
+                source_errors[source_id] = str(exc)
+                source_counts[source_id] = 0
+                source_coverage[source_id] = {
+                    "status": "failed",
+                    "error": str(exc),
+                    "consecutive_failures": failures,
+                }
+                source_state_updates[source_id] = {
+                    **previous_source_state,
+                    "consecutive_failures": failures,
+                }
+                print(
+                    f"::warning title={config['name']} current source failed::"
+                    f"{exc}; other radio sources will continue"
+                )
+                continue
+            successful_sources += 1
             source_counts[source_id] = len(observations)
             source_coverage[source_id] = coverage
+            source_state_updates[source_id] = {
+                "last_success_at": started_at.isoformat(),
+                "archive_gaps": archive_gaps,
+                "consecutive_failures": 0,
+            }
             raw_observations.extend(observations)
+        if successful_sources == 0:
+            detail = "; ".join(
+                f"{source_id}: {message}" for source_id, message in source_errors.items()
+            )
+            raise SourceError(f"All current radio sources failed: {detail}")
+
+        degraded_sources = sorted(
+            set(source_errors)
+            | {
+                source_id
+                for source_id, coverage in source_coverage.items()
+                if coverage.get("degraded")
+            }
+        )
         pending_before = newest_unique_observations(state.get("pending", []))
         observations = newest_unique_observations(raw_observations + pending_before)
 
@@ -642,13 +777,18 @@ def main() -> int:
         additions = additions[:MAX_PLAYLIST_ITEMS]
         addition_uris = [item["uri"] for item in additions]
         removals = fifo_removals(existing_uris, addition_uris)
+        run_status = "dry_run" if dry_run else "applied"
+        if degraded_sources:
+            run_status += "_with_warnings"
         report = {
             "started_at": started_at.isoformat(),
-            "status": "dry_run" if dry_run else "applied",
+            "status": run_status,
             "playlist_id": playlist_id,
             "playlist_name": playlist_name,
             "source_counts": source_counts,
             "source_coverage": source_coverage,
+            "source_errors": source_errors,
+            "degraded_sources": degraded_sources,
             "unique_observations": len(observations),
             "pending_before": len(pending_before),
             "pending_after": pending_after,
@@ -682,10 +822,7 @@ def main() -> int:
                 "snapshot_id": final_snapshot,
                 "uris": final_uris,
                 "pending": pending_after,
-                "sources": {
-                    source_id: {"last_success_at": started_at.isoformat()}
-                    for source_id in SOURCES
-                },
+                "sources": source_state_updates,
             }
         )
         write_json_atomic(state_path, state)
@@ -695,6 +832,11 @@ def main() -> int:
             f"APPLIED: {len(additions)} additions, {len(removals)} FIFO removals; "
             f"playlist now contains {len(final_uris)} items"
         )
+        if degraded_sources:
+            print(
+                f"::warning title=Radio Inbox completed with warnings::"
+                f"Degraded sources: {', '.join(degraded_sources)}; queued gaps will retry"
+            )
         return 0
 
     except SpotifyRateLimit as exc:
