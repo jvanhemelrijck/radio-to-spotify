@@ -2,12 +2,11 @@ import unittest
 from datetime import datetime
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 from zoneinfo import ZoneInfo
 
 from radio_to_spotify import (
     MAX_PLAYLIST_ITEMS,
-    SourceError,
     canonical_text,
     fifo_removals,
     gather_source,
@@ -15,7 +14,7 @@ from radio_to_spotify import (
     load_state,
     newest_unique_observations,
 )
-from scrapers.nuopderadio import SourceFetchError
+from scrapers.nuopderadio import SourceFetchError, fetch_archive
 
 
 BRUSSELS = ZoneInfo("Europe/Brussels")
@@ -71,11 +70,14 @@ class RadioInboxTests(unittest.TestCase):
                 '{"version": 1, "uris": [], "sources": {}}',
                 encoding="utf-8",
             )
-            self.assertEqual(load_state(path)["pending"], [])
+            state = load_state(path)
+            self.assertEqual(state["pending"], [])
+            self.assertEqual(state["sources"]["stubru"]["archive_gaps"], [])
+            self.assertEqual(state["sources"]["stubru"]["consecutive_failures"], 0)
 
     @patch("scrapers.nuopderadio.fetch_archive")
     @patch("scrapers.nuopderadio.fetch_recent")
-    def test_archive_failure_stops_checkpoint_progress(self, recent, archive):
+    def test_archive_failure_is_queued_without_losing_current_tracks(self, recent, archive):
         recent.return_value = [
             {"time": "12:00", "artist": "Artist", "title": "Current Song"}
         ]
@@ -90,8 +92,12 @@ class RadioInboxTests(unittest.TestCase):
             "max_lookback_hours": 24,
         }
 
-        with self.assertRaises(SourceError):
-            gather_source("stubru", config, previous, current)
+        tracks, coverage, gaps = gather_source("stubru", config, previous, current)
+
+        self.assertEqual(len(tracks), 1)
+        self.assertEqual(len(gaps), 3)
+        self.assertEqual(coverage["archive_gaps_pending"], 3)
+        self.assertTrue(coverage["degraded"])
 
     @patch("scrapers.nuopderadio.fetch_archive")
     @patch("scrapers.nuopderadio.fetch_recent")
@@ -112,12 +118,99 @@ class RadioInboxTests(unittest.TestCase):
             "max_lookback_hours": 24,
         }
 
-        tracks, coverage = gather_source("stubru", config, previous, current)
+        tracks, coverage, gaps = gather_source("stubru", config, previous, current)
 
         self.assertGreaterEqual(len(tracks), 2)
         self.assertEqual(coverage["archive_queries"], 3)
         self.assertEqual(coverage["archive_tracks"], 3)
         self.assertEqual(coverage["requested_from"], previous.isoformat())
+        self.assertEqual(gaps, [])
+
+    @patch("scrapers.nuopderadio.fetch_archive")
+    @patch("scrapers.nuopderadio.fetch_recent")
+    def test_pending_archive_gap_is_retried_after_checkpoint_advances(self, recent, archive):
+        recent.return_value = [
+            {"time": "12:00", "artist": "Artist", "title": "Current Song"}
+        ]
+        archive.return_value = [
+            {"time": "09:02", "artist": "Older", "title": "Recovered Song"}
+        ]
+        current = datetime(2026, 8, 7, 12, 5, tzinfo=BRUSSELS)
+        previous = datetime(2026, 8, 7, 12, 0, tzinfo=BRUSSELS)
+        pending = [
+            {
+                "query_at": "2026-08-07T09:00:00+02:00",
+                "attempts": 2,
+                "first_failed_at": "2026-08-07T09:05:00+02:00",
+            }
+        ]
+        config = {
+            "name": "Studio Brussel",
+            "slug": "stubru",
+            "safe_gap_minutes": 10,
+            "archive_step_minutes": 40,
+            "max_lookback_hours": 24,
+        }
+
+        tracks, coverage, gaps = gather_source(
+            "stubru", config, previous, current, pending
+        )
+
+        self.assertEqual(len(tracks), 2)
+        self.assertEqual(coverage["archive_retry_queries"], 1)
+        self.assertEqual(gaps, [])
+
+    @patch("scrapers.nuopderadio.fetch_archive")
+    @patch("scrapers.nuopderadio.fetch_recent")
+    def test_archive_gap_retries_are_bounded_per_run(self, recent, archive):
+        recent.return_value = [
+            {"time": "12:00", "artist": "Artist", "title": "Current Song"}
+        ]
+        archive.return_value = [
+            {"time": "09:02", "artist": "Older", "title": "Recovered Song"}
+        ]
+        current = datetime(2026, 8, 7, 12, 5, tzinfo=BRUSSELS)
+        pending = [
+            {
+                "query_at": datetime(2026, 8, 7, hour, 0, tzinfo=BRUSSELS).isoformat(),
+                "attempts": 1,
+            }
+            for hour in range(1, 11)
+        ]
+        config = {
+            "name": "Studio Brussel",
+            "slug": "stubru",
+            "safe_gap_minutes": 10,
+            "archive_step_minutes": 40,
+            "max_lookback_hours": 24,
+        }
+
+        _, coverage, gaps = gather_source(
+            "stubru", config, current, current, pending
+        )
+
+        self.assertEqual(archive.call_count, 8)
+        self.assertEqual(coverage["archive_gaps_deferred"], 2)
+        self.assertEqual(len(gaps), 2)
+
+    @patch("scrapers.nuopderadio.time.sleep")
+    @patch("scrapers.nuopderadio.requests.get")
+    def test_archive_fetch_tries_nearby_times_before_failing(self, get, sleep):
+        empty = Mock(text="<html><body>No playlist data</body></html>")
+        empty.raise_for_status.return_value = None
+        valid = Mock(text="<div>10:00\nArtist\n-\nSong</div>")
+        valid.raise_for_status.return_value = None
+        get.side_effect = [empty, empty, valid]
+
+        tracks = fetch_archive(
+            "stubru",
+            datetime(2026, 8, 7, 10, 0, tzinfo=BRUSSELS),
+            "stubru",
+        )
+
+        self.assertEqual(tracks[0]["title"], "Song")
+        self.assertEqual(get.call_count, 3)
+        self.assertEqual(sleep.call_count, 2)
 
 
 if __name__ == "__main__":
