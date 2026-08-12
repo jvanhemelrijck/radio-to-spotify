@@ -1,6 +1,48 @@
 {
   "pending": [
     {
+      "artist": "Bruce Springsteen",
+      "played_at": "2026-08-12T22:30:00+02:00",
+      "source": "stubru",
+      "title": "I'm On Fire (cousin Cole Remix)"
+    },
+    {
+      "artist": "Dixie Chicks",
+      "played_at": "2026-08-12T22:23:00+02:00",
+      "source": "radio1",
+      "title": "Truth Number Two"
+    },
+    {
+      "artist": "The Colorist And Emiliana Torrini",
+      "played_at": "2026-08-12T21:49:00+02:00",
+      "source": "radio1",
+      "title": "When We Dance"
+    },
+    {
+      "artist": "Blond:ish Feat. Amadou & Mariam & Francis Mercier",
+      "played_at": "2026-08-12T21:42:00+02:00",
+      "source": "stubru",
+      "title": "Sete"
+    },
+    {
+      "artist": "Anotr & Erik Bandt Feat Leven Kali",
+      "played_at": "2026-08-12T21:39:00+02:00",
+      "source": "stubru",
+      "title": "How You Feel"
+    },
+    {
+      "artist": "The Magician Feat Years & Years",
+      "played_at": "2026-08-12T21:36:00+02:00",
+      "source": "stubru",
+      "title": "Sunlight"
+    },
+    {
+      "artist": "Neeka & The Nuance",
+      "played_at": "2026-08-12T21:29:00+02:00",
+      "source": "radio1",
+      "title": "Poetry Was Rock And Roll Then"
+    },
+    {
       "artist": "Jennifur Feat. Lindy Versyck",
       "played_at": "2026-08-12T21:18:00+02:00",
       "source": "radio1",
@@ -716,20 +758,60 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAAAO/XoBkMgyFav36uqTFGucwQTJWe+",
+  "snapshot_id": "AAAAPdyYJfyGcc+ZWptIA4DoyjPPttB8",
   "sources": {
     "radio1": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-12T21:28:17.694028+02:00"
+      "last_success_at": "2026-08-12T23:04:35.827113+02:00"
     },
     "stubru": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-12T21:28:17.694028+02:00"
+      "last_success_at": "2026-08-12T23:04:35.827113+02:00"
     }
   },
   "uris": [
+    "spotify:track:3AzjcOeAmA57TIOr9zF1ZW",
+    "spotify:track:4EFiddelscAtM5atK22z61",
+    "spotify:track:28Y5vWXqMcZEvsBxB0oytU",
+    "spotify:track:4NDpn6yfD5aqafYWFEaJDz",
+    "spotify:track:62GWjyFCvpuysYTIQ7B0CG",
+    "spotify:track:6bhvNNx8aX9HPgOvr37gi7",
+    "spotify:track:6ouv16a31Ye7CouHrXL1I1",
+    "spotify:track:6StqMIYLLMrfGcry7wZi3b",
+    "spotify:track:6z9XVXX8AXxVunhocuLTMe",
+    "spotify:track:1qv57tJ4VWlwBHJtkIEhVp",
+    "spotify:track:3c06k9x6MHHdPQi3ix68yF",
+    "spotify:track:1snZ8RWu66tuwozA8NcCxz",
+    "spotify:track:4ScPGDg9NetqQMIX1a5R1I",
+    "spotify:track:5h8ve1B7Gr3k4W0WXAgLxE",
+    "spotify:track:5ueyLj6e6oVaTY0KQ6yLaA",
+    "spotify:track:0KM2y796j63t5RHhvRUxld",
+    "spotify:track:6tDDoYIxWvMLTdKpjFkc1B",
+    "spotify:track:29QAPQkjqokFyQZ18VKAdy",
+    "spotify:track:1U2PQtly0ueZGbdCRyjav4",
+    "spotify:track:01o33JL8FLp2jgNnI0VhRE",
+    "spotify:track:5LYMamLv12UPbemOaTPyeV",
+    "spotify:track:05meZdvKNj4FBxNbdMgpT6",
+    "spotify:track:37P45DPcJ6bqBjUzsYaF0C",
+    "spotify:track:6gYrx5BUExG7LcQSjC4hpH",
+    "spotify:track:1seGm3saXyST058oeZLZWF",
+    "spotify:track:0zo4T5c5VV42554ySEc5J6",
+    "spotify:track:1GCHFOTohl7ghTXcGnslzw",
+    "spotify:track:0pxvgaY2Nw7ARGzCivPgWO",
+    "spotify:track:0pAe3wp6qI0q3BrpQo6nFa",
+    "spotify:track:4Dj8VDoJPIYkryOKrJdI0e",
+    "spotify:track:60e5PcqGmlVFQ0HHgUagCJ",
+    "spotify:track:4kYFF7pCBBc0OuADH0tCn9",
+    "spotify:track:2cmtyqW7yIflk6OEQDH2G6",
+    "spotify:track:6R98E4dBymDvsXRPZlPk3e",
+    "spotify:track:5Na6S9XRvHr2j9CBTIJzsQ",
+    "spotify:track:3xR1uELl51U15GDtyE8F1e",
+    "spotify:track:3kI3PqSCxtBMeulpBwfpHv",
+    "spotify:track:2U1zkisMsxH0Qnn52LPQ5n",
+    "spotify:track:2sJHJITMt2SYuim7KvK8yG",
+    "spotify:track:5DOYik1z3Of1wAFfY3dYbC",
     "spotify:track:42kC0VBXmaIFsigHDnbNh6",
     "spotify:track:642RyF22YroWoi1rpSd2wg",
     "spotify:track:6ZdAsADC9LIICvsVRuGWbZ",
@@ -1689,47 +1771,7 @@
     "spotify:track:6i5qhmmF9UNUBRyrPSGn4m",
     "spotify:track:7qiZfU4dY1lWllzX7mPBI3",
     "spotify:track:6i8xgkKI9Hy583JkVGOyJz",
-    "spotify:track:3XM3TD08DSAzl84yasWP1x",
-    "spotify:track:53j1GUISbzNBYlcjD5mw55",
-    "spotify:track:7cucVWdmNeaPJuo7WkxaZ8",
-    "spotify:track:7tOYSMYowhxJ0uK3WMoL5n",
-    "spotify:track:4RGMka1jhff27B8zMkMWRO",
-    "spotify:track:593knnQN4REEshx8th9zgK",
-    "spotify:track:7CxPUgdHLp7nM1jGemoAEg",
-    "spotify:track:0L24qluY8dYfp6dzCzMBLA",
-    "spotify:track:0KQBWVLDrhi36mAmPw2HCY",
-    "spotify:track:1pB3Ev17XfALe8GEDvv4nq",
-    "spotify:track:5lyLBXZXjHNX0wi5zy2Wrt",
-    "spotify:track:7crOLVTdtuCxsPVnrZJxSZ",
-    "spotify:track:2xcrseImDFEf8Urommws03",
-    "spotify:track:76cy1WJvNGJTj78UqeA5zr",
-    "spotify:track:7pnY1wcWrKJvSTuS3aiS03",
-    "spotify:track:2ibNhXeLiX8fm7KQtQUIgl",
-    "spotify:track:45aoC0yE3RZGWz5QPb41M1",
-    "spotify:track:6wqTGLc9DnD1I0zj969yXM",
-    "spotify:track:7xQYVjs4wZNdCwO0EeAWMC",
-    "spotify:track:0KKTaNSCRkUn0ItX0N9ee3",
-    "spotify:track:6voIJ7OWwRabSZDC77D5Hp",
-    "spotify:track:6ek9SiEj5a65WIs2EV7qiM",
-    "spotify:track:7wuJGgpTNzbUyn26IOY6rj",
-    "spotify:track:4ofwffwvvnbSkrMSCKQDaC",
-    "spotify:track:0IsfgI4aLWTGmAh4HUSgPA",
-    "spotify:track:2P2rhs7AtvqUzerhAZDbNu",
-    "spotify:track:26zRF4iW6746z6uEsqPuHy",
-    "spotify:track:7MIN37CiVP1lVjqKNmLMWk",
-    "spotify:track:2bZfAudzSHbqXRS1o9BBu7",
-    "spotify:track:26wpcLqBHEfOL00i1rdbun",
-    "spotify:track:2GuXIMRlaxVLcU0a5jacHw",
-    "spotify:track:23vCs9GQvquT6DDbUXqqWo",
-    "spotify:track:46vXPWnj7uY8jYS3boKCno",
-    "spotify:track:0NdTUS4UiNYCNn5FgVqKQY",
-    "spotify:track:6NSqiyQWIyZLouviktad9X",
-    "spotify:track:33X9miK4Xz7pNeVrc9RITG",
-    "spotify:track:0ZJgIjGJdYzgb03LSH09Gx",
-    "spotify:track:5JKaqtnEhwIbbHPC2GrVKD",
-    "spotify:track:19usiBrmOzfbDilCqN2mgN",
-    "spotify:track:3ysh06PagDApK4gClqgWct",
-    "spotify:track:6urCAbunOQI4bLhmGpX7iS"
+    "spotify:track:3XM3TD08DSAzl84yasWP1x"
   ],
   "version": 1
 }
