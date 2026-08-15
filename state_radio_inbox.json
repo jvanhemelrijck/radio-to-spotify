@@ -1,6 +1,24 @@
 {
   "pending": [
     {
+      "artist": "Skee-lo",
+      "played_at": "2026-08-15T19:56:00+02:00",
+      "source": "radio1",
+      "title": "I Wish"
+    },
+    {
+      "artist": "Incognito",
+      "played_at": "2026-08-15T19:42:00+02:00",
+      "source": "radio1",
+      "title": "Hats"
+    },
+    {
+      "artist": "Purple Disco Machine Feat Kungs",
+      "played_at": "2026-08-15T19:03:00+02:00",
+      "source": "stubru",
+      "title": "Substitution"
+    },
+    {
       "artist": "Gorillaz",
       "played_at": "2026-08-15T16:57:00+02:00",
       "source": "stubru",
@@ -185,12 +203,6 @@
       "played_at": "2026-08-14T18:25:00+02:00",
       "source": "stubru",
       "title": "Noodgeval (live)"
-    },
-    {
-      "artist": "The Xx",
-      "played_at": "2026-08-14T17:25:00+02:00",
-      "source": "stubru",
-      "title": "Infinity (live)"
     },
     {
       "artist": "Rickie Lee Jones",
@@ -1136,28 +1148,46 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAAAfbc/rKUKGb12VELJyniC+1M5ybbC",
+  "snapshot_id": "AAAAf3qR26F84uH2r5P1CVFaE+jHsPD7",
   "sources": {
     "radio1": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-15T18:42:40.735764+02:00"
+      "last_success_at": "2026-08-15T20:49:17.661305+02:00"
     },
     "stubru": {
       "archive_gaps": [
         {
-          "attempts": 9,
+          "attempts": 10,
           "first_failed_at": "2026-08-15T03:51:20.394396+02:00",
-          "last_attempt_at": "2026-08-15T18:42:40.735764+02:00",
+          "last_attempt_at": "2026-08-15T20:49:17.661305+02:00",
           "last_error": "Archive returned no trustworthy tracks for stubru; no tracks at 2026-08-15 00:42; no tracks at 2026-08-15 00:52; no tracks at 2026-08-15 00:32",
           "query_at": "2026-08-15T00:42:09.913032+02:00"
         }
       ],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-15T18:42:40.735764+02:00"
+      "last_success_at": "2026-08-15T20:49:17.661305+02:00"
     }
   },
   "uris": [
+    "spotify:track:6jUQSSH5nisDUcVFFBFZIn",
+    "spotify:track:5GpfyJrKHJI36jDKtQiyGN",
+    "spotify:track:457Fi5oAVUZwSyZwNQ7afu",
+    "spotify:track:2BoSbGSp2OaDBOx5NFHkrr",
+    "spotify:track:20HCH8XT2EK1QYe1loAJ8E",
+    "spotify:track:0U8mLueEos0t7sRCsmX507",
+    "spotify:track:5RflvsGpkWBiDrQloDAvLz",
+    "spotify:track:6mi2kN2SJZzIcJNkgmpGeZ",
+    "spotify:track:1LXEOx1oKZWSbSNUJrdmwI",
+    "spotify:track:200DiJQhDi69nkGXOrrJgn",
+    "spotify:track:2vJPGLhq3pub8fG9wAFN0Y",
+    "spotify:track:5olPJOCuUP3TT7RD19VzWp",
+    "spotify:track:41fl1aHm371uXzcWVQEBJr",
+    "spotify:track:5cSKL10p5sM7Q9kCtlSZsi",
+    "spotify:track:4dpI5ZCEC7HUyUqgVMMBVW",
+    "spotify:track:1kBxLsHaPmjHHBV0eUqSmx",
+    "spotify:track:3gWkOWg6tL7etPfTVvoZNL",
+    "spotify:track:2qKioq4HNraWk0DXH4Rdut",
     "spotify:track:383QXk8nb2YrARMUwDdjQS",
     "spotify:track:1xhkwJ4Vjz3XondCxe3jOB",
     "spotify:track:7psRM2PYigw8Umcthj5Ebm",
@@ -2139,25 +2169,7 @@
     "spotify:track:7CEqPwq3wV1tAZGIxGxKSO",
     "spotify:track:6vTtCOimcPs5H1Jr9d0Aep",
     "spotify:track:4dyx5SzxPPaD8xQIid5Wjj",
-    "spotify:track:1p5EsWY8zQfw7eAMt1uMwy",
-    "spotify:track:7s25THrKz86DM225dOYwnr",
-    "spotify:track:0ntQJM78wzOLVeCUAW7Y45",
-    "spotify:track:5vZaUECPYUIrawvxuFy3gP",
-    "spotify:track:0QKQfBRO7yv8XCefwEax14",
-    "spotify:track:6IPwKM3fUUzlElbvKw2sKl",
-    "spotify:track:2JiDi0qAXsPwhPqA2qaKGt",
-    "spotify:track:44JSreJxvgl3CxLo5MoQL0",
-    "spotify:track:51zT4ap5n7d7SunVSYSJbq",
-    "spotify:track:6KzkqZqhUBEsWYJJa2aBOd",
-    "spotify:track:1QEEqeFIZktqIpPI4jSVSF",
-    "spotify:track:6QewNVIDKdSl8Y3ycuHIei",
-    "spotify:track:0VV8AQrXwh5J1hbzRpzAu6",
-    "spotify:track:0U10zFw4GlBacOy9VDGfGL",
-    "spotify:track:71BzOLRdrwd0MGRYtJAoWX",
-    "spotify:track:1GsCHUbhfbXVyr8duSFoz3",
-    "spotify:track:69IxxGIdluxAbPNVFSzo2v",
-    "spotify:track:5gSHlT2SI0dtjeHrjj96A1",
-    "spotify:track:0Ei1lF6f3W9CGrMf69d93D"
+    "spotify:track:1p5EsWY8zQfw7eAMt1uMwy"
   ],
   "version": 1
 }
