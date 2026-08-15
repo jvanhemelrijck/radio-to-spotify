@@ -1,6 +1,18 @@
 {
   "pending": [
     {
+      "artist": "Maurits Pauwels",
+      "played_at": "2026-08-15T23:37:00+02:00",
+      "source": "radio1",
+      "title": "In De Straten Van Berchem"
+    },
+    {
+      "artist": "Hard-fi Feat. Mike Kalle",
+      "played_at": "2026-08-15T23:34:00+02:00",
+      "source": "radio1",
+      "title": "Digo Nada"
+    },
+    {
       "artist": "Bløf Feat. Geike Arnaert",
       "played_at": "2026-08-15T22:18:00+02:00",
       "source": "radio1",
@@ -1033,12 +1045,6 @@
       "title": "Elliot's Song"
     },
     {
-      "artist": "Hard-fi Feat. Mike Kalle",
-      "played_at": "2026-08-10T00:30:00+02:00",
-      "source": "radio1",
-      "title": "Digo Nada"
-    },
-    {
       "artist": "Mark Ronson Feat. Amy Winehouse",
       "played_at": "2026-08-09T23:58:00+02:00",
       "source": "radio1",
@@ -1148,28 +1154,39 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAAAgSWULh7LMOO/bQ7fLTIMQ6Dcsd0X",
+  "snapshot_id": "AAAAg4FNJAsWt2MzyaaFlBkJV0t2FIEF",
   "sources": {
     "radio1": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-15T22:40:57.928202+02:00"
+      "last_success_at": "2026-08-16T00:39:38.954969+02:00"
     },
     "stubru": {
-      "archive_gaps": [
-        {
-          "attempts": 11,
-          "first_failed_at": "2026-08-15T03:51:20.394396+02:00",
-          "last_attempt_at": "2026-08-15T22:40:57.928202+02:00",
-          "last_error": "Archive returned no trustworthy tracks for stubru; no tracks at 2026-08-15 00:42; no tracks at 2026-08-15 00:52; no tracks at 2026-08-15 00:32",
-          "query_at": "2026-08-15T00:42:09.913032+02:00"
-        }
-      ],
+      "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-15T22:40:57.928202+02:00"
+      "last_success_at": "2026-08-16T00:39:38.954969+02:00"
     }
   },
   "uris": [
+    "spotify:track:79jFxHV2HMC31vGi5oH9rc",
+    "spotify:track:6ezvfVGRvjd58td3BRI7HP",
+    "spotify:track:645Nzy8pjijHCGktPNEv5O",
+    "spotify:track:2TSM2dZPJHooO7gHwcEU8e",
+    "spotify:track:1iPgTLpficbzvWWL2RdmQJ",
+    "spotify:track:3cD29UGCYqGY0FQd5Sw9qi",
+    "spotify:track:4d2nmevJcws03HNpYiP4FZ",
+    "spotify:track:5cC9RZFMzrpbA9U1m4zSPm",
+    "spotify:track:5FpRlddY8yVDBOREb9meUS",
+    "spotify:track:5cN55ven4k5DAMMPwvQSFQ",
+    "spotify:track:7m39WxltDLxpW08Yzd5nT5",
+    "spotify:track:66gtR4jh2ZpaFcqr5IXoz0",
+    "spotify:track:0o218zC3mFf0zqyiCR19We",
+    "spotify:track:3zEN0ii6s4DHHBpnTp3RP7",
+    "spotify:track:1j8KEpxIUHsdHJYhC7OS7O",
+    "spotify:track:6Vz7vzOpCwKeSQlfViibuY",
+    "spotify:track:5DBEFajBEaHgbbwe7oN0KP",
+    "spotify:track:2Yi9J5Z5U6a34l5enJgnkN",
+    "spotify:track:1Cwsd5xI8CajJz795oy4XF",
     "spotify:track:1RTAeKgBzYKcHDaSnIxcLo",
     "spotify:track:4gM2BugovNf4bvXdjZODzG",
     "spotify:track:6jUQSSH5nisDUcVFFBFZIn",
@@ -2150,26 +2167,7 @@
     "spotify:track:11fNLqDB47gMKj7BHhR2Qr",
     "spotify:track:7ppPZa3TRUSGKaks9wH7VT",
     "spotify:track:3bHhUEOTIbezeZ856R0BX5",
-    "spotify:track:71zVyAO3nkykYTFBfiw1DM",
-    "spotify:track:081AgMbhbV8wMwIKmJS1XV",
-    "spotify:track:1fjOO2k5k2vjg6TrvPJ2NS",
-    "spotify:track:79z9QkhHePTFsSeVw9uyj0",
-    "spotify:track:5482Cv942KKiI9R6KsvvCu",
-    "spotify:track:755cKP6z9tywIgQpAc3cVV",
-    "spotify:track:50JpxjYBqH1kA14sKXkBq8",
-    "spotify:track:1iy5H8r3HHFF3Lhpx5DGyX",
-    "spotify:track:0kufFoaa0IvERgfKGvfL5o",
-    "spotify:track:5Ohxk2dO5COHF1krpoPigN",
-    "spotify:track:1XyL3J7eTTKnxRZAM3LqIT",
-    "spotify:track:6CYldrsUPBsiPtfLW4xZCl",
-    "spotify:track:0qJqKsBQ4jCMjpCBcSdP1s",
-    "spotify:track:075mGOSNMSsp9bbGuWVjTN",
-    "spotify:track:7zVfEu1dEvRw4EkWoqrBkx",
-    "spotify:track:1l6LRs1x1fUvLUAb7bIlET",
-    "spotify:track:3pfPrd3tlKjO2mmGN39G61",
-    "spotify:track:45QFN7jYcU6Xt62xhzWeO0",
-    "spotify:track:7CEqPwq3wV1tAZGIxGxKSO",
-    "spotify:track:6vTtCOimcPs5H1Jr9d0Aep"
+    "spotify:track:71zVyAO3nkykYTFBfiw1DM"
   ],
   "version": 1
 }
