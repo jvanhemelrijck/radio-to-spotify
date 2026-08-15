@@ -817,12 +817,6 @@
       "title": "Elle Adore Le Noir"
     },
     {
-      "artist": "Yong Yello",
-      "played_at": "2026-08-10T19:16:00+02:00",
-      "source": "stubru",
-      "title": "Als Ge Slaapt (live)"
-    },
-    {
       "artist": "Justice & Simian",
       "played_at": "2026-08-10T17:32:00+02:00",
       "source": "stubru",
@@ -1070,28 +1064,47 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAAAc2WalvNBpkYL41AZXvO/hxz2pm1s",
+  "snapshot_id": "AAAAde0Oee2g41dEZf5QOiPtsiYGYKPe",
   "sources": {
     "radio1": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-15T08:58:32.112061+02:00"
+      "last_success_at": "2026-08-15T10:46:25.842383+02:00"
     },
     "stubru": {
       "archive_gaps": [
         {
-          "attempts": 4,
+          "attempts": 5,
           "first_failed_at": "2026-08-15T03:51:20.394396+02:00",
-          "last_attempt_at": "2026-08-15T08:58:32.112061+02:00",
+          "last_attempt_at": "2026-08-15T10:46:25.842383+02:00",
           "last_error": "Archive returned no trustworthy tracks for stubru; no tracks at 2026-08-15 00:42; no tracks at 2026-08-15 00:52; no tracks at 2026-08-15 00:32",
           "query_at": "2026-08-15T00:42:09.913032+02:00"
         }
       ],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-15T08:58:32.112061+02:00"
+      "last_success_at": "2026-08-15T10:46:25.842383+02:00"
     }
   },
   "uris": [
+    "spotify:track:60QJjKyBIKWUMapwet3wOg",
+    "spotify:track:0k0FmesIdOCMHjw115NS2Q",
+    "spotify:track:22NHkFYbgxB2Zirj29Gbp8",
+    "spotify:track:4NiS0gmFzaou8wBy9AnxeE",
+    "spotify:track:1kPBT8S2wJFNAyBMnGVZgL",
+    "spotify:track:1A5V1sxyCLpKJezp75tUXn",
+    "spotify:track:1KKMun80u3JNbjHAA2DtCG",
+    "spotify:track:3VwLD5o1r0YBLkjUfgSEYg",
+    "spotify:track:3ZffCQKLFLUvYM59XKLbVm",
+    "spotify:track:2lhMKcYhtUUapz10BUC6Jz",
+    "spotify:track:5JCi3pyggvk4B0yd0BK3ow",
+    "spotify:track:6cDhI73JDLb1jv9RlaUdUA",
+    "spotify:track:64hZX40A8Z14efLfF0JjwT",
+    "spotify:track:4rhc6AssN7qbQsf4vu5pNw",
+    "spotify:track:6q0bTn8XKEdSrSxfJpfNQz",
+    "spotify:track:29SkFrotMPQH88drC646sy",
+    "spotify:track:1oKuttREv1mz3wbllhbd46",
+    "spotify:track:2N5DDJ7N4IEFl3yAE2yPrU",
+    "spotify:track:7h3tIHL8W6RrvuO7sXCBJ3",
     "spotify:track:3DQVgcqaP3iSMbaKsd57l5",
     "spotify:track:7mLatcwUn8BLmVrgfFnzqC",
     "spotify:track:2QwObYJWyJTiozvs0RI7CF",
@@ -2072,26 +2085,7 @@
     "spotify:track:70X6SFkjCUZ0nRBUGXddTn",
     "spotify:track:0gzqZ9d1jIKo9psEIthwXe",
     "spotify:track:1eWyYq8D8cnrkfZeq7wCIW",
-    "spotify:track:67PeWE99zfGVIqnx84uGxe",
-    "spotify:track:0LWkaEyQRkF0XAms8Bg1fC",
-    "spotify:track:53wGNtz2DRUyZMNa40JkNJ",
-    "spotify:track:4ELw4eJ3fSRYGxHPkILKUc",
-    "spotify:track:4rjA5kJJWbwU1prXCvg6Fk",
-    "spotify:track:1LIvi9wFmp6rgglxH0eGlg",
-    "spotify:track:7hMPR0V7cC0hln0SN2afLL",
-    "spotify:track:7iXr5Ke8gBteNYwNe0UENp",
-    "spotify:track:7ebPzi8GXAcHIPD5uJ1q5D",
-    "spotify:track:5XujVtshDbyQWYftpvAF2A",
-    "spotify:track:5iGxi0OHsCzvvpM8VD227K",
-    "spotify:track:7Hg7l5aOygIHuaNDVFp3ox",
-    "spotify:track:0jEiRXmbubsYRxdrfyJwB2",
-    "spotify:track:27RqSO8dSs0P1zF0rld2wQ",
-    "spotify:track:4Zy6m1QjUivLl8Zt7E8uxr",
-    "spotify:track:3S66BwHfsbsbOTcesKxYqz",
-    "spotify:track:3Tt12lp1O2ah2PydWTrblr",
-    "spotify:track:2PJq8Fr5i2S0OkcmFsTC1P",
-    "spotify:track:47oXAoC5TynVLCZ3FKb0gC",
-    "spotify:track:2FXsJcM4zazCIbbmbwM95l"
+    "spotify:track:67PeWE99zfGVIqnx84uGxe"
   ],
   "version": 1
 }
