@@ -1,6 +1,12 @@
 {
   "pending": [
     {
+      "artist": "Bløf Feat. Geike Arnaert",
+      "played_at": "2026-08-15T22:18:00+02:00",
+      "source": "radio1",
+      "title": "Zoutelande"
+    },
+    {
       "artist": "Skee-lo",
       "played_at": "2026-08-15T19:56:00+02:00",
       "source": "radio1",
@@ -545,12 +551,6 @@
       "played_at": "2026-08-13T01:03:00+02:00",
       "source": "radio1",
       "title": "Le Java"
-    },
-    {
-      "artist": "Bløf Feat. Geike Arnaert",
-      "played_at": "2026-08-13T00:33:00+02:00",
-      "source": "radio1",
-      "title": "Zoutelande"
     },
     {
       "artist": "Bonnie \"prince\" Billy",
@@ -1148,28 +1148,30 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAAAf3qR26F84uH2r5P1CVFaE+jHsPD7",
+  "snapshot_id": "AAAAgSWULh7LMOO/bQ7fLTIMQ6Dcsd0X",
   "sources": {
     "radio1": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-15T20:49:17.661305+02:00"
+      "last_success_at": "2026-08-15T22:40:57.928202+02:00"
     },
     "stubru": {
       "archive_gaps": [
         {
-          "attempts": 10,
+          "attempts": 11,
           "first_failed_at": "2026-08-15T03:51:20.394396+02:00",
-          "last_attempt_at": "2026-08-15T20:49:17.661305+02:00",
+          "last_attempt_at": "2026-08-15T22:40:57.928202+02:00",
           "last_error": "Archive returned no trustworthy tracks for stubru; no tracks at 2026-08-15 00:42; no tracks at 2026-08-15 00:52; no tracks at 2026-08-15 00:32",
           "query_at": "2026-08-15T00:42:09.913032+02:00"
         }
       ],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-15T20:49:17.661305+02:00"
+      "last_success_at": "2026-08-15T22:40:57.928202+02:00"
     }
   },
   "uris": [
+    "spotify:track:1RTAeKgBzYKcHDaSnIxcLo",
+    "spotify:track:4gM2BugovNf4bvXdjZODzG",
     "spotify:track:6jUQSSH5nisDUcVFFBFZIn",
     "spotify:track:5GpfyJrKHJI36jDKtQiyGN",
     "spotify:track:457Fi5oAVUZwSyZwNQ7afu",
@@ -2167,9 +2169,7 @@
     "spotify:track:3pfPrd3tlKjO2mmGN39G61",
     "spotify:track:45QFN7jYcU6Xt62xhzWeO0",
     "spotify:track:7CEqPwq3wV1tAZGIxGxKSO",
-    "spotify:track:6vTtCOimcPs5H1Jr9d0Aep",
-    "spotify:track:4dyx5SzxPPaD8xQIid5Wjj",
-    "spotify:track:1p5EsWY8zQfw7eAMt1uMwy"
+    "spotify:track:6vTtCOimcPs5H1Jr9d0Aep"
   ],
   "version": 1
 }
