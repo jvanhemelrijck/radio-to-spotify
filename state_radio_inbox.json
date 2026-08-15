@@ -1,6 +1,12 @@
 {
   "pending": [
     {
+      "artist": "Gorillaz",
+      "played_at": "2026-08-15T16:57:00+02:00",
+      "source": "stubru",
+      "title": "Humility"
+    },
+    {
       "artist": "Marc Moulin",
       "played_at": "2026-08-15T15:41:00+02:00",
       "source": "stubru",
@@ -1130,28 +1136,49 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAAAe7odmDyRnoxILoX5xsRFoMnpSbpo",
+  "snapshot_id": "AAAAfbc/rKUKGb12VELJyniC+1M5ybbC",
   "sources": {
     "radio1": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-15T16:41:15.251943+02:00"
+      "last_success_at": "2026-08-15T18:42:40.735764+02:00"
     },
     "stubru": {
       "archive_gaps": [
         {
-          "attempts": 8,
+          "attempts": 9,
           "first_failed_at": "2026-08-15T03:51:20.394396+02:00",
-          "last_attempt_at": "2026-08-15T16:41:15.251943+02:00",
+          "last_attempt_at": "2026-08-15T18:42:40.735764+02:00",
           "last_error": "Archive returned no trustworthy tracks for stubru; no tracks at 2026-08-15 00:42; no tracks at 2026-08-15 00:52; no tracks at 2026-08-15 00:32",
           "query_at": "2026-08-15T00:42:09.913032+02:00"
         }
       ],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-15T16:41:15.251943+02:00"
+      "last_success_at": "2026-08-15T18:42:40.735764+02:00"
     }
   },
   "uris": [
+    "spotify:track:383QXk8nb2YrARMUwDdjQS",
+    "spotify:track:1xhkwJ4Vjz3XondCxe3jOB",
+    "spotify:track:7psRM2PYigw8Umcthj5Ebm",
+    "spotify:track:1GCHFOTohl7ghTXcGnslzw",
+    "spotify:track:2kP1ujXHn0mNqFbiT3zob8",
+    "spotify:track:1zusIxNqJu8i4g6P6hJ2Qa",
+    "spotify:track:6yraFyhgbavO2amB2lhpfi",
+    "spotify:track:2dRbjFqEgHGrrWi8TmKRdx",
+    "spotify:track:1zM2CmN2lgAAQyBpOIacjf",
+    "spotify:track:7Kn8659rKmkkRQKgyIwJUo",
+    "spotify:track:0TXwPulwUcQGk4qXooVwC1",
+    "spotify:track:2DnJjbjNTV9Nd5NOa1KGba",
+    "spotify:track:6w8AaUrGXjyP59VXdvGmui",
+    "spotify:track:2YWjW3wwQIBLNhxWKBQd16",
+    "spotify:track:3dyYVOZcDsqk3TiIyUJlqU",
+    "spotify:track:1iDQrbndEGeX598XkzFfaC",
+    "spotify:track:1rIKgCH4H52lrvDcz50hS8",
+    "spotify:track:0TruVA2IBhHlicWv1RckIy",
+    "spotify:track:5cGZN0P1QnSfhCFBCHtp2N",
+    "spotify:track:3GfOAdcoc3X5GPiiXmpBjK",
+    "spotify:track:37m2khXl5lnBzicq1mGoZG",
     "spotify:track:4WNaefp3sGsnTBzHEQb97g",
     "spotify:track:7hEbLvHSHpmMZXuuw2nmmH",
     "spotify:track:6tDxrq4FxEL2q15y37tXT9",
@@ -2130,28 +2157,7 @@
     "spotify:track:1GsCHUbhfbXVyr8duSFoz3",
     "spotify:track:69IxxGIdluxAbPNVFSzo2v",
     "spotify:track:5gSHlT2SI0dtjeHrjj96A1",
-    "spotify:track:0Ei1lF6f3W9CGrMf69d93D",
-    "spotify:track:5qqskfJ8kBWgbulb7jWiF3",
-    "spotify:track:1d9O7QkCjANWRVAHGCluN5",
-    "spotify:track:4Gywt0ypfEVcILQ0g5pO8o",
-    "spotify:track:69yfbpvmkIaB10msnKT7Q5",
-    "spotify:track:5ZEfTDMGngef7JVxXR4r5g",
-    "spotify:track:64IeoGmzuBZrzkDfwqmP08",
-    "spotify:track:6K8qKeWo5MsFED7wCR6Kop",
-    "spotify:track:6UXXeFqMBGiqjkzQzkMT3E",
-    "spotify:track:0HxXW2rGNoyOzbyLTmAVQk",
-    "spotify:track:6Ot94bjY2Fx4WcGDo2FcoC",
-    "spotify:track:4PW9WvbhNlrFoThvc7zheh",
-    "spotify:track:4ur38HFYl51YGbecTk6So7",
-    "spotify:track:2Uf9WTBWMA8S9Lh3k3Rui6",
-    "spotify:track:2DBkUL9Uwq8LARm2XpYZXS",
-    "spotify:track:1K3Y6i85CmzfY2vStpRuB2",
-    "spotify:track:2mHchPRtQWet3iIS3jANr1",
-    "spotify:track:6VUYwnd11VvLWdubhFioLz",
-    "spotify:track:5Hgx4ssabqTTD1fmGFTmi2",
-    "spotify:track:5yEYEABLc2zZFDKeniuSAd",
-    "spotify:track:7t5tdn6yJUSBDZyxqtk0gP",
-    "spotify:track:0FgJ1MsXHucoPpJOwgCydj"
+    "spotify:track:0Ei1lF6f3W9CGrMf69d93D"
   ],
   "version": 1
 }
