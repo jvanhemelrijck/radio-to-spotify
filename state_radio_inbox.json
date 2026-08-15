@@ -1,6 +1,24 @@
 {
   "pending": [
     {
+      "artist": "Buscemi Feat Lady Cath",
+      "played_at": "2026-08-15T12:33:00+02:00",
+      "source": "stubru",
+      "title": "Dipso Calypso"
+    },
+    {
+      "artist": "Zita Swoon Et Axelle Red",
+      "played_at": "2026-08-15T11:54:00+02:00",
+      "source": "radio1",
+      "title": "De Quoi A Besoin L'amour"
+    },
+    {
+      "artist": "Bazart Feat Sef & Faisal",
+      "played_at": "2026-08-15T11:32:00+02:00",
+      "source": "stubru",
+      "title": "Ooit Komt Er Een Dag"
+    },
+    {
       "artist": "Eurythmics",
       "played_at": "2026-08-15T08:41:00+02:00",
       "source": "radio1",
@@ -119,12 +137,6 @@
       "played_at": "2026-08-14T13:53:00+02:00",
       "source": "stubru",
       "title": "What You Gonna Do?"
-    },
-    {
-      "artist": "Bazart Feat Sef & Faisal",
-      "played_at": "2026-08-14T13:50:00+02:00",
-      "source": "stubru",
-      "title": "Ooit Komt Er Een Dag"
     },
     {
       "artist": "Rupert Holmes",
@@ -1064,28 +1076,44 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAAAde0Oee2g41dEZf5QOiPtsiYGYKPe",
+  "snapshot_id": "AAAAd6azEPOeRsiUYX6KPz7bHzniBTHt",
   "sources": {
     "radio1": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-15T10:46:25.842383+02:00"
+      "last_success_at": "2026-08-15T12:41:42.865483+02:00"
     },
     "stubru": {
       "archive_gaps": [
         {
-          "attempts": 5,
+          "attempts": 6,
           "first_failed_at": "2026-08-15T03:51:20.394396+02:00",
-          "last_attempt_at": "2026-08-15T10:46:25.842383+02:00",
+          "last_attempt_at": "2026-08-15T12:41:42.865483+02:00",
           "last_error": "Archive returned no trustworthy tracks for stubru; no tracks at 2026-08-15 00:42; no tracks at 2026-08-15 00:52; no tracks at 2026-08-15 00:32",
           "query_at": "2026-08-15T00:42:09.913032+02:00"
         }
       ],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-15T10:46:25.842383+02:00"
+      "last_success_at": "2026-08-15T12:41:42.865483+02:00"
     }
   },
   "uris": [
+    "spotify:track:3RmFPuTTAjSQ2pbEd2j9oA",
+    "spotify:track:652hWPdOUIkKv3a4HJDzBv",
+    "spotify:track:1Tr4K5MU5XYE44umXGDndd",
+    "spotify:track:6VXIZWHmdOTHIFhsSkYFgQ",
+    "spotify:track:2gZBIM1qpCq5XlO0X3tjIs",
+    "spotify:track:3AcJjOuTb0Uhk9JPAf4TLe",
+    "spotify:track:6DM47CJdYFcjFpCnPfzVyU",
+    "spotify:track:3AA50LilsWIK5HstsdUa0I",
+    "spotify:track:4tkMwxliBXRusiNjwHFpd1",
+    "spotify:track:1LIvi9wFmp6rgglxH0eGlg",
+    "spotify:track:415xhtL862VVvSiKWuS2SW",
+    "spotify:track:18o4mqgG9RmPAD8aItmvkO",
+    "spotify:track:2ffqKTG63AjoDJqwIdI0hq",
+    "spotify:track:5gBMUQu2FVV1OYu92hbJjv",
+    "spotify:track:4Zy6m1QjUivLl8Zt7E8uxr",
+    "spotify:track:7Bsfh7tZyAf6L5iQti86Rq",
     "spotify:track:60QJjKyBIKWUMapwet3wOg",
     "spotify:track:0k0FmesIdOCMHjw115NS2Q",
     "spotify:track:22NHkFYbgxB2Zirj29Gbp8",
@@ -2069,23 +2097,7 @@
     "spotify:track:4OSBTYWVwsQhGLF9NHvIbR",
     "spotify:track:1Ssc7lguI0cug2UaTKA484",
     "spotify:track:2x28Yi9XnWxvAUnvVUFcDA",
-    "spotify:track:1dloXfOG5z0g6CYQZUTWer",
-    "spotify:track:1LepWHpwtahzEQL0vNjpEt",
-    "spotify:track:5zTb7bf32WIbyqwRPKEOlH",
-    "spotify:track:6V0PPYLaQ5fCAPftwIgpuN",
-    "spotify:track:2bl63gHe30FU3IYfM0KUSn",
-    "spotify:track:3PEx44by2Pe7E6M8tgqE5N",
-    "spotify:track:16zmndyVt4osrvZzVXirbn",
-    "spotify:track:4EkNINvDLeGgIL4zYGsYPb",
-    "spotify:track:0GSU6yLOJqO10ziQuBLWOE",
-    "spotify:track:0nac7FVmtrYm0O3Iu27ijo",
-    "spotify:track:6LQk4O4M6BSpKlyoI89NjZ",
-    "spotify:track:5vORDyXwEqms2j4jQ8Qx17",
-    "spotify:track:3BeZ64xDOOzZZULMEkOIsU",
-    "spotify:track:70X6SFkjCUZ0nRBUGXddTn",
-    "spotify:track:0gzqZ9d1jIKo9psEIthwXe",
-    "spotify:track:1eWyYq8D8cnrkfZeq7wCIW",
-    "spotify:track:67PeWE99zfGVIqnx84uGxe"
+    "spotify:track:1dloXfOG5z0g6CYQZUTWer"
   ],
   "version": 1
 }
