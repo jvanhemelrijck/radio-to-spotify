@@ -1,16 +1,28 @@
 {
   "pending": [
     {
-      "artist": "Smashing Pumpkins",
-      "played_at": "2026-08-16T08:32:00+02:00",
+      "artist": "Babymetal Feat Tom Morello",
+      "played_at": "2026-08-16T10:37:00+02:00",
       "source": "stubru",
-      "title": "Mayonaise"
+      "title": "Metal!!!"
+    },
+    {
+      "artist": "Teriyaki Boyz",
+      "played_at": "2026-08-16T10:26:00+02:00",
+      "source": "stubru",
+      "title": "You Know What Time Is It!?"
     },
     {
       "artist": "Yong Yello Feat. Sef",
       "played_at": "2026-08-16T08:32:00+02:00",
       "source": "radio1",
       "title": "Zoeke Naar Wa Liefde"
+    },
+    {
+      "artist": "Smashing Pumpkins",
+      "played_at": "2026-08-16T08:32:00+02:00",
+      "source": "stubru",
+      "title": "Mayonaise"
     },
     {
       "artist": "The Scabs",
@@ -527,12 +539,6 @@
       "played_at": "2026-08-13T07:19:00+02:00",
       "source": "radio1",
       "title": "Hard"
-    },
-    {
-      "artist": "Zwangere Guy Feat Selah Sue & Darrell Cole",
-      "played_at": "2026-08-13T07:18:00+02:00",
-      "source": "stubru",
-      "title": "Guy-funk"
     },
     {
       "artist": "Madness",
@@ -1184,28 +1190,48 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAAAi/Z/Arot3T6KcxND926+sxFdqRtm",
+  "snapshot_id": "AAAAjWPmkQgJapWj+pPbjlZ0pZjzxEgM",
   "sources": {
     "radio1": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-16T09:01:11.290804+02:00"
+      "last_success_at": "2026-08-16T10:48:42.960104+02:00"
     },
     "stubru": {
       "archive_gaps": [
         {
-          "attempts": 4,
+          "attempts": 5,
           "first_failed_at": "2026-08-16T03:58:44.683462+02:00",
-          "last_attempt_at": "2026-08-16T09:01:11.290804+02:00",
+          "last_attempt_at": "2026-08-16T10:48:42.960104+02:00",
           "last_error": "Archive returned no trustworthy tracks for stubru; no tracks at 2026-08-16 00:39; no tracks at 2026-08-16 00:49; no tracks at 2026-08-16 00:29",
           "query_at": "2026-08-16T00:39:38.954969+02:00"
         }
       ],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-16T09:01:11.290804+02:00"
+      "last_success_at": "2026-08-16T10:48:42.960104+02:00"
     }
   },
   "uris": [
+    "spotify:track:5k31XcmNFUPCmZznZv2Rv2",
+    "spotify:track:2t0w4lINBHiuqwOQ5EQDN7",
+    "spotify:track:4LR6CH2UdsFOauGvevMsiN",
+    "spotify:track:4VYNZbmI3ixv9mlTTd9NKc",
+    "spotify:track:44Wpy606iNPHtRPkfPEiPu",
+    "spotify:track:0e8C9dPERvvARURkNOFrrC",
+    "spotify:track:5XuomxDuphR0zmL943NO8Z",
+    "spotify:track:6V0PPYLaQ5fCAPftwIgpuN",
+    "spotify:track:1ZPlNanZsJSPK5h9YZZFbZ",
+    "spotify:track:3n3Ppam7vgaVa1iaRUc9Lp",
+    "spotify:track:7MF7QAodbGzNYav5ZfIhAY",
+    "spotify:track:0vur7myNcfUymUt6mHhNZe",
+    "spotify:track:1ofhfV90EnYhEr7Un2fWiv",
+    "spotify:track:3LpnzPxkMI6XS4JCbhNeek",
+    "spotify:track:40riOy7x9W7GXjyGp4pjAv",
+    "spotify:track:2AMysGXOe0zzZJMtH3Nizb",
+    "spotify:track:2sIbHjfJ3nbMXNz4w03fWv",
+    "spotify:track:2grjqo0Frpf2okIBiifQKs",
+    "spotify:track:2W1okJYTmZtO70IRDGEFVu",
+    "spotify:track:1Q2XYBLkoNC1NFMOOG2RRM",
     "spotify:track:5tz7JaIV4lUuyHvXSmKjmi",
     "spotify:track:6OLudcGaT6HQ5bXH54kI8i",
     "spotify:track:0GjEhVFGZW8afUYGChu3Rr",
@@ -2185,27 +2211,7 @@
     "spotify:track:1zoXDi9AY4TF5JoUuCCTL6",
     "spotify:track:7vwTsX8UY5QZmPiQUmWkaL",
     "spotify:track:6UYzt8m4eUuMDGsQf1Uk1c",
-    "spotify:track:1mCsF9Tw4AkIZOjvZbZZdT",
-    "spotify:track:2mqB7fvAVhz2aFB0c5ra2S",
-    "spotify:track:51YihgaPLlhMhsezyCYwza",
-    "spotify:track:6y20BV5L33R8YXM0YuI38N",
-    "spotify:track:1BANPzYIhCQkJ1ZFq2Fb0O",
-    "spotify:track:4Me8qiJo2j9CZDMM2UxAJm",
-    "spotify:track:1aUbgHRbxhm5lMpyM6Pyeb",
-    "spotify:track:41AE8ODX2JETBCa6muhSLY",
-    "spotify:track:22VdIZQfgXJea34mQxlt81",
-    "spotify:track:5ViLKrbyL3HD6wsq3AB9eI",
-    "spotify:track:2lRRbmXwKXGAvqxmKhMA0P",
-    "spotify:track:2pZJhvpin385eqAFRp3ASJ",
-    "spotify:track:2NbCpuyXXxNKQIALVzLQGQ",
-    "spotify:track:4tKGFmENO69tZR9ahgZu48",
-    "spotify:track:3VIKdz2CIiQ40ush0HfrsD",
-    "spotify:track:7I2MfJ2pBMvWbBYloYFM9G",
-    "spotify:track:6yLX8QnxlnEqZfs3YKCfjF",
-    "spotify:track:7mrKDTg9hyGJYwNWPczjQT",
-    "spotify:track:3qhlB30KknSejmIvZZLjOD",
-    "spotify:track:4KFM3A5QF2IMcc6nHsu3Wp",
-    "spotify:track:1T7gsBDPGe9Txw9J8ChpA0"
+    "spotify:track:1mCsF9Tw4AkIZOjvZbZZdT"
   ],
   "version": 1
 }
