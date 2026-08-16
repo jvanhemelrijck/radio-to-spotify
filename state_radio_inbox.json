@@ -1274,28 +1274,42 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAAAlQ7AaDYX1IIHvKf6wIGCS+QRT0pZ",
+  "snapshot_id": "AAAAl5S6I0wPX9LFQs//fPMUMDkxUDRt",
   "sources": {
     "radio1": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-16T20:48:23.432165+02:00"
+      "last_success_at": "2026-08-16T22:39:52.154714+02:00"
     },
     "stubru": {
       "archive_gaps": [
         {
-          "attempts": 9,
+          "attempts": 10,
           "first_failed_at": "2026-08-16T03:58:44.683462+02:00",
-          "last_attempt_at": "2026-08-16T20:48:23.432165+02:00",
+          "last_attempt_at": "2026-08-16T22:39:52.154714+02:00",
           "last_error": "Archive returned no trustworthy tracks for stubru; no tracks at 2026-08-16 00:39; no tracks at 2026-08-16 00:49; no tracks at 2026-08-16 00:29",
           "query_at": "2026-08-16T00:39:38.954969+02:00"
         }
       ],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-16T20:48:23.432165+02:00"
+      "last_success_at": "2026-08-16T22:39:52.154714+02:00"
     }
   },
   "uris": [
+    "spotify:track:36vmaZyO0iAE6FZ7287fg2",
+    "spotify:track:3or3oEITvJmMwZRYeWSaen",
+    "spotify:track:0KlUnDYTACNGFPFIUa3eZd",
+    "spotify:track:2JO3HwMRPeya8bXbtbyPcf",
+    "spotify:track:7FxzgizJRGTQ3fxUqfvljg",
+    "spotify:track:35P80VDIPyFqmoBcMuL4Li",
+    "spotify:track:7mjSHL2Eb0kAwiKbvNNyD9",
+    "spotify:track:7Mccn5WVVxJSfZJtYIwr2C",
+    "spotify:track:2Ms33RTRCT6gArrpcrPxmo",
+    "spotify:track:39KHNzItGvLam6GG8krYbI",
+    "spotify:track:0cZN3g7rtfNE6vsmX0k8OF",
+    "spotify:track:1MZPteit5RISR1rqp6YnnW",
+    "spotify:track:4yYvWFUWMaKMXtoJKJnmZk",
+    "spotify:track:6hH6QJ9ZAO0Z6m7PfvLoXW",
     "spotify:track:4MLcutHNxBO4PuO2Rgw12Y",
     "spotify:track:2Pq8yUkGmV5MyjzDXTsYav",
     "spotify:track:7MKcM6TfaGKQVFfhstCbOw",
@@ -2281,21 +2295,7 @@
     "spotify:track:6cIae2Gv0q737y0nIyR1Wf",
     "spotify:track:25DgjoTlKK8KjstM4cZ8L2",
     "spotify:track:4FtcubXLzT1821D5vLK9H8",
-    "spotify:track:2fJJf7VxZhmUnlvlsuRDc0",
-    "spotify:track:7vvRkLPIvfjjmCIqNxBuEZ",
-    "spotify:track:6bUNEbXT7HovLW6BgPCBsb",
-    "spotify:track:62nUU00mMeW7NsFcAzI17p",
-    "spotify:track:2wBnZdVWa5jVpvYRfGU7rP",
-    "spotify:track:5UiOzmPPJ2nu1EIxK4jEgM",
-    "spotify:track:5hmcw6bW5V24CvJqsz87We",
-    "spotify:track:3NlLmKBJozwoi0k03Feb1N",
-    "spotify:track:1s4Mvh3jgFCJJijR53JIEx",
-    "spotify:track:7fhzES2ZyvdaD7jSwFOZrR",
-    "spotify:track:1IqFh00G2kvvMm8pRMpehA",
-    "spotify:track:4Mp1W0eTnrZon0nQ16I4QA",
-    "spotify:track:3XlieHsujAJwA5kvmZshO8",
-    "spotify:track:7FZQ2rD9dTDt8GY3zJostK",
-    "spotify:track:7yFlNADcYSSm00xg0hjuPq"
+    "spotify:track:2fJJf7VxZhmUnlvlsuRDc0"
   ],
   "version": 1
 }
