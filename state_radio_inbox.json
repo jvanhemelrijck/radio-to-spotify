@@ -1,6 +1,12 @@
 {
   "pending": [
     {
+      "artist": "Calvin Harris Feat Sam Smith",
+      "played_at": "2026-08-16T04:39:00+02:00",
+      "source": "stubru",
+      "title": "Promises"
+    },
+    {
       "artist": "Post Malone Feat Swae Lee",
       "played_at": "2026-08-16T03:29:00+02:00",
       "source": "stubru",
@@ -359,12 +365,6 @@
       "played_at": "2026-08-14T03:21:00+02:00",
       "source": "stubru",
       "title": "White Lines"
-    },
-    {
-      "artist": "Rune",
-      "played_at": "2026-08-14T03:10:00+02:00",
-      "source": "stubru",
-      "title": "Calabria"
     },
     {
       "artist": "De Mens & Helena Cazaerck",
@@ -949,12 +949,6 @@
       "title": "We Are Your Friends"
     },
     {
-      "artist": "Calvin Harris Feat Sam Smith",
-      "played_at": "2026-08-10T16:55:00+02:00",
-      "source": "stubru",
-      "title": "Promises"
-    },
-    {
       "artist": "Terence Trent D'arby",
       "played_at": "2026-08-10T16:30:00+02:00",
       "source": "radio1",
@@ -1184,28 +1178,54 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAAAha0wI876KtP2v29KtLhnoOS/IGFp",
+  "snapshot_id": "AAAAh0huRLdqYqTY3D8kJ7xamRVur5ec",
   "sources": {
     "radio1": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-16T03:58:44.683462+02:00"
+      "last_success_at": "2026-08-16T05:13:57.171676+02:00"
     },
     "stubru": {
       "archive_gaps": [
         {
-          "attempts": 1,
+          "attempts": 2,
           "first_failed_at": "2026-08-16T03:58:44.683462+02:00",
-          "last_attempt_at": "2026-08-16T03:58:44.683462+02:00",
+          "last_attempt_at": "2026-08-16T05:13:57.171676+02:00",
           "last_error": "Archive returned no trustworthy tracks for stubru; no tracks at 2026-08-16 00:39; no tracks at 2026-08-16 00:49; no tracks at 2026-08-16 00:29",
           "query_at": "2026-08-16T00:39:38.954969+02:00"
         }
       ],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-16T03:58:44.683462+02:00"
+      "last_success_at": "2026-08-16T05:13:57.171676+02:00"
     }
   },
   "uris": [
+    "spotify:track:4PW9WvbhNlrFoThvc7zheh",
+    "spotify:track:1qo1PggzB64EkPBVudOrmk",
+    "spotify:track:1t0Jmqg1pKVBbxjQFZebeR",
+    "spotify:track:7c3WIsUNdaMNbQQzL1Q56l",
+    "spotify:track:0lwyzp7GppQxv0Eu6wRkUo",
+    "spotify:track:5ibELGcXGqX5x9TWFeNPxY",
+    "spotify:track:5SX4u5svqPInS1e4MApg9G",
+    "spotify:track:6D2Ef8A1jNtavX68JX3bTO",
+    "spotify:track:5482Cv942KKiI9R6KsvvCu",
+    "spotify:track:3QSESroDjgnIp5dNGiBe6N",
+    "spotify:track:5ITICFtTKxzcbR43ehRvsI",
+    "spotify:track:1aEDb0nbFBAVhxuY4AQ29y",
+    "spotify:track:6VL24JuSw91VrMq4RzcUt4",
+    "spotify:track:38OxCvP1WuCYg9W1V4461M",
+    "spotify:track:1DysPX42rwpBG6wbbMlfKg",
+    "spotify:track:2G8G6qhxMv9AJxwFoTjDdR",
+    "spotify:track:2vpO3zMJ82SxEY1MzjNNrp",
+    "spotify:track:3sTc75CCyIw4FPs6cXkOe7",
+    "spotify:track:3nl5bm0fcO4iJCM0ppWV3n",
+    "spotify:track:6q2nPscmNmnmqCkC63nZ0h",
+    "spotify:track:1SKPmfSYaPsETbRHaiA18G",
+    "spotify:track:70LcF31zb1H0PyJoS1Sx1r",
+    "spotify:track:6OuRbvP4PgbuzBIapVzmFJ",
+    "spotify:track:0rTV5WefWd1J3OwIheTzxM",
+    "spotify:track:1eWyYq8D8cnrkfZeq7wCIW",
+    "spotify:track:0Nern79ahBlHTGqdO9hHF1",
     "spotify:track:6Ot94bjY2Fx4WcGDo2FcoC",
     "spotify:track:2yBVeksU2EtrPJbTu4ZslK",
     "spotify:track:0wwPcA6wtMf6HUMpIRdeP7",
@@ -2179,33 +2199,7 @@
     "spotify:track:5FZxsHWIvUsmSK1IAvm2pp",
     "spotify:track:7BNeFchpHDCWYSUV4hfU89",
     "spotify:track:4DEcdqqKokU7UAE4wCGQEy",
-    "spotify:track:7kXmJwrZGIhDaLT9sNo3ut",
-    "spotify:track:5jnZUl6PwWB0Maze4kDJfC",
-    "spotify:track:1yKu2MhpwzDXXH2tzG6xoa",
-    "spotify:track:3TQEiHE4CJs0ZFhVMpISoF",
-    "spotify:track:3BbPWMc572VSVDC7okGwJx",
-    "spotify:track:75zMKn5euxQdlkZgu4P42J",
-    "spotify:track:2uPY68Mxt9CqEc7i3o4BTy",
-    "spotify:track:7cyGxmLnHWlwt41cr2RZzG",
-    "spotify:track:0pKXdtrYBaKORA8IIhraUn",
-    "spotify:track:1oNJ2m1xASCJvSp6ArUL60",
-    "spotify:track:2aJDlirz6v2a4HREki98cP",
-    "spotify:track:46q5BtHso0ECuTKeq70ZhW",
-    "spotify:track:6twjuBZfRJIZnoHrghzWLk",
-    "spotify:track:0Ui05Ov0s4PnRc4JI3Pilg",
-    "spotify:track:1MZPteit5RISR1rqp6YnnW",
-    "spotify:track:2LcmbuYX7tyR4DWy3b273L",
-    "spotify:track:7qiZfU4dY1lWllzX7mPBI3",
-    "spotify:track:4PINSJIlBWsnVeveicq1S8",
-    "spotify:track:0rVd7bTGtrQUW34xSLzozd",
-    "spotify:track:5rZwGqvpn4JUnYfjbSKX1H",
-    "spotify:track:7g4DqXfKdAJN9CWkAwdDqp",
-    "spotify:track:3XVozq1aeqsJwpXrEZrDJ9",
-    "spotify:track:6UelLqGlWMcVH1E5c4H7lY",
-    "spotify:track:2zMlWt4aYreVczVERFK94w",
-    "spotify:track:3iUC0SXddJ69QSFlW1QMWk",
-    "spotify:track:1qhp5owrFGeZ5Jgin28nwR",
-    "spotify:track:5HNCy40Ni5BZJFw1TKzRsC"
+    "spotify:track:7kXmJwrZGIhDaLT9sNo3ut"
   ],
   "version": 1
 }
