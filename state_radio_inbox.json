@@ -1,6 +1,60 @@
 {
   "pending": [
     {
+      "artist": "St Germain",
+      "played_at": "2026-08-16T20:28:00+02:00",
+      "source": "stubru",
+      "title": "Rose Rouge (joris Voorn Remix)"
+    },
+    {
+      "artist": "The Blessed Madonna Feat Clementine Douglas",
+      "played_at": "2026-08-16T20:11:00+02:00",
+      "source": "stubru",
+      "title": "Happier"
+    },
+    {
+      "artist": "Love Regenerator Feat Steve Lacy",
+      "played_at": "2026-08-16T20:04:00+02:00",
+      "source": "stubru",
+      "title": "Live Without Your Love"
+    },
+    {
+      "artist": "Anyma & Joji",
+      "played_at": "2026-08-16T19:59:00+02:00",
+      "source": "stubru",
+      "title": "Beautiful"
+    },
+    {
+      "artist": "The Weeknd",
+      "played_at": "2026-08-16T19:21:00+02:00",
+      "source": "stubru",
+      "title": "Sacrifice (tommy Glasses Funky Remix)"
+    },
+    {
+      "artist": "Warhaus Feat Sylvie Kreusch",
+      "played_at": "2026-08-16T19:10:00+02:00",
+      "source": "stubru",
+      "title": "Popcorn"
+    },
+    {
+      "artist": "Coely Feat Dvtch Norris",
+      "played_at": "2026-08-16T18:33:00+02:00",
+      "source": "stubru",
+      "title": "Don't Care"
+    },
+    {
+      "artist": "Bazart Feat Sef & Faisal",
+      "played_at": "2026-08-16T18:29:00+02:00",
+      "source": "stubru",
+      "title": "Ooit Komt Er Een Dag"
+    },
+    {
+      "artist": "Sza And Justin Timberlake",
+      "played_at": "2026-08-16T16:48:00+02:00",
+      "source": "radio1",
+      "title": "The Other Side"
+    },
+    {
       "artist": "John Sebastian",
       "played_at": "2026-08-16T15:46:00+02:00",
       "source": "radio1",
@@ -233,12 +287,6 @@
       "played_at": "2026-08-15T12:33:00+02:00",
       "source": "stubru",
       "title": "Dipso Calypso"
-    },
-    {
-      "artist": "Bazart Feat Sef & Faisal",
-      "played_at": "2026-08-15T11:32:00+02:00",
-      "source": "stubru",
-      "title": "Ooit Komt Er Een Dag"
     },
     {
       "artist": "Eurythmics",
@@ -1099,12 +1147,6 @@
       "title": "Glycerine"
     },
     {
-      "artist": "Coely Feat Dvtch Norris",
-      "played_at": "2026-08-10T05:31:00+02:00",
-      "source": "stubru",
-      "title": "Don't Care"
-    },
-    {
       "artist": "Elisa Waut",
       "played_at": "2026-08-10T05:19:00+02:00",
       "source": "radio1",
@@ -1232,28 +1274,68 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAAAk1koZ5vvmU0DM9GXtGORnDsZmMlv",
+  "snapshot_id": "AAAAlQ7AaDYX1IIHvKf6wIGCS+QRT0pZ",
   "sources": {
     "radio1": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-16T16:41:00.041999+02:00"
+      "last_success_at": "2026-08-16T20:48:23.432165+02:00"
     },
     "stubru": {
       "archive_gaps": [
         {
-          "attempts": 8,
+          "attempts": 9,
           "first_failed_at": "2026-08-16T03:58:44.683462+02:00",
-          "last_attempt_at": "2026-08-16T16:41:00.041999+02:00",
+          "last_attempt_at": "2026-08-16T20:48:23.432165+02:00",
           "last_error": "Archive returned no trustworthy tracks for stubru; no tracks at 2026-08-16 00:39; no tracks at 2026-08-16 00:49; no tracks at 2026-08-16 00:29",
           "query_at": "2026-08-16T00:39:38.954969+02:00"
         }
       ],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-16T16:41:00.041999+02:00"
+      "last_success_at": "2026-08-16T20:48:23.432165+02:00"
     }
   },
   "uris": [
+    "spotify:track:4MLcutHNxBO4PuO2Rgw12Y",
+    "spotify:track:2Pq8yUkGmV5MyjzDXTsYav",
+    "spotify:track:7MKcM6TfaGKQVFfhstCbOw",
+    "spotify:track:59Ecr87Sa3wuPiWZpgiLPo",
+    "spotify:track:3VZmChrnVW8JK6ano4gSED",
+    "spotify:track:1x1zGuT83cK1gDYZzCSVrk",
+    "spotify:track:64q8nvkJGFyFR00cbtEjr3",
+    "spotify:track:265Anh9hGoozFigjUVLUeD",
+    "spotify:track:02iCjWBd2cOMbTnMs5Zek8",
+    "spotify:track:46LMLiMIgmpftDNsEirs02",
+    "spotify:track:5Yc2SVCeXXcDdALmmXIslb",
+    "spotify:track:0a2oSpRDl6es2dSluuzTRv",
+    "spotify:track:14zhqtMI5xHrfCFCLhFcsn",
+    "spotify:track:15iJ3XzSgZsYaY77jWkh9K",
+    "spotify:track:7cpmk4IuNSWfg5XOrr2v8V",
+    "spotify:track:4A56h4B9xUuMMXoKuj18HT",
+    "spotify:track:0INM0SfWqrD33nTDGA5Mts",
+    "spotify:track:133Ft8Sze4hK0IK6yuIrZY",
+    "spotify:track:7nRoG2oWTZzUDTUyuYOWMY",
+    "spotify:track:023GoM1byudLGkMZDLweRJ",
+    "spotify:track:3xxBAMUVusDLjLFwwL9qoY",
+    "spotify:track:79RJg6MqIJlBuedcMqB9F0",
+    "spotify:track:2G0ENe3HpM7wVslAP2anyq",
+    "spotify:track:74kAlb3OrVl15ZKgfWdxhy",
+    "spotify:track:1UHDC8RXrTHwUIINrJ4Cql",
+    "spotify:track:1uhdYhrlIn7zA22ukBeNNH",
+    "spotify:track:4kPSjEg8u1U4pg2dHHMmtf",
+    "spotify:track:0X9GwAax0c0HPe3iIoDVW6",
+    "spotify:track:0ivNXNBIslaG7LeLfFaQ0T",
+    "spotify:track:71zVyAO3nkykYTFBfiw1DM",
+    "spotify:track:1T7gsBDPGe9Txw9J8ChpA0",
+    "spotify:track:1c9dnQbOzw01ID7X2IsYOE",
+    "spotify:track:4W4wYHtsrgDiivRASVOINL",
+    "spotify:track:45qoSMBP6hToDyoqM6mrvr",
+    "spotify:track:5sw7lCJewstZOsizUzh3lZ",
+    "spotify:track:4vLWWlQKBeyv0qVa50Wcp9",
+    "spotify:track:5uSbSntQ38Emu6A2BpWvCU",
+    "spotify:track:7pMJ455NDmDtnAxSRniJt2",
+    "spotify:track:7clpj7qh8AxaK2i8BSxjXF",
+    "spotify:track:2R4CWuV68RYqNgApikz0cu",
     "spotify:track:0WbMK4wrZ1wFSty9F7FCgu",
     "spotify:track:7i34AVwe6LD1RQ3MInjoVt",
     "spotify:track:09tqfJqr1HAdS6KMXjTrgu",
@@ -2213,47 +2295,7 @@
     "spotify:track:4Mp1W0eTnrZon0nQ16I4QA",
     "spotify:track:3XlieHsujAJwA5kvmZshO8",
     "spotify:track:7FZQ2rD9dTDt8GY3zJostK",
-    "spotify:track:7yFlNADcYSSm00xg0hjuPq",
-    "spotify:track:0yCeICSfgxnmnBLwwzjwNn",
-    "spotify:track:5W10CyNhnCoIxUYfANwZqR",
-    "spotify:track:5BekX0WTeL3QLEqgnurJgc",
-    "spotify:track:41TTAclN666wlnPyWvKomL",
-    "spotify:track:1bP8oWk4crQOlwlG5DKeGY",
-    "spotify:track:0CCYEKKPKcpgoRIuXJPtNx",
-    "spotify:track:0k73nWaD6RPx2sHFEkGPcn",
-    "spotify:track:5XCdsRjfwkMGSpKC43kPv2",
-    "spotify:track:3G69vJMWsX6ZohTykad2AU",
-    "spotify:track:4xiMBaax2U0j1QPUvae5Ma",
-    "spotify:track:0JAQUGJudVlhRoAqqhVoYX",
-    "spotify:track:0U1XjTvG2xzaWNBJii1mqx",
-    "spotify:track:1yqMgZNrevsWMLWfO2PRp5",
-    "spotify:track:3i0DP1AB6ha4JlFH8RrB1n",
-    "spotify:track:0lNSoCSUfvKSmjm8B7rZYI",
-    "spotify:track:4ofwffwvvnbSkrMSCKQDaC",
-    "spotify:track:31LSW1ybKmL0XYbK9zTaqK",
-    "spotify:track:1fJFuvU2ldmeAm5nFIHcPP",
-    "spotify:track:2IH6UvesVbl5dhFwf7syup",
-    "spotify:track:4aUCPal9bxTnQkEfdIY6sG",
-    "spotify:track:6ioEEcJzOpLyIO6Dgn1RYS",
-    "spotify:track:7H1uBM6kVAo63qGIzN1cbS",
-    "spotify:track:3m0I7Jkvq6NqRmoBWKMskT",
-    "spotify:track:1rUnuu3NOLBYcCl7CPCyOn",
-    "spotify:track:0M1qMQORBCpkDxWngawXJp",
-    "spotify:track:1Wd1r4Eu9SoPhCCrALcqcA",
-    "spotify:track:0QAUgW2vTmlUWhbiNeSkWm",
-    "spotify:track:7izCjMDfZ3cV5WP02UwkcN",
-    "spotify:track:3x6wVKXfCm85Pw7gYo0rqq",
-    "spotify:track:3Um9toULmYFGCpvaIPFw7l",
-    "spotify:track:5hTIe4ULS5BqNWeoGGuA4c",
-    "spotify:track:3y3AYzmj8DSmExl3DTzMBb",
-    "spotify:track:1pKYYY0dkg23sQQXi0Q5zN",
-    "spotify:track:2kN05N1AQQplsgFweFAqYb",
-    "spotify:track:4TOMI010Sd4ZAX4aZ5TS85",
-    "spotify:track:5QO79kh1waicV47BqGRL3g",
-    "spotify:track:6N0OGNaofKGpBpD4RrlIyt",
-    "spotify:track:0dn0ZFSVahuscFVbRBbs1u",
-    "spotify:track:5se9d80Rf1cE4Ix8pnGBB2",
-    "spotify:track:1TF8mSG5YHyaS4o3NeBSAo"
+    "spotify:track:7yFlNADcYSSm00xg0hjuPq"
   ],
   "version": 1
 }
