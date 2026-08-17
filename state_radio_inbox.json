@@ -1,6 +1,12 @@
 {
   "pending": [
     {
+      "artist": "Salif Keita",
+      "played_at": "2026-08-17T08:38:00+02:00",
+      "source": "stubru",
+      "title": "Madan (martin Solveig Remix)"
+    },
+    {
       "artist": "Bazart Feat Sef & Faisal",
       "played_at": "2026-08-17T05:43:00+02:00",
       "source": "stubru",
@@ -1334,20 +1340,53 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAAAn9v+kXXa864lMMxEVuEuD+Fi444E",
+  "snapshot_id": "AAAAof7AevS8Uml+OZY3tgyazHS1rPJF",
   "sources": {
     "radio1": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-17T06:59:28.363207+02:00"
+      "last_success_at": "2026-08-17T09:17:35.219027+02:00"
     },
     "stubru": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-08-17T06:59:28.363207+02:00"
+      "last_success_at": "2026-08-17T09:17:35.219027+02:00"
     }
   },
   "uris": [
+    "spotify:track:5o6PkOAAwHvdkkOBGPxi20",
+    "spotify:track:2O9O26335YYVckmRgPKY3s",
+    "spotify:track:2zQt3vKJafeBV6JjZD7oSn",
+    "spotify:track:5YBOkJ0ahbk9KJQSpInIYg",
+    "spotify:track:1p3bzzQYpJrLuk2u4Q7m6J",
+    "spotify:track:0QZpvSGcSyzIgY5Peh6UUH",
+    "spotify:track:2sgBTNHz9ckmqj3rx3ez4M",
+    "spotify:track:16qk14k2wCyCWggv6kRATF",
+    "spotify:track:518z7AJPjm0oCI8vEN6S5j",
+    "spotify:track:2374M0fQpWi3dLnB54qaLX",
+    "spotify:track:743cl3U3Duxh4RN3hRmH15",
+    "spotify:track:3xKsGYkJKy0bbQuUHRYrei",
+    "spotify:track:3i6qNxyVgIdUZTTi5m25EM",
+    "spotify:track:2Rbkkd9pKlLtBOhsp5NmSI",
+    "spotify:track:7037bX3jdaUWUAXL12CHGy",
+    "spotify:track:629DixmZGHc7ILtEntuiWE",
+    "spotify:track:3CIOopLwvyMvXk97ZEksKO",
+    "spotify:track:2x1jP9BexWtOKudvuUHbaD",
+    "spotify:track:6WK9dVrRABMkUXFLNlgWFh",
+    "spotify:track:4eZO97RGFo7IN6gm24Nv0S",
+    "spotify:track:1uqnKeoy55KA6LqoOiW4Pm",
+    "spotify:track:1YrtoC1dvKbr5F05dFxUDa",
+    "spotify:track:3TFtD8GZNw9v6vVWr3hnWy",
+    "spotify:track:7kgJYw0D1wagiWV2rcWIhr",
+    "spotify:track:3rnJ7aQ54duyZ9IamRQwbl",
+    "spotify:track:1hZJcuz9iMoz6tLkFlIaUy",
+    "spotify:track:0qi4b1l0eT3jpzeNHeFXDT",
+    "spotify:track:4RL77hMWUq35NYnPLXBpih",
+    "spotify:track:6M4nkEPZMj58acftDRTuKL",
+    "spotify:track:4aG8LLREoJwZXFdHhfLvDJ",
+    "spotify:track:5UW4tA4j23YL6kDfRw3rWT",
+    "spotify:track:5O4NFbDqJ8SOfbjnIhdPDt",
+    "spotify:track:5pyoxDZ1PX0KxBxiRVxA4U",
     "spotify:track:6lsumzVFKP9SnfKcuGwqVp",
     "spotify:track:0csz09qS2n8Jo7LogHKu7j",
     "spotify:track:0jWgAnTrNZmOGmqgvHhZEm",
@@ -2314,40 +2353,7 @@
     "spotify:track:0Jcl2UnsqaRyamVNzPSid5",
     "spotify:track:5tF7znaljdYUx9q5zedQ2t",
     "spotify:track:5QwJtoSfJqEPHlNCm46uex",
-    "spotify:track:522YBf6WqBwJVAe7oHLymu",
-    "spotify:track:5VGlqQANWDKJFl0MBG3sg2",
-    "spotify:track:7KVIuHxbV5lvBE5Vyiw8FC",
-    "spotify:track:6PAGJfVrbxdIhIJmbsDLim",
-    "spotify:track:3C542UknrX76XSRXTyQ1Qg",
-    "spotify:track:7qnsOtGdKBXwRgOEoI6ZAU",
-    "spotify:track:5xoUgPXbMNUmoHU0Enwtwq",
-    "spotify:track:2LlQb7Uoj1kKyGhlkBf9aC",
-    "spotify:track:0N9O7t0xHGE29KeRQw3Jfx",
-    "spotify:track:3eSyMBd7ERw68NVB3jlRmW",
-    "spotify:track:4283X7duUxOlSdnf89cRqg",
-    "spotify:track:2igwFfvr1OAGX9SKDCPBwO",
-    "spotify:track:38zsOOcu31XbbYj9BIPUF1",
-    "spotify:track:5vmRQ3zELMLUQPo2FLQ76x",
-    "spotify:track:1rPiYTqwFEgpIw9F1Anu0d",
-    "spotify:track:1Q8UYqRhY8rrQU2kZsaYM3",
-    "spotify:track:4GbnjrrobeVLCl1FQ5C0OY",
-    "spotify:track:2VtxdAH96cGcj1QzjpbHjA",
-    "spotify:track:4m8ttWM8IKXyhpv89E867J",
-    "spotify:track:4eaWT26MQU3xfjni9MySYF",
-    "spotify:track:6txWz9UapYHVxEd7dDIHXT",
-    "spotify:track:6kCo655sDMmZZvkqHzfTH4",
-    "spotify:track:79QLNktJsGNRz4ijFnDywD",
-    "spotify:track:3EghzNU8bmcsLmlFbHEGmV",
-    "spotify:track:53j1GUISbzNBYlcjD5mw55",
-    "spotify:track:7HJd5LrIX8cG4kz0GXO6zI",
-    "spotify:track:1ixbwbeBi5ufN4noUKmW5a",
-    "spotify:track:1xNmF1Uep5OGutizZSbKvd",
-    "spotify:track:6vTPzTw4pN6kE7IkrqTSCd",
-    "spotify:track:3o4pHqlbe6Ehev2lYnIh5T",
-    "spotify:track:5IL3VPDy5siXiptYHF2aLS",
-    "spotify:track:2dCmGcEOQrMQhMMS8Vj7Ca",
-    "spotify:track:5mFMb5OHI3cN0UjITVztCj",
-    "spotify:track:5MBowOqS4M9Belwtq5WoEs"
+    "spotify:track:522YBf6WqBwJVAe7oHLymu"
   ],
   "version": 1
 }
