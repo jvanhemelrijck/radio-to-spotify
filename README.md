@@ -1,11 +1,10 @@
 # Radio Inbox
 
-`Radio Inbox` combines recently played music from Studio Brussel and Radio 1
-into one Spotify playlist.
+`Radio Inbox` is a curated playlist of tracks recently heard on Studio Brussel, automatically synced to Spotify.
 
 ## Behaviour
 
-- only Studio Brussel and Radio 1 are used;
+- only Studio Brussel tracks are collected;
 - Spotify track URIs are unique within the current playlist;
 - new tracks are inserted at the top;
 - the playlist is capped at 1,000 tracks;
@@ -15,17 +14,16 @@ into one Spotify playlist.
 - an unchanged Spotify snapshot avoids re-reading all playlist pages;
 - a known Spotify quota lock is a controlled skip, not a failed workflow;
 - empty archive results are retried at nearby times before being queued;
-- unresolved archive slices are stored per station and retried for up to 48 hours;
-- one unavailable station does not block current tracks from the other station;
+- unresolved archive slices are stored and retried for up to 48 hours;
 - unresolved Spotify matches remain in a persistent pending queue and are retried;
-- each run summary records the requested and observed time coverage per source;
+- each run summary records the requested and observed time coverage;
 - dry-run is the default.
 
 The source website `nuopderadio.be` is not an official VRT service. A run fails
-only when both current station feeds are unavailable. A single source failure or
+only when the current station feed is unavailable. A single source failure or
 an empty archive slice produces a visible warning, keeps the missing slice in a
-persistent retry queue and still processes trustworthy tracks from the other
-source. This avoids repeated failure emails without silently discarding a gap.
+persistent retry queue and still processes trustworthy tracks. This avoids
+repeated failure emails without silently discarding a gap.
 
 ## Required GitHub Actions secrets
 
@@ -40,7 +38,7 @@ unfollows or deletes playlists.
 
 ## Files maintained by the workflow
 
-- `state_radio_inbox.json`: playlist snapshot/order, per-source checkpoints,
+- `state_radio_inbox.json`: playlist snapshot/order, source checkpoints,
   archive gaps awaiting another attempt and unresolved Spotify matches;
 - `spotify_cache.json`: positive and temporary negative Spotify search results;
 - `run_summary.json`: uploaded as a workflow artefact, not committed.
