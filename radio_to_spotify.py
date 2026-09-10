@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Synchronise Studio Brussel and Radio 1 to one Spotify FIFO playlist.
+"""Synchronise Studio Brussel to one Spotify FIFO playlist.
 
 Safety contract
 ---------------
@@ -52,13 +52,6 @@ SOURCES: Dict[str, Dict[str, Any]] = {
     "stubru": {
         "name": "Studio Brussel",
         "slug": "stubru",
-        "safe_gap_minutes": 10,
-        "archive_step_minutes": 40,
-        "max_lookback_hours": 24,
-    },
-    "radio1": {
-        "name": "Radio 1",
-        "slug": "radio1",
         "safe_gap_minutes": 10,
         "archive_step_minutes": 40,
         "max_lookback_hours": 24,
