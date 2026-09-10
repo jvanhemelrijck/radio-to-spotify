@@ -91,12 +91,6 @@
       "title": "Music Sounds Better With You"
     },
     {
-      "artist": "Pennywise",
-      "played_at": "2026-09-09T16:49:00+02:00",
-      "source": "stubru",
-      "title": "Bro Hymn Tribute"
-    },
-    {
       "artist": "Arbeid Adelt!",
       "played_at": "2026-09-09T15:40:00+02:00",
       "source": "radio1",
@@ -1832,15 +1826,21 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAABDkMIZJZ5U2hndVopvvnI9WQynQOQ",
+  "snapshot_id": "AAABEyzrsFSnKx/Bubudu5MUQFMl8tbR",
   "sources": {
     "stubru": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-09-10T18:05:36.830676+02:00"
+      "last_success_at": "2026-09-10T18:52:10.861770+02:00"
     }
   },
   "uris": [
+    "spotify:track:5PspYmmQ8nKESNTcBY2LlX",
+    "spotify:track:1ybhXkz4S8k9fdBZNBan7L",
+    "spotify:track:08mG3Y1vljYA6bvDt4Wqkj",
+    "spotify:track:39LLxExYz6ewLAcYrzQQyP",
+    "spotify:track:4rHTZ9Vc6IS5uLeWgtbdVA",
+    "spotify:track:6bK9BH9Ts8Gj5JFvnQkzak",
     "spotify:track:4jwrBNhvazRacmab5ArWSZ",
     "spotify:track:6Qn5zhYkTa37e91HC1D7lb",
     "spotify:track:260Ub1Yuj4CobdISTOBvM9",
@@ -2469,7 +2469,6 @@
     "spotify:track:1cG7yxT59jpECxPVNscj5h",
     "spotify:track:68PDydciw4W2e16wCbr9tv",
     "spotify:track:7n7hFbk8CHGWWnsYtKeJ98",
-    "spotify:track:5PspYmmQ8nKESNTcBY2LlX",
     "spotify:track:2212oBX0YELcs0sr6DqGer",
     "spotify:track:4ouIWkFspNZYFO87Gdufxb",
     "spotify:track:4wzt5Rrk3W98pHXAqutuJw",
@@ -2835,12 +2834,7 @@
     "spotify:track:0Pf7nvNbkJ88AFFxDnWlWo",
     "spotify:track:3qLZ866ZfaK0B0R5FIqXLG",
     "spotify:track:15kLz0zNFdtsaJdXKSGmTU",
-    "spotify:track:3xI6Rzk8MVtHuIXeM9TIPD",
-    "spotify:track:2Oaq2Q6JFS1xIXGL9TVryY",
-    "spotify:track:5u67VJ8GAhnkFA1FolVhD0",
-    "spotify:track:7DsaOo87BUgyNwMxD6nhC9",
-    "spotify:track:4J5hf0wVPxMcbPN2uXctAB",
-    "spotify:track:7hGCCQkdyF1MX6uk339uBS"
+    "spotify:track:3xI6Rzk8MVtHuIXeM9TIPD"
   ],
   "version": 1
 }
