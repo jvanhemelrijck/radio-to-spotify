@@ -48,6 +48,13 @@ MAX_ARCHIVE_GAP_RETRIES_PER_RUN = 8
 STATE_VERSION = 1
 CACHE_VERSION = 1
 
+# Match scoring constants
+TITLE_SCORE_WEIGHT = 0.62
+ARTIST_SCORE_WEIGHT = 0.38
+UNWANTED_WORD_PENALTY = 0.20
+SEARCH_EARLY_STOP_THRESHOLD = 0.85
+SEARCH_ACCEPT_THRESHOLD = 0.75
+
 SOURCES: Dict[str, Dict[str, Any]] = {
     "stubru": {
         "name": "Studio Brussel",
@@ -200,12 +207,12 @@ def match_score(source_artist: str, source_title: str, candidate: Dict[str, Any]
         canonical_text(title_without_version(source_title)),
         canonical_text(title_without_version(candidate_title)),
     ).ratio()
-    score = 0.62 * title_score + 0.38 * artist_score
+    score = TITLE_SCORE_WEIGHT * title_score + ARTIST_SCORE_WEIGHT * artist_score
     unwanted = {"live", "acoustic", "karaoke", "tribute"}
     source_words = set(canonical_text(source_title).split())
     candidate_words = set(canonical_text(candidate_title).split())
     if any(word in candidate_words and word not in source_words for word in unwanted):
-        score -= 0.20
+        score -= UNWANTED_WORD_PENALTY
     return max(0.0, score)
 
 
@@ -523,9 +530,9 @@ class SpotifyClient:
                 label = f"{', '.join(a['name'] for a in item.get('artists', []))} - {item.get('name', '')}"
                 if score > best[0]:
                     best = (score, item.get("uri"), label)
-            if best[0] >= 0.85:
+            if best[0] >= SEARCH_EARLY_STOP_THRESHOLD:
                 break
-        if best[1] and best[0] >= 0.75:
+        if best[1] and best[0] >= SEARCH_ACCEPT_THRESHOLD:
             print(f"Spotify match {best[0]:.2f}: {artist} - {title} -> {best[2]}")
             return best[1]
         print(f"No reliable Spotify match: {artist} - {title} (best {best[0]:.2f})")

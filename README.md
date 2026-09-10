@@ -32,6 +32,13 @@ repeated failure emails without silently discarding a gap.
 - `SPOTIFY_REFRESH_TOKEN`
 - `SPOTIFY_PLAYLIST_ID_RADIO_INBOX`
 
+To obtain a refresh token, use the Spotify Developer Dashboard:
+1. Create an app at https://developer.spotify.com/dashboard/applications
+2. Add `http://localhost:8888/callback` as a Redirect URI
+3. Run: `python -m pip install spotify-token`
+4. Run: `spotify-token --client-id YOUR_ID --client-secret YOUR_SECRET --scope playlist-modify-public,playlist-read-private,user-library-read --redirect-uri http://localhost:8888/callback`
+5. Copy the refresh token from the output
+
 The configured playlist must be owned by the authenticated Spotify user and
 must be named exactly `Radio Inbox`. The script never creates, renames, follows,
 unfollows or deletes playlists.
@@ -52,5 +59,4 @@ python radio_to_spotify.py --dry-run
 ```
 
 Use `--apply` only after reviewing `run_summary.json` from a successful dry-run.
-The schedule is intentionally commented out in the migration version of the
-workflow. Enable it only after one successful manual apply run on `main`.
+The workflow runs on a schedule (every 2 hours at minute 17) and can also be triggered manually via GitHub Actions.
