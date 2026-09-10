@@ -507,7 +507,12 @@ class SpotifyClient:
             offset += len(items)
 
     def search_track(self, artist: str, title: str) -> Optional[str]:
-        searches = [f"artist:{artist} track:{title}", f"{artist} {title}"]
+        searches = [
+            f"artist:{artist} track:{title}",
+            f"artist:{artist} track:{title_without_version(title)}",
+            f"{artist} {title}",
+            f"track:{title}",
+        ]
         best: Tuple[float, Optional[str], str] = (0.0, None, "")
         for query in searches:
             response = self.request(
@@ -518,9 +523,9 @@ class SpotifyClient:
                 label = f"{', '.join(a['name'] for a in item.get('artists', []))} - {item.get('name', '')}"
                 if score > best[0]:
                     best = (score, item.get("uri"), label)
-            if best[0] >= 0.90:
+            if best[0] >= 0.85:
                 break
-        if best[1] and best[0] >= 0.78:
+        if best[1] and best[0] >= 0.75:
             print(f"Spotify match {best[0]:.2f}: {artist} - {title} -> {best[2]}")
             return best[1]
         print(f"No reliable Spotify match: {artist} - {title} (best {best[0]:.2f})")
