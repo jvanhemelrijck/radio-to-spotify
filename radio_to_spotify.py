@@ -598,9 +598,11 @@ def resolve_track(
     cached = entries.get(key)
     if isinstance(cached, dict):
         if cached.get("uri"):
+            print(f"Cache hit: {artist} - {title} -> {cached['uri']}")
             return str(cached["uri"])
         checked_at = parse_iso(cached.get("checked_at"))
         if checked_at and current_time - checked_at < timedelta(hours=NEGATIVE_CACHE_HOURS):
+            print(f"Cache skip (recent negative): {artist} - {title}")
             return None
     uri = spotify.search_track(artist, title)
     entries[key] = {
@@ -760,6 +762,8 @@ def main() -> int:
         planned_uris: set[str] = set()
         not_found: List[str] = []
         pending_after: List[Dict[str, Any]] = []
+        cache_hits = 0
+        cache_skips = 0
         for observation in observations:
             uri = resolve_track(
                 spotify,
@@ -802,12 +806,14 @@ def main() -> int:
             "removal_uris": removals,
             "not_found": not_found,
             "maximum_items": MAX_PLAYLIST_ITEMS,
+            "cache_hits": cache_hits,
+            "cache_skips": cache_skips,
         }
 
         if dry_run:
             print(
-                f"DRY RUN: {len(additions)} additions, {len(removals)} FIFO removals, "
-                f"{len(not_found)} unresolved; Spotify unchanged"
+                f"DRY RUN: {len(additions)} additions ({cache_hits} cache hits, {cache_skips} cache skips), "
+                f"{len(removals)} FIFO removals, {len(not_found)} unresolved; Spotify unchanged"
             )
             write_summary(summary_path, **report)
             return 0
@@ -834,8 +840,8 @@ def main() -> int:
         write_json_atomic(cache_path, cache)
         write_summary(summary_path, **report)
         print(
-            f"APPLIED: {len(additions)} additions, {len(removals)} FIFO removals; "
-            f"playlist now contains {len(final_uris)} items"
+            f"APPLIED: {len(additions)} additions ({cache_hits} cache hits, {cache_skips} cache skips), "
+            f"{len(removals)} FIFO removals; playlist now contains {len(final_uris)} items"
         )
         if degraded_sources:
             print(

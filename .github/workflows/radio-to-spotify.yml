@@ -47,12 +47,15 @@ jobs:
         id: mode
         shell: bash
         run: |
-          if [[ "${{ github.event_name }}" == "schedule" || "${{ inputs.mode }}" == "apply" ]]; then
+          if [[ "${{ github.event_name }}" == "schedule" ]] || \
+             [[ "${{ github.event_name }}" == "workflow_dispatch" && "${{ inputs.mode }}" == "apply" ]]; then
             echo "argument=--apply" >> "$GITHUB_OUTPUT"
             echo "persist=true" >> "$GITHUB_OUTPUT"
+            echo "::notice::Running in APPLY mode (scheduled or manual apply)"
           else
             echo "argument=--dry-run" >> "$GITHUB_OUTPUT"
             echo "persist=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Running in DRY-RUN mode (manual dry-run)"
           fi
 
       - name: Synchronise Radio Inbox
