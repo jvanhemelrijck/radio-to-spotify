@@ -21,6 +21,7 @@ import re
 import sys
 import time
 import unicodedata
+from collections import deque
 from datetime import datetime, timedelta
 from difflib import SequenceMatcher
 from pathlib import Path
@@ -47,6 +48,13 @@ MAX_ARCHIVE_GAP_ATTEMPTS = 12
 MAX_ARCHIVE_GAP_RETRIES_PER_RUN = 8
 STATE_VERSION = 1
 CACHE_VERSION = 1
+
+# Rate limiting constants
+SPOTIFY_RATE_LIMIT_REQUESTS = 40  # Max requests per window
+SPOTIFY_RATE_LIMIT_WINDOW = 60  # Window in seconds
+SPOTIFY_QUOTA_LIMIT_REQUESTS = 5000  # Approximate daily quota
+SPOTIFY_QUOTA_WINDOW = 86400  # 24 hours in seconds
+MAX_CONCURRENT_REQUESTS = 5  # Max concurrent requests to Spotify
 
 # Match scoring constants
 TITLE_SCORE_WEIGHT = 0.62
@@ -85,6 +93,75 @@ class SpotifyRateLimit(SpotifyError):
         super().__init__(message)
         self.retry_after = retry_after
         self.reason = reason
+
+
+class SpotifyQuotaExceeded(SpotifyError):
+    """Spotify daily quota has been exceeded."""
+
+    def __init__(self, message: str, retry_after: int):
+        super().__init__(message)
+        self.retry_after = retry_after
+
+
+class RateLimiter:
+    """Rate limiter to prevent hitting Spotify API limits."""
+
+    def __init__(self, max_requests: int, window_seconds: int):
+        self.max_requests = max_requests
+        self.window_seconds = window_seconds
+        self.request_times: deque[float] = deque()
+        self.lock = False
+        self.lock_until: Optional[datetime] = None
+
+    def wait_if_needed(self) -> bool:
+        """Wait if rate limit would be exceeded. Returns True if we had to wait."""
+        now = time.time()
+        
+        # Remove old requests outside the window
+        while self.request_times and now - self.request_times[0] > self.window_seconds:
+            self.request_times.popleft()
+        
+        # Check if we're currently locked
+        if self.lock_until and datetime.now(BRUSSELS_TZ) < self.lock_until:
+            wait_time = (self.lock_until - datetime.now(BRUSSELS_TZ)).total_seconds()
+            if wait_time > 0:
+                print(f"::notice::Rate limiter: quota lock active, waiting {wait_time:.1f}s")
+                time.sleep(max(wait_time, 1))
+                return True
+            else:
+                self.lock = False
+                self.lock_until = None
+        
+        # Check if we need to wait for rate limiting
+        if len(self.request_times) >= self.max_requests:
+            oldest = self.request_times[0]
+            wait_time = (oldest + self.window_seconds) - now
+            if wait_time > 0:
+                print(f"::notice::Rate limiter: waiting {wait_time:.1f}s to stay within limits")
+                time.sleep(max(wait_time, 0.1))
+                return True
+        
+        return False
+
+    def record_request(self) -> None:
+        """Record that a request was made."""
+        self.request_times.append(time.time())
+
+    def set_lock(self, retry_after: int) -> None:
+        """Set a quota lock."""
+        self.lock = True
+        self.lock_until = datetime.now(BRUSSELS_TZ) + timedelta(seconds=retry_after)
+        print(f"::notice::Rate limiter: quota lock set until {self.lock_until.isoformat()}")
+
+    def is_locked(self) -> bool:
+        """Check if currently locked."""
+        if not self.lock_until:
+            return False
+        return datetime.now(BRUSSELS_TZ) < self.lock_until
+
+    def get_lock_until(self) -> Optional[datetime]:
+        """Get the lock until time."""
+        return self.lock_until
 
 
 def now_brussels() -> datetime:
@@ -430,6 +507,9 @@ class SpotifyClient:
             "Authorization": f"Bearer {access_token}",
             "Content-Type": "application/json",
         }
+        self.rate_limiter = RateLimiter(SPOTIFY_RATE_LIMIT_REQUESTS, SPOTIFY_RATE_LIMIT_WINDOW)
+        self.request_count = 0
+        self.quota_lock_until: Optional[datetime] = None
 
     def request(
         self,
@@ -439,6 +519,19 @@ class SpotifyClient:
         expected: Tuple[int, ...] = (200,),
         **kwargs: Any,
     ) -> requests.Response:
+        # Check rate limiter before making request
+        self.rate_limiter.wait_if_needed()
+        
+        # Check if we're quota locked
+        if self.quota_lock_until and datetime.now(BRUSSELS_TZ) < self.quota_lock_until:
+            wait_time = (self.quota_lock_until - datetime.now(BRUSSELS_TZ)).total_seconds()
+            if wait_time > 0:
+                raise SpotifyRateLimit(
+                    f"Quota lock active, waiting {wait_time:.1f}s",
+                    int(wait_time) + 1,
+                    "QUOTA_EXCEEDED"
+                )
+        
         url = path_or_url if path_or_url.startswith("http") else f"{SPOTIFY_API}{path_or_url}"
         for attempt in range(1, 5):
             try:
@@ -456,6 +549,8 @@ class SpotifyClient:
                 continue
 
             if response.status_code in expected:
+                self.rate_limiter.record_request()
+                self.request_count += 1
                 return response
             if response.status_code == 429:
                 try:
@@ -472,6 +567,9 @@ class SpotifyClient:
                     f"Retry-After={retry_after}s)"
                 )
                 if reason == "QUOTA_EXCEEDED" or retry_after > MAX_SHORT_RETRY_SECONDS:
+                    # Set quota lock on the client
+                    self.quota_lock_until = datetime.now(BRUSSELS_TZ) + timedelta(seconds=retry_after)
+                    self.rate_limiter.set_lock(retry_after)
                     raise SpotifyRateLimit(message, retry_after, reason)
                 time.sleep(retry_after)
                 continue
@@ -592,18 +690,19 @@ def resolve_track(
     artist: str,
     title: str,
     current_time: datetime,
-) -> Optional[str]:
+) -> Tuple[Optional[str], bool, bool]:
+    """Resolve track URI, returning (uri, is_cache_hit, is_cache_skip)."""
     key = track_key(artist, title)
     entries = cache.setdefault("tracks", {})
     cached = entries.get(key)
     if isinstance(cached, dict):
         if cached.get("uri"):
             print(f"Cache hit: {artist} - {title} -> {cached['uri']}")
-            return str(cached["uri"])
+            return str(cached["uri"]), True, False
         checked_at = parse_iso(cached.get("checked_at"))
         if checked_at and current_time - checked_at < timedelta(hours=NEGATIVE_CACHE_HOURS):
             print(f"Cache skip (recent negative): {artist} - {title}")
-            return None
+            return None, False, True
     uri = spotify.search_track(artist, title)
     entries[key] = {
         "artist": artist,
@@ -611,7 +710,7 @@ def resolve_track(
         "uri": uri,
         "checked_at": current_time.isoformat(),
     }
-    return uri
+    return uri, False, False
 
 
 def validate_target(
@@ -672,6 +771,8 @@ def main() -> int:
     cache = load_cache(cache_path)
 
     blocked_until = parse_iso(cache.get("blocked_until"))
+    rate_limit_state = cache.get("rate_limit_state", {})
+    
     if blocked_until and started_at < blocked_until:
         message = f"Spotify quota lock active until {blocked_until.isoformat()}"
         print(f"::notice::{message}; run skipped before any Spotify request")
@@ -765,13 +866,17 @@ def main() -> int:
         cache_hits = 0
         cache_skips = 0
         for observation in observations:
-            uri = resolve_track(
+            uri, is_cache_hit, is_cache_skip = resolve_track(
                 spotify,
                 cache,
                 observation["artist"],
                 observation["title"],
                 started_at,
             )
+            if is_cache_hit:
+                cache_hits += 1
+            if is_cache_skip:
+                cache_skips += 1
             if not uri:
                 not_found.append(f"{observation['artist']} - {observation['title']}")
                 pending_after.append(observation)
@@ -853,6 +958,16 @@ def main() -> int:
     except SpotifyRateLimit as exc:
         blocked_until = now_brussels() + timedelta(seconds=exc.retry_after)
         cache["blocked_until"] = blocked_until.isoformat()
+        
+        # Store rate limit state for persistence
+        rate_limit_state = {
+            "last_error": str(exc),
+            "last_error_at": now_brussels().isoformat(),
+            "retry_after": exc.retry_after,
+            "reason": exc.reason,
+        }
+        cache["rate_limit_state"] = rate_limit_state
+        
         write_json_atomic(cache_path, cache)
         print(f"::notice::{exc}; controlled skip until {blocked_until.isoformat()}")
         write_summary(
@@ -862,6 +977,7 @@ def main() -> int:
             reason="spotify_rate_or_quota_limit",
             error=str(exc),
             blocked_until=blocked_until.isoformat(),
+            rate_limit_state=rate_limit_state,
         )
         return 0
     except Exception as exc:
