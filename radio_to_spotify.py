@@ -865,6 +865,8 @@ def main() -> int:
         pending_after: List[Dict[str, Any]] = []
         cache_hits = 0
         cache_skips = 0
+        cache_hit_tracks: List[str] = []
+        spotify_match_tracks: List[str] = []
         for observation in observations:
             uri, is_cache_hit, is_cache_skip = resolve_track(
                 spotify,
@@ -875,6 +877,7 @@ def main() -> int:
             )
             if is_cache_hit:
                 cache_hits += 1
+                cache_hit_tracks.append(f"{observation['artist']} - {observation['title']}")
             if is_cache_skip:
                 cache_skips += 1
             if not uri:
@@ -885,6 +888,7 @@ def main() -> int:
                 continue
             additions.append({**observation, "uri": uri})
             planned_uris.add(uri)
+            spotify_match_tracks.append(f"{observation['artist']} - {observation['title']}")
 
         # More than 1,000 new discoveries in one run is not expected, but the
         # cap makes the FIFO invariant explicit even after a long outage.
@@ -913,13 +917,38 @@ def main() -> int:
             "maximum_items": MAX_PLAYLIST_ITEMS,
             "cache_hits": cache_hits,
             "cache_skips": cache_skips,
+            "cache_hit_tracks": cache_hit_tracks,
+            "spotify_match_tracks": spotify_match_tracks,
+            "summary": {
+                "total_added": len(additions),
+                "total_removed": len(removals),
+                "total_cache_hits": cache_hits,
+                "total_cache_skips": cache_skips,
+                "total_not_found": len(not_found),
+                "final_playlist_size": len(existing_uris) + len(additions) - len(removals),
+            },
         }
 
         if dry_run:
-            print(
-                f"DRY RUN: {len(additions)} additions ({cache_hits} cache hits, {cache_skips} cache skips), "
-                f"{len(removals)} FIFO removals, {len(not_found)} unresolved; Spotify unchanged"
-            )
+            print("")
+            print("=" * 60)
+            print("DRY RUN - No changes made to Spotify")
+            print("=" * 60)
+            print(f"Additions: {len(additions)}")
+            print(f"  - Cache hits: {cache_hits}")
+            print(f"  - Cache skips: {cache_skips}")
+            print(f"  - Spotify matches: {len(spotify_match_tracks)}")
+            print(f"Removals (FIFO): {len(removals)}")
+            print(f"Not found: {len(not_found)}")
+            print(f"Final playlist size: {len(existing_uris) + len(additions) - len(removals)}")
+            print("")
+            if spotify_match_tracks:
+                print(f"Spotify matches: {', '.join(spotify_match_tracks[:5])}{'...' if len(spotify_match_tracks) > 5 else ''}")
+            if cache_hit_tracks:
+                print(f"Cache hits: {', '.join(cache_hit_tracks[:5])}{'...' if len(cache_hit_tracks) > 5 else ''}")
+            if not_found:
+                print(f"Not found: {', '.join(not_found[:5])}{'...' if len(not_found) > 5 else ''}")
+            print("")
             write_summary(summary_path, **report)
             return 0
 
@@ -944,10 +973,25 @@ def main() -> int:
         write_json_atomic(state_path, state)
         write_json_atomic(cache_path, cache)
         write_summary(summary_path, **report)
-        print(
-            f"APPLIED: {len(additions)} additions ({cache_hits} cache hits, {cache_skips} cache skips), "
-            f"{len(removals)} FIFO removals; playlist now contains {len(final_uris)} items"
-        )
+        print("")
+        print("=" * 60)
+        print("APPLIED - Changes made to Spotify")
+        print("=" * 60)
+        print(f"Additions: {len(additions)}")
+        print(f"  - Cache hits: {cache_hits}")
+        print(f"  - Cache skips: {cache_skips}")
+        print(f"  - Spotify matches: {len(spotify_match_tracks)}")
+        print(f"Removals (FIFO): {len(removals)}")
+        print(f"Not found: {len(not_found)}")
+        print(f"Final playlist size: {len(final_uris)}")
+        print("")
+        if spotify_match_tracks:
+            print(f"Spotify matches: {', '.join(spotify_match_tracks[:5])}{'...' if len(spotify_match_tracks) > 5 else ''}")
+        if cache_hit_tracks:
+            print(f"Cache hits: {', '.join(cache_hit_tracks[:5])}{'...' if len(cache_hit_tracks) > 5 else ''}")
+        if not_found:
+            print(f"Not found: {', '.join(not_found[:5])}{'...' if len(not_found) > 5 else ''}")
+        print("")
         if degraded_sources:
             print(
                 f"::warning title=Radio Inbox completed with warnings::"
