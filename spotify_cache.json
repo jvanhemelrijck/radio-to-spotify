@@ -1,8 +1,8 @@
 {
-  "blocked_until": "2026-10-15T22:12:47.216256+02:00",
+  "blocked_until": "2026-10-17T01:04:45.957275+02:00",
   "rate_limit_state": {
     "last_error": "Spotify returned 429 (reason=QUOTA_EXCEEDED, Retry-After=85316s)",
-    "last_error_at": "2026-10-14T22:30:51.216267+02:00",
+    "last_error_at": "2026-10-16T01:22:49.957293+02:00",
     "reason": "QUOTA_EXCEEDED",
     "retry_after": 85316
   },
@@ -123,7 +123,7 @@
     },
     "2manydj s and destiny s child::dreadlock women": {
       "artist": "2manydj's & Destiny's Child",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Dreadlock Women",
       "uri": null
     },
@@ -225,7 +225,7 @@
     },
     "50 cent woody s produce::in da club woody s produce remix": {
       "artist": "50 Cent, Woody's Produce",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "In Da Club (woody's Produce Remix)",
       "uri": null
     },
@@ -1059,7 +1059,7 @@
     },
     "aili x transistorcake::pari pari": {
       "artist": "Aili X Transistorcake",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Pari Pari",
       "uri": null
     },
@@ -1110,6 +1110,12 @@
       "checked_at": "2026-08-18T22:41:56.453524+02:00",
       "title": "One",
       "uri": "spotify:track:5e7OZ8PyDJYQdGAiidCPad"
+    },
+    "air traffic::charlotte": {
+      "artist": "Air Traffic",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Charlotte",
+      "uri": "spotify:track:1Et8L1Z5mJsZc9RIg3KjJF"
     },
     "air traffic::charlotte live": {
       "artist": "Air Traffic",
@@ -2205,7 +2211,7 @@
     },
     "anderson paak kendrick lamar::tints": {
       "artist": "Anderson .paak Feat Kendrick Lamar",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Tints",
       "uri": null
     },
@@ -2217,7 +2223,7 @@
     },
     "anderson paak::am i wrong live": {
       "artist": "Anderson .paak",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Am I Wrong (live)",
       "uri": null
     },
@@ -2241,7 +2247,7 @@
     },
     "anderson paak::room in here": {
       "artist": "Anderson .paak",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Room In Here",
       "uri": null
     },
@@ -2451,7 +2457,7 @@
     },
     "angelique kidjo and the cavemen sheila maurice grey::nadi balance": {
       "artist": "Angélique Kidjo & The Cavemen Feat. Sheila Maurice-grey",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Nadi Balance",
       "uri": null
     },
@@ -2583,7 +2589,7 @@
     },
     "annabel lamb::so lucky in bed": {
       "artist": "Annabel Lamb",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "So Lucky In Bed",
       "uri": null
     },
@@ -2865,7 +2871,7 @@
     },
     "anyma and joji::beautiful": {
       "artist": "Anyma & Joji",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Beautiful",
       "uri": null
     },
@@ -3361,6 +3367,12 @@
       "title": "Hart Van Goud",
       "uri": "spotify:track:1aEDb0nbFBAVhxuY4AQ29y"
     },
+    "arid::you are": {
+      "artist": "Arid",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "You Are",
+      "uri": "spotify:track:5lkccTyvQudRSD9Y7QkZOd"
+    },
     "arlo guthrie::city of new orleans": {
       "artist": "Arlo Guthrie",
       "checked_at": "2026-09-02T23:05:27.459870+02:00",
@@ -3823,6 +3835,12 @@
       "title": "Levels - Original Version",
       "uri": "spotify:track:6Xe9wT5xeZETPwtaP2ynUz"
     },
+    "avril lavigne::girlfriend": {
+      "artist": "Avril Lavigne",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Girlfriend",
+      "uri": "spotify:track:45hOioMDJktr86iKDHC8gr"
+    },
     "avril lavigne::sk8er boi": {
       "artist": "Avril Lavigne",
       "checked_at": "2026-08-03T18:33:04.348674+02:00",
@@ -3831,7 +3849,7 @@
     },
     "axel bauer::cargo de nuit": {
       "artist": "Axel Bauer",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Cargo De Nuit",
       "uri": null
     },
@@ -4137,8 +4155,8 @@
     },
     "balthazar::bathroom lovin situations": {
       "artist": "Balthazar",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
-      "title": "Bathroom Lovin' Situations",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Bathroom Lovin': Situations",
       "uri": null
     },
     "balthazar::blood like wine": {
@@ -4371,7 +4389,7 @@
     },
     "barry manilow::i d love to be in love": {
       "artist": "Barry Manilow",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "I'd Love To Be In Love",
       "uri": null
     },
@@ -5523,7 +5541,7 @@
     },
     "beyonce kendrick lamar::freedom": {
       "artist": "Beyoncé Feat Kendrick Lamar",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Freedom",
       "uri": null
     },
@@ -6183,7 +6201,7 @@
     },
     "bl3ss bbyclose and camrin watsin::kisses": {
       "artist": "Bl3ss Feat Bbyclose & Camrin Watsin",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Kisses",
       "uri": null
     },
@@ -6577,6 +6595,12 @@
       "title": "Edging",
       "uri": "spotify:track:6TcIJj5tKwaYXZI5Egx8U8"
     },
+    "blink 182::feeling this": {
+      "artist": "Blink-182",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Feeling This",
+      "uri": "spotify:track:26AYR77170U49cMcXB7aRV"
+    },
     "blink 182::first date": {
       "artist": "Blink-182",
       "checked_at": "2026-08-11T09:39:12.148413+02:00",
@@ -6588,6 +6612,18 @@
       "checked_at": "2026-08-13T09:55:23.769914+02:00",
       "title": "I Miss You",
       "uri": "spotify:track:1AdYZ6X00nXmO613Y7GJOl"
+    },
+    "blink 182::stay together for the kids": {
+      "artist": "Blink-182",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Stay Together For The Kids",
+      "uri": "spotify:track:3YD9EehnGOf88rGSZFrnHg"
+    },
+    "blink 182::the rock show": {
+      "artist": "Blink-182",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "The Rock Show",
+      "uri": "spotify:track:2ydUT1pFhuLDnouelIv4WH"
     },
     "blink 182::what s my age again": {
       "artist": "Blink-182",
@@ -6819,7 +6855,7 @@
     },
     "blur and francoise hardy::to the end": {
       "artist": "Blur And Francoise Hardy",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "To The End",
       "uri": null
     },
@@ -7341,7 +7377,7 @@
     },
     "bonnie prince billy::just to see my holly home": {
       "artist": "Bonnie \"prince\" Billy",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Just To See My Holly Home",
       "uri": null
     },
@@ -7677,7 +7713,7 @@
     },
     "brendan croker::no money at all": {
       "artist": "Brendan Croker",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "No Money At All",
       "uri": null
     },
@@ -7701,7 +7737,7 @@
     },
     "brigitte kaandorp::ik heb een heel zwaar leven": {
       "artist": "Brigitte Kaandorp",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Ik Heb Een Heel Zwaar Leven",
       "uri": null
     },
@@ -7929,7 +7965,7 @@
     },
     "bruce springsteen::i m on fire cousin cole remix": {
       "artist": "Bruce Springsteen",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "I'm On Fire (cousin Cole Remix)",
       "uri": null
     },
@@ -8151,13 +8187,13 @@
     },
     "bucketheads karyo::the bomb karyo edit": {
       "artist": "Bucketheads, Karyo",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "The Bomb (karyo Edit)",
       "uri": null
     },
     "bucketheads::the bomb": {
       "artist": "Bucketheads",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "The Bomb",
       "uri": null
     },
@@ -8421,7 +8457,7 @@
     },
     "ca7riel and paco amoroso pinkpantheress etienne de crecy and fred again::sexy magic": {
       "artist": "Ca7riel & Paco Amoroso, Pinkpantheress, Etienne De Crecy & Fred Again",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Sexy Magic",
       "uri": null
     },
@@ -8529,7 +8565,7 @@
     },
     "calvin harris and florence the machine::sweet nothing": {
       "artist": "Calvin Harris & Florence + The Machine",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Sweet Nothing",
       "uri": null
     },
@@ -8571,7 +8607,7 @@
     },
     "calvin harris dua lipa::one kiss": {
       "artist": "Calvin Harris Feat Dua Lipa",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "One Kiss",
       "uri": null
     },
@@ -8601,7 +8637,7 @@
     },
     "calvin harris frank ocean and migos::slide": {
       "artist": "Calvin Harris Feat Frank Ocean & Migos",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Slide",
       "uri": null
     },
@@ -8625,7 +8661,7 @@
     },
     "calvin harris pharrell::feels": {
       "artist": "Calvin Harris Feat Pharrell",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Feels",
       "uri": null
     },
@@ -8811,7 +8847,7 @@
     },
     "camille west::dyslexia": {
       "artist": "Camille West",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Dyslexia",
       "uri": null
     },
@@ -9453,7 +9489,7 @@
     },
     "chance the rapper knox fortune::all night": {
       "artist": "Chance The Rapper Feat Knox Fortune",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "All Night",
       "uri": null
     },
@@ -9817,6 +9853,12 @@
       "title": "Backbone",
       "uri": "spotify:track:3HrHhTWonBqF4mDasi8xvC"
     },
+    "chase and status turnstile::never enough": {
+      "artist": "Chase & Status, Turnstile",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Never Enough",
+      "uri": "spotify:track:1zoXDi9AY4TF5JoUuCCTL6"
+    },
     "chase and status::no problem": {
       "artist": "Chase & Status",
       "checked_at": "2026-08-07T21:17:32.068048+02:00",
@@ -9837,7 +9879,7 @@
     },
     "chef::chocolate salty balls": {
       "artist": "Chef",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Chocolate Salty Balls",
       "uri": null
     },
@@ -10825,6 +10867,12 @@
       "title": "Trouble",
       "uri": "spotify:track:0R8P9KfGJCDULmlEoBagcO"
     },
+    "coldplay::violet hill": {
+      "artist": "Coldplay",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Violet Hill",
+      "uri": "spotify:track:5147DzKnamWyQdZwsYLHEJ"
+    },
     "coldplay::viva la vida": {
       "artist": "Coldplay",
       "checked_at": "2026-08-03T18:33:04.348674+02:00",
@@ -10959,7 +11007,7 @@
     },
     "compuphonic::sunset waze and odyssey street tracks remix marques toliver": {
       "artist": "Compuphonic",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Sunset (waze & Odyssey Street Tracks Remix) (feat. Marques Toliver)",
       "uri": null
     },
@@ -11499,7 +11547,7 @@
     },
     "d c lewis::mijn gebed": {
       "artist": "D.c. Lewis",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Mijn Gebed",
       "uri": null
     },
@@ -11649,7 +11697,7 @@
     },
     "daft punk pharrell williams and nile rodgers::get lucky": {
       "artist": "Daft Punk Feat Pharrell Williams & Nile Rodgers",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Get Lucky",
       "uri": null
     },
@@ -11709,13 +11757,13 @@
     },
     "daft punk::instant crush": {
       "artist": "Daft Punk",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Instant Crush",
       "uri": null
     },
     "daft punk::lose yourself to dance": {
       "artist": "Daft Punk",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Lose Yourself To Dance",
       "uri": null
     },
@@ -11811,7 +11859,7 @@
     },
     "dana and alden marcos valle::el gaucho": {
       "artist": "Dana & Alden Feat. Marcos Valle",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "El Gaucho",
       "uri": null
     },
@@ -11847,7 +11895,7 @@
     },
     "daniel hope viool::vijf liederen op 49 4 wiegenlied arr": {
       "artist": "Daniel Hope (viool)",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Vijf Liederen Op.49: 4.wiegenlied (arr.)",
       "uri": null
     },
@@ -12264,6 +12312,12 @@
       "checked_at": "2026-08-17T20:58:53.167165+02:00",
       "title": "Young Americans",
       "uri": "spotify:track:7uPmQttafLiJyju14JREY4"
+    },
+    "david bowie::ziggy stardust": {
+      "artist": "David Bowie",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Ziggy Stardust",
+      "uri": "spotify:track:5IyL3XOaRPpTgxVjRIAxXU"
     },
     "david byrne and brian eno::life is long": {
       "artist": "David Byrne And Brian Eno",
@@ -12729,7 +12783,7 @@
     },
     "de mens and helena cazaerck::nederlands": {
       "artist": "De Mens & Helena Cazaerck",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Nederlands",
       "uri": null
     },
@@ -13131,7 +13185,7 @@
     },
     "delerium::silence 08": {
       "artist": "Delerium",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Silence '08",
       "uri": null
     },
@@ -13273,6 +13327,12 @@
       "title": "Strangelove",
       "uri": "spotify:track:6ZCyDN2ArlWB4GKAj644Cd"
     },
+    "depeche mode::wrong": {
+      "artist": "Depeche Mode",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Wrong",
+      "uri": "spotify:track:1EpjMVaoloW4sLIdfVD6P8"
+    },
     "derek jan de wilde::alles wat een mens gelukkig maakt": {
       "artist": "Derek Feat. Jan De Wilde",
       "checked_at": "2026-08-30T10:20:43.813470+02:00",
@@ -13345,6 +13405,12 @@
       "title": "1989",
       "uri": "spotify:track:2qnHyMwzL7Zoz4Kz2ohoBd"
     },
+    "deus::7 days 7 weeks": {
+      "artist": "Deus",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "7 Days, 7 Weeks",
+      "uri": "spotify:track:4JUUglszZ2WzB534EtYCiX"
+    },
     "deus::bad timing": {
       "artist": "Deus",
       "checked_at": "2026-10-11T16:55:06.867116+02:00",
@@ -13389,9 +13455,9 @@
     },
     "deus::keptman": {
       "artist": "Deus",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Keptman",
-      "uri": null
+      "uri": "spotify:track:3rUPKvdhqJD7pGytdiozQv"
     },
     "deus::little arithmetics": {
       "artist": "dEUS",
@@ -13863,7 +13929,7 @@
     },
     "diplo::on my mind purple disco machine remix": {
       "artist": "Diplo",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "On My Mind (purple Disco Machine Remix)",
       "uri": null
     },
@@ -14071,9 +14137,15 @@
       "title": "Early Graves",
       "uri": "spotify:track:4k1DdiZfmlJzbKbJdVPU8z"
     },
+    "disturbed::down with the sickness": {
+      "artist": "Disturbed",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Down With The Sickness",
+      "uri": "spotify:track:40rvBMQizxkIqnjPdEWY1v"
+    },
     "dixie chicks::truth number two": {
       "artist": "Dixie Chicks",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Truth Number Two",
       "uri": null
     },
@@ -14889,7 +14961,7 @@
     },
     "douglas firs::shine m up sadie": {
       "artist": "Douglas Firs",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Shine 'm Up Sadie",
       "uri": null
     },
@@ -16101,7 +16173,7 @@
     },
     "eerste hulp bij tattoo disasters goldband::tattoo": {
       "artist": "Eerste Hulp Bij Tattoo Disasters Feat Goldband",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Tattoo",
       "uri": null
     },
@@ -16125,7 +16197,7 @@
     },
     "eiffel 65::blue": {
       "artist": "Eiffel 65",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Blue",
       "uri": null
     },
@@ -16224,6 +16296,12 @@
       "checked_at": "2026-08-14T17:08:04.709057+02:00",
       "title": "One Day Like This (albumversie)",
       "uri": "spotify:track:1OZSVl0JJ1MBzibpuhmmXb"
+    },
+    "elbow::open arms": {
+      "artist": "Elbow",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Open Arms",
+      "uri": "spotify:track:3cicZK2tTq1bKtVeSzWqL9"
     },
     "elbow::the bones of you": {
       "artist": "Elbow",
@@ -16455,7 +16533,7 @@
     },
     "elo::mr blue sky": {
       "artist": "Elo",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Mr Blue Sky",
       "uri": null
     },
@@ -16581,7 +16659,7 @@
     },
     "elvis costello::lip service": {
       "artist": "Elvis Costello",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Lip Service",
       "uri": null
     },
@@ -17427,7 +17505,7 @@
     },
     "eurythmics::sex crime 1984": {
       "artist": "Eurythmics",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Sex Crime (1984)",
       "uri": null
     },
@@ -17496,6 +17574,12 @@
       "checked_at": "2026-09-02T23:05:27.459870+02:00",
       "title": "Bring Me To Life",
       "uri": "spotify:track:0COqiPhxzoWICwFCS4eZcp"
+    },
+    "evanescence::my immortal": {
+      "artist": "Evanescence",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "My Immortal",
+      "uri": "spotify:track:4UzVcXufOhGUwF56HT7b8M"
     },
     "eve and gwen stefani::let me blow ya mind": {
       "artist": "Eve & Gwen Stefani",
@@ -17571,7 +17655,7 @@
     },
     "evil superstars::sad sad planet": {
       "artist": "Evil Superstars",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Sad, Sad Planet",
       "uri": null
     },
@@ -17853,7 +17937,7 @@
     },
     "fat joe ashanti fs green::whats luv fs green edit": {
       "artist": "Fat Joe, Ashanti, Fs Green",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Whats Luv (fs Green Edit)",
       "uri": null
     },
@@ -18769,6 +18853,12 @@
       "title": "Queen Of Peace",
       "uri": "spotify:track:6WRjufZUoxjaUNKOJ6QhWp"
     },
+    "florence the machine::rabbit heart raise it up": {
+      "artist": "Florence + The Machine",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Rabbit Heart (raise It Up)",
+      "uri": "spotify:track:5jAYbBuwroXXigCj4IGFdA"
+    },
     "florence the machine::shake it out": {
       "artist": "Florence + The Machine",
       "checked_at": "2026-08-10T04:35:52.730137+02:00",
@@ -18801,7 +18891,7 @@
     },
     "florence the machine::sweet nothing live": {
       "artist": "Florence + The Machine",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Sweet Nothing (live)",
       "uri": null
     },
@@ -18961,6 +19051,12 @@
       "title": "Bug (live)",
       "uri": "spotify:track:0MXmiqd7zoXxv6Gqn9ahhQ"
     },
+    "fontaines d c::demolition": {
+      "artist": "Fontaines D.c.",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Demolition",
+      "uri": "spotify:track:2w9liMSRv3edqM67cGUamD"
+    },
     "fontaines d c::favourite": {
       "artist": "Fontaines D.c.",
       "checked_at": "2026-08-18T12:48:14.751167+02:00",
@@ -18972,6 +19068,12 @@
       "checked_at": "2026-09-04T02:07:48.760892+02:00",
       "title": "Favourite (live)",
       "uri": "spotify:track:7oG9qhZ0UaQEoUGJJVXh1U"
+    },
+    "fontaines d c::happy for you": {
+      "artist": "Fontaines D.c.",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Happy For You",
+      "uri": "spotify:track:0ERpsAgUU0VLdTsQB8EtU5"
     },
     "fontaines d c::here s the thing": {
       "artist": "Fontaines D.c.",
@@ -19003,6 +19105,12 @@
       "title": "In The Modern World (live)",
       "uri": "spotify:track:3kQmcD1XU29nSMrS7kgsWm"
     },
+    "fontaines d c::intimate": {
+      "artist": "Fontaines D.c.",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Intimate",
+      "uri": "spotify:track:18ofa2HhLzjzdDiSE4zpDV"
+    },
     "fontaines d c::it s amazing to be young": {
       "artist": "Fontaines D.c.",
       "checked_at": "2026-08-12T17:16:09.664388+02:00",
@@ -19015,11 +19123,35 @@
       "title": "Jackie Down The Line",
       "uri": "spotify:track:1MoA0TNVdveasxnR6c2JqZ"
     },
+    "fontaines d c::japan": {
+      "artist": "Fontaines D.c.",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Japan",
+      "uri": "spotify:track:29USgREdEXy48zHm3OnhAZ"
+    },
     "fontaines d c::marianne": {
       "artist": "Fontaines D.c.",
       "checked_at": "2026-08-18T12:48:14.751167+02:00",
       "title": "Marianne",
       "uri": "spotify:track:69rHKcrQpYGfToPThOV1UB"
+    },
+    "fontaines d c::mimesis": {
+      "artist": "Fontaines D.c.",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Mimesis",
+      "uri": "spotify:track:0nLkVbVlIYIPsCTUYYiOuu"
+    },
+    "fontaines d c::one man": {
+      "artist": "Fontaines D.c.",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "One Man",
+      "uri": "spotify:track:14EFjRnc2jMPQ0qc5W8Zuu"
+    },
+    "fontaines d c::six shot morning": {
+      "artist": "Fontaines D.c.",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Six Shot Morning",
+      "uri": "spotify:track:3GOOBbC0uedCdUQZfSrwOp"
     },
     "fontaines d c::starburster": {
       "artist": "Fontaines D.c.",
@@ -19038,6 +19170,12 @@
       "checked_at": "2026-10-01T17:27:27.618371+02:00",
       "title": "Tongue",
       "uri": "spotify:track:1XzQ57ONjIpRYB878VuGnF"
+    },
+    "fontaines d c::you miss me": {
+      "artist": "Fontaines D.c.",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "You Miss Me",
+      "uri": "spotify:track:2DwjENs3MJCa7mgwTVeDLu"
     },
     "fontella bass::rescue me": {
       "artist": "Fontella Bass",
@@ -19971,7 +20109,7 @@
     },
     "g love and special sauce::booty call": {
       "artist": "G. Love And Special Sauce",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Booty Call",
       "uri": null
     },
@@ -20985,7 +21123,7 @@
     },
     "goldband and the atomic orchestra::noodgeval live": {
       "artist": "Goldband & The Atomic Orchestra",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Noodgeval (live)",
       "uri": null
     },
@@ -21201,7 +21339,7 @@
     },
     "gorillaz bizarrap kara jackson and anoushka shankar::orange county": {
       "artist": "Gorillaz Feat. Bizarrap, Kara Jackson & Anoushka Shankar",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Orange County",
       "uri": null
     },
@@ -21231,7 +21369,7 @@
     },
     "gorillaz mos def and bobby womack::stylo": {
       "artist": "Gorillaz Feat Mos Def & Bobby Womack",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Stylo",
       "uri": null
     },
@@ -21243,7 +21381,7 @@
     },
     "gorillaz tame impala and bootie brown::new gold": {
       "artist": "Gorillaz Feat Tame Impala & Bootie Brown",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "New Gold",
       "uri": null
     },
@@ -21279,7 +21417,7 @@
     },
     "gorillaz::humility": {
       "artist": "Gorillaz",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Humility",
       "uri": null
     },
@@ -21327,7 +21465,7 @@
     },
     "gorki::hij leeft": {
       "artist": "Gorki",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Hij Leeft",
       "uri": null
     },
@@ -21739,6 +21877,12 @@
       "title": "You Couldn't Get Arrested",
       "uri": "spotify:track:6QgNw4CNEN6Y1RfjMBlVhk"
     },
+    "green velvet::la la land": {
+      "artist": "Green Velvet",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "La La Land",
+      "uri": "spotify:track:5hYSsLVQ6Isk6YZrnsBj4E"
+    },
     "greentea peng::hu man": {
       "artist": "Greentea Peng",
       "checked_at": "2026-08-19T15:10:46.948903+02:00",
@@ -21789,7 +21933,7 @@
     },
     "gregory porter::it s probably me": {
       "artist": "Gregory Porter",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "It's Probably Me",
       "uri": null
     },
@@ -21837,7 +21981,7 @@
     },
     "groove armada::i see you baby": {
       "artist": "Groove Armada",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "I See You Baby",
       "uri": null
     },
@@ -22518,6 +22662,12 @@
       "checked_at": "2026-08-31T15:55:54.244521+02:00",
       "title": "Walk This World",
       "uri": "spotify:track:3b5YS3p3LYyAoRyImkySu1"
+    },
+    "heideroosjes::damclub hooligan": {
+      "artist": "Heideroosjes",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Damclub Hooligan",
+      "uri": "spotify:track:6qT9BlCxkW62aJtJwLJDvc"
     },
     "helder::talking in your sleep": {
       "artist": "Helder",
@@ -23607,7 +23757,7 @@
     },
     "incognito::hats": {
       "artist": "Incognito",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Hats",
       "uri": null
     },
@@ -24009,7 +24159,7 @@
     },
     "iskander moon::cherie live": {
       "artist": "Iskander Moon",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Chérie (live)",
       "uri": null
     },
@@ -24195,7 +24345,7 @@
     },
     "jaap fisher::als ze slaapt": {
       "artist": "Jaap Fisher",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Als Ze Slaapt",
       "uri": null
     },
@@ -24459,7 +24609,7 @@
     },
     "jakatta and swati natar::american dream": {
       "artist": "Jakatta & Swati Natar",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "American Dream",
       "uri": null
     },
@@ -25575,7 +25725,7 @@
     },
     "jess and james::move": {
       "artist": "Jess And James",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Move",
       "uri": null
     },
@@ -26163,7 +26313,7 @@
     },
     "john barry::the persuaders theme": {
       "artist": "John Barry",
-      "checked_at": "2026-10-12T19:54:27.195442+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "The Persuaders Theme",
       "uri": null
     },
@@ -26217,7 +26367,7 @@
     },
     "john lee hooker and santana::the healer": {
       "artist": "John Lee Hooker And Santana",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "The Healer",
       "uri": null
     },
@@ -26343,7 +26493,7 @@
     },
     "john sebastian::welcome back": {
       "artist": "John Sebastian",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Welcome Back",
       "uri": null
     },
@@ -27361,6 +27511,12 @@
       "title": "We Are Your Friends",
       "uri": "spotify:track:00EIXn5Uyt0pZPRoNmc1lu"
     },
+    "justice tame impala sza and king gizzard and the lizard wizard::flower in a hurricane": {
+      "artist": "Justice Feat. Tame Impala, Sza & King Gizzard & The Lizard Wizard",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Flower In A Hurricane",
+      "uri": null
+    },
     "justice::d a n c e": {
       "artist": "Justice",
       "checked_at": "2026-08-03T18:33:04.348674+02:00",
@@ -27414,6 +27570,12 @@
       "checked_at": "2026-08-13T15:50:22.253254+02:00",
       "title": "Take Back The Night",
       "uri": "spotify:track:0a4ZGSRZOgspQy2HYzU82l"
+    },
+    "justin timberlake::what goes around comes around": {
+      "artist": "Justin Timberlake",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "What Goes Around...comes Around",
+      "uri": "spotify:track:3pD0f7hSJg2XdQ6udw5Tey"
     },
     "k c and the sunshine band::give it up": {
       "artist": "K.c. And The Sunshine Band",
@@ -27531,7 +27693,7 @@
     },
     "kaho nakamura::lindy": {
       "artist": "Kaho Nakamura",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Lindy",
       "uri": null
     },
@@ -27633,7 +27795,7 @@
     },
     "kana::plantation pourquoi ca pousse pas": {
       "artist": "Kana",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Plantation (pourquoi Ça Pousse Pas)",
       "uri": null
     },
@@ -27648,6 +27810,12 @@
       "checked_at": "2026-09-29T12:41:16.388142+02:00",
       "title": "Rain Down On Me",
       "uri": "spotify:track:2rRY9uu2SQge80Ifw58cfU"
+    },
+    "kanye west::can t tell me nothing": {
+      "artist": "Kanye West",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Can't Tell Me Nothing",
+      "uri": "spotify:track:0mEdbdeRFQwBhN4xfyIeUM"
     },
     "kanye west::stronger radio edit": {
       "artist": "Kanye West",
@@ -27969,7 +28137,7 @@
     },
     "kazuko mifune::danna sama": {
       "artist": "Kazuko Mifune",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Danna Sama (だんな様)",
       "uri": null
     },
@@ -28119,7 +28287,7 @@
     },
     "kendrick lamar sza::luther": {
       "artist": "Kendrick Lamar Feat. Sza",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Luther",
       "uri": null
     },
@@ -28209,7 +28377,7 @@
     },
     "kenya grace::strangers pegassi remix": {
       "artist": "Kenya Grace",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Strangers (pegassi Remix)",
       "uri": null
     },
@@ -28881,7 +29049,7 @@
     },
     "koffee vs cashmere cat and major lazer::toast x miss you": {
       "artist": "Koffee Vs Cashmere Cat & Major Lazer",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Toast X Miss You",
       "uri": null
     },
@@ -29271,7 +29439,7 @@
     },
     "kungs vs cookin on 3 burners::this girl": {
       "artist": "Kungs Vs Cookin On 3 Burners",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "This Girl",
       "uri": null
     },
@@ -29463,7 +29631,7 @@
     },
     "la esterella::vergeet mij niet forget me not": {
       "artist": "La Esterella",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Vergeet Mij Niet (forget Me Not)",
       "uri": null
     },
@@ -29667,7 +29835,7 @@
     },
     "lalalover::hard": {
       "artist": "Lalalover",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Hard",
       "uri": null
     },
@@ -29811,7 +29979,7 @@
     },
     "lange jojo::ave new beat": {
       "artist": "Lange Jojo",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Ave (new) Beat",
       "uri": null
     },
@@ -30090,6 +30258,12 @@
       "checked_at": "2026-08-29T04:49:31.168878+02:00",
       "title": "Love Me Another Day",
       "uri": null
+    },
+    "lemon::blind": {
+      "artist": "Lemon",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Blind",
+      "uri": "spotify:track:0wmKUCOPsewa93JvBq8s8y"
     },
     "lene lovich::lucky number": {
       "artist": "Lene Lovich",
@@ -30739,11 +30913,23 @@
       "title": "Numb/encore",
       "uri": "spotify:track:5sNESr6pQfIhL3krM8CtZn"
     },
+    "linkin park::breaking the habit": {
+      "artist": "Linkin Park",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Breaking The Habit",
+      "uri": "spotify:track:3dxiWIBVJRlqh9xk144rf4"
+    },
     "linkin park::crawling": {
       "artist": "Linkin Park",
       "checked_at": "2026-08-15T05:06:15.774303+02:00",
       "title": "Crawling",
       "uri": "spotify:track:57BrRMwf9LrcmuOsyGilwr"
+    },
+    "linkin park::faint": {
+      "artist": "Linkin Park",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Faint",
+      "uri": "spotify:track:7AB0cUXnzuSlAnyHOqmrZr"
     },
     "linkin park::fighting myself": {
       "artist": "Linkin Park",
@@ -30786,6 +30972,12 @@
       "checked_at": "2026-08-04T19:14:19.419579+02:00",
       "title": "Lost",
       "uri": "spotify:track:373gDROnujxNTFa1FojYIl"
+    },
+    "linkin park::new divide": {
+      "artist": "Linkin Park",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "New Divide",
+      "uri": "spotify:track:6Wx88Mv6b9ofjKMKkdwOJd"
     },
     "linkin park::numb": {
       "artist": "Linkin Park",
@@ -30835,6 +31027,12 @@
       "title": "Up From The Bottom",
       "uri": "spotify:track:5IL3VPDy5siXiptYHF2aLS"
     },
+    "linkin park::what i ve done": {
+      "artist": "Linkin Park",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "What I've Done",
+      "uri": "spotify:track:18lR4BzEs7e3qzc0KVkTpU"
+    },
     "lio::amoureux solitaires": {
       "artist": "Lio",
       "checked_at": "2026-08-10T17:18:26.816498+02:00",
@@ -30879,7 +31077,7 @@
     },
     "lisa loeb and nine stories::stay": {
       "artist": "Lisa Loeb & Nine Stories",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Stay",
       "uri": null
     },
@@ -31065,7 +31263,7 @@
     },
     "logic1000 christine and the queens::the only one": {
       "artist": "Logic1000 Feat. Christine And The Queens",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "The Only One",
       "uri": null
     },
@@ -31143,7 +31341,7 @@
     },
     "london philharmonic orchestra o l v ennio morricone::the good the bad and the ugly thema": {
       "artist": "London Philharmonic Orchestra O.l.v. Ennio Morricone",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "The Good, The Bad And The Ugly: Thema",
       "uri": null
     },
@@ -31461,7 +31659,7 @@
     },
     "louisette::maria maria ik hou van jou": {
       "artist": "Louisette",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Maria, Maria, Ik Hou Van Jou",
       "uri": null
     },
@@ -31983,13 +32181,13 @@
     },
     "machine gun kelly willow::emo girl": {
       "artist": "Machine Gun Kelly Feat Willow",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Emo Girl",
       "uri": null
     },
     "macklemore and ryan lewis anderson paak and idris elba::can t hold us": {
       "artist": "Macklemore & Ryan Lewis Feat Anderson .paak & Idris Elba",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Can't Hold Us",
       "uri": null
     },
@@ -32007,7 +32205,7 @@
     },
     "macklemore and ryan lewis::same love": {
       "artist": "Macklemore & Ryan Lewis",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Same Love",
       "uri": null
     },
@@ -32208,6 +32406,12 @@
       "checked_at": "2026-08-04T19:14:19.419579+02:00",
       "title": "Material Girl",
       "uri": "spotify:track:5OQjASHPQQbtBczFPK0hXz"
+    },
+    "madonna::music": {
+      "artist": "Madonna",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Music",
+      "uri": "spotify:track:2fzykVsO2Di5jnofUNX3YE"
     },
     "madonna::papa don t preach": {
       "artist": "Madonna",
@@ -32517,7 +32721,7 @@
     },
     "maneskin tom morello::gossip": {
       "artist": "Måneskin Feat Tom Morello",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Gossip",
       "uri": null
     },
@@ -32805,7 +33009,7 @@
     },
     "marianne faithfull::going home": {
       "artist": "Marianne Faithfull",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Going Home",
       "uri": null
     },
@@ -32901,7 +33105,7 @@
     },
     "mark ronson amy winehouse::valerie": {
       "artist": "Mark Ronson Feat. Amy Winehouse",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Valerie",
       "uri": null
     },
@@ -32913,7 +33117,7 @@
     },
     "mark ronson and amy winehouse::valerie": {
       "artist": "Mark Ronson & Amy Winehouse",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Valerie",
       "uri": null
     },
@@ -33561,7 +33765,7 @@
     },
     "maurits pauwels::in de straten van berchem": {
       "artist": "Maurits Pauwels",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "In De Straten Van Berchem",
       "uri": null
     },
@@ -33627,7 +33831,7 @@
     },
     "mayer hawthorne::henny and gingerale": {
       "artist": "Mayer Hawthorne",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Henny And Gingerale",
       "uri": null
     },
@@ -33747,7 +33951,7 @@
     },
     "mehrnavaa::ardor": {
       "artist": "Mehrnavaa",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Ardor",
       "uri": null
     },
@@ -34065,7 +34269,7 @@
     },
     "metal molly::suncomfort international": {
       "artist": "Metal Molly",
-      "checked_at": "2026-10-12T19:54:27.195442+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Suncomfort International",
       "uri": null
     },
@@ -34110,6 +34314,12 @@
       "checked_at": "2026-08-12T13:11:34.830845+02:00",
       "title": "Sad But True",
       "uri": "spotify:track:2rSyN5WKrKkyoWgcxRy0xX"
+    },
+    "metallica::st anger": {
+      "artist": "Metallica",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "St. Anger",
+      "uri": "spotify:track:5JAnXx5BBES4FEf4d4t4CC"
     },
     "metallica::whiskey in the jar": {
       "artist": "Metallica",
@@ -34581,7 +34791,7 @@
     },
     "miley cyrus lindsey buckingham and mick fleetwood::secrets": {
       "artist": "Miley Cyrus Feat. Lindsey Buckingham & Mick Fleetwood",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Secrets",
       "uri": null
     },
@@ -34644,6 +34854,12 @@
       "checked_at": "2026-08-03T18:33:04.348674+02:00",
       "title": "Unstoppable",
       "uri": "spotify:track:0CVZr5MMrL7WFr74pK515Z"
+    },
+    "milk inc::walk on water": {
+      "artist": "Milk Inc",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Walk On Water",
+      "uri": "spotify:track:6Phug5Bw0QShaFvRMeBVzZ"
     },
     "milk inc::walk on water h2o radio mix": {
       "artist": "Milk Inc.",
@@ -34761,7 +34977,7 @@
     },
     "mink deville::italian shoes": {
       "artist": "Mink Deville",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Italian Shoes",
       "uri": null
     },
@@ -34887,7 +35103,7 @@
     },
     "mk and chrystal::dior": {
       "artist": "Mk & Chrystal",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Dior",
       "uri": null
     },
@@ -35013,7 +35229,7 @@
     },
     "modjo::lady": {
       "artist": "Modjo",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Lady",
       "uri": null
     },
@@ -35025,7 +35241,7 @@
     },
     "modjo::lady x samba do brasil tera kora x paul mond edit": {
       "artist": "Modjo",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Lady X Samba Do Brasil (tera Kora X Paul Mond Edit)",
       "uri": null
     },
@@ -35473,6 +35689,12 @@
       "title": "Cryogen",
       "uri": "spotify:track:5ITICFtTKxzcbR43ehRvsI"
     },
+    "muse::hysteria": {
+      "artist": "Muse",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Hysteria",
+      "uri": "spotify:track:0knbMPVHpFbsx38pLoYSRs"
+    },
     "muse::knights of cydonia": {
       "artist": "Muse",
       "checked_at": "2026-08-17T16:46:16.329405+02:00",
@@ -35497,6 +35719,12 @@
       "title": "Mercy",
       "uri": "spotify:track:2qkmPUG7ARsRwhVICQVwQS"
     },
+    "muse::new born": {
+      "artist": "Muse",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "New Born",
+      "uri": "spotify:track:2VrJMuLt2m9HbifGrKWHqk"
+    },
     "muse::pressure": {
       "artist": "Muse",
       "checked_at": "2026-08-14T15:45:24.980935+02:00",
@@ -35509,6 +35737,12 @@
       "title": "Psycho",
       "uri": "spotify:track:383QXk8nb2YrARMUwDdjQS"
     },
+    "muse::resistance": {
+      "artist": "Muse",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Resistance",
+      "uri": "spotify:track:1C2QJNTmsTxCDBuIgai8QV"
+    },
     "muse::starlight": {
       "artist": "Muse",
       "checked_at": "2026-08-16T09:01:11.290804+02:00",
@@ -35520,6 +35754,12 @@
       "checked_at": "2026-08-10T07:45:41.653857+02:00",
       "title": "Supermassive Black Hole",
       "uri": "spotify:track:3lPr8ghNDBLc2uZovNyLs9"
+    },
+    "muse::undisclosed desires": {
+      "artist": "Muse",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Undisclosed Desires",
+      "uri": "spotify:track:0It6VJoMAare1zdV2wxqZq"
     },
     "muse::uprising": {
       "artist": "Muse",
@@ -35865,13 +36105,13 @@
     },
     "nausca aili::takeda": {
       "artist": "Nausca Feat. Aili",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Takeda",
       "uri": null
     },
     "nausca indigo sparke::story of the whale": {
       "artist": "Nausca Feat. Indigo Sparke",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Story Of The Whale",
       "uri": null
     },
@@ -36787,6 +37027,12 @@
       "title": "Don't Speak",
       "uri": "spotify:track:6urCAbunOQI4bLhmGpX7iS"
     },
+    "no doubt::it s my life": {
+      "artist": "No Doubt",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "It's My Life",
+      "uri": "spotify:track:1OutzYv6YiN93lrT3pJsWR"
+    },
     "no doubt::just a girl": {
       "artist": "No Doubt",
       "checked_at": "2026-08-21T18:53:16.758961+02:00",
@@ -37105,6 +37351,12 @@
       "title": "Rave Never Ends",
       "uri": "spotify:track:3A5vAVf6MabbZnfC662cdn"
     },
+    "novastar and piet goddaer::never back down": {
+      "artist": "Novastar & Piet Goddaer",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Never Back Down",
+      "uri": "spotify:track:1si2IKFJfzPKHyemnRF29V"
+    },
     "novastar::deep are the eyes": {
       "artist": "Novastar",
       "checked_at": "2026-08-04T19:14:19.419579+02:00",
@@ -37128,6 +37380,12 @@
       "checked_at": "2026-08-10T04:35:52.730137+02:00",
       "title": "Never Back Down",
       "uri": "spotify:track:1si2IKFJfzPKHyemnRF29V"
+    },
+    "novastar::summerjam": {
+      "artist": "Novastar",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Summerjam",
+      "uri": null
     },
     "novastar::the best is yet to come": {
       "artist": "Novastar",
@@ -37879,6 +38137,12 @@
       "title": "Princes",
       "uri": "spotify:track:4OTHQsOxitVClR8GqtwFFl"
     },
+    "oscar and the wolf::runaway": {
+      "artist": "Oscar And The Wolf",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Runaway",
+      "uri": "spotify:track:6yyt5haoLPB88BmRDYXONo"
+    },
     "oscar and the wolf::somebody without u": {
       "artist": "Oscar And The Wolf",
       "checked_at": "2026-08-03T18:33:04.348674+02:00",
@@ -38172,6 +38436,12 @@
       "checked_at": "2026-08-03T18:33:04.348674+02:00",
       "title": "Can We Pretend",
       "uri": null
+    },
+    "p nk::dear mr president": {
+      "artist": "P!nk",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Dear Mr President",
+      "uri": "spotify:track:1wDxDCfQVgV5EhmuedaeHz"
     },
     "p nk::never gonna not dance again": {
       "artist": "P!nk",
@@ -38947,6 +39217,12 @@
       "title": "Nothingman",
       "uri": "spotify:track:74kd56Y1oNbQVEQnMdO9LH"
     },
+    "pearl jam::the fixer": {
+      "artist": "Pearl Jam",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "The Fixer",
+      "uri": "spotify:track:4J9qfNgyYFAkUK8oIOohN1"
+    },
     "pegassi and bokoesam::no go zone remix": {
       "artist": "Pegassi & Bokoesam",
       "checked_at": "2026-08-15T18:42:40.735764+02:00",
@@ -39567,7 +39843,7 @@
     },
     "pinback::loro": {
       "artist": "Pinback",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Loro",
       "uri": null
     },
@@ -40053,7 +40329,7 @@
     },
     "portland::she really really means it": {
       "artist": "Portland",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "She Really (really) Means It",
       "uri": null
     },
@@ -40263,7 +40539,7 @@
     },
     "prince::cream": {
       "artist": "Prince",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Cream",
       "uri": null
     },
@@ -40861,6 +41137,12 @@
       "title": "Easy Street",
       "uri": "spotify:track:415xhtL862VVvSiKWuS2SW"
     },
+    "queens of the stone age::feel good hit of the summer": {
+      "artist": "Queens Of The Stone Age",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Feel Good Hit Of The Summer",
+      "uri": "spotify:track:7qTZ3NYt0p2Bdyaq4YS6UL"
+    },
     "queens of the stone age::go with the flow": {
       "artist": "Queens of the Stone Age",
       "checked_at": "2026-08-03T16:02:03.699822+02:00",
@@ -41215,6 +41497,12 @@
       "title": "Ich Will",
       "uri": "spotify:track:3X0K6fII7VIwL1URPrp8Ko"
     },
+    "rammstein::links 2 3 4": {
+      "artist": "Rammstein",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Links 2-3-4",
+      "uri": "spotify:track:52XYwQKlXp7scE7KrBBCID"
+    },
     "rammstein::sonne": {
       "artist": "Rammstein",
       "checked_at": "2026-08-12T01:04:53.201132+02:00",
@@ -41517,7 +41805,7 @@
     },
     "raymond van het groenewoud::dit slag volk": {
       "artist": "Raymond Van Het Groenewoud",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Dit Slag Volk",
       "uri": null
     },
@@ -42189,7 +42477,7 @@
     },
     "rickie lee jones::pirates": {
       "artist": "Rickie Lee Jones",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Pirates",
       "uri": null
     },
@@ -42288,6 +42576,12 @@
       "checked_at": "2026-09-06T06:42:32.985913+02:00",
       "title": "Photograph",
       "uri": "spotify:track:1hwN2eAwsXgktvw9Qe8TrP"
+    },
+    "rise against::savior": {
+      "artist": "Rise Against",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Savior",
+      "uri": "spotify:track:1vcxF91pWs9uNwDROuiCPB"
     },
     "rise of the northstar::nerv e": {
       "artist": "Rise Of The Northstar",
@@ -42603,7 +42897,7 @@
     },
     "rock steady crew::hey you rock steady crew": {
       "artist": "Rock Steady Crew",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Hey You (rock Steady Crew)",
       "uri": null
     },
@@ -43029,7 +43323,7 @@
     },
     "route 94::my love mirage remix": {
       "artist": "Route 94",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "My Love (mirage Remix)",
       "uri": null
     },
@@ -43285,6 +43579,12 @@
       "title": "Eple",
       "uri": "spotify:track:7pbEKdMWHGwPQSDGfcNycM"
     },
+    "royksopp::what else is there trentemoller remix": {
+      "artist": "Royksopp",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "What Else Is There? (trentemoller Remix)",
+      "uri": "spotify:track:2eUomofxqu973hHJJuIj51"
+    },
     "rudimental ed sheeran::lay it all on me": {
       "artist": "Rudimental Feat. Ed Sheeran",
       "checked_at": "2026-08-10T04:35:52.730137+02:00",
@@ -43443,7 +43743,7 @@
     },
     "ry cooder and ali farka toure::ai du": {
       "artist": "Ry Cooder And Ali Farka Toure",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Ai Du",
       "uri": null
     },
@@ -44205,7 +44505,7 @@
     },
     "sean paul max9k::get busy max9k edit": {
       "artist": "Sean Paul, Max9k",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Get Busy (max9k Edit)",
       "uri": null
     },
@@ -44983,6 +45283,12 @@
       "title": "I Remember Me",
       "uri": "spotify:track:09OSyzWjBxBaQqEH90ZFfJ"
     },
+    "silversun pickups::lazy eye": {
+      "artist": "Silversun Pickups",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Lazy Eye",
+      "uri": "spotify:track:3l24Vnw1YbWv8UEKaZLjCE"
+    },
     "silvertomb::graves in the sky": {
       "artist": "Silvertomb",
       "checked_at": "2026-09-08T13:22:32.909971+02:00",
@@ -45543,7 +45849,7 @@
     },
     "smashing pumpkins::mayonaise": {
       "artist": "Smashing Pumpkins",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Mayonaise",
       "uri": null
     },
@@ -45609,7 +45915,7 @@
     },
     "snoop doggy dogg::what s my name who am i": {
       "artist": "Snoop Doggy Dogg",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "What's My Name (who Am I)",
       "uri": null
     },
@@ -45675,13 +45981,13 @@
     },
     "sofi tukker nervo the knocks and alisa ueno::best friend": {
       "artist": "Sofi Tukker Feat. Nervo, The Knocks And Alisa Ueno",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Best Friend",
       "uri": null
     },
     "sofi tukker::best friend": {
       "artist": "Sofi Tukker",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Best Friend",
       "uri": null
     },
@@ -46047,7 +46353,7 @@
     },
     "soulwax and lipps inc::ny lipps": {
       "artist": "Soulwax & Lipps Inc.",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Ny Lipps",
       "uri": null
     },
@@ -46473,7 +46779,7 @@
     },
     "st germain::rose rouge joris voorn remix": {
       "artist": "St Germain",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Rose Rouge (joris Voorn Remix)",
       "uri": null
     },
@@ -46551,7 +46857,7 @@
     },
     "stardust::music sounds better with you": {
       "artist": "Stardust",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Music Sounds Better With You",
       "uri": null
     },
@@ -47715,7 +48021,7 @@
     },
     "sza and justin timberlake::the other side": {
       "artist": "Sza And Justin Timberlake",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "The Other Side",
       "uri": null
     },
@@ -48159,7 +48465,7 @@
     },
     "taylor swift florence the machine::florida": {
       "artist": "Taylor Swift Feat Florence + The Machine",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Florida!!!",
       "uri": null
     },
@@ -48441,13 +48747,13 @@
     },
     "terence trent d arby::wishing well": {
       "artist": "Terence Trent D'arby",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Wishing Well",
       "uri": null
     },
     "teriyaki boyz::you know what time is it": {
       "artist": "Teriyaki Boyz",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "You Know What Time Is It!?",
       "uri": null
     },
@@ -48645,13 +48951,13 @@
     },
     "the atomic orchestra and glints en daan::not a housewife live": {
       "artist": "The Atomic Orchestra & Glints En Daan",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "(not A) Housewife (live)",
       "uri": null
     },
     "the atomic orchestra and stijn meuris::van god los live live live": {
       "artist": "The Atomic Orchestra & Stijn Meuris",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Van God Los (\"live Live Live\")",
       "uri": null
     },
@@ -49125,7 +49431,7 @@
     },
     "the blessed madonna clementine douglas::happier": {
       "artist": "The Blessed Madonna Feat Clementine Douglas",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Happier",
       "uri": null
     },
@@ -49137,7 +49443,7 @@
     },
     "the blue boy::remember me": {
       "artist": "The Blue Boy",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Remember Me",
       "uri": null
     },
@@ -49503,13 +49809,13 @@
     },
     "the clement peerens explosition::asbak": {
       "artist": "The Clement Peerens Explosition",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Asbak",
       "uri": null
     },
     "the clement peerens explosition::dikke lu": {
       "artist": "The Clement Peerens Explosition",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Dikke Lu",
       "uri": null
     },
@@ -49527,7 +49833,7 @@
     },
     "the clement peerens explosition::pinokkio": {
       "artist": "The Clement Peerens Explosition",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Pinokkio",
       "uri": null
     },
@@ -49551,7 +49857,7 @@
     },
     "the colorist and emiliana torrini::when we dance": {
       "artist": "The Colorist And Emiliana Torrini",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "When We Dance",
       "uri": null
     },
@@ -50685,7 +50991,7 @@
     },
     "the lau::de vriendschap": {
       "artist": "The Lau",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "De Vriendschap",
       "uri": null
     },
@@ -50817,7 +51123,7 @@
     },
     "the magician years and years::sunlight": {
       "artist": "The Magician Feat Years & Years",
-      "checked_at": "2026-10-12T19:54:27.195442+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Sunlight",
       "uri": null
     },
@@ -51345,7 +51651,7 @@
     },
     "the proclaimers::500 miles i m gonna be": {
       "artist": "The Proclaimers",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "500 Miles (i'm Gonna Be)",
       "uri": null
     },
@@ -51396,6 +51702,12 @@
       "checked_at": "2026-08-04T19:14:19.419579+02:00",
       "title": "Smack My Bitch Up",
       "uri": "spotify:track:48vDCZIRmrFO33fH4QU4ij"
+    },
+    "the prodigy::voodoo people pendulum remix": {
+      "artist": "The Prodigy",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Voodoo People (pendulum Remix)",
+      "uri": "spotify:track:5wqlRFdpJ1a4kMIBSWeCnN"
     },
     "the pussycat dolls busta rhymes::don t cha": {
       "artist": "The Pussycat Dolls, Busta Rhymes",
@@ -51462,6 +51774,12 @@
       "checked_at": "2026-08-03T18:33:04.348674+02:00",
       "title": "In The Shadows",
       "uri": "spotify:track:1fr92Vupmcs2vgLMFVQ7rd"
+    },
+    "the rasmus::jezebel": {
+      "artist": "The Rasmus",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Jezebel",
+      "uri": "spotify:track:2NehRqeFiEGV72lFfqJGUn"
     },
     "the raveonettes::bang": {
       "artist": "The Raveonettes",
@@ -51639,7 +51957,7 @@
     },
     "the scabs::hard times": {
       "artist": "The Scabs",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Hard Times",
       "uri": null
     },
@@ -51915,7 +52233,7 @@
     },
     "the source::you got the love": {
       "artist": "The Source",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "You Got The Love",
       "uri": null
     },
@@ -52435,6 +52753,12 @@
       "title": "Happy Together",
       "uri": "spotify:track:1JO1xLtVc8mWhIoE3YaCL0"
     },
+    "the underdog project::summer jam": {
+      "artist": "The Underdog Project",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Summer Jam",
+      "uri": "spotify:track:10ciQAWnd05AyAsTftormj"
+    },
     "the underdog project::summer jam 2003 dj f r a n k s summermix short": {
       "artist": "The Underdog Project",
       "checked_at": "2026-08-03T18:33:04.348674+02:00",
@@ -52797,7 +53121,7 @@
     },
     "the weeknd::sacrifice tommy glasses funky remix": {
       "artist": "The Weeknd",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Sacrifice (tommy Glasses Funky Remix)",
       "uri": null
     },
@@ -53733,7 +54057,7 @@
     },
     "tom kestens::ik zoek dekking": {
       "artist": "Tom Kestens",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Ik Zoek Dekking",
       "uri": null
     },
@@ -53871,7 +54195,7 @@
     },
     "tom robinson::back in the old country": {
       "artist": "Tom Robinson",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Back In The Old Country",
       "uri": null
     },
@@ -54067,6 +54391,12 @@
       "title": "Jimmy",
       "uri": "spotify:track:09KJ3XQZ9RQ5prbSp59Wbc"
     },
+    "tool::parabola": {
+      "artist": "Tool",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Parabola",
+      "uri": "spotify:track:1vxu8vMNshg5J8z3oA7QJZ"
+    },
     "tool::schism": {
       "artist": "Tool",
       "checked_at": "2026-09-25T06:57:39.081932+02:00",
@@ -54099,7 +54429,7 @@
     },
     "toots thielemans and elis regina::wave": {
       "artist": "Toots Thielemans And Elis Regina",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Wave",
       "uri": null
     },
@@ -54915,7 +55245,7 @@
     },
     "tyler the creator lola young::like him": {
       "artist": "Tyler The Creator Feat Lola Young",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Like Him",
       "uri": null
     },
@@ -54985,6 +55315,12 @@
       "title": "Beautiful Day",
       "uri": "spotify:track:0gzqZ9d1jIKo9psEIthwXe"
     },
+    "u2::city of blinding lights": {
+      "artist": "U2",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "City Of Blinding Lights",
+      "uri": "spotify:track:2R3wzFFjNYc1z3PSoO8FNV"
+    },
     "u2::discotheque": {
       "artist": "U2",
       "checked_at": "2026-10-10T16:28:30.681937+02:00",
@@ -55045,6 +55381,12 @@
       "title": "Street Of Dreams",
       "uri": "spotify:track:70X6SFkjCUZ0nRBUGXddTn"
     },
+    "u2::stuck in a moment you can t get out of": {
+      "artist": "U2",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Stuck In A Moment You Can't Get Out Of",
+      "uri": "spotify:track:1klDPm7SfsS32hl7KHV9iy"
+    },
     "u2::sunday bloody sunday": {
       "artist": "U2",
       "checked_at": "2026-08-25T18:57:29.488525+02:00",
@@ -55062,6 +55404,18 @@
       "checked_at": "2026-08-21T16:54:39.215298+02:00",
       "title": "Sweetest Thing",
       "uri": "spotify:track:7ndGFo9nZ108KPgXtfYWCe"
+    },
+    "u2::vertigo": {
+      "artist": "U2",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Vertigo",
+      "uri": "spotify:track:1gVVSmhWjci8l9Vrsl6HaS"
+    },
+    "u2::walk on": {
+      "artist": "U2",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Walk On",
+      "uri": "spotify:track:3pUWV5hvXsI9diJ9TeNeCh"
     },
     "u2::where the streets have no name": {
       "artist": "U2",
@@ -55269,7 +55623,7 @@
     },
     "used::stay bootleg remix": {
       "artist": "Used",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Stay (bootleg Remix)",
       "uri": null
     },
@@ -55277,6 +55631,12 @@
       "artist": "Used",
       "checked_at": "2026-08-26T19:24:45.237481+02:00",
       "title": "You Say (live)",
+      "uri": null
+    },
+    "usher and ludacris::yeah": {
+      "artist": "Usher & Ludacris",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Yeah",
       "uri": null
     },
     "usher pitbull::dj got us fallin in love": {
@@ -55677,7 +56037,7 @@
     },
     "vintage culture and gabss::lost": {
       "artist": "Vintage Culture & Gabss",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Lost",
       "uri": null
     },
@@ -55713,7 +56073,7 @@
     },
     "virginia astley::morning with my eyes wide open i m dreaming": {
       "artist": "Virginia Astley",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Morning : With My Eyes Wide Open I'm Dreaming",
       "uri": null
     },
@@ -55899,7 +56259,7 @@
     },
     "warhaus sylvie kreusch::popcorn": {
       "artist": "Warhaus Feat Sylvie Kreusch",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Popcorn",
       "uri": null
     },
@@ -56145,7 +56505,7 @@
     },
     "wes::alane": {
       "artist": "Wes",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Alane",
       "uri": null
     },
@@ -56379,7 +56739,7 @@
     },
     "wigbert::5 gezichten van de maan": {
       "artist": "Wigbert",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "5 Gezichten Van De Maan",
       "uri": null
     },
@@ -56391,7 +56751,7 @@
     },
     "wigbert::de maakbare mens": {
       "artist": "Wigbert",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "De Maakbare Mens",
       "uri": null
     },
@@ -56454,6 +56814,12 @@
       "checked_at": "2026-08-25T18:57:29.488525+02:00",
       "title": "If I Ever Was A Child",
       "uri": "spotify:track:1LYoxeji7NdE2tOcD30ReM"
+    },
+    "wilco::jesus etc": {
+      "artist": "Wilco",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Jesus, Etc",
+      "uri": "spotify:track:4wd09wCccmxUB7XVJp0RNn"
     },
     "wilco::jesus etcetera": {
       "artist": "Wilco",
@@ -56523,7 +56889,7 @@
     },
     "will smith::the fresh prince of bel air": {
       "artist": "Will Smith",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "The Fresh Prince Of Bel Air",
       "uri": null
     },
@@ -56685,7 +57051,7 @@
     },
     "wim de craene::kristien": {
       "artist": "Wim De Craene",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Kristien",
       "uri": null
     },
@@ -56703,7 +57069,7 @@
     },
     "wim de craene::rikky": {
       "artist": "Wim De Craene",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Rikky",
       "uri": null
     },
@@ -56811,7 +57177,7 @@
     },
     "wolken::vaart": {
       "artist": "Wolken",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Vaart",
       "uri": null
     },
@@ -56889,7 +57255,7 @@
     },
     "wu tang clan::c r e a m": {
       "artist": "Wu-tang Clan",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "C.r.e.a.m.",
       "uri": null
     },
@@ -57111,7 +57477,7 @@
     },
     "yasmine::zus": {
       "artist": "Yasmine",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Zus",
       "uri": null
     },
@@ -57327,7 +57693,7 @@
     },
     "youssou n dour and neneh cherry::7 seconds": {
       "artist": "Youssou N'dour And Neneh Cherry",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "7 Seconds",
       "uri": null
     },
@@ -57721,11 +58087,29 @@
       "title": "Believe In Me",
       "uri": "spotify:track:4fDeE4Rx3dWG6dLXZ9oBo0"
     },
+    "zornik::black hope shot down": {
+      "artist": "Zornik",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Black Hope Shot Down",
+      "uri": "spotify:track:4FPA6zNb39uZNWxGXH5OFK"
+    },
+    "zornik::goodbye": {
+      "artist": "Zornik",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "Goodbye",
+      "uri": "spotify:track:3cfjTnB0fUB1V0GVmNAmdi"
+    },
     "zornik::hey girl": {
       "artist": "Zornik",
       "checked_at": "2026-10-13T21:17:39.336518+02:00",
       "title": "Hey Girl",
       "uri": "spotify:track:1w63kHvnlfTUpQvSQ5LOKu"
+    },
+    "zornik::it s so unreal": {
+      "artist": "Zornik",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
+      "title": "It's So Unreal",
+      "uri": "spotify:track:1KACnMvablDXg4xKaxSwIX"
     },
     "zornik::scared of yourself": {
       "artist": "Zornik",
@@ -57777,7 +58161,7 @@
     },
     "zwangere guy faberyeyo and chuki beats::overtreders": {
       "artist": "Zwangere Guy Feat Faberyeyo & Chuki Beats",
-      "checked_at": "2026-10-14T22:12:27.336168+02:00",
+      "checked_at": "2026-10-16T01:04:29.930286+02:00",
       "title": "Overtreders",
       "uri": null
     },
