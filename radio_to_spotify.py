@@ -50,8 +50,8 @@ STATE_VERSION = 1
 CACHE_VERSION = 1
 
 # Rate limiting constants
-SPOTIFY_RATE_LIMIT_REQUESTS = 40  # Max requests per window
-SPOTIFY_RATE_LIMIT_WINDOW = 60  # Window in seconds
+SPOTIFY_RATE_LIMIT_REQUESTS = 50  # Max requests per window (Spotify dev mode limit)
+SPOTIFY_RATE_LIMIT_WINDOW = 30  # Window in seconds (Spotify uses 30-second rolling window)
 SPOTIFY_QUOTA_LIMIT_REQUESTS = 5000  # Approximate daily quota
 SPOTIFY_QUOTA_WINDOW = 86400  # 24 hours in seconds
 MAX_CONCURRENT_REQUESTS = 5  # Max concurrent requests to Spotify
