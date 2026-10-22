@@ -596,7 +596,7 @@ class SpotifyClient:
         return self.request(
             "GET",
             f"/playlists/{playlist_id}",
-            params={"fields": "name,owner(id),snapshot_id"},
+            params={"fields": "name,owner(id),snapshot_id", "market": "BE"},
         ).json()
 
     def playlist_uris(self, playlist_id: str, max_items: int = MAX_PLAYLIST_READ_SIZE) -> List[str]:
@@ -606,7 +606,7 @@ class SpotifyClient:
             data = self.request(
                 "GET",
                 f"/playlists/{playlist_id}/items",
-                params={"limit": min(PLAYLIST_PAGE_SIZE, max_items - len(uris)), "offset": offset},
+                params={"limit": min(PLAYLIST_PAGE_SIZE, max_items - len(uris)), "offset": offset, "market": "BE"},
             ).json()
             items = data.get("items", [])
             for entry in items:
@@ -635,7 +635,7 @@ class SpotifyClient:
         best: Tuple[float, Optional[str], str] = (0.0, None, "")
         for query in searches:
             response = self.request(
-                "GET", "/search", params={"q": query, "type": "track", "limit": 10}
+                "GET", "/search", params={"q": query, "type": "track", "limit": 10, "market": "BE"}
             )
             for item in response.json().get("tracks", {}).get("items", []):
                 score = match_score(artist, title, item)
@@ -753,15 +753,19 @@ def existing_order(
     state: Dict[str, Any],
 ) -> List[str]:
     cached_uris = state.get("uris")
+    cached_snapshot = state.get("snapshot_id")
+    cached_playlist_id = state.get("playlist_id")
+    
     if (
-        state.get("playlist_id") == playlist_id
-        and state.get("snapshot_id") == snapshot_id
+        cached_playlist_id == playlist_id
+        and cached_snapshot == snapshot_id
         and isinstance(cached_uris, list)
     ):
-        print(f"Playlist snapshot unchanged; reused {len(cached_uris)} cached URIs")
+        print(f"Playlist snapshot unchanged ({snapshot_id[:8]}...); reused {len(cached_uris)} cached URIs")
         return [str(uri) for uri in cached_uris]
+    
+    print(f"Playlist snapshot changed (old: {cached_snapshot[:8] if cached_snapshot else 'None'}... new: {snapshot_id[:8]}...); reading from Spotify")
     uris = spotify.playlist_uris(playlist_id)
-    print(f"Playlist snapshot changed; read {len(uris)} URIs from Spotify")
     return uris
 
 
