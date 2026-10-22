@@ -336,6 +336,7 @@ def add_timestamp(
         "played_at": infer_played_at(
             raw, reference, archive_context=archive_context
         ).isoformat(),
+        "spotify_uri": str(raw.get("spotify_uri") or raw.get("uri") or "").strip(),
     }
 
 
@@ -707,6 +708,7 @@ def resolve_track(
     artist: str,
     title: str,
     current_time: datetime,
+    direct_uri: str = "",
 ) -> Tuple[Optional[str], bool, bool]:
     """Resolve track URI, returning (uri, is_cache_hit, is_cache_skip)."""
     key = track_key(artist, title)
@@ -720,6 +722,18 @@ def resolve_track(
         if checked_at and current_time - checked_at < timedelta(hours=NEGATIVE_CACHE_HOURS):
             print(f"Cache skip (recent negative): {artist} - {title}")
             return None, False, True
+    
+    # Check for direct Spotify URI first (fallback from scraper)
+    if direct_uri and direct_uri.startswith("spotify:track:"):
+        print(f"Direct URI match: {artist} - {title} -> {direct_uri}")
+        entries[key] = {
+            "artist": artist,
+            "title": title,
+            "uri": direct_uri,
+            "checked_at": current_time.isoformat(),
+        }
+        return direct_uri, False, False
+    
     uri = spotify.search_track(artist, title)
     entries[key] = {
         "artist": artist,
@@ -899,12 +913,14 @@ def main() -> int:
         observations = observations[:MAX_TRACKS_PER_RUN]
         
         for observation in observations:
+            direct_uri = observation.get("spotify_uri", "")
             uri, is_cache_hit, is_cache_skip = resolve_track(
                 spotify,
                 cache,
                 observation["artist"],
                 observation["title"],
                 started_at,
+                direct_uri=direct_uri,
             )
             if is_cache_hit:
                 cache_hits += 1
