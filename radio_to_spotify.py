@@ -56,6 +56,11 @@ SPOTIFY_QUOTA_LIMIT_REQUESTS = 5000  # Approximate daily quota
 SPOTIFY_QUOTA_WINDOW = 86400  # 24 hours in seconds
 MAX_CONCURRENT_REQUESTS = 5  # Max concurrent requests to Spotify
 
+# Quota management constants
+MAX_TRACKS_PER_RUN = 100  # Maximum number of tracks to process per run (to avoid quota issues)
+MAX_SPOTIFY_SEARCHES_PER_RUN = 50  # Maximum number of Spotify search API calls per run
+MAX_PLAYLIST_READ_SIZE = 1000  # Maximum playlist items to read from Spotify
+
 # Match scoring constants
 TITLE_SCORE_WEIGHT = 0.62
 ARTIST_SCORE_WEIGHT = 0.38
@@ -510,6 +515,8 @@ class SpotifyClient:
         self.rate_limiter = RateLimiter(SPOTIFY_RATE_LIMIT_REQUESTS, SPOTIFY_RATE_LIMIT_WINDOW)
         self.request_count = 0
         self.quota_lock_until: Optional[datetime] = None
+        self.search_count = 0  # Track number of search API calls
+        self.playlist_read_count = 0  # Track playlist read operations
 
     def request(
         self,
@@ -592,14 +599,14 @@ class SpotifyClient:
             params={"fields": "name,owner(id),snapshot_id"},
         ).json()
 
-    def playlist_uris(self, playlist_id: str) -> List[str]:
+    def playlist_uris(self, playlist_id: str, max_items: int = MAX_PLAYLIST_READ_SIZE) -> List[str]:
         uris: List[str] = []
         offset = 0
-        while True:
+        while len(uris) < max_items:
             data = self.request(
                 "GET",
                 f"/playlists/{playlist_id}/items",
-                params={"limit": PLAYLIST_PAGE_SIZE, "offset": offset},
+                params={"limit": min(PLAYLIST_PAGE_SIZE, max_items - len(uris)), "offset": offset},
             ).json()
             items = data.get("items", [])
             for entry in items:
@@ -607,11 +614,18 @@ class SpotifyClient:
                 uri = item.get("uri")
                 if isinstance(uri, str) and uri.startswith("spotify:track:"):
                     uris.append(uri)
-            if not data.get("next") or not items:
-                return uris
+            if not data.get("next") or not items or len(uris) >= max_items:
+                break
             offset += len(items)
+        self.playlist_read_count += 1
+        return uris
 
     def search_track(self, artist: str, title: str) -> Optional[str]:
+        # Check if we've hit the search limit for this run
+        if self.search_count >= MAX_SPOTIFY_SEARCHES_PER_RUN:
+            print(f"Search limit reached ({MAX_SPOTIFY_SEARCHES_PER_RUN}): {artist} - {title}")
+            return None
+            
         searches = [
             f"artist:{artist} track:{title}",
             f"artist:{artist} track:{title_without_version(title)}",
@@ -630,6 +644,9 @@ class SpotifyClient:
                     best = (score, item.get("uri"), label)
             if best[0] >= SEARCH_EARLY_STOP_THRESHOLD:
                 break
+        
+        self.search_count += 1
+        
         if best[1] and best[0] >= SEARCH_ACCEPT_THRESHOLD:
             print(f"Spotify match {best[0]:.2f}: {artist} - {title} -> {best[2]}")
             return best[1]
@@ -773,6 +790,13 @@ def main() -> int:
     blocked_until = parse_iso(cache.get("blocked_until"))
     rate_limit_state = cache.get("rate_limit_state", {})
     
+    # Reset stale quota locks (older than 24 hours)
+    if blocked_until and (started_at - blocked_until) > timedelta(hours=24):
+        print(f"::notice::Resetting stale quota lock from {blocked_until.isoformat()}")
+        cache.pop("blocked_until", None)
+        cache.pop("rate_limit_state", None)
+        blocked_until = None
+    
     if blocked_until and started_at < blocked_until:
         message = f"Spotify quota lock active until {blocked_until.isoformat()}"
         print(f"::notice::{message}; run skipped before any Spotify request")
@@ -867,6 +891,9 @@ def main() -> int:
         cache_skips = 0
         cache_hit_tracks: List[str] = []
         spotify_match_tracks: List[str] = []
+        # Limit the number of observations to process to avoid quota issues
+        observations = observations[:MAX_TRACKS_PER_RUN]
+        
         for observation in observations:
             uri, is_cache_hit, is_cache_skip = resolve_track(
                 spotify,
@@ -908,6 +935,11 @@ def main() -> int:
             "source_errors": source_errors,
             "degraded_sources": degraded_sources,
             "unique_observations": len(observations),
+            "observations_processed": len(observations),
+            "observations_total": len(raw_observations),
+            "max_tracks_per_run": MAX_TRACKS_PER_RUN,
+            "max_searches_per_run": MAX_SPOTIFY_SEARCHES_PER_RUN,
+            "spotify_searches_used": spotify.search_count,
             "pending_before": len(pending_before),
             "pending_after": pending_after,
             "existing_items": len(existing_uris),
@@ -932,12 +964,14 @@ def main() -> int:
         if dry_run:
             print("")
             print("=" * 60)
-            print("DRY RUN - No changes made to Spotify")
+            print(f"Observations: {len(raw_observations)} total, {len(observations)} processed (max: {MAX_TRACKS_PER_RUN})")
             print("=" * 60)
-            print(f"Additions: {len(additions)}")
+            print("DRY RUN - No changes made to Spotify")
             print(f"  - Cache hits: {cache_hits}")
+            print(f"Additions: {len(additions)}")
             print(f"  - Cache skips: {cache_skips}")
             print(f"  - Spotify matches: {len(spotify_match_tracks)}")
+            print(f"  - Spotify searches used: {spotify.search_count}/{MAX_SPOTIFY_SEARCHES_PER_RUN}")
             print(f"Removals (FIFO): {len(removals)}")
             print(f"Not found: {len(not_found)}")
             print(f"Final playlist size: {len(existing_uris) + len(additions) - len(removals)}")
@@ -981,6 +1015,7 @@ def main() -> int:
         print(f"  - Cache hits: {cache_hits}")
         print(f"  - Cache skips: {cache_skips}")
         print(f"  - Spotify matches: {len(spotify_match_tracks)}")
+        print(f"  - Spotify searches used: {spotify.search_count}/{MAX_SPOTIFY_SEARCHES_PER_RUN}")
         print(f"Removals (FIFO): {len(removals)}")
         print(f"Not found: {len(not_found)}")
         print(f"Final playlist size: {len(final_uris)}")
