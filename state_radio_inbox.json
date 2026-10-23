@@ -1,18 +1,18 @@
 {
   "pending": [
     {
+      "artist": "Joyhauser",
+      "played_at": "2026-10-23T23:03:00+02:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Untz Invites Joyhauser"
+    },
+    {
       "artist": "Bavr, Dc Noises",
       "played_at": "2026-10-23T21:35:00+02:00",
       "source": "stubru",
       "spotify_uri": "",
       "title": "Ride On Time Dub"
-    },
-    {
-      "artist": "The Subs & Roméo Elvis Feat. Bhavi & Kleine Crack",
-      "played_at": "2026-10-23T21:07:00+02:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Sowieso"
     },
     {
       "artist": "Chase & Status Feat J Hus & Irah",
@@ -36,20 +36,6 @@
       "title": "Flower In A Hurricane"
     },
     {
-      "artist": "Pegassi",
-      "played_at": "2026-10-23T19:32:00+02:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Ascension"
-    },
-    {
-      "artist": "Fontaines D.c.",
-      "played_at": "2026-10-23T19:09:00+02:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Marianne"
-    },
-    {
       "artist": "Mk & Chrystal",
       "played_at": "2026-10-23T18:52:00+02:00",
       "source": "stubru",
@@ -64,13 +50,6 @@
       "title": "(not A) Housewife (live)"
     },
     {
-      "artist": "Used & Judith",
-      "played_at": "2026-10-23T17:52:00+02:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "I Found You"
-    },
-    {
       "artist": "The Opposites",
       "played_at": "2026-10-23T16:47:00+02:00",
       "source": "stubru",
@@ -83,13 +62,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Girlcrush"
-    },
-    {
-      "artist": "Ijsland",
-      "played_at": "2026-10-23T16:34:00+02:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Tijdsgeest"
     },
     {
       "artist": "Secondcity",
@@ -120,13 +92,6 @@
       "title": "Epic"
     },
     {
-      "artist": "Gener8ion & Yung Lean",
-      "played_at": "2026-10-23T16:04:00+02:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Storm Ii"
-    },
-    {
       "artist": "New Order",
       "played_at": "2026-10-23T15:49:00+02:00",
       "source": "stubru",
@@ -148,13 +113,6 @@
       "title": "Into You"
     },
     {
-      "artist": "Froukje",
-      "played_at": "2026-10-23T15:33:00+02:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Geen Rem"
-    },
-    {
       "artist": "Delerium",
       "played_at": "2026-10-23T14:29:00+02:00",
       "source": "stubru",
@@ -169,20 +127,6 @@
       "title": "Earrings"
     },
     {
-      "artist": "Raye Feat Absolutely & Amma",
-      "played_at": "2026-10-23T13:48:00+02:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Joy"
-    },
-    {
-      "artist": "Editors",
-      "played_at": "2026-10-23T13:38:00+02:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "The Rush"
-    },
-    {
       "artist": "Macklemore & Ryan Lewis",
       "played_at": "2026-10-23T13:22:00+02:00",
       "source": "stubru",
@@ -195,20 +139,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Make A Living"
-    },
-    {
-      "artist": "Phoebe Bridgers",
-      "played_at": "2026-10-23T11:34:00+02:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Lost Boys"
-    },
-    {
-      "artist": "Fontaines D.c. & Rosalía",
-      "played_at": "2026-10-23T11:05:00+02:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Where Is Gone?"
     },
     {
       "artist": "Kids With Buns",
@@ -267,13 +197,6 @@
       "title": "Sweet Child O'mine"
     },
     {
-      "artist": "Portland Feat Rosie Stuart",
-      "played_at": "2026-10-23T09:36:00+02:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Pure Honesty"
-    },
-    {
       "artist": "Gorillaz & De La Soul",
       "played_at": "2026-10-23T09:29:00+02:00",
       "source": "stubru",
@@ -289,15 +212,22 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAABPa6OBjiRo6K5YxREqSiQEQi95GX4",
+  "snapshot_id": "AAABP87GTDJXBeMY+7DZeKdYiV4uYOZm",
   "sources": {
     "stubru": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-10-23T21:57:16.192554+02:00"
+      "last_success_at": "2026-10-24T01:08:49.673834+02:00"
     }
   },
   "uris": [
+    "spotify:track:4pLQGLLDP7gC5UQKyLeic6",
+    "spotify:track:1wyzwFsSpEh65mQqApmd7o",
+    "spotify:track:0FNlNhoOMmzwrssBKXpW6d",
+    "spotify:track:2XfTPH9SXF8deti27fSFyk",
+    "spotify:track:5CKbUv7zkOdf8X2602qgei",
+    "spotify:track:6ZH1yeWUf3Xp2XO0EZk91i",
+    "spotify:track:18bVmSSmQjy2h7DuW9pJ2W",
     "spotify:track:0sPP9TW0xSgke7EKBW6Gui",
     "spotify:track:3PJo4Pq0WscWLh2h89U2Kx",
     "spotify:track:2BoSbGSp2OaDBOx5NFHkrr",
@@ -1290,14 +1220,7 @@
     "spotify:track:4qpfuBm06Q5ZR7Tfu5hiEn",
     "spotify:track:796T2ROxTNibXRjVhjSzCa",
     "spotify:track:2gam98EZKrF9XuOkU13ApN",
-    "spotify:track:59P1nrdEImkAKa1nyW9X2e",
-    "spotify:track:2kDApipZtTzjwGfKujcg2z",
-    "spotify:track:7lmPwLqqMgDICrtdyyvjcv",
-    "spotify:track:4kfQerxbqsZgi4uWreRjZS",
-    "spotify:track:5PUxBrbDjIKDOqude1OFe1",
-    "spotify:track:5UW4tA4j23YL6kDfRw3rWT",
-    "spotify:track:2jobPJa8Ee3lm3W5OtzPe0",
-    "spotify:track:4yQw7FR9lcvL6RHtegbJBh"
+    "spotify:track:59P1nrdEImkAKa1nyW9X2e"
   ],
   "version": 1
 }
