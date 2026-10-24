@@ -1,6 +1,20 @@
 {
   "pending": [
     {
+      "artist": "Bicep Feat Soarr",
+      "played_at": "2026-10-24T21:36:00+02:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Air"
+    },
+    {
+      "artist": "Adam Beyer & Faithless",
+      "played_at": "2026-10-24T20:48:00+02:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "We Come 1 (adam Beyer Remix)"
+    },
+    {
       "artist": "Kenya Grace",
       "played_at": "2026-10-24T20:39:00+02:00",
       "source": "stubru",
@@ -27,20 +41,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Can't Hold Us"
-    },
-    {
-      "artist": "Faith No More",
-      "played_at": "2026-10-24T17:16:00+02:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Epic"
-    },
-    {
-      "artist": "The Opposites",
-      "played_at": "2026-10-24T16:43:00+02:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Licht Uit"
     },
     {
       "artist": "Raffaella Carra",
@@ -177,15 +177,25 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAABRToR8cRBTFBa8ncSo4QYLM0kTlUV",
+  "snapshot_id": "AAABR/L1ZEgsRWKKLe2yny9R59WzEr1R",
   "sources": {
     "stubru": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-10-24T20:47:29.119834+02:00"
+      "last_success_at": "2026-10-25T00:28:44.732207+02:00"
     }
   },
   "uris": [
+    "spotify:track:6HTDX4qgjY6usYjtx18eWf",
+    "spotify:track:4dGWqeULKD767yx9NIMcEv",
+    "spotify:track:6KmcdSvc1v3f7XgYSmPauB",
+    "spotify:track:5sTUO2Ss8xNJc3t5LbcUCf",
+    "spotify:track:76qc2QeLJuhVPsLCOKe57q",
+    "spotify:track:0UBZs3eiL7tMwtVlJ4bKVm",
+    "spotify:track:4CoAqkFt9rCpZq92hFGmCF",
+    "spotify:track:2XeqqfeJgtG3mQI5xNeNTy",
+    "spotify:track:4ReyTz0y3TGkX48wO3Llot",
+    "spotify:track:3nl5bm0fcO4iJCM0ppWV3n",
     "spotify:track:5heSNnVgYDTDeDOBolDoZu",
     "spotify:track:18oZPN7CiIBIUymVQeGtDX",
     "spotify:track:0UHhtA7tNKZaEPh7hYZVGP",
@@ -1175,17 +1185,7 @@
     "spotify:track:4ouIWkFspNZYFO87Gdufxb",
     "spotify:track:4wzt5Rrk3W98pHXAqutuJw",
     "spotify:track:2aoo2jlRnM3A0NyLQqMN2f",
-    "spotify:track:33yAEqzKXexYM3WlOYtTfQ",
-    "spotify:track:1NDh84jSIuKwCXRTMgJE7P",
-    "spotify:track:5ubvP9oKmxLUVq506fgLhk",
-    "spotify:track:0QgR03vMDoBoLgcu08EtKl",
-    "spotify:track:36E5ydu47DI0oXGqtWke20",
-    "spotify:track:3yobQNuKVJ62WDU7h725Fu",
-    "spotify:track:6NSqiyQWIyZLouviktad9X",
-    "spotify:track:32cEGnt8hdVw443MJegaT3",
-    "spotify:track:5JdLUE9D743ob2RtgmVpVx",
-    "spotify:track:0oRNapVHH3Y1JAxgwMUeFL",
-    "spotify:track:5hmcw6bW5V24CvJqsz87We"
+    "spotify:track:33yAEqzKXexYM3WlOYtTfQ"
   ],
   "version": 1
 }
