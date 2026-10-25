@@ -1,6 +1,27 @@
 {
   "pending": [
     {
+      "artist": "Anderson .paak Feat Kendrick Lamar",
+      "played_at": "2026-10-25T04:32:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Tints"
+    },
+    {
+      "artist": "Calvin Harris Feat Dua Lipa",
+      "played_at": "2026-10-25T03:34:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "One Kiss"
+    },
+    {
+      "artist": "Bluai",
+      "played_at": "2026-10-25T03:05:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Make A Living"
+    },
+    {
       "artist": "Bicep Feat Soarr",
       "played_at": "2026-10-24T21:36:00+02:00",
       "source": "stubru",
@@ -92,13 +113,6 @@
       "title": "Close To Me"
     },
     {
-      "artist": "Bluai",
-      "played_at": "2026-10-24T15:24:00+02:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Make A Living"
-    },
-    {
       "artist": "The Cure",
       "played_at": "2026-10-24T15:20:00+02:00",
       "source": "stubru",
@@ -177,15 +191,42 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAABR/L1ZEgsRWKKLe2yny9R59WzEr1R",
+  "snapshot_id": "AAABSfJmgCvgjnEKzQhnRJh0mC5/E8sf",
   "sources": {
     "stubru": {
-      "archive_gaps": [],
+      "archive_gaps": [
+        {
+          "attempts": 1,
+          "first_failed_at": "2026-10-25T05:41:32.426802+01:00",
+          "last_attempt_at": "2026-10-25T05:41:32.426802+01:00",
+          "last_error": "Archive returned no trustworthy tracks for stubru; no tracks at 2026-10-25 01:48; no tracks at 2026-10-25 01:58; no tracks at 2026-10-25 01:38",
+          "query_at": "2026-10-25T01:48:44.732207+02:00"
+        }
+      ],
       "consecutive_failures": 0,
-      "last_success_at": "2026-10-25T00:28:44.732207+02:00"
+      "last_success_at": "2026-10-25T05:41:32.426802+01:00"
     }
   },
   "uris": [
+    "spotify:track:652hWPdOUIkKv3a4HJDzBv",
+    "spotify:track:4kqv0fA0vF1vNwlVQqewdL",
+    "spotify:track:7pgFHs8K5OgB9PGDY3sysE",
+    "spotify:track:2LjiPAQOVazT8sRyXL3XRs",
+    "spotify:track:4TsmezEQVSZNNPv5RJ65Ov",
+    "spotify:track:1HNE2PX70ztbEl6MLxrpNL",
+    "spotify:track:5w3CRkbTWXfbYepIdFpGUN",
+    "spotify:track:0KTNZte4LPPKq9t5lRwHB9",
+    "spotify:track:36Ho8VokWEC8YRQbtdC9ZN",
+    "spotify:track:1jJci4qxiYcOHhQR247rEU",
+    "spotify:track:64tuGTDoXwxo1WVLwY10wZ",
+    "spotify:track:46HNZY1i7O6jwTA7Slo2PI",
+    "spotify:track:353JgGG2jfzwdU94VapalI",
+    "spotify:track:1L5tZi0izXsi5Kk5OJf4W0",
+    "spotify:track:2RSBqovddtgoftscXD3O2X",
+    "spotify:track:5G1sTBGbZT5o4PNRc75RKI",
+    "spotify:track:7wFcWd1605yGG6jM5uTigF",
+    "spotify:track:3tZm76otWH20xzJC7icHCk",
+    "spotify:track:0aL5jEWqfIwNDB3tdzyzH4",
     "spotify:track:6HTDX4qgjY6usYjtx18eWf",
     "spotify:track:4dGWqeULKD767yx9NIMcEv",
     "spotify:track:6KmcdSvc1v3f7XgYSmPauB",
@@ -1166,26 +1207,7 @@
     "spotify:track:61Xa5pBWdJm5b98IQG6kFp",
     "spotify:track:0BF9RHUyH5floPNBznp3jM",
     "spotify:track:4eZO97RGFo7IN6gm24Nv0S",
-    "spotify:track:5Y3p9cIQH4TxX3sI4ZQIAL",
-    "spotify:track:0y0lO1771HCkczEzBBNA4f",
-    "spotify:track:4klmKtdoQRFiUy81avReWA",
-    "spotify:track:2AMysGXOe0zzZJMtH3Nizb",
-    "spotify:track:1LqHKAfYbUaAOlDVs9kqcf",
-    "spotify:track:1KPuohcXPmJYQfdyg9zKmR",
-    "spotify:track:7yNf9YjeO5JXUE3JEBgnYc",
-    "spotify:track:45Szkclj1lt4ubm7RFK68t",
-    "spotify:track:7DiNSKlP2d7OiiMNlSeBtb",
-    "spotify:track:6bYQZWdJMKimn0VTXhMwd6",
-    "spotify:track:7fkTTjxihD1R413FKEknM3",
-    "spotify:track:7lQ8MOhq6IN2w8EYcFNSUk",
-    "spotify:track:1cG7yxT59jpECxPVNscj5h",
-    "spotify:track:68PDydciw4W2e16wCbr9tv",
-    "spotify:track:7n7hFbk8CHGWWnsYtKeJ98",
-    "spotify:track:2212oBX0YELcs0sr6DqGer",
-    "spotify:track:4ouIWkFspNZYFO87Gdufxb",
-    "spotify:track:4wzt5Rrk3W98pHXAqutuJw",
-    "spotify:track:2aoo2jlRnM3A0NyLQqMN2f",
-    "spotify:track:33yAEqzKXexYM3WlOYtTfQ"
+    "spotify:track:5Y3p9cIQH4TxX3sI4ZQIAL"
   ],
   "version": 1
 }
