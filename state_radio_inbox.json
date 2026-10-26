@@ -1,122 +1,128 @@
 {
   "pending": [
     {
-      "artist": "Zach Bryan Feat Lana Del Rey",
-      "played_at": "2026-10-25T20:16:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Lies"
-    },
-    {
-      "artist": "Calvin Harris Feat Frank Ocean & Migos",
-      "played_at": "2026-10-25T16:18:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Slide"
-    },
-    {
       "artist": "Ca7riel & Paco Amoroso, Pinkpantheress, Etienne De Crecy & Fred Again",
-      "played_at": "2026-10-25T14:14:00+01:00",
+      "played_at": "2026-10-26T04:33:00+01:00",
       "source": "stubru",
       "spotify_uri": "",
       "title": "Sexy Magic"
     },
     {
-      "artist": "Omd",
-      "played_at": "2026-10-25T13:51:00+01:00",
+      "artist": "Dick Dale & Del-tones",
+      "played_at": "2026-10-26T00:19:00+01:00",
       "source": "stubru",
       "spotify_uri": "",
-      "title": "Electricity"
+      "title": "Misirlou"
     },
     {
-      "artist": "Amy Winehouse",
-      "played_at": "2026-10-25T09:38:00+01:00",
+      "artist": "Tiga",
+      "played_at": "2026-10-26T00:13:00+01:00",
       "source": "stubru",
       "spotify_uri": "",
-      "title": "Valerie (live)"
+      "title": "You Gonna Want Me"
     },
     {
-      "artist": "Metal Molly",
-      "played_at": "2026-10-25T08:53:00+01:00",
+      "artist": "Arctic Monkeys",
+      "played_at": "2026-10-26T00:10:00+01:00",
       "source": "stubru",
       "spotify_uri": "",
-      "title": "Orange"
+      "title": "Snap Out Of It"
     },
     {
-      "artist": "Dire Straits",
-      "played_at": "2026-10-25T08:46:00+01:00",
+      "artist": "2manydj's & Destiny's Child",
+      "played_at": "2026-10-25T23:56:00+01:00",
       "source": "stubru",
       "spotify_uri": "",
-      "title": "Money For Nothing"
+      "title": "Dreadlock Women"
     },
     {
-      "artist": "Stevie Wonder",
-      "played_at": "2026-10-25T08:42:00+01:00",
+      "artist": "Balthazar",
+      "played_at": "2026-10-25T23:52:00+01:00",
       "source": "stubru",
       "spotify_uri": "",
-      "title": "I Wish"
+      "title": "I'm Never Gonna Let You Down Again"
     },
     {
-      "artist": "Cat Power",
-      "played_at": "2026-10-25T08:39:00+01:00",
+      "artist": "Daft Punk",
+      "played_at": "2026-10-25T23:45:00+01:00",
       "source": "stubru",
       "spotify_uri": "",
-      "title": "The Greatest"
+      "title": "Aerodynamic"
     },
     {
-      "artist": "Stone Temple Pilots",
-      "played_at": "2026-10-25T08:33:00+01:00",
+      "artist": "De Mens",
+      "played_at": "2026-10-25T23:43:00+01:00",
       "source": "stubru",
       "spotify_uri": "",
-      "title": "Plush"
+      "title": "Maandag"
     },
     {
-      "artist": "The War On Drugs",
-      "played_at": "2026-10-25T08:29:00+01:00",
+      "artist": "Mark Ronson Feat Lykke Li",
+      "played_at": "2026-10-25T23:35:00+01:00",
       "source": "stubru",
       "spotify_uri": "",
-      "title": "Under The Pressure"
-    },
-    {
-      "artist": "M.i.a.",
-      "played_at": "2026-10-25T08:22:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Paper Planes"
-    },
-    {
-      "artist": "Deep Purple",
-      "played_at": "2026-10-25T08:11:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Child In Time"
-    },
-    {
-      "artist": "Portishead",
-      "played_at": "2026-10-25T08:08:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Sour Times"
+      "title": "Late Night Feelings"
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAABT2Am0BJkt72AhLbnkcFhCKyWQHNe",
+  "snapshot_id": "AAABURNh7A2/gLTTbxpRZ1/3vrbDpbxW",
   "sources": {
     "stubru": {
       "archive_gaps": [
         {
-          "attempts": 4,
+          "attempts": 5,
           "first_failed_at": "2026-10-25T05:41:32.426802+01:00",
-          "last_attempt_at": "2026-10-25T23:33:26.174774+01:00",
+          "last_attempt_at": "2026-10-26T05:47:22.311261+01:00",
           "last_error": "Archive returned no trustworthy tracks for stubru; no tracks at 2026-10-25 01:48; no tracks at 2026-10-25 01:58; no tracks at 2026-10-25 01:38",
           "query_at": "2026-10-25T01:48:44.732207+02:00"
         }
       ],
       "consecutive_failures": 0,
-      "last_success_at": "2026-10-25T23:33:26.174774+01:00"
+      "last_success_at": "2026-10-26T05:47:22.311261+01:00"
     }
   },
   "uris": [
+    "spotify:track:1huvTbEYtgltjQRXzrNKGi",
+    "spotify:track:3IX0yuEVvDbnqUwMBB3ouC",
+    "spotify:track:6KFQEo3QmyVRjNWzgCMFie",
+    "spotify:track:5EYdTPdJD74r9EVZBztqGG",
+    "spotify:track:6IPwKM3fUUzlElbvKw2sKl",
+    "spotify:track:5Y3p9cIQH4TxX3sI4ZQIAL",
+    "spotify:track:33CeM8NI7tfrNgciVOFMoo",
+    "spotify:track:2FKBsPfpn5rMmWGuWlCgiI",
+    "spotify:track:1Pk9bTscie0Nsx5mVSX2Zm",
+    "spotify:track:47Hv8xflvAKs7y5vwY6Pox",
+    "spotify:track:0OHZwPWgJBh8H1t77f8FBr",
+    "spotify:track:5r5cp9IpziiIsR6b93vcnQ",
+    "spotify:track:5UHHuxxYFnuE5KBbpl4Hzu",
+    "spotify:track:55ELmnGoNDtJvmHylTumI3",
+    "spotify:track:4s5652m7A8iuDQsZ0UWNcO",
+    "spotify:track:43ee3gqWBlPKe2MeGJ2S6I",
+    "spotify:track:2UWdUez9MB9yzL7Y81Mcip",
+    "spotify:track:7i1X1hAhUE6W789Fd7H1nG",
+    "spotify:track:1jy7SkRcmBCTcv4ZMtwz29",
+    "spotify:track:4xlEKYv7HmC8zXoJIbpZKM",
+    "spotify:track:3HHehSGzW9dhs2V7Sod4jX",
+    "spotify:track:52gvlDnre9craz9dKGObp8",
+    "spotify:track:6jkdllCaDEFFCSZjsYt2dO",
+    "spotify:track:3jDdpx9PMlfMBS5tOBHFm9",
+    "spotify:track:5nsFJfYtAFZmL9PbtYKYcA",
+    "spotify:track:7JSRgtiKwuyhZBbJ52cFkb",
+    "spotify:track:600a14WIlxMRKPn5DlSC6m",
+    "spotify:track:5Z01UMMf7V1o0MzF86s6WJ",
+    "spotify:track:64BbK9SFKH2jk86U3dGj2P",
+    "spotify:track:6WRjufZUoxjaUNKOJ6QhWp",
+    "spotify:track:3dpeJ4ba5fQ7xva83WpL4x",
+    "spotify:track:7nYvUtkQMx1v80S2FH2s9J",
+    "spotify:track:1odfGHH2DSpVoQDfnDKbPO",
+    "spotify:track:4bz7uB4edifWKJXSDxwHcs",
+    "spotify:track:6aKWBLAFHXHUjsJJri2ota",
+    "spotify:track:7xcdm6MybPgVeYgGewJzdE",
+    "spotify:track:3di5hcvxxciiqwMH1jarhY",
+    "spotify:track:7tOcPDj3vyopZ404pY6UuP",
+    "spotify:track:6Tc6yNMsztFOG3qmxRZqEj",
+    "spotify:track:5EzDFL1Wz95Ip4kp4LyuRX",
+    "spotify:track:2Z4nIITCxUoaZvFug5FxtO",
     "spotify:track:4DJORZgsbqnEJ4f4B9TBGV",
     "spotify:track:27RqSO8dSs0P1zF0rld2wQ",
     "spotify:track:2Fxmhks0bxGSBdJ92vM42m",
@@ -1075,48 +1081,7 @@
     "spotify:track:608xszaAxVh4m7NcKJiAbF",
     "spotify:track:0EzT2QizrC4PqT0iQilP1A",
     "spotify:track:1OUY7jgmUlVQhFKmr9DYK8",
-    "spotify:track:5tR13oIwi5J3elcTZPTTIU",
-    "spotify:track:7sq2z9oX2S0CvgTqCZ0ko4",
-    "spotify:track:4oVO4fGNRRvEn0CRuFO4qv",
-    "spotify:track:5482Cv942KKiI9R6KsvvCu",
-    "spotify:track:0gpXeyth12BXqwHFzfNR2S",
-    "spotify:track:7tICCrK3CcyRFKza7yrR0z",
-    "spotify:track:0qAtbrY5DNGHtAl1L0CQzS",
-    "spotify:track:6wVWJl64yoTzU27EI8ep20",
-    "spotify:track:10PoXrzxGD2WaWTRuYU7VE",
-    "spotify:track:3y4z7iQMnHFDlo62CIVe7M",
-    "spotify:track:2aJDlirz6v2a4HREki98cP",
-    "spotify:track:2ouFIPC3O1HNBcVTw1d9AN",
-    "spotify:track:2HYFX63wP3otVIvopRS99Z",
-    "spotify:track:4gMgiXfqyzZLMhsksGmbQV",
-    "spotify:track:1nkRwGuEnySwY2PbdT25Hb",
-    "spotify:track:6n1sjnYCaURlVj4phCl7jQ",
-    "spotify:track:7H2FmMnHfLRj8yoJpdl6A6",
-    "spotify:track:6i8xgkKI9Hy583JkVGOyJz",
-    "spotify:track:1q9l6c8bAzqWcvO3DM6FsR",
-    "spotify:track:4D69X3uCjdRS3t82nC0Urq",
-    "spotify:track:1JPzjgU6a449VXMiq8dVG2",
-    "spotify:track:05n0mwlh1y3cwjGmHnfVjh",
-    "spotify:track:7h9B8EMPg7JtFyUIcSMYLY",
-    "spotify:track:1waOqfmEVkVC8WhaIP6uGI",
-    "spotify:track:4wKeNIhXHTMFpxTcnbtgs4",
-    "spotify:track:5cy5IStIn7OSHDEIgXeDyq",
-    "spotify:track:0GvhHQbWSnGltjl0je61dI",
-    "spotify:track:0eBryM7ePQH3Klt3jz8xZd",
-    "spotify:track:02RbmzVSbkxJVIqMNx47uY",
-    "spotify:track:457Fi5oAVUZwSyZwNQ7afu",
-    "spotify:track:5XhMgAWzou6EjDmQtoyoZE",
-    "spotify:track:5oLObQcGpeEjrOHpPY80F5",
-    "spotify:track:1eTaznNW4Xxtx9za2SMTXB",
-    "spotify:track:7zeqmAWQ3jj25a2MaTZKDu",
-    "spotify:track:4pQyRWJxasoDny2RxiRkda",
-    "spotify:track:3vA8uN57FLcjQA3iwZc8Cl",
-    "spotify:track:4QQEzkxcONBthDLfzqIh9S",
-    "spotify:track:5LlsD7LdSMkGV4Iu0a2Zq0",
-    "spotify:track:6xV7Be6XEvkSnighmh2Tzj",
-    "spotify:track:4weVmhTChGbnYaWOB8X2Qi",
-    "spotify:track:1u9WX0nApVIedzmEqb43Ad",
-    "spotify:track:538wfRL4FJV8l3FI89ddwa"
+    "spotify:track:5tR13oIwi5J3elcTZPTTIU"
   ],
   "version": 1
 }
