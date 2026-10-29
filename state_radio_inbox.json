@@ -1,6 +1,55 @@
 {
   "pending": [
     {
+      "artist": "Queens Of The Stone Age",
+      "played_at": "2026-10-29T21:49:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Runaway From The Mob"
+    },
+    {
+      "artist": "Queens Of The Stone Age",
+      "played_at": "2026-10-29T21:27:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Sunday"
+    },
+    {
+      "artist": "Queens Of The Stone Age",
+      "played_at": "2026-10-29T21:24:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "From The Cliffs Of Love Into The Blue"
+    },
+    {
+      "artist": "Queens Of The Stone Age",
+      "played_at": "2026-10-29T21:20:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Mono"
+    },
+    {
+      "artist": "Queens Of The Stone Age",
+      "played_at": "2026-10-29T21:02:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "It's Only Love"
+    },
+    {
+      "artist": "Calvin Harris Feat Ellie Goulding",
+      "played_at": "2026-10-29T18:19:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Miracle"
+    },
+    {
+      "artist": "Ca7riel & Paco Amoroso, Pinkpantheress, Etienne De Crecy & Fred Again",
+      "played_at": "2026-10-29T18:07:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Sexy Magic"
+    },
+    {
       "artist": "Bicep",
       "played_at": "2026-10-29T14:20:00+01:00",
       "source": "stubru",
@@ -44,15 +93,36 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAABaDPVbztn/DpHhU4Mp41SKv7+oZP8",
+  "snapshot_id": "AAABat4CyFZhOBwcmWa6b9XL4lLFLWr5",
   "sources": {
     "stubru": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-10-29T16:13:38.768072+01:00"
+      "last_success_at": "2026-10-29T22:07:13.517943+01:00"
     }
   },
   "uris": [
+    "spotify:track:7qiZfU4dY1lWllzX7mPBI3",
+    "spotify:track:7qUgfShL3zf8YaXheKTrNs",
+    "spotify:track:2cqufwqV3nvcA7zkiNfMpx",
+    "spotify:track:3Mc3jLtz7VddclKW6waMoY",
+    "spotify:track:7EzqmGOTlrzy1NxZRjeuVV",
+    "spotify:track:7pAfFtGxND5IaeRzOuPHcJ",
+    "spotify:track:1wgcrcrL6yP5ssiBE8HXoH",
+    "spotify:track:5cYKa4Cowu3Xl6qD2Mh2e6",
+    "spotify:track:6ziqWx82jgkQYhyIALoraH",
+    "spotify:track:3nlGByvetDcS1uomAoiBmy",
+    "spotify:track:0FgJ1MsXHucoPpJOwgCydj",
+    "spotify:track:3mjpUhSiUbEvaPdxikuEZI",
+    "spotify:track:1ulh1VlvQW8hM3C3aCM41e",
+    "spotify:track:3z1qPPLWf0ytO4NyHS8pqS",
+    "spotify:track:0kxCNM2lmBojHUPho89lBo",
+    "spotify:track:7snQQk1zcKl8gZ92AnueZW",
+    "spotify:track:3GjQ7r5SWFnMMbwfp22aF3",
+    "spotify:track:2ykGAP08JiaFPU6l2g9ham",
+    "spotify:track:59WN2psjkt1tyaxjspN8fp",
+    "spotify:track:2zYzyRzz6pRmhPzyfMEC8s",
+    "spotify:track:69rHKcrQpYGfToPThOV1UB",
     "spotify:track:4sOjKbpa7RLZVRNxcO26eb",
     "spotify:track:3Fcfwhm8oRrBvBZ8KGhtea",
     "spotify:track:5j8Tyb0Ik16cSotK4nIH4I",
@@ -1031,28 +1101,7 @@
     "spotify:track:7bnLk78rg6n7Z536iY4q0d",
     "spotify:track:71iSmEeF0qRVyULABxP75P",
     "spotify:track:0Ui05Ov0s4PnRc4JI3Pilg",
-    "spotify:track:0S4VR8n0KBkE6DxrjArswJ",
-    "spotify:track:4LJhJ6DQS7NwE7UKtvcM52",
-    "spotify:track:1tNJrcVe6gwLEiZCtprs1u",
-    "spotify:track:09hO3jK7rXMLDk32NxIbSn",
-    "spotify:track:4SD5ttMTZP2HF3EP9bWe4W",
-    "spotify:track:4KacUpvbA3Mfo05gttTjhN",
-    "spotify:track:629DixmZGHc7ILtEntuiWE",
-    "spotify:track:67vYdAAM3oGsEImCRfbtsF",
-    "spotify:track:6eN1f9KNmiWEhpE2RhQqB5",
-    "spotify:track:0WbMK4wrZ1wFSty9F7FCgu",
-    "spotify:track:6GyFP1nfCDB8lbD2bG0Hq9",
-    "spotify:track:2YPP52aPZiFUxTmbQTUiR6",
-    "spotify:track:6b8Be6ljOzmkOmFslEb23P",
-    "spotify:track:0dqrAmrvQ6fCGNf5T8If5A",
-    "spotify:track:4Dvkj6JhhA12EX05fT7y2e",
-    "spotify:track:4juzduULFJiZVIcrC1tkxE",
-    "spotify:track:69uxyAqqPIsUyTO8txoP2M",
-    "spotify:track:1WmBVbFmLt0w6zPP37TeCG",
-    "spotify:track:3eSyMBd7ERw68NVB3jlRmW",
-    "spotify:track:2PJq8Fr5i2S0OkcmFsTC1P",
-    "spotify:track:3oUphdZVPyrsprZ8FgbmQS",
-    "spotify:track:6EMWT7sZBvG0oxdh9KXbb4"
+    "spotify:track:0S4VR8n0KBkE6DxrjArswJ"
   ],
   "version": 1
 }
