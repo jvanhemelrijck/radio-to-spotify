@@ -1,6 +1,27 @@
 {
   "pending": [
     {
+      "artist": "Jef Nice",
+      "played_at": "2026-10-31T21:56:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "When Le Soleil Takes Over"
+    },
+    {
+      "artist": "Route 94",
+      "played_at": "2026-10-31T21:41:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "My Love (mirage Remix)"
+    },
+    {
+      "artist": "Richie Hawtin",
+      "played_at": "2026-10-31T21:23:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Orange Minus 01"
+    },
+    {
       "artist": "Sam Smith Feat Kim Petras",
       "played_at": "2026-10-31T18:27:00+01:00",
       "source": "stubru",
@@ -23,15 +44,23 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAABdiEJ+wFaDl+2a8vjuCndd1Bm0pyX",
+  "snapshot_id": "AAABeCf86SEEkNMo8nuOEwRCuwDH990R",
   "sources": {
     "stubru": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-10-31T20:59:23.340668+01:00"
+      "last_success_at": "2026-11-01T00:23:55.390160+01:00"
     }
   },
   "uris": [
+    "spotify:track:2qdjA1TxFEHTXWp0PLkhIl",
+    "spotify:track:7aGqKxBdFD7iIyY7cgSWoL",
+    "spotify:track:59NraMJsLaMCVtwXTSia8i",
+    "spotify:track:0VbexUMmRVxsshn5PPqrfW",
+    "spotify:track:4bp9xfVvaLbWENpKYDd084",
+    "spotify:track:5S4ZCiUloDUo85G8zudSVl",
+    "spotify:track:3bbfBPg7KrlTCEj8ikrJpm",
+    "spotify:track:09tqfJqr1HAdS6KMXjTrgu",
     "spotify:track:6PUzxtIHkv346yP89NzP9X",
     "spotify:track:00V7ezFmvR4wv4m7f9PC5A",
     "spotify:track:6GRos6Klc30XItsQtGUcak",
@@ -1023,15 +1052,7 @@
     "spotify:track:2QiqwOVUctPRVggO9G1Zs5",
     "spotify:track:456WNXWhDwYOSf5SpTuqxd",
     "spotify:track:4W4wYHtsrgDiivRASVOINL",
-    "spotify:track:3bNv3VuUOKgrf5hu3YcuRo",
-    "spotify:track:1J7QVxpmhWtt2vVfim0Ll7",
-    "spotify:track:2YSy87pZp2pWFdNK9kEY9u",
-    "spotify:track:25DgjoTlKK8KjstM4cZ8L2",
-    "spotify:track:0umDVf77ygI5RiVp9OvNDj",
-    "spotify:track:5ibELGcXGqX5x9TWFeNPxY",
-    "spotify:track:32OlwWuMpZ6b0aN2RZOeMS",
-    "spotify:track:5KWsVnnsEwm4ukISLGyzpz",
-    "spotify:track:34dx8DACTJsc3rsJdaEIQw"
+    "spotify:track:3bNv3VuUOKgrf5hu3YcuRo"
   ],
   "version": 1
 }
