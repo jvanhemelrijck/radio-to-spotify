@@ -1,6 +1,27 @@
 {
   "pending": [
     {
+      "artist": "Girl In Red",
+      "played_at": "2026-10-31T06:19:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "You Need Me Now?"
+    },
+    {
+      "artist": "Purple Disco Machine Feat Kungs",
+      "played_at": "2026-10-31T06:03:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Substitution"
+    },
+    {
+      "artist": "Ca7riel & Paco Amoroso, Pinkpantheress, Etienne De Crecy & Fred Again",
+      "played_at": "2026-10-31T03:57:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Sexy Magic"
+    },
+    {
       "artist": "Bavr, Dc Noises",
       "played_at": "2026-10-30T20:55:00+01:00",
       "source": "stubru",
@@ -51,15 +72,38 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAABcH7wRQFdz7sIf0vU+VIZpxmtM5TQ",
+  "snapshot_id": "AAABckiR0bH9S3kNWiXK8HLST3dsSX+d",
   "sources": {
     "stubru": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-10-30T21:48:23.744281+01:00"
+      "last_success_at": "2026-10-31T06:41:24.431478+01:00"
     }
   },
   "uris": [
+    "spotify:track:1jaClZTgoqqGfOEFreil4G",
+    "spotify:track:557un1HgwYMuqfWGSTmnxw",
+    "spotify:track:4dbc47eDkRtaddUuS3CInF",
+    "spotify:track:1zi7xx7UVEFkmKfv06H8x0",
+    "spotify:track:1fJFuvU2ldmeAm5nFIHcPP",
+    "spotify:track:08MEyYjF8hhJIWlnMCkI8n",
+    "spotify:track:2SYt0Vgy9KHDNSzUXtq7vN",
+    "spotify:track:1sTsuZTdANkiFd7T34H3nb",
+    "spotify:track:2mrOZHjVK645tRXNUJxcTI",
+    "spotify:track:02VBYrHfVwfEWXk5DXyf0T",
+    "spotify:track:3UmaczJpikHgJFyBTAJVoz",
+    "spotify:track:1Q8UYqRhY8rrQU2kZsaYM3",
+    "spotify:track:4VgMCD9bZpEZuT0ZhYACfw",
+    "spotify:track:3RmFPuTTAjSQ2pbEd2j9oA",
+    "spotify:track:34xGLuxM0rkxhCVyMSqwJO",
+    "spotify:track:7w87IxuO7BDcJ3YUqCyMTT",
+    "spotify:track:3VZGYUtP7N8NdRk7QAfkkF",
+    "spotify:track:1a8JpAL3vbAdXYrEABvOtb",
+    "spotify:track:2g7pRnkzWhAtpJ09arjgFA",
+    "spotify:track:1yqMgZNrevsWMLWfO2PRp5",
+    "spotify:track:5KL4iZkCTZyXl7KnHgfVDj",
+    "spotify:track:3wJVBz7gvGTwTWVAxFa6ny",
+    "spotify:track:4JPcWVA0rTaJDMVoShopx1",
     "spotify:track:6MoTeX5dtuPZ3hwaecuBkz",
     "spotify:track:1Mze7crzF9BWo82DiAsmjj",
     "spotify:track:3Q2RZh5dlBuqaeDIxPeieP",
@@ -1036,30 +1080,7 @@
     "spotify:track:756CJtQRFSxEx9jV4P9hpA",
     "spotify:track:79RJg6MqIJlBuedcMqB9F0",
     "spotify:track:373gDROnujxNTFa1FojYIl",
-    "spotify:track:6EXi6ZqTITKGtVBKqbphjL",
-    "spotify:track:2c5K25BaMvcGEVovHGMScS",
-    "spotify:track:7yHDSgozeHWY4uqDy65nKl",
-    "spotify:track:6zhUZJlmcIILe4jBNQKCTh",
-    "spotify:track:1Bx0zEdVjkFlV27iKaePug",
-    "spotify:track:2YWjW3wwQIBLNhxWKBQd16",
-    "spotify:track:4zI0wuANmj9DNkBOgXU5Wh",
-    "spotify:track:7hGCCQkdyF1MX6uk339uBS",
-    "spotify:track:6ORqU0bHbVCRjXm9AjyHyZ",
-    "spotify:track:0cZN3g7rtfNE6vsmX0k8OF",
-    "spotify:track:5u4hhtZ7f4rWkMZEZcTKrH",
-    "spotify:track:7fWWbkok99Tvh8aly2Buox",
-    "spotify:track:54yHqgnTTmKVIu9DoGMoR8",
-    "spotify:track:6WfL1pwMyFf3IvFWLnre4P",
-    "spotify:track:7Kyfw8u6etOY1OkeEw2cMy",
-    "spotify:track:4S9tSGd8sGFv0bPFmmLO41",
-    "spotify:track:73jbIwtmj2GPZ5D2hmzZDU",
-    "spotify:track:2Ud3deeqLAG988pfW0Kwcl",
-    "spotify:track:1FkoVC85Ds3mFoK0fVqEqP",
-    "spotify:track:0xfMlIW8lS40qvpsUw1l0X",
-    "spotify:track:6KWbzTJPYfUYEYnYMKeA32",
-    "spotify:track:7cH270vt9yC03pKWmqUZ0z",
-    "spotify:track:3TUNP9ttXFYGr179q7xJcX",
-    "spotify:track:5mHdCZtVyb4DcJw8799hZp"
+    "spotify:track:6EXi6ZqTITKGtVBKqbphjL"
   ],
   "version": 1
 }
