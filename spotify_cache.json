@@ -6,6 +6,12 @@
     "retry_after": 27
   },
   "tracks": {
+    "2 belgen::lena": {
+      "artist": "2 Belgen",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Lena",
+      "uri": "spotify:track:5vfedxlCtwvBSedGOAIUgJ"
+    },
     "2manydj s and basement jaxx and the clash::magnificent romeo": {
       "artist": "2manydj's & Basement Jaxx & The Clash",
       "checked_at": "2026-10-24T20:47:29.119834+02:00",
@@ -528,6 +534,12 @@
       "title": "Bruxelles Je T'aime",
       "uri": "spotify:track:4sOjKbpa7RLZVRNxcO26eb"
     },
+    "angele::i kissed a girl live": {
+      "artist": "Angèle",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "I Kissed A Girl (live)",
+      "uri": null
+    },
     "angele::libre": {
       "artist": "Angèle",
       "checked_at": "2026-10-25T23:33:26.174774+01:00",
@@ -864,11 +876,23 @@
       "title": "Baiana",
       "uri": "spotify:track:74p1Dr6LeP3UpD7N7btbK9"
     },
+    "bakermat::one day vandaag": {
+      "artist": "Bakermat",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "One Day (vandaag)",
+      "uri": "spotify:track:0GSU6yLOJqO10ziQuBLWOE"
+    },
     "balthazar::blood like wine": {
       "artist": "Balthazar",
       "checked_at": "2026-10-26T16:12:03.370451+01:00",
       "title": "Blood Like Wine",
       "uri": null
+    },
+    "balthazar::changes": {
+      "artist": "Balthazar",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Changes",
+      "uri": "spotify:track:1kG6r8UcvaByJL5kIWPtL9"
     },
     "balthazar::fever": {
       "artist": "Balthazar",
@@ -1854,6 +1878,12 @@
       "title": "Stop This Flame",
       "uri": "spotify:track:1bObrsJGW0UCIGZkvnDqbe"
     },
+    "chaka khan and rufus::ain t nobody": {
+      "artist": "Chaka Khan & Rufus",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Ain't Nobody",
+      "uri": "spotify:track:5Bx7O92xiP7DMzIiFfl5Op"
+    },
     "chance the rapper knox fortune::all night": {
       "artist": "Chance The Rapper Feat Knox Fortune",
       "checked_at": "2026-10-28T16:06:16.523156+01:00",
@@ -2087,6 +2117,12 @@
       "checked_at": "2026-11-03T03:19:20.669705+01:00",
       "title": "Hymn For The Weekend",
       "uri": "spotify:track:2vP6HeIqhAvxm8LwFa66Xi"
+    },
+    "coldplay::in my place": {
+      "artist": "Coldplay",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "In My Place",
+      "uri": "spotify:track:2nvC4i2aMo4CzRjRflysah"
     },
     "coldplay::life in technicolor ii": {
       "artist": "Coldplay",
@@ -2916,6 +2952,12 @@
       "title": "Cool Kids",
       "uri": "spotify:track:13P5rwmk2EsoFRIz9UCeh9"
     },
+    "ed sheeran pharrell williams::sing": {
+      "artist": "Ed Sheeran Feat Pharrell Williams",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Sing",
+      "uri": "spotify:track:6K8qKeWo5MsFED7wCR6Kop"
+    },
     "ed sheeran::azizam": {
       "artist": "Ed Sheeran",
       "checked_at": "2026-11-03T12:55:53.329940+01:00",
@@ -2981,6 +3023,12 @@
       "checked_at": "2026-10-26T16:12:03.370451+01:00",
       "title": "War",
       "uri": "spotify:track:4ZEEcEMGjkWOfZNBcIB9yE"
+    },
+    "eefje de visser::oh": {
+      "artist": "Eefje De Visser",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Oh",
+      "uri": "spotify:track:19Up5uM4OWkUvYq3BtIibH"
     },
     "eelke kleijn::transmission joris voorn remix": {
       "artist": "Eelke Kleijn",
@@ -3599,6 +3647,12 @@
       "checked_at": "2026-10-30T06:49:25.708800+01:00",
       "title": "Congregation",
       "uri": "spotify:track:40cLVGkjzcZ5FJ3vHkXB0e"
+    },
+    "foo fighters::everlong": {
+      "artist": "Foo Fighters",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Everlong",
+      "uri": "spotify:track:5UWwZ5lm5PKu6eKsHAGxOk"
     },
     "foo fighters::learn to fly": {
       "artist": "Foo Fighters",
@@ -4440,6 +4494,12 @@
       "title": "Runaway",
       "uri": "spotify:track:1v1oIWf2Xgh54kIWuKsDf6"
     },
+    "ise::suitcase child": {
+      "artist": "Ise",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Suitcase Child",
+      "uri": "spotify:track:49dFlcnwGSH9K3YgK12Wqx"
+    },
     "iskander moon::tear you up": {
       "artist": "Iskander Moon",
       "checked_at": "2026-11-01T16:08:56.190534+01:00",
@@ -4499,6 +4559,12 @@
       "checked_at": "2026-10-30T16:03:05.528255+01:00",
       "title": "I Got You (i Feel Good)",
       "uri": "spotify:track:5haXbSJqjjM0TCJ5XkfEaC"
+    },
+    "james brown::sexmachine": {
+      "artist": "James Brown",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Sexmachine",
+      "uri": "spotify:track:2xTv6Qqa8BhbdHr3Z3Cs6s"
     },
     "james hype and miggy dela rosa::ferrari": {
       "artist": "James Hype & Miggy Dela Rosa",
@@ -4806,6 +4872,12 @@
       "title": "Believe",
       "uri": "spotify:track:6DvoavWjwjNzFBb2JkjtG8"
     },
+    "kaiser chiefs::everyday i love you less and less": {
+      "artist": "Kaiser Chiefs",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Everyday I Love You Less And Less",
+      "uri": "spotify:track:5dvBeCMTzUNjyWIcuykzyh"
+    },
     "kaiser chiefs::ruby": {
       "artist": "Kaiser Chiefs",
       "checked_at": "2026-10-25T14:11:25.152046+01:00",
@@ -4895,6 +4967,12 @@
       "checked_at": "2026-10-29T06:48:18.699313+01:00",
       "title": "King Kunta",
       "uri": "spotify:track:0N3W5peJUQtI4eyR6GJT5O"
+    },
+    "kendrick lamar::swimming pools drank": {
+      "artist": "Kendrick Lamar",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Swimming Pools (drank)",
+      "uri": "spotify:track:6REbwUNlppTfcnV4d4ZoZi"
     },
     "kenya grace::strangers": {
       "artist": "Kenya Grace",
@@ -5504,7 +5582,7 @@
     },
     "macklemore and ryan lewis::same love": {
       "artist": "Macklemore & Ryan Lewis",
-      "checked_at": "2026-10-23T15:27:01.608520+02:00",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
       "title": "Same Love",
       "uri": null
     },
@@ -5784,6 +5862,12 @@
       "title": "Scream",
       "uri": "spotify:track:32uog9ul33WrXqfKWoz4Z4"
     },
+    "michael jackson::beat it": {
+      "artist": "Michael Jackson",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Beat It",
+      "uri": "spotify:track:3BovdzfaX4jb5KFQwoPfAw"
+    },
     "michael jackson::don t stop til you get enough": {
       "artist": "Michael Jackson",
       "checked_at": "2026-11-01T16:08:56.190534+01:00",
@@ -5939,6 +6023,12 @@
       "checked_at": "2026-10-23T21:57:16.192554+02:00",
       "title": "Dior",
       "uri": null
+    },
+    "mk gee::rockman": {
+      "artist": "Mk.gee",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Rockman",
+      "uri": "spotify:track:63ABAnFKJCp28TAyqf2cGL"
     },
     "moby::porcelain": {
       "artist": "Moby",
@@ -6524,9 +6614,9 @@
     },
     "oscar and the wolf::angel face": {
       "artist": "Oscar And The Wolf",
-      "checked_at": "2026-10-23T15:27:01.608520+02:00",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
       "title": "Angel Face",
-      "uri": null
+      "uri": "spotify:track:005k50cKNdWjOitdP6Y6jz"
     },
     "oscar and the wolf::breathing": {
       "artist": "Oscar And The Wolf",
@@ -7026,6 +7116,12 @@
       "title": "I Could Never Take The Place Of Your Man",
       "uri": "spotify:track:7Bsfh7tZyAf6L5iQti86Rq"
     },
+    "prince::i wanna be your lover": {
+      "artist": "Prince",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "I Wanna Be Your Lover",
+      "uri": "spotify:track:4yrM5BVyJzy5Ed4GPO6e8j"
+    },
     "prince::i would die 4u": {
       "artist": "Prince",
       "checked_at": "2026-10-28T16:06:16.523156+01:00",
@@ -7241,6 +7337,12 @@
       "checked_at": "2026-11-01T21:30:07.162309+01:00",
       "title": "Karma Police",
       "uri": "spotify:track:63OQupATfueTdZMWTxW03A"
+    },
+    "radiohead::no surprises": {
+      "artist": "Radiohead",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "No Surprises",
+      "uri": "spotify:track:10nyNJ6zNy2YVYLrcwLccB"
     },
     "radiohead::street spirit fade out": {
       "artist": "Radiohead",
@@ -7484,9 +7586,9 @@
     },
     "robin s::show me love": {
       "artist": "Robin S",
-      "checked_at": "2026-10-24T14:40:24.576667+02:00",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
       "title": "Show Me Love",
-      "uri": null
+      "uri": "spotify:track:4t0UsYzmmmZRMTWn77jiGF"
     },
     "robyn::dancing on my own": {
       "artist": "Robyn",
@@ -8346,6 +8448,12 @@
       "title": "Turn The Tide",
       "uri": "spotify:track:5dRLF2IgfKRXI6wvc48465"
     },
+    "sylvie kreusch and romeo elvis::kiss the grass allez allez": {
+      "artist": "Sylvie Kreusch & Roméo Elvis",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Kiss The Grass (allez Allez)",
+      "uri": "spotify:track:1eWyYq8D8cnrkfZeq7wCIW"
+    },
     "sylvie kreusch::girls": {
       "artist": "Sylvie Kreusch",
       "checked_at": "2026-10-25T20:03:31.175391+01:00",
@@ -8568,6 +8676,12 @@
       "title": "Did I Say Too Much",
       "uri": null
     },
+    "the beaches::edge of the earth": {
+      "artist": "The Beaches",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Edge Of The Earth",
+      "uri": "spotify:track:4Zy6m1QjUivLl8Zt7E8uxr"
+    },
     "the beaches::last girls at the party": {
       "artist": "The Beaches",
       "checked_at": "2026-10-30T21:48:23.744281+01:00",
@@ -8670,6 +8784,12 @@
       "title": "Hey Boy Hey Girl",
       "uri": "spotify:track:7kXmJwrZGIhDaLT9sNo3ut"
     },
+    "the clash::should i stay or should i go": {
+      "artist": "The Clash",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Should I Stay Or Should I Go",
+      "uri": "spotify:track:5ZoqEm0MLa2DMSLwNz93Ch"
+    },
     "the cramps::goo goo muck": {
       "artist": "The Cramps",
       "checked_at": "2026-10-31T15:31:58.409963+01:00",
@@ -8696,9 +8816,9 @@
     },
     "the cure::a forest": {
       "artist": "The Cure",
-      "checked_at": "2026-10-24T20:47:29.119834+02:00",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
       "title": "A Forest",
-      "uri": null
+      "uri": "spotify:track:4iVTSRiJAA18d3QglhyJ6Q"
     },
     "the cure::boys don t cry": {
       "artist": "The Cure",
@@ -8904,6 +9024,12 @@
       "title": "Bloodbuzz Ohio",
       "uri": "spotify:track:5idVbYWHOBsFktyGq9KhkL"
     },
+    "the neighbourhood::sweater weather": {
+      "artist": "The Neighbourhood",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Sweater Weather",
+      "uri": "spotify:track:2QjOHCTQ1Jl3zawyYOpxh6"
+    },
     "the offspring::pretty fly for a white guy": {
       "artist": "The Offspring",
       "checked_at": "2026-10-27T21:42:19.724225+01:00",
@@ -9017,6 +9143,12 @@
       "checked_at": "2026-10-25T23:33:26.174774+01:00",
       "title": "Bodies Laughing",
       "uri": "spotify:track:4oToy3vZvjDRN3aEiOLTxw"
+    },
+    "the smiths::bigmouth strikes again": {
+      "artist": "The Smiths",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Bigmouth Strikes Again",
+      "uri": "spotify:track:7xs51IpipevFAhGDaMQYL2"
     },
     "the smiths::girlfriend in a coma": {
       "artist": "The Smiths",
@@ -9282,6 +9414,12 @@
       "title": "On Hold",
       "uri": "spotify:track:5w3CRkbTWXfbYepIdFpGUN"
     },
+    "the xx::say something loving": {
+      "artist": "The Xx",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Say Something Loving",
+      "uri": "spotify:track:2C5YDhSJqLFCHrymIBzNSg"
+    },
     "the zombies::time of the season": {
       "artist": "The Zombies",
       "checked_at": "2026-10-31T20:59:23.340668+01:00",
@@ -9479,6 +9617,12 @@
       "checked_at": "2026-10-26T05:47:22.311261+01:00",
       "title": "Rawfear",
       "uri": "spotify:track:43ee3gqWBlPKe2MeGJ2S6I"
+    },
+    "twenty one pilots::ride": {
+      "artist": "Twenty One Pilots",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Ride",
+      "uri": "spotify:track:2Z8WuEywRWYTKe1NybPQEW"
     },
     "twenty one pilots::stressed out": {
       "artist": "Twenty One Pilots",
@@ -9737,6 +9881,12 @@
       "checked_at": "2026-11-01T16:08:56.190534+01:00",
       "title": "Your Woman",
       "uri": "spotify:track:3UBItNVbFQiVC5hBQlBvnr"
+    },
+    "wilco::jesus etc": {
+      "artist": "Wilco",
+      "checked_at": "2026-11-04T13:08:30.319567+01:00",
+      "title": "Jesus, Etc",
+      "uri": "spotify:track:4wd09wCccmxUB7XVJp0RNn"
     },
     "wilkinson::afterglow": {
       "artist": "Wilkinson",
