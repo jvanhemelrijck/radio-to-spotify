@@ -37,15 +37,21 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAABoJW2mEvOIk0KqwUSFyVVhld9uJYn",
+  "snapshot_id": "AAABolkmBaLV+4g0C9jR9zhdm948YXye",
   "sources": {
     "stubru": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-07T21:14:57.808482+01:00"
+      "last_success_at": "2026-11-08T00:39:11.205917+01:00"
     }
   },
   "uris": [
+    "spotify:track:18iEt4N9EHtSG1I1cgeQmX",
+    "spotify:track:1jR4vYqx6ngrv8AREMvTnm",
+    "spotify:track:4AKWjrzqkK9ffLcf9iyhu7",
+    "spotify:track:1ZnghCVtXCrtmKJH32z4UK",
+    "spotify:track:4fqrxO2fbyChqYvS7vKekV",
+    "spotify:track:2d5i2HUJpBVgM9aRkoQpVj",
     "spotify:track:1lbNgoJ5iMrMluCyhI4OQP",
     "spotify:track:2jpV3AxjRVaV5FMcD1FBmI",
     "spotify:track:3pBo6WnnuNv2OAT4B0AdSy",
@@ -1039,13 +1045,7 @@
     "spotify:track:6hTcuIQa0sxrrByu9wTD7s",
     "spotify:track:4YfGgMhpLCnO2119WJ15pi",
     "spotify:track:5IXA8J6Xugs507nAzwSa5F",
-    "spotify:track:5cy5IStIn7OSHDEIgXeDyq",
-    "spotify:track:1lwvJQGhdq6Kyr4BBquf23",
-    "spotify:track:3s3NR0EGblN02vmTbItwBV",
-    "spotify:track:6f4V3llGPLYgv49ro7vXSE",
-    "spotify:track:32uog9ul33WrXqfKWoz4Z4",
-    "spotify:track:1fLlRApgzxWweF1JTf8yM5",
-    "spotify:track:0dE0TVR4av3kNDHLmKwu3n"
+    "spotify:track:5cy5IStIn7OSHDEIgXeDyq"
   ],
   "version": 1
 }
