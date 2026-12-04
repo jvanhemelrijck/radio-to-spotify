@@ -7,6 +7,8 @@ from zoneinfo import ZoneInfo
 
 from radio_to_spotify import (
     MAX_PLAYLIST_ITEMS,
+    SpotifyClient,
+    SpotifyError,
     canonical_text,
     fifo_removals,
     gather_source,
@@ -192,6 +194,40 @@ class RadioInboxTests(unittest.TestCase):
         self.assertEqual(archive.call_count, 8)
         self.assertEqual(coverage["archive_gaps_deferred"], 2)
         self.assertEqual(len(gaps), 2)
+
+    @patch("radio_to_spotify.time.sleep")
+    def test_request_retries_transient_5xx_until_success(self, sleep):
+        client = SpotifyClient("token")
+        failure = Mock(status_code=502, text='{"error": {"status": 502}}')
+        success = Mock(status_code=200)
+        client.session = Mock()
+        client.session.request.side_effect = [failure, failure, success]
+
+        response = client.request("GET", "/search", params={"q": "test"})
+
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(client.session.request.call_count, 3)
+        self.assertEqual(
+            [call.args[0] for call in sleep.call_args_list],
+            [1.0, 2.0],
+        )
+
+    @patch("radio_to_spotify.time.sleep")
+    def test_request_raises_after_persistent_5xx(self, sleep):
+        client = SpotifyClient("token")
+        failure = Mock(status_code=502, text='{"error": {"status": 502}}')
+        client.session = Mock()
+        client.session.request.return_value = failure
+
+        with self.assertRaises(SpotifyError) as ctx:
+            client.request("GET", "/search", params={"q": "test"})
+
+        self.assertIn("502", str(ctx.exception))
+        self.assertEqual(client.session.request.call_count, 6)
+        self.assertEqual(
+            [call.args[0] for call in sleep.call_args_list],
+            [1.0, 2.0, 4.0, 8.0, 15.0],
+        )
 
     @patch("scrapers.nuopderadio.time.sleep")
     @patch("scrapers.nuopderadio.requests.get")

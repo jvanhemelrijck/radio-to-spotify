@@ -42,6 +42,8 @@ PLAYLIST_PAGE_SIZE = 50
 SPOTIFY_BATCH_SIZE = 100
 REQUEST_TIMEOUT_SECONDS = 20
 MAX_SHORT_RETRY_SECONDS = 30
+MAX_TRANSIENT_RETRIES = 6
+MAX_TRANSIENT_BACKOFF_SECONDS = 15
 NEGATIVE_CACHE_HOURS = 24
 MAX_ARCHIVE_GAP_AGE_HOURS = 48
 MAX_ARCHIVE_GAP_ATTEMPTS = 12
@@ -541,7 +543,7 @@ class SpotifyClient:
                 )
         
         url = path_or_url if path_or_url.startswith("http") else f"{SPOTIFY_API}{path_or_url}"
-        for attempt in range(1, 5):
+        for attempt in range(1, MAX_TRANSIENT_RETRIES + 1):
             try:
                 response = self.session.request(
                     method,
@@ -551,9 +553,9 @@ class SpotifyClient:
                     **kwargs,
                 )
             except (requests.Timeout, requests.ConnectionError) as exc:
-                if attempt == 4:
+                if attempt == MAX_TRANSIENT_RETRIES:
                     raise SpotifyError(f"Spotify connection failed: {exc}") from exc
-                time.sleep(2 ** (attempt - 1))
+                time.sleep(self._transient_backoff(attempt))
                 continue
 
             if response.status_code in expected:
@@ -581,14 +583,18 @@ class SpotifyClient:
                     raise SpotifyRateLimit(message, retry_after, reason)
                 time.sleep(retry_after)
                 continue
-            if response.status_code >= 500 and attempt < 4:
-                time.sleep(2 ** (attempt - 1))
+            if response.status_code >= 500 and attempt < MAX_TRANSIENT_RETRIES:
+                time.sleep(self._transient_backoff(attempt))
                 continue
             detail = response.text[:500].replace("\n", " ")
             raise SpotifyError(
                 f"Spotify {method} {path_or_url} returned {response.status_code}: {detail}"
             )
         raise SpotifyError("Spotify request failed after retries")
+
+    @staticmethod
+    def _transient_backoff(attempt: int) -> float:
+        return float(min(2 ** (attempt - 1), MAX_TRANSIENT_BACKOFF_SECONDS))
 
     def current_user_id(self) -> str:
         return str(self.request("GET", "/me").json()["id"])
