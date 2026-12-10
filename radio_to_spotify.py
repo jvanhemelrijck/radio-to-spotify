@@ -72,8 +72,8 @@ MAX_PLAYLIST_READ_SIZE = 1000  # Maximum playlist items to read from Spotify
 TITLE_SCORE_WEIGHT = 0.62
 ARTIST_SCORE_WEIGHT = 0.38
 UNWANTED_WORD_PENALTY = 0.20
-SEARCH_EARLY_STOP_THRESHOLD = 0.85
-SEARCH_ACCEPT_THRESHOLD = 0.75
+SEARCH_EARLY_STOP_THRESHOLD = 0.90
+SEARCH_ACCEPT_THRESHOLD = 0.78
 
 SOURCES: Dict[str, Dict[str, Any]] = {
     "stubru": {
@@ -520,6 +520,30 @@ def fifo_removals(existing_uris: List[str], addition_uris: List[str]) -> List[st
     return existing_uris[-min(overflow, len(existing_uris)) :]
 
 
+def split_observations_for_run(
+    new_observations: Iterable[Dict[str, Any]],
+    pending_observations: Iterable[Dict[str, Any]],
+    limit: int = MAX_TRACKS_PER_RUN,
+) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
+    """Select the oldest observations for this run and defer the remainder.
+
+    Every valid observation is either selected for this run or returned in the
+    deferred queue, so source checkpoints may only advance after the deferred
+    queue has been persisted. Processing oldest first drains a sustained
+    backlog instead of starving it.
+    """
+    combined = newest_unique_observations(
+        list(new_observations) + list(pending_observations)
+    )
+    oldest_first = list(reversed(combined))
+    return oldest_first[:limit], oldest_first[limit:]
+
+
+def find_duplicate_uris(uris: List[str]) -> List[str]:
+    counts = Counter(uris)
+    return sorted(uri for uri, count in counts.items() if count > 1)
+
+
 class SpotifyClient:
     def __init__(self, access_token: str):
         self.session = requests.Session()
@@ -565,6 +589,14 @@ class SpotifyClient:
                     **kwargs,
                 )
             except (requests.Timeout, requests.ConnectionError) as exc:
+                if method.upper() == "POST":
+                    # The add may have succeeded before the connection failed;
+                    # retrying could duplicate the batch. The next run
+                    # reconciles against the playlist instead.
+                    raise SpotifyError(
+                        "Spotify POST outcome is uncertain after a connection "
+                        "error; the next run will reconcile against the playlist"
+                    ) from exc
                 if attempt == 4:
                     raise SpotifyError(f"Spotify connection failed: {exc}") from exc
                 time.sleep(2 ** (attempt - 1))
@@ -595,6 +627,12 @@ class SpotifyClient:
                     raise SpotifyRateLimit(message, retry_after, reason)
                 time.sleep(retry_after)
                 continue
+            if response.status_code >= 500 and method.upper() == "POST":
+                raise SpotifyError(
+                    f"Spotify POST outcome is uncertain after HTTP "
+                    f"{response.status_code}; the next run will reconcile "
+                    "against the playlist"
+                )
             if response.status_code >= 500 and attempt < 4:
                 time.sleep(2 ** (attempt - 1))
                 continue
@@ -617,21 +655,49 @@ class SpotifyClient:
     def playlist_uris(self, playlist_id: str, max_items: int = MAX_PLAYLIST_READ_SIZE) -> List[str]:
         uris: List[str] = []
         offset = 0
+        max_pages = (max_items + PLAYLIST_PAGE_SIZE - 1) // PLAYLIST_PAGE_SIZE + 1
+        pages = 0
         while len(uris) < max_items:
+            pages += 1
+            if pages > max_pages:
+                raise SpotifyError(
+                    "Spotify playlist pagination did not terminate after "
+                    f"{max_pages} pages; refusing an unbounded read"
+                )
             data = self.request(
                 "GET",
                 f"/playlists/{playlist_id}/items",
                 params={"limit": min(PLAYLIST_PAGE_SIZE, max_items - len(uris)), "offset": offset, "market": "BE"},
             ).json()
             items = data.get("items", [])
+            if not isinstance(items, list):
+                raise SpotifyError(
+                    "Spotify playlist response did not contain an items list"
+                )
             for entry in items:
+                if not isinstance(entry, dict):
+                    continue
                 item = entry.get("item") or entry.get("track") or {}
+                if not isinstance(item, dict):
+                    continue
                 uri = item.get("uri")
                 if isinstance(uri, str) and uri.startswith("spotify:track:"):
                     uris.append(uri)
-            if not data.get("next") or not items or len(uris) >= max_items:
+            next_offset = offset + len(items)
+            if not data.get("next"):
+                total = data.get("total")
+                if isinstance(total, int) and total > next_offset:
+                    raise SpotifyError(
+                        "Spotify playlist pagination ended before all items "
+                        f"were read ({next_offset} of {total})"
+                    )
                 break
-            offset += len(items)
+            if not items or next_offset <= offset:
+                raise SpotifyError(
+                    "Spotify playlist pagination did not advance; refusing "
+                    "an incomplete read"
+                )
+            offset = next_offset
         self.playlist_read_count += 1
         return uris
 
@@ -1059,7 +1125,9 @@ def main() -> int:
             }
         )
         pending_before = newest_unique_observations(state.get("pending", []))
-        observations = newest_unique_observations(raw_observations + pending_before)
+        observations, deferred_observations = split_observations_for_run(
+            raw_observations, pending_before
+        )
 
         playlist_id = required_env(PLAYLIST_SECRET)
         refresh_token = required_env("SPOTIFY_REFRESH_TOKEN")
@@ -1088,22 +1156,30 @@ def main() -> int:
 
         # Spotify cannot remove a single copy of a track, so duplicated copies
         # (possible after an ambiguous retry of an add request) are removed
-        # entirely; the track re-enters on its next broadcast.
+        # entirely and one fresh copy is placed at the top, so no track is
+        # lost from Radio Inbox.
         duplicate_counts = Counter(existing_uris)
-        duplicate_uris = sorted(
-            uri for uri, count in duplicate_counts.items() if count > 1
-        )
+        duplicate_uris = find_duplicate_uris(existing_uris)
+        cleanup_snapshot: Optional[str] = None
+        duplicate_copies_removed = 0
         if duplicate_uris:
+            duplicate_copies_removed = sum(
+                duplicate_counts[uri] - 1 for uri in duplicate_uris
+            )
             print(
                 f"::warning title=Radio Inbox duplicates found::"
                 f"{len(duplicate_uris)} track(s) appear more than once; "
-                "removing all copies; they re-enter on their next broadcast"
+                "keeping one copy at the top"
             )
             if not dry_run:
-                spotify.remove_items(playlist_id, duplicate_uris)
-            existing_uris = [
-                uri for uri in existing_uris if duplicate_counts[uri] == 1
-            ]
+                cleanup_snapshot = spotify.remove_items(playlist_id, duplicate_uris)
+                cleanup_snapshot = (
+                    spotify.add_at_top(playlist_id, duplicate_uris)
+                    or cleanup_snapshot
+                )
+                existing_uris = duplicate_uris + [
+                    uri for uri in existing_uris if duplicate_counts[uri] == 1
+                ]
         existing_set = set(existing_uris)
 
         additions: List[Dict[str, str]] = []
@@ -1114,9 +1190,17 @@ def main() -> int:
         cache_skips = 0
         cache_hit_tracks: List[str] = []
         spotify_match_tracks: List[str] = []
-        # Limit the number of observations to process to avoid quota issues
-        observations = observations[:MAX_TRACKS_PER_RUN]
-        
+        # Limit the number of observations to process to avoid quota issues;
+        # the deferred remainder stays in the pending queue (see
+        # split_observations_for_run) and is retried in later runs.
+        if deferred_observations:
+            print(
+                f"::warning title=Radio Inbox deferred tracks::"
+                f"{len(deferred_observations)} track(s) beyond the per-run limit "
+                "stay in the pending queue for the next runs"
+            )
+        pending_after.extend(deferred_observations)
+
         for observation in observations:
             direct_uri = observation.get("spotify_uri", "")
             uri, is_cache_hit, is_cache_skip = resolve_track(
@@ -1145,6 +1229,13 @@ def main() -> int:
         # More than 1,000 new discoveries in one run is not expected, but the
         # cap makes the FIFO invariant explicit even after a long outage.
         additions = additions[:MAX_PLAYLIST_ITEMS]
+        # Observations are processed oldest first; the playlist itself must
+        # stay newest first, so add the newest observation at the top.
+        additions.sort(
+            key=lambda item: parse_iso(item.get("played_at"))
+            or datetime.min.replace(tzinfo=BRUSSELS_TZ),
+            reverse=True,
+        )
         addition_uris = [item["uri"] for item in additions]
         removals = fifo_removals(existing_uris, addition_uris)
         run_status = "dry_run" if dry_run else "applied"
@@ -1162,6 +1253,7 @@ def main() -> int:
             "unique_observations": len(observations),
             "observations_processed": len(observations),
             "observations_total": len(raw_observations),
+            "deferred_to_pending": len(deferred_observations),
             "max_tracks_per_run": MAX_TRACKS_PER_RUN,
             "max_searches_per_run": MAX_SPOTIFY_SEARCHES_PER_RUN,
             "spotify_searches_used": spotify.search_count,
@@ -1169,6 +1261,7 @@ def main() -> int:
             "pending_after": pending_after,
             "existing_items": len(existing_uris),
             "duplicate_uris": duplicate_uris,
+            "duplicate_copies_removed": duplicate_copies_removed,
             "additions": additions,
             "removal_uris": removals,
             "not_found": not_found,
@@ -1180,7 +1273,8 @@ def main() -> int:
             "refresh_token": token_report,
             "summary": {
                 "total_added": len(additions),
-                "total_removed": len(removals),
+                "total_removed": len(removals) + duplicate_copies_removed,
+                "total_duplicate_copies_removed": duplicate_copies_removed,
                 "total_cache_hits": cache_hits,
                 "total_cache_skips": cache_skips,
                 "total_not_found": len(not_found),
@@ -1213,7 +1307,7 @@ def main() -> int:
             write_summary(summary_path, **report)
             return 0
 
-        final_snapshot = snapshot_id
+        final_snapshot = cleanup_snapshot or snapshot_id
         if addition_uris:
             final_snapshot = spotify.add_at_top(playlist_id, addition_uris) or final_snapshot
         if removals:
