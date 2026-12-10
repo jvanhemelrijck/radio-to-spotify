@@ -55,14 +55,21 @@ The workflow handles this automatically:
   `invalid_grant` fails the run with a clear message and
   `reason=refresh_token_invalid` in `run_summary.json`;
 - a rotated refresh token is reported in the run summary and as an Actions
-  warning, without ever printing the token;
+  warning, without ever printing the token. Spotify invalidates the old token
+  immediately, so the workflow opens the reminder issue right away and the
+  next run fails with `invalid_grant` until the secret is updated;
 - the run summary carries a `refresh_token` section with the estimated token
   age (only a SHA-256 fingerprint prefix of the token is stored in
   `spotify_cache.json`, never the token itself);
-- from 150 days after authorization the run logs a warning and the workflow
-  opens a GitHub issue titled "Radio Inbox refresh token needs
-  re-authorization"; the issue closes automatically on the first run after
-  `SPOTIFY_REFRESH_TOKEN` is updated.
+- from 150 days after authorization, on rotation, or on `invalid_grant` the
+  workflow opens a GitHub issue titled "Radio Inbox refresh token needs
+  re-authorization"; the issue closes only after a successful sync run that
+  sees a healthy, non-rotated token.
+
+The rotated token is never stored by the workflow: the persistent state files
+are committed to this public repository, and the workflow's own token cannot
+update Actions secrets. Renewing the secret manually is therefore the safe
+recovery path, and the reminder issue contains the exact steps.
 
 The authorization date is estimated from the first run that saw the current
 token. To correct it once, run with

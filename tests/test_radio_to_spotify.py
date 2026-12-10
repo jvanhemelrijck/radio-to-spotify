@@ -124,6 +124,17 @@ class RefreshTokenTests(unittest.TestCase):
         report = token_liveness_report(cache, "token-b", later)
         self.assertEqual(report["age_days"], 0)
         self.assertFalse(report["reminder_active"])
+        self.assertFalse(report["rotated_refresh_token"])
+
+    def test_rotation_flag_persists_until_the_token_is_renewed(self):
+        cache: dict = {}
+        start = datetime(2026, 12, 8, 12, 0, tzinfo=BRUSSELS)
+        report = token_liveness_report(cache, "token-a", start)
+        self.assertFalse(report["rotated_refresh_token"])
+        cache["refresh_token"]["last_rotated_at"] = start.isoformat()
+        later = start + timedelta(hours=2)
+        report = token_liveness_report(cache, "token-a", later)
+        self.assertTrue(report["rotated_refresh_token"])
 
     def test_authorized_at_override_corrects_the_clock(self):
         cache: dict = {}

@@ -799,6 +799,7 @@ def token_liveness_report(
         "estimated_expiry_at": expires_at.isoformat(),
         "days_left": max(0, (expires_at - current_time).days),
         "reminder_active": age_days >= SPOTIFY_TOKEN_REMINDER_DAYS,
+        "rotated_refresh_token": bool(record.get("last_rotated_at")),
     }
 
 
@@ -1037,11 +1038,14 @@ def main() -> int:
             )
         if token_info.get("rotated_refresh_token"):
             token_report = {**token_report, "rotated_refresh_token": True}
+            token_record = cache.setdefault("refresh_token", {})
+            if isinstance(token_record, dict):
+                token_record["last_rotated_at"] = started_at.isoformat()
             print(
                 "::warning title=Spotify refresh token rotated::"
-                "Spotify returned a new refresh token. Update the "
-                "SPOTIFY_REFRESH_TOKEN secret with the new value; the old one "
-                "will stop working."
+                "Spotify returned a new refresh token. The old one has stopped "
+                "working: follow the reminder issue to update the "
+                "SPOTIFY_REFRESH_TOKEN secret with the new value."
             )
         spotify = SpotifyClient(token_info["access_token"])
         snapshot_id, playlist_name = validate_target(spotify, playlist_id)

@@ -80,35 +80,47 @@ jobs:
           REMINDER_TITLE: "Radio Inbox refresh token needs re-authorization"
         run: |
           set -euo pipefail
+          status=$(jq -r '.status // ""' run_summary.json 2>/dev/null || echo "")
           reminder=$(jq -r '.refresh_token.reminder_active // false' run_summary.json 2>/dev/null || echo false)
+          rotated=$(jq -r '.refresh_token.rotated_refresh_token // false' run_summary.json 2>/dev/null || echo false)
           reason=$(jq -r '.reason // ""' run_summary.json 2>/dev/null || echo "")
+          run_succeeded=false
+          case "${status}" in
+            applied*|dry_run*) run_succeeded=true ;;
+          esac
+          needs_attention=false
+          if [[ "${reminder}" == "true" || "${rotated}" == "true" || "${reason}" == "refresh_token_invalid" ]]; then
+            needs_attention=true
+          fi
           existing=$(gh issue list --state open --search "in:title \"${REMINDER_TITLE}\"" --json number --jq '.[0].number // empty')
-          if [[ "${reminder}" == "true" || "${reason}" == "refresh_token_invalid" ]]; then
+          if [[ "${needs_attention}" == "true" ]]; then
             if [[ -z "${existing}" ]]; then
               printf '%s\n' \
                 '## Spotify refresh token needs attention' \
                 '' \
                 'The Radio Inbox workflow detected that the Spotify refresh token is close to' \
-                'expiry or was rejected as `invalid_grant`. Spotify refresh tokens expire' \
-                '**6 months** after authorization, and refreshing the access token does not' \
-                'extend that lifetime.' \
+                'expiry, was rejected as `invalid_grant`, or was rotated by Spotify (the old' \
+                'token no longer works). Spotify refresh tokens expire **6 months** after' \
+                'authorization, and refreshing the access token does not extend that lifetime.' \
                 '' \
                 '## What to do' \
                 '' \
                 '1. Follow the "Required GitHub Actions secrets" section of the README:' \
-                '   authorize again with the `spotify-token` tool.' \
+                '   authorize again with the `spotify-token` tool (this also returns the new' \
+                '   refresh token after a rotation).' \
                 '2. Update the `SPOTIFY_REFRESH_TOKEN` repository secret with the new value.' \
                 '3. Run the workflow manually once (dry-run) to confirm it succeeds.' \
                 '' \
                 'Optionally run once with `--token-authorized-at <ISO timestamp>` set to the' \
                 'real authorization date so the expiry estimate stays accurate.' \
                 '' \
-                'This issue closes automatically on the first run after the secret is updated.' \
+                'This issue closes automatically after the first successful sync run that sees' \
+                'a healthy, non-rotated token.' \
                 > /tmp/reminder-body.md
               gh issue create --title "${REMINDER_TITLE}" --body-file /tmp/reminder-body.md
             fi
-          elif [[ -n "${existing}" ]]; then
-            gh issue close "${existing}" --comment "Refresh token was renewed and the sync succeeded; closing this reminder."
+          elif [[ "${run_succeeded}" == "true" && -n "${existing}" ]]; then
+            gh issue close "${existing}" --comment "A successful sync run saw a healthy, non-rotated refresh token; closing this reminder."
           fi
 
       - name: Save persistent state and cache
