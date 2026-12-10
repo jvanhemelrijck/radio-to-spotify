@@ -43,6 +43,32 @@ The configured playlist must be owned by the authenticated Spotify user and
 must be named exactly `Radio Inbox`. The script never creates, renames, follows,
 unfollows or deletes playlists.
 
+### Refresh token lifetime and automated reminder
+
+Spotify refresh tokens expire **6 months** after authorization; refreshing the
+access token does not extend that lifetime. Since 20 July 2026 Spotify may also
+rotate the refresh token in a refresh response, which invalidates the old one.
+
+The workflow handles this automatically:
+
+- a `429`/`5xx`/network failure of the token endpoint is retried, while
+  `invalid_grant` fails the run with a clear message and
+  `reason=refresh_token_invalid` in `run_summary.json`;
+- a rotated refresh token is reported in the run summary and as an Actions
+  warning, without ever printing the token;
+- the run summary carries a `refresh_token` section with the estimated token
+  age (only a SHA-256 fingerprint prefix of the token is stored in
+  `spotify_cache.json`, never the token itself);
+- from 150 days after authorization the run logs a warning and the workflow
+  opens a GitHub issue titled "Radio Inbox refresh token needs
+  re-authorization"; the issue closes automatically on the first run after
+  `SPOTIFY_REFRESH_TOKEN` is updated.
+
+The authorization date is estimated from the first run that saw the current
+token. To correct it once, run with
+`--token-authorized-at <ISO timestamp>`. The real remaining lifetime is shown
+in the Developer Dashboard under **Refresh token lifetime**.
+
 ## Files maintained by the workflow
 
 - `state_radio_inbox.json`: playlist snapshot/order, source checkpoints,

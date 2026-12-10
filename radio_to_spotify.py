@@ -15,6 +15,7 @@ Safety contract
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -49,6 +50,12 @@ MAX_ARCHIVE_GAP_RETRIES_PER_RUN = 8
 STATE_VERSION = 1
 CACHE_VERSION = 1
 
+# Spotify refresh tokens expire 6 months after authorization and refreshing
+# the access token does not extend that lifetime. The reminder starts about
+# 5 months after authorization, 30 days before the expected expiry.
+SPOTIFY_TOKEN_LIFETIME_DAYS = 180
+SPOTIFY_TOKEN_REMINDER_DAYS = 150
+
 # Rate limiting constants
 SPOTIFY_RATE_LIMIT_REQUESTS = 50  # Max requests per window (Spotify dev mode limit)
 SPOTIFY_RATE_LIMIT_WINDOW = 30  # Window in seconds (Spotify uses 30-second rolling window)
@@ -81,6 +88,10 @@ SOURCES: Dict[str, Dict[str, Any]] = {
 
 class ConfigError(RuntimeError):
     """Configuration is missing or points to an unsafe target."""
+
+
+class ReauthorizationRequired(ConfigError):
+    """The Spotify refresh token is expired or revoked; the user must authorize again."""
 
 
 class SourceError(RuntimeError):
@@ -681,25 +692,124 @@ class SpotifyClient:
         return snapshot_id
 
 
-def get_access_token() -> str:
-    response = requests.post(
-        SPOTIFY_ACCOUNTS,
-        data={
-            "grant_type": "refresh_token",
-            "refresh_token": required_env("SPOTIFY_REFRESH_TOKEN"),
-            "client_id": required_env("SPOTIFY_CLIENT_ID"),
-            "client_secret": required_env("SPOTIFY_CLIENT_SECRET"),
-        },
-        timeout=REQUEST_TIMEOUT_SECONDS,
+def refresh_access_token(refresh_token: str) -> Dict[str, Any]:
+    """Exchange the refresh token for an access token.
+
+    Refresh tokens expire 6 months after authorization and Spotify may rotate
+    them in the response. A rotated token is reported so the stored secret can
+    be replaced before the old one stops working. ``invalid_grant`` is
+    permanent and raises ReauthorizationRequired; ``invalid_client`` is a
+    configuration error. Transient failures (429, 5xx, network) are retried.
+    """
+    payload = {
+        "grant_type": "refresh_token",
+        "refresh_token": refresh_token,
+        "client_id": required_env("SPOTIFY_CLIENT_ID"),
+        "client_secret": required_env("SPOTIFY_CLIENT_SECRET"),
+    }
+    last_error = ""
+    for attempt in range(1, 4):
+        try:
+            response = requests.post(
+                SPOTIFY_ACCOUNTS, data=payload, timeout=REQUEST_TIMEOUT_SECONDS
+            )
+        except (requests.Timeout, requests.ConnectionError) as exc:
+            last_error = f"Spotify token request failed: {exc}"
+            if attempt < 3:
+                time.sleep(2 ** (attempt - 1))
+                continue
+            raise ConfigError(last_error) from exc
+        if response.status_code == 200:
+            try:
+                body = response.json()
+            except ValueError as exc:
+                raise ConfigError("Spotify token response was not valid JSON") from exc
+            token = body.get("access_token")
+            if not token:
+                raise ConfigError("Spotify token response did not contain access_token")
+            result: Dict[str, Any] = {"access_token": str(token)}
+            rotated = body.get("refresh_token")
+            if isinstance(rotated, str) and rotated and rotated != refresh_token:
+                result["rotated_refresh_token"] = True
+            return result
+        try:
+            body = response.json()
+        except ValueError:
+            body = {}
+        error = str(body.get("error", ""))
+        description = str(body.get("error_description") or response.text[:300])
+        if error == "invalid_grant":
+            raise ReauthorizationRequired(
+                "The Spotify refresh token is expired or revoked. Run the "
+                "spotify-token command from README.md again and update the "
+                "SPOTIFY_REFRESH_TOKEN secret; scheduled runs fail until then."
+            )
+        if error == "invalid_client":
+            raise ConfigError(
+                "Spotify rejected the application credentials (invalid_client): "
+                "check SPOTIFY_CLIENT_ID and SPOTIFY_CLIENT_SECRET"
+            )
+        last_error = f"Spotify token request returned {response.status_code}: {description}"
+        if response.status_code == 429 or response.status_code >= 500:
+            if attempt < 3:
+                time.sleep(2 ** (attempt - 1))
+                continue
+        raise ConfigError(last_error)
+    raise ConfigError(last_error or "Spotify token request failed after retries")
+
+
+def token_fingerprint(refresh_token: str) -> str:
+    """Non-reversible marker so the token itself is never stored or committed."""
+    return hashlib.sha256(refresh_token.encode("utf-8")).hexdigest()[:16]
+
+
+def token_liveness_report(
+    cache: Dict[str, Any],
+    refresh_token: str,
+    current_time: datetime,
+    authorized_at_override: Optional[datetime] = None,
+) -> Dict[str, Any]:
+    """Track the refresh token age to remind before its 6-month expiry.
+
+    Only the SHA-256 fingerprint prefix of the token is stored, never the
+    token. The authorization date is unknown to the API, so the first run
+    after a token change records the run time as an estimate; pass
+    ``--token-authorized-at`` once to correct it.
+    """
+    fingerprint = token_fingerprint(refresh_token)
+    record = cache.get("refresh_token")
+    if not isinstance(record, dict) or record.get("fingerprint") != fingerprint:
+        record = {
+            "fingerprint": fingerprint,
+            "authorized_at": (authorized_at_override or current_time).isoformat(),
+            "detected_at": current_time.isoformat(),
+        }
+        cache["refresh_token"] = record
+    if authorized_at_override:
+        record["authorized_at"] = authorized_at_override.isoformat()
+        cache["refresh_token"] = record
+    authorized_at = parse_iso(record.get("authorized_at")) or current_time
+    age_days = max(0, (current_time - authorized_at).days)
+    expires_at = authorized_at + timedelta(days=SPOTIFY_TOKEN_LIFETIME_DAYS)
+    return {
+        "fingerprint": fingerprint,
+        "authorized_at": authorized_at.isoformat(),
+        "age_days": age_days,
+        "token_lifetime_days": SPOTIFY_TOKEN_LIFETIME_DAYS,
+        "estimated_expiry_at": expires_at.isoformat(),
+        "days_left": max(0, (expires_at - current_time).days),
+        "reminder_active": age_days >= SPOTIFY_TOKEN_REMINDER_DAYS,
+    }
+
+
+def print_token_reminder(report: Optional[Dict[str, Any]]) -> None:
+    if not report or not report.get("reminder_active"):
+        return
+    print(
+        "::warning title=Spotify refresh token expiring::"
+        f"About {report['days_left']} of {SPOTIFY_TOKEN_LIFETIME_DAYS} days left; "
+        "re-authorize and update the SPOTIFY_REFRESH_TOKEN secret (see README)"
     )
-    if response.status_code != 200:
-        raise ConfigError(
-            f"Spotify token request returned {response.status_code}: {response.text[:500]}"
-        )
-    token = response.json().get("access_token")
-    if not token:
-        raise ConfigError("Spotify token response did not contain access_token")
-    return str(token)
 
 
 def resolve_track(
@@ -796,6 +906,12 @@ def main() -> int:
     parser.add_argument("--state", default="state_radio_inbox.json")
     parser.add_argument("--cache", default="spotify_cache.json")
     parser.add_argument("--summary", default="run_summary.json")
+    parser.add_argument(
+        "--token-authorized-at",
+        default="",
+        help="ISO timestamp when the current refresh token was authorized; "
+        "corrects the expiry reminder estimate",
+    )
     args = parser.parse_args()
 
     dry_run = not args.apply
@@ -804,6 +920,18 @@ def main() -> int:
     cache_path = Path(args.cache)
     summary_path = Path(args.summary)
     cache = load_cache(cache_path)
+
+    token_authorized_at = parse_iso(args.token_authorized_at)
+    token_report: Optional[Dict[str, Any]] = None
+    refresh_token_env = os.environ.get("SPOTIFY_REFRESH_TOKEN", "").strip()
+    if refresh_token_env:
+        token_report = token_liveness_report(
+            cache,
+            refresh_token_env,
+            started_at,
+            authorized_at_override=token_authorized_at,
+        )
+        print_token_reminder(token_report)
 
     blocked_until = parse_iso(cache.get("blocked_until"))
     rate_limit_state = cache.get("rate_limit_state", {})
@@ -824,7 +952,9 @@ def main() -> int:
             status="skipped",
             reason="spotify_quota_lock",
             blocked_until=blocked_until.isoformat(),
+            refresh_token=token_report,
         )
+        write_json_atomic(cache_path, cache)
         return 0
     cache.pop("blocked_until", None)
 
@@ -896,7 +1026,24 @@ def main() -> int:
         observations = newest_unique_observations(raw_observations + pending_before)
 
         playlist_id = required_env(PLAYLIST_SECRET)
-        spotify = SpotifyClient(get_access_token())
+        refresh_token = required_env("SPOTIFY_REFRESH_TOKEN")
+        token_info = refresh_access_token(refresh_token)
+        if token_report is None:
+            token_report = token_liveness_report(
+                cache,
+                refresh_token,
+                started_at,
+                authorized_at_override=token_authorized_at,
+            )
+        if token_info.get("rotated_refresh_token"):
+            token_report = {**token_report, "rotated_refresh_token": True}
+            print(
+                "::warning title=Spotify refresh token rotated::"
+                "Spotify returned a new refresh token. Update the "
+                "SPOTIFY_REFRESH_TOKEN secret with the new value; the old one "
+                "will stop working."
+            )
+        spotify = SpotifyClient(token_info["access_token"])
         snapshot_id, playlist_name = validate_target(spotify, playlist_id)
         existing_uris = existing_order(spotify, playlist_id, snapshot_id, state)
         existing_set = set(existing_uris)
@@ -971,6 +1118,7 @@ def main() -> int:
             "cache_skips": cache_skips,
             "cache_hit_tracks": cache_hit_tracks,
             "spotify_match_tracks": spotify_match_tracks,
+            "refresh_token": token_report,
             "summary": {
                 "total_added": len(additions),
                 "total_removed": len(removals),
@@ -1079,6 +1227,21 @@ def main() -> int:
             rate_limit_state=rate_limit_state,
         )
         return 0
+    except ReauthorizationRequired as exc:
+        print(f"::error::{exc}")
+        write_summary(
+            summary_path,
+            started_at=started_at.isoformat(),
+            status="failed",
+            reason="refresh_token_invalid",
+            error=str(exc),
+            action_required=(
+                "Re-authorize with the spotify-token command from README.md "
+                "and update the SPOTIFY_REFRESH_TOKEN secret"
+            ),
+            refresh_token=token_report,
+        )
+        return 1
     except Exception as exc:
         print(f"::error::{type(exc).__name__}: {exc}")
         write_summary(

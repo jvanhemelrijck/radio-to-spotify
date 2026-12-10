@@ -1,5 +1,5 @@
 import unittest
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import Mock, patch
@@ -7,17 +7,139 @@ from zoneinfo import ZoneInfo
 
 from radio_to_spotify import (
     MAX_PLAYLIST_ITEMS,
+    SPOTIFY_TOKEN_LIFETIME_DAYS,
+    SPOTIFY_TOKEN_REMINDER_DAYS,
+    ConfigError,
+    ReauthorizationRequired,
     canonical_text,
     fifo_removals,
     gather_source,
     infer_played_at,
     load_state,
     newest_unique_observations,
+    refresh_access_token,
+    token_fingerprint,
+    token_liveness_report,
 )
 from scrapers.nuopderadio import SourceFetchError, fetch_archive
 
 
 BRUSSELS = ZoneInfo("Europe/Brussels")
+
+
+def token_request(status_code, body, text=""):
+    response = Mock()
+    response.status_code = status_code
+    response.text = text
+    response.json.return_value = body
+    return response
+
+
+class RefreshTokenTests(unittest.TestCase):
+    def setUp(self):
+        self.env = patch.dict(
+            "os.environ",
+            {
+                "SPOTIFY_CLIENT_ID": "client-id",
+                "SPOTIFY_CLIENT_SECRET": "client-secret",
+            },
+        )
+        self.env.start()
+        self.addCleanup(self.env.stop)
+
+    def test_invalid_grant_requires_reauthorization(self):
+        with patch("radio_to_spotify.requests.post") as post:
+            post.return_value = token_request(
+                400,
+                {"error": "invalid_grant", "error_description": "Token expired"},
+            )
+            with self.assertRaises(ReauthorizationRequired):
+                refresh_access_token("token")
+
+    def test_invalid_client_is_a_configuration_error(self):
+        with patch("radio_to_spotify.requests.post") as post:
+            post.return_value = token_request(
+                401, {"error": "invalid_client", "error_description": "Bad app"}
+            )
+            with self.assertRaises(ConfigError) as caught:
+                refresh_access_token("token")
+            self.assertNotIsInstance(caught.exception, ReauthorizationRequired)
+
+    @patch("radio_to_spotify.time.sleep")
+    def test_transient_token_failure_is_retried(self, sleep):
+        with patch("radio_to_spotify.requests.post") as post:
+            post.side_effect = [
+                token_request(503, {"error": "temporarily_unavailable"}),
+                token_request(200, {"access_token": "at"}),
+            ]
+            result = refresh_access_token("token")
+        self.assertEqual(result["access_token"], "at")
+        self.assertEqual(post.call_count, 2)
+
+    def test_rotated_refresh_token_is_reported(self):
+        with patch("radio_to_spotify.requests.post") as post:
+            post.return_value = token_request(
+                200, {"access_token": "at", "refresh_token": "rotated"}
+            )
+            result = refresh_access_token("original")
+        self.assertTrue(result["rotated_refresh_token"])
+
+    def test_unchanged_refresh_token_is_not_reported_as_rotation(self):
+        with patch("radio_to_spotify.requests.post") as post:
+            post.return_value = token_request(200, {"access_token": "at"})
+            result = refresh_access_token("original")
+        self.assertNotIn("rotated_refresh_token", result)
+
+    def test_token_fingerprint_is_stable_and_hides_the_token(self):
+        fingerprint = token_fingerprint("a-very-secret-token")
+        self.assertEqual(fingerprint, token_fingerprint("a-very-secret-token"))
+        self.assertNotIn("secret", fingerprint)
+
+    def test_new_token_is_tracked_without_reminder(self):
+        cache: dict = {}
+        now = datetime(2026, 12, 8, 12, 0, tzinfo=BRUSSELS)
+        report = token_liveness_report(cache, "token-a", now)
+        self.assertEqual(report["age_days"], 0)
+        self.assertEqual(report["days_left"], SPOTIFY_TOKEN_LIFETIME_DAYS)
+        self.assertFalse(report["reminder_active"])
+        self.assertEqual(
+            cache["refresh_token"]["fingerprint"], token_fingerprint("token-a")
+        )
+
+    def test_reminder_starts_150_days_after_authorization(self):
+        cache: dict = {}
+        start = datetime(2026, 1, 1, 12, 0, tzinfo=BRUSSELS)
+        token_liveness_report(cache, "token-a", start)
+        later = start + timedelta(days=SPOTIFY_TOKEN_REMINDER_DAYS + 1)
+        report = token_liveness_report(cache, "token-a", later)
+        self.assertTrue(report["reminder_active"])
+        self.assertEqual(report["age_days"], SPOTIFY_TOKEN_REMINDER_DAYS + 1)
+        self.assertEqual(report["days_left"], SPOTIFY_TOKEN_LIFETIME_DAYS - SPOTIFY_TOKEN_REMINDER_DAYS - 1)
+
+    def test_renewed_token_resets_the_reminder(self):
+        cache: dict = {}
+        start = datetime(2026, 1, 1, 12, 0, tzinfo=BRUSSELS)
+        token_liveness_report(cache, "token-a", start)
+        later = start + timedelta(days=SPOTIFY_TOKEN_LIFETIME_DAYS - 10)
+        report = token_liveness_report(cache, "token-b", later)
+        self.assertEqual(report["age_days"], 0)
+        self.assertFalse(report["reminder_active"])
+
+    def test_authorized_at_override_corrects_the_clock(self):
+        cache: dict = {}
+        now = datetime(2026, 12, 8, 12, 0, tzinfo=BRUSSELS)
+        report = token_liveness_report(
+            cache,
+            "token-a",
+            now,
+            authorized_at_override=datetime(2026, 8, 1, 12, 0, tzinfo=BRUSSELS),
+        )
+        self.assertEqual(report["age_days"], 129)
+        self.assertFalse(report["reminder_active"])
+        self.assertEqual(
+            cache["refresh_token"]["authorized_at"],
+            "2026-08-01T12:00:00+02:00",
+        )
 
 
 class RadioInboxTests(unittest.TestCase):
