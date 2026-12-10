@@ -12,7 +12,9 @@ from radio_to_spotify import (
     ConfigError,
     ReauthorizationRequired,
     canonical_text,
+    defer_beyond_limit,
     fifo_removals,
+    find_duplicate_uris,
     gather_source,
     infer_played_at,
     load_state,
@@ -161,6 +163,25 @@ class RefreshTokenTests(unittest.TestCase):
             path.write_text('{"version": 99, "uris": []}', encoding="utf-8")
             with self.assertRaises(ConfigError):
                 load_state(path)
+
+    def test_observations_beyond_the_run_limit_are_deferred(self):
+        observations = [{"title": str(number)} for number in range(5)]
+        limited, deferred = defer_beyond_limit(observations, 3)
+        self.assertEqual(len(limited), 3)
+        self.assertEqual(
+            [item["title"] for item in deferred], ["3", "4"]
+        )
+
+    def test_nothing_is_deferred_below_the_limit(self):
+        observations = [{"title": "song"}]
+        limited, deferred = defer_beyond_limit(observations, 10)
+        self.assertEqual(limited, observations)
+        self.assertEqual(deferred, [])
+
+    def test_duplicate_uris_are_found_and_reported_once(self):
+        uris = ["spotify:track:a", "spotify:track:b", "spotify:track:a"]
+        self.assertEqual(find_duplicate_uris(uris), ["spotify:track:a"])
+        self.assertEqual(find_duplicate_uris(["spotify:track:a"]), [])
 
     def test_authorized_at_override_corrects_the_clock(self):
         cache: dict = {}

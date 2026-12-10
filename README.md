@@ -14,8 +14,10 @@
 - Spotify search results are cached to reduce API use;
 - an unchanged Spotify snapshot avoids re-reading all playlist pages;
 - a known Spotify quota lock is a controlled skip, not a failed workflow;
-- duplicate copies of a track in the playlist are detected and removed; the
-  track re-enters on its next broadcast;
+- tracks beyond the per-run limit stay in the pending queue and are retried
+  in later runs;
+- duplicate copies of a track in the playlist are detected; the extra copies
+  are removed and one copy is kept at the top, so no track is lost;
 - empty archive results are retried at nearby times before being queued;
 - unresolved archive slices are stored and retried for up to 48 hours;
 - unresolved Spotify matches remain in a persistent pending queue and are retried;

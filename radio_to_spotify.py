@@ -520,6 +520,18 @@ def fifo_removals(existing_uris: List[str], addition_uris: List[str]) -> List[st
     return existing_uris[-min(overflow, len(existing_uris)) :]
 
 
+def defer_beyond_limit(
+    observations: List[Dict[str, Any]], limit: int
+) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
+    """Split observations into this run's share and the deferred remainder."""
+    return observations[:limit], observations[limit:]
+
+
+def find_duplicate_uris(uris: List[str]) -> List[str]:
+    counts = Counter(uris)
+    return sorted(uri for uri, count in counts.items() if count > 1)
+
+
 class SpotifyClient:
     def __init__(self, access_token: str):
         self.session = requests.Session()
@@ -1088,22 +1100,30 @@ def main() -> int:
 
         # Spotify cannot remove a single copy of a track, so duplicated copies
         # (possible after an ambiguous retry of an add request) are removed
-        # entirely; the track re-enters on its next broadcast.
+        # entirely and one fresh copy is placed at the top, so no track is
+        # lost from Radio Inbox.
         duplicate_counts = Counter(existing_uris)
-        duplicate_uris = sorted(
-            uri for uri, count in duplicate_counts.items() if count > 1
-        )
+        duplicate_uris = find_duplicate_uris(existing_uris)
+        cleanup_snapshot: Optional[str] = None
+        duplicate_copies_removed = 0
         if duplicate_uris:
+            duplicate_copies_removed = sum(
+                duplicate_counts[uri] - 1 for uri in duplicate_uris
+            )
             print(
                 f"::warning title=Radio Inbox duplicates found::"
                 f"{len(duplicate_uris)} track(s) appear more than once; "
-                "removing all copies; they re-enter on their next broadcast"
+                "keeping one copy at the top"
             )
             if not dry_run:
-                spotify.remove_items(playlist_id, duplicate_uris)
-            existing_uris = [
-                uri for uri in existing_uris if duplicate_counts[uri] == 1
-            ]
+                cleanup_snapshot = spotify.remove_items(playlist_id, duplicate_uris)
+                cleanup_snapshot = (
+                    spotify.add_at_top(playlist_id, duplicate_uris)
+                    or cleanup_snapshot
+                )
+                existing_uris = duplicate_uris + [
+                    uri for uri in existing_uris if duplicate_counts[uri] == 1
+                ]
         existing_set = set(existing_uris)
 
         additions: List[Dict[str, str]] = []
@@ -1114,8 +1134,11 @@ def main() -> int:
         cache_skips = 0
         cache_hit_tracks: List[str] = []
         spotify_match_tracks: List[str] = []
-        # Limit the number of observations to process to avoid quota issues
-        observations = observations[:MAX_TRACKS_PER_RUN]
+        # Limit the number of observations to process to avoid quota issues;
+        # the remainder stays in the pending queue and is retried next run.
+        observations, deferred_observations = defer_beyond_limit(
+            observations, MAX_TRACKS_PER_RUN
+        )
         
         for observation in observations:
             direct_uri = observation.get("spotify_uri", "")
@@ -1142,6 +1165,14 @@ def main() -> int:
             planned_uris.add(uri)
             spotify_match_tracks.append(f"{observation['artist']} - {observation['title']}")
 
+        if deferred_observations:
+            print(
+                f"::warning title=Radio Inbox deferred tracks::"
+                f"{len(deferred_observations)} track(s) beyond the per-run limit "
+                "stay in the pending queue for the next runs"
+            )
+        pending_after.extend(deferred_observations)
+
         # More than 1,000 new discoveries in one run is not expected, but the
         # cap makes the FIFO invariant explicit even after a long outage.
         additions = additions[:MAX_PLAYLIST_ITEMS]
@@ -1162,6 +1193,7 @@ def main() -> int:
             "unique_observations": len(observations),
             "observations_processed": len(observations),
             "observations_total": len(raw_observations),
+            "deferred_to_pending": len(deferred_observations),
             "max_tracks_per_run": MAX_TRACKS_PER_RUN,
             "max_searches_per_run": MAX_SPOTIFY_SEARCHES_PER_RUN,
             "spotify_searches_used": spotify.search_count,
@@ -1169,6 +1201,7 @@ def main() -> int:
             "pending_after": pending_after,
             "existing_items": len(existing_uris),
             "duplicate_uris": duplicate_uris,
+            "duplicate_copies_removed": duplicate_copies_removed,
             "additions": additions,
             "removal_uris": removals,
             "not_found": not_found,
@@ -1180,7 +1213,8 @@ def main() -> int:
             "refresh_token": token_report,
             "summary": {
                 "total_added": len(additions),
-                "total_removed": len(removals),
+                "total_removed": len(removals) + duplicate_copies_removed,
+                "total_duplicate_copies_removed": duplicate_copies_removed,
                 "total_cache_hits": cache_hits,
                 "total_cache_skips": cache_skips,
                 "total_not_found": len(not_found),
@@ -1213,7 +1247,7 @@ def main() -> int:
             write_summary(summary_path, **report)
             return 0
 
-        final_snapshot = snapshot_id
+        final_snapshot = cleanup_snapshot or snapshot_id
         if addition_uris:
             final_snapshot = spotify.add_at_top(playlist_id, addition_uris) or final_snapshot
         if removals:
