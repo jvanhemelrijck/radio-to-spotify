@@ -18,6 +18,7 @@ from radio_to_spotify import (
     load_state,
     newest_unique_observations,
     refresh_access_token,
+    reject_future_token_authorized_at,
     token_fingerprint,
     token_liveness_report,
 )
@@ -135,6 +136,31 @@ class RefreshTokenTests(unittest.TestCase):
         later = start + timedelta(hours=2)
         report = token_liveness_report(cache, "token-a", later)
         self.assertTrue(report["rotated_refresh_token"])
+
+    def test_future_token_authorized_at_is_rejected(self):
+        now = datetime(2026, 12, 8, 12, 0, tzinfo=BRUSSELS)
+        self.assertIsNotNone(
+            reject_future_token_authorized_at(now + timedelta(days=1), now)
+        )
+        self.assertIsNone(reject_future_token_authorized_at(now - timedelta(days=1), now))
+        self.assertIsNone(reject_future_token_authorized_at(None, now))
+
+    @patch("radio_to_spotify.time.sleep")
+    def test_token_endpoint_uses_retry_after_on_429(self, sleep):
+        with patch("radio_to_spotify.requests.post") as post:
+            throttled = token_request(429, {"error": "slow_down"})
+            throttled.headers = {"Retry-After": "9"}
+            post.side_effect = [throttled, token_request(200, {"access_token": "at"})]
+            result = refresh_access_token("token")
+        self.assertEqual(result["access_token"], "at")
+        sleep.assert_called_once_with(9)
+
+    def test_unknown_state_version_fails_instead_of_resetting(self):
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "state.json"
+            path.write_text('{"version": 99, "uris": []}', encoding="utf-8")
+            with self.assertRaises(ConfigError):
+                load_state(path)
 
     def test_authorized_at_override_corrects_the_clock(self):
         cache: dict = {}

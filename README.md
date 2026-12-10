@@ -7,12 +7,15 @@
 - only Studio Brussel tracks are collected;
 - Spotify track URIs are unique within the current playlist;
 - new tracks are inserted at the top;
-- the playlist is capped at 1,000 tracks;
+- the playlist is capped at 1,000 tracks while idle; during a run it can
+  briefly exceed the cap because new tracks land before the FIFO removals;
 - items over the limit are removed from the bottom (FIFO);
 - a FIFO-removed track can be added again after a later broadcast;
 - Spotify search results are cached to reduce API use;
 - an unchanged Spotify snapshot avoids re-reading all playlist pages;
 - a known Spotify quota lock is a controlled skip, not a failed workflow;
+- duplicate copies of a track in the playlist are detected and removed; the
+  track re-enters on its next broadcast;
 - empty archive results are retried at nearby times before being queued;
 - unresolved archive slices are stored and retried for up to 48 hours;
 - unresolved Spotify matches remain in a persistent pending queue and are retried;
@@ -73,7 +76,8 @@ recovery path, and the reminder issue contains the exact steps.
 
 The authorization date is estimated from the first run that saw the current
 token. To correct it once, run with
-`--token-authorized-at <ISO timestamp>`. The real remaining lifetime is shown
+`--token-authorized-at <ISO timestamp>`. A date in the future is rejected; the
+real remaining lifetime is shown
 in the Developer Dashboard under **Refresh token lifetime**.
 
 ## Files maintained by the workflow

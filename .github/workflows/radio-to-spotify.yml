@@ -4,7 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "dry-run changes nothing; apply updates Radio Inbox"
+        description: >-
+          dry-run changes nothing in Spotify (it may still manage the
+          refresh-token reminder issue); apply updates Radio Inbox
         required: true
         default: dry-run
         type: choice
@@ -73,8 +75,33 @@ jobs:
           --cache spotify_cache.json
           --summary run_summary.json
 
+      - name: Save persistent state and cache
+        if: steps.mode.outputs.persist == 'true' && success()
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- state_radio_inbox.json spotify_cache.json
+          if git diff --cached --quiet; then
+            echo "No persistent changes to save"
+            exit 0
+          fi
+          git commit -m "Update Radio Inbox state"
+          pushed=false
+          for attempt in 1 2 3; do
+            if git push; then
+              pushed=true
+              break
+            fi
+            echo "Push attempt ${attempt} failed; rebasing before retry"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+          done
+          test "${pushed}" = true
+
       - name: Manage refresh token reminder issue
         if: always()
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
           REMINDER_TITLE: "Radio Inbox refresh token needs re-authorization"
@@ -122,30 +149,6 @@ jobs:
           elif [[ "${run_succeeded}" == "true" && -n "${existing}" ]]; then
             gh issue close "${existing}" --comment "A successful sync run saw a healthy, non-rotated refresh token; closing this reminder."
           fi
-
-      - name: Save persistent state and cache
-        if: steps.mode.outputs.persist == 'true' && success()
-        shell: bash
-        run: |
-          set -euo pipefail
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- state_radio_inbox.json spotify_cache.json
-          if git diff --cached --quiet; then
-            echo "No persistent changes to save"
-            exit 0
-          fi
-          git commit -m "Update Radio Inbox state"
-          pushed=false
-          for attempt in 1 2 3; do
-            if git push; then
-              pushed=true
-              break
-            fi
-            echo "Push attempt ${attempt} failed; rebasing before retry"
-            git pull --rebase origin "${GITHUB_REF_NAME}"
-          done
-          test "${pushed}" = true
 
       - name: Upload run summary
         if: always()
