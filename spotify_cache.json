@@ -5,6 +5,11 @@
     "reason": "QUOTA_EXCEEDED",
     "retry_after": 27
   },
+  "refresh_token": {
+    "authorized_at": "2026-12-10T20:42:05.638208+01:00",
+    "detected_at": "2026-12-10T20:42:05.638208+01:00",
+    "fingerprint": "ec612173f5b65c01"
+  },
   "tracks": {
     "2 belgen::lena": {
       "artist": "2 Belgen",
@@ -3618,6 +3623,12 @@
       "title": "Ceci N'est Pas Un Cliché",
       "uri": "spotify:track:2gVyCZUKomiZGgGZnDkHQx"
     },
+    "charlotte adigery and bolis pupul::ceci n est pas un cliche live": {
+      "artist": "Charlotte Adigery & Bolis Pupul",
+      "checked_at": "2026-12-10T20:42:05.638208+01:00",
+      "title": "Ceci N'est Pas Un Cliché (live)",
+      "uri": "spotify:track:2gVyCZUKomiZGgGZnDkHQx"
+    },
     "charlotte adigery and bolis pupul::from healer to dealer": {
       "artist": "Charlotte Adigéry & Bolis Pupul",
       "checked_at": "2026-11-10T22:48:30.784615+01:00",
@@ -5538,6 +5549,12 @@
       "title": "Society",
       "uri": "spotify:track:3bHhUEOTIbezeZ856R0BX5"
     },
+    "editors::a ton of love": {
+      "artist": "Editors",
+      "checked_at": "2026-12-10T20:42:05.638208+01:00",
+      "title": "A Ton Of Love",
+      "uri": "spotify:track:7aFAM7XDfFmCJEDuEGhRK3"
+    },
     "editors::formaldehyde": {
       "artist": "Editors",
       "checked_at": "2026-11-22T22:53:18.971799+01:00",
@@ -6642,6 +6659,12 @@
       "title": "Boys In The Better Land",
       "uri": "spotify:track:7cucVWdmNeaPJuo7WkxaZ8"
     },
+    "fontaines d c::bug": {
+      "artist": "Fontaines D.c.",
+      "checked_at": "2026-12-10T20:42:05.638208+01:00",
+      "title": "Bug",
+      "uri": "spotify:track:0MXmiqd7zoXxv6Gqn9ahhQ"
+    },
     "fontaines d c::bug live": {
       "artist": "Fontaines D.c.",
       "checked_at": "2026-11-09T19:48:24.196135+01:00",
@@ -7361,6 +7384,12 @@
       "checked_at": "2026-11-03T03:19:20.669705+01:00",
       "title": "So Sorry",
       "uri": "spotify:track:73NtmI7CuI4xOEXdgIenHI"
+    },
+    "glints::bugatti": {
+      "artist": "Glints",
+      "checked_at": "2026-12-10T20:42:05.638208+01:00",
+      "title": "Bugatti",
+      "uri": "spotify:track:0Cas4G19xKblxVnv85KwHk"
     },
     "glints::gold veins": {
       "artist": "Glints",
@@ -8634,6 +8663,12 @@
       "title": "Mulholland",
       "uri": "spotify:track:1HH74T0lQrV21hkc5KmPZ5"
     },
+    "james blake::trying times": {
+      "artist": "James Blake",
+      "checked_at": "2026-12-10T20:42:05.638208+01:00",
+      "title": "Trying Times",
+      "uri": "spotify:track:52T8TTMESX21406wvTdQDY"
+    },
     "james brown::i got you i feel good": {
       "artist": "James Brown",
       "checked_at": "2026-10-30T16:03:05.528255+01:00",
@@ -8909,6 +8944,12 @@
       "checked_at": "2026-11-08T16:12:39.662695+01:00",
       "title": "I Love Rock'n'roll",
       "uri": "spotify:track:4jTqsgDaffdNH0BMBwhjFv"
+    },
+    "joe dassin::les champs elysees": {
+      "artist": "Joe Dassin",
+      "checked_at": "2026-12-10T20:42:05.638208+01:00",
+      "title": "Les Champs-elysées",
+      "uri": "spotify:track:4VWbPQUPvLes814r6T11Jz"
     },
     "joe goddard::music is the answer hot since 82 remix": {
       "artist": "Joe Goddard",
@@ -9701,6 +9742,12 @@
       "checked_at": "2026-11-15T16:39:38.465554+01:00",
       "title": "You Came",
       "uri": "spotify:track:7J7A34SC5bO7rGC7btG3iO"
+    },
+    "kinderen voor kinderen::op een onbewoond eiland": {
+      "artist": "Kinderen Voor Kinderen",
+      "checked_at": "2026-12-10T20:42:05.638208+01:00",
+      "title": "Op Een Onbewoond Eiland",
+      "uri": "spotify:track:2TWLN4BJqA7jmWvIfrsIM1"
     },
     "king buffalo::the slick and the dead": {
       "artist": "King Buffalo",
@@ -11592,9 +11639,15 @@
       "title": "Work It",
       "uri": "spotify:track:3jagJCUbdqhDSPuxP8cAqF"
     },
+    "mitski::i ll change for you": {
+      "artist": "Mitski",
+      "checked_at": "2026-12-10T20:42:05.638208+01:00",
+      "title": "I'll Change For You",
+      "uri": "spotify:track:0MRooJn2J6iXQnzFdFSpRR"
+    },
     "mk and chrystal::dior": {
       "artist": "Mk & Chrystal",
-      "checked_at": "2026-11-12T17:48:23.668127+01:00",
+      "checked_at": "2026-12-10T20:42:05.638208+01:00",
       "title": "Dior",
       "uri": null
     },
@@ -13644,6 +13697,12 @@
       "title": "Cream",
       "uri": null
     },
+    "prince::delirious": {
+      "artist": "Prince",
+      "checked_at": "2026-12-10T20:42:05.638208+01:00",
+      "title": "Delirious",
+      "uri": "spotify:track:6hazdpTPlt5W2BTCGYKBoj"
+    },
     "prince::diamonds and pearls": {
       "artist": "Prince",
       "checked_at": "2026-10-30T16:03:05.528255+01:00",
@@ -15569,6 +15628,12 @@
       "checked_at": "2026-12-05T08:45:30.584687+01:00",
       "title": "Tonight, Tonight",
       "uri": "spotify:track:4s3m0Ku8CPtIxHT6OeO6WT"
+    },
+    "sniff n the tears::driver s seat": {
+      "artist": "Sniff 'n' The Tears",
+      "checked_at": "2026-12-10T20:42:05.638208+01:00",
+      "title": "Driver's Seat",
+      "uri": "spotify:track:0NI9wGowTO80hVs3l6wa0i"
     },
     "snoop dogg and justin timberlake::signs": {
       "artist": "Snoop Dogg & Justin Timberlake",
