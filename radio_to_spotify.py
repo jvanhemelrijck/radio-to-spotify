@@ -22,7 +22,7 @@ import re
 import sys
 import time
 import unicodedata
-from collections import deque
+from collections import Counter, deque
 from datetime import datetime, timedelta
 from difflib import SequenceMatcher
 from pathlib import Path
@@ -244,7 +244,10 @@ def new_state() -> Dict[str, Any]:
 def load_state(path: Path) -> Dict[str, Any]:
     state = read_json(path, new_state())
     if state.get("version") != STATE_VERSION:
-        return new_state()
+        raise ConfigError(
+            f"Unsupported state version {state.get('version')!r} in {path.name}; "
+            "refusing to discard checkpoints and pending tracks"
+        )
     if not isinstance(state.get("uris"), list):
         state["uris"] = []
     if not isinstance(state.get("pending"), list):
@@ -752,10 +755,31 @@ def refresh_access_token(refresh_token: str) -> Dict[str, Any]:
         last_error = f"Spotify token request returned {response.status_code}: {description}"
         if response.status_code == 429 or response.status_code >= 500:
             if attempt < 3:
-                time.sleep(2 ** (attempt - 1))
+                wait_seconds = 2 ** (attempt - 1)
+                if response.status_code == 429:
+                    try:
+                        retry_after = int(
+                            float(response.headers.get("Retry-After", wait_seconds))
+                        )
+                    except (TypeError, ValueError):
+                        retry_after = wait_seconds
+                    wait_seconds = max(1, min(retry_after, MAX_SHORT_RETRY_SECONDS))
+                time.sleep(wait_seconds)
                 continue
         raise ConfigError(last_error)
     raise ConfigError(last_error or "Spotify token request failed after retries")
+
+
+def reject_future_token_authorized_at(
+    authorized_at: Optional[datetime], current_time: datetime
+) -> Optional[str]:
+    """Return an error message when the correction date would reset the token age."""
+    if authorized_at and authorized_at > current_time:
+        return (
+            f"--token-authorized-at is in the future ({authorized_at.isoformat()} > "
+            f"{current_time.isoformat()}); refusing to reset the token age estimate"
+        )
+    return None
 
 
 def token_fingerprint(refresh_token: str) -> str:
@@ -799,6 +823,7 @@ def token_liveness_report(
         "estimated_expiry_at": expires_at.isoformat(),
         "days_left": max(0, (expires_at - current_time).days),
         "reminder_active": age_days >= SPOTIFY_TOKEN_REMINDER_DAYS,
+        "rotated_refresh_token": bool(record.get("last_rotated_at")),
     }
 
 
@@ -922,6 +947,17 @@ def main() -> int:
     cache = load_cache(cache_path)
 
     token_authorized_at = parse_iso(args.token_authorized_at)
+    future_error = reject_future_token_authorized_at(token_authorized_at, started_at)
+    if future_error:
+        print(f"::error::{future_error}")
+        write_summary(
+            summary_path,
+            started_at=started_at.isoformat(),
+            status="failed",
+            reason="invalid_token_authorized_at",
+            error=future_error,
+        )
+        return 1
     token_report: Optional[Dict[str, Any]] = None
     refresh_token_env = os.environ.get("SPOTIFY_REFRESH_TOKEN", "").strip()
     if refresh_token_env:
@@ -1037,15 +1073,37 @@ def main() -> int:
             )
         if token_info.get("rotated_refresh_token"):
             token_report = {**token_report, "rotated_refresh_token": True}
+            token_record = cache.setdefault("refresh_token", {})
+            if isinstance(token_record, dict):
+                token_record["last_rotated_at"] = started_at.isoformat()
             print(
                 "::warning title=Spotify refresh token rotated::"
-                "Spotify returned a new refresh token. Update the "
-                "SPOTIFY_REFRESH_TOKEN secret with the new value; the old one "
-                "will stop working."
+                "Spotify returned a new refresh token. The old one has stopped "
+                "working: follow the reminder issue to update the "
+                "SPOTIFY_REFRESH_TOKEN secret with the new value."
             )
         spotify = SpotifyClient(token_info["access_token"])
         snapshot_id, playlist_name = validate_target(spotify, playlist_id)
         existing_uris = existing_order(spotify, playlist_id, snapshot_id, state)
+
+        # Spotify cannot remove a single copy of a track, so duplicated copies
+        # (possible after an ambiguous retry of an add request) are removed
+        # entirely; the track re-enters on its next broadcast.
+        duplicate_counts = Counter(existing_uris)
+        duplicate_uris = sorted(
+            uri for uri, count in duplicate_counts.items() if count > 1
+        )
+        if duplicate_uris:
+            print(
+                f"::warning title=Radio Inbox duplicates found::"
+                f"{len(duplicate_uris)} track(s) appear more than once; "
+                "removing all copies; they re-enter on their next broadcast"
+            )
+            if not dry_run:
+                spotify.remove_items(playlist_id, duplicate_uris)
+            existing_uris = [
+                uri for uri in existing_uris if duplicate_counts[uri] == 1
+            ]
         existing_set = set(existing_uris)
 
         additions: List[Dict[str, str]] = []
@@ -1110,6 +1168,7 @@ def main() -> int:
             "pending_before": len(pending_before),
             "pending_after": pending_after,
             "existing_items": len(existing_uris),
+            "duplicate_uris": duplicate_uris,
             "additions": additions,
             "removal_uris": removals,
             "not_found": not_found,

@@ -7,12 +7,15 @@
 - only Studio Brussel tracks are collected;
 - Spotify track URIs are unique within the current playlist;
 - new tracks are inserted at the top;
-- the playlist is capped at 1,000 tracks;
+- the playlist is capped at 1,000 tracks while idle; during a run it can
+  briefly exceed the cap because new tracks land before the FIFO removals;
 - items over the limit are removed from the bottom (FIFO);
 - a FIFO-removed track can be added again after a later broadcast;
 - Spotify search results are cached to reduce API use;
 - an unchanged Spotify snapshot avoids re-reading all playlist pages;
 - a known Spotify quota lock is a controlled skip, not a failed workflow;
+- duplicate copies of a track in the playlist are detected and removed; the
+  track re-enters on its next broadcast;
 - empty archive results are retried at nearby times before being queued;
 - unresolved archive slices are stored and retried for up to 48 hours;
 - unresolved Spotify matches remain in a persistent pending queue and are retried;
@@ -55,18 +58,26 @@ The workflow handles this automatically:
   `invalid_grant` fails the run with a clear message and
   `reason=refresh_token_invalid` in `run_summary.json`;
 - a rotated refresh token is reported in the run summary and as an Actions
-  warning, without ever printing the token;
+  warning, without ever printing the token. Spotify invalidates the old token
+  immediately, so the workflow opens the reminder issue right away and the
+  next run fails with `invalid_grant` until the secret is updated;
 - the run summary carries a `refresh_token` section with the estimated token
   age (only a SHA-256 fingerprint prefix of the token is stored in
   `spotify_cache.json`, never the token itself);
-- from 150 days after authorization the run logs a warning and the workflow
-  opens a GitHub issue titled "Radio Inbox refresh token needs
-  re-authorization"; the issue closes automatically on the first run after
-  `SPOTIFY_REFRESH_TOKEN` is updated.
+- from 150 days after authorization, on rotation, or on `invalid_grant` the
+  workflow opens a GitHub issue titled "Radio Inbox refresh token needs
+  re-authorization"; the issue closes only after a successful sync run that
+  sees a healthy, non-rotated token.
+
+The rotated token is never stored by the workflow: the persistent state files
+are committed to this public repository, and the workflow's own token cannot
+update Actions secrets. Renewing the secret manually is therefore the safe
+recovery path, and the reminder issue contains the exact steps.
 
 The authorization date is estimated from the first run that saw the current
 token. To correct it once, run with
-`--token-authorized-at <ISO timestamp>`. The real remaining lifetime is shown
+`--token-authorized-at <ISO timestamp>`. A date in the future is rejected; the
+real remaining lifetime is shown
 in the Developer Dashboard under **Refresh token lifetime**.
 
 ## Files maintained by the workflow
