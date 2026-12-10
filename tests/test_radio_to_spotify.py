@@ -5,20 +5,26 @@ from tempfile import TemporaryDirectory
 from unittest.mock import Mock, patch
 from zoneinfo import ZoneInfo
 
+import requests
+
 from radio_to_spotify import (
+    SpotifyClient,
     MAX_PLAYLIST_ITEMS,
     SPOTIFY_TOKEN_LIFETIME_DAYS,
     SPOTIFY_TOKEN_REMINDER_DAYS,
     ConfigError,
     ReauthorizationRequired,
+    SpotifyError,
     canonical_text,
     fifo_removals,
+    find_duplicate_uris,
     gather_source,
     infer_played_at,
     load_state,
     newest_unique_observations,
     refresh_access_token,
     reject_future_token_authorized_at,
+    split_observations_for_run,
     token_fingerprint,
     token_liveness_report,
 )
@@ -370,6 +376,82 @@ class RadioInboxTests(unittest.TestCase):
         self.assertEqual(tracks[0]["title"], "Song")
         self.assertEqual(get.call_count, 3)
         self.assertEqual(sleep.call_count, 2)
+
+
+class ExecutionHardeningTests(unittest.TestCase):
+    def test_observations_beyond_the_run_limit_are_deferred(self):
+        new = [
+            {"artist": "A", "title": "Fresh", "played_at": "2026-12-10T07:00:00+01:00"},
+            {"artist": "B", "title": "Older", "played_at": "2026-12-10T06:00:00+01:00"},
+            {"artist": "C", "title": "Oldest", "played_at": "2026-12-10T05:00:00+01:00"},
+        ]
+        limited, deferred = split_observations_for_run(new, [], limit=2)
+        self.assertEqual([item["title"] for item in limited], ["Oldest", "Older"])
+        self.assertEqual([item["title"] for item in deferred], ["Fresh"])
+
+    def test_pending_observations_are_merged_with_new_ones(self):
+        new = [
+            {"artist": "A", "title": "Fresh", "played_at": "2026-12-10T07:00:00+01:00"},
+        ]
+        pending = [
+            {"artist": "B", "title": "Queued", "played_at": "2026-12-09T20:00:00+01:00"},
+        ]
+        limited, deferred = split_observations_for_run(new, pending, limit=1)
+        self.assertEqual(limited[0]["title"], "Queued")
+        self.assertEqual(deferred[0]["title"], "Fresh")
+
+    def test_duplicate_uris_are_found_and_reported_once(self):
+        uris = ["spotify:track:a", "spotify:track:b", "spotify:track:a"]
+        self.assertEqual(find_duplicate_uris(uris), ["spotify:track:a"])
+        self.assertEqual(find_duplicate_uris(["spotify:track:a"]), [])
+
+    @patch("radio_to_spotify.time.sleep")
+    def test_post_connection_error_is_not_retried(self, sleep):
+        client = SpotifyClient("token")
+        with patch.object(client.session, "request") as send:
+            send.side_effect = requests.ConnectionError("connection reset")
+            with self.assertRaises(SpotifyError):
+                client.request(
+                    "POST",
+                    "/playlists/pid/items",
+                    expected=(200, 201),
+                    json={"uris": ["spotify:track:a"]},
+                )
+        self.assertEqual(send.call_count, 1)
+        sleep.assert_not_called()
+
+    @patch("radio_to_spotify.time.sleep")
+    def test_get_connection_error_is_still_retried(self, sleep):
+        client = SpotifyClient("token")
+        ok = Mock(status_code=200)
+        ok.json.return_value = {"id": "user"}
+        with patch.object(client.session, "request") as send:
+            send.side_effect = [requests.ConnectionError("reset"), ok]
+            self.assertEqual(client.current_user_id(), "user")
+        self.assertEqual(send.call_count, 2)
+
+    def test_playlist_pagination_fails_loudly_on_incomplete_read(self):
+        client = SpotifyClient("token")
+        page = Mock(status_code=200)
+        page.json.return_value = {
+            "items": [{"item": {"uri": "spotify:track:a"}}],
+            "next": None,
+            "total": 5,
+        }
+        with patch.object(client.session, "request", return_value=page):
+            with self.assertRaises(SpotifyError):
+                client.playlist_uris("pid")
+
+    def test_playlist_pagination_fails_loudly_when_stuck(self):
+        client = SpotifyClient("token")
+        page = Mock(status_code=200)
+        page.json.return_value = {
+            "items": [{"item": {"uri": "spotify:track:a"}}],
+            "next": "https://api.spotify.com/v1/next",
+        }
+        with patch.object(client.session, "request", return_value=page):
+            with self.assertRaises(SpotifyError):
+                client.playlist_uris("pid")
 
 
 if __name__ == "__main__":
