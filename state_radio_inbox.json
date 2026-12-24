@@ -1,300 +1,6 @@
 {
   "pending": [
     {
-      "artist": "Amber Broos",
-      "played_at": "2026-12-21T10:49:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Amok"
-    },
-    {
-      "artist": "David Bowie",
-      "played_at": "2026-12-21T10:52:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Let's Dance"
-    },
-    {
-      "artist": "Fleetwood Mac",
-      "played_at": "2026-12-21T11:10:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Everywhere"
-    },
-    {
-      "artist": "Lady Gaga",
-      "played_at": "2026-12-21T11:18:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Poker Face"
-    },
-    {
-      "artist": "Snelle",
-      "played_at": "2026-12-21T11:25:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Reünie"
-    },
-    {
-      "artist": "Black Box Revelation",
-      "played_at": "2026-12-21T11:28:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Stronger"
-    },
-    {
-      "artist": "Tame Impala",
-      "played_at": "2026-12-21T11:48:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Let It Happen"
-    },
-    {
-      "artist": "Aretha Franklin",
-      "played_at": "2026-12-21T11:53:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Respect"
-    },
-    {
-      "artist": "Beyoncé",
-      "played_at": "2026-12-21T11:55:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Irreplaceable"
-    },
-    {
-      "artist": "Maan & Goldband",
-      "played_at": "2026-12-21T12:01:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Stiekem"
-    },
-    {
-      "artist": "Red Hot Chili Peppers",
-      "played_at": "2026-12-21T12:10:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Can't Stop"
-    },
-    {
-      "artist": "Noah Kahan",
-      "played_at": "2026-12-21T12:15:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Stick Season"
-    },
-    {
-      "artist": "Men At Work",
-      "played_at": "2026-12-21T12:27:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Down Under"
-    },
-    {
-      "artist": "Aaron Blommaert",
-      "played_at": "2026-12-21T12:37:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Zonde"
-    },
-    {
-      "artist": "Mark Snow",
-      "played_at": "2026-12-21T12:40:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "X-files Theme (main Title)"
-    },
-    {
-      "artist": "Harry Styles",
-      "played_at": "2026-12-21T12:41:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Aperture"
-    },
-    {
-      "artist": "Kelly Clarkson",
-      "played_at": "2026-12-21T12:49:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Underneath The Tree"
-    },
-    {
-      "artist": "The Strokes",
-      "played_at": "2026-12-21T12:52:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Hard To Explain"
-    },
-    {
-      "artist": "Avicii",
-      "played_at": "2026-12-21T12:57:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Hey Brother"
-    },
-    {
-      "artist": "Queen",
-      "played_at": "2026-12-21T13:09:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "I Want To Break Free"
-    },
-    {
-      "artist": "Nothing But Thieves",
-      "played_at": "2026-12-21T13:19:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Is Everybody Going Crazy?"
-    },
-    {
-      "artist": "Maksim & Niels Destadsbader",
-      "played_at": "2026-12-21T13:27:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Bij Jou Voel Ik Me Thuis"
-    },
-    {
-      "artist": "Rihanna",
-      "played_at": "2026-12-21T13:30:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Diamonds"
-    },
-    {
-      "artist": "Monty Python",
-      "played_at": "2026-12-21T13:45:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Always Look On The Bright Side Of Life"
-    },
-    {
-      "artist": "Rüfüs Du Sol",
-      "played_at": "2026-12-21T13:54:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Innerbloom"
-    },
-    {
-      "artist": "Madonna",
-      "played_at": "2026-12-21T14:03:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Like A Prayer"
-    },
-    {
-      "artist": "Zwangere Guy & Lander Gyselinck",
-      "played_at": "2026-12-21T14:13:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Hadikdekans"
-    },
-    {
-      "artist": "The Subs",
-      "played_at": "2026-12-21T14:27:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "I Want To Dance Again"
-    },
-    {
-      "artist": "Anita Meyer",
-      "played_at": "2026-12-21T14:35:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Why Tell Me Why"
-    },
-    {
-      "artist": "Muse",
-      "played_at": "2026-12-21T14:41:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Knights Of Cydonia"
-    },
-    {
-      "artist": "Katseye",
-      "played_at": "2026-12-21T14:50:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Pinky Up"
-    },
-    {
-      "artist": "Bronski Beat",
-      "played_at": "2026-12-21T14:53:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Smalltown Boy"
-    },
-    {
-      "artist": "Abba",
-      "played_at": "2026-12-21T15:09:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Gimme! Gimme! Gimme! (a Man After Midnight)"
-    },
-    {
-      "artist": "Sam Fender",
-      "played_at": "2026-12-21T15:13:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Little Bit Closer"
-    },
-    {
-      "artist": "Salt'n'pepa",
-      "played_at": "2026-12-21T15:19:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Push It"
-    },
-    {
-      "artist": "Peter Schilling",
-      "played_at": "2026-12-21T15:32:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Major Tom (vollig Losgelost)"
-    },
-    {
-      "artist": "Coely",
-      "played_at": "2026-12-21T15:45:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Celebrate"
-    },
-    {
-      "artist": "Aaron Blommaert",
-      "played_at": "2026-12-21T16:09:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Hoe Is Het Zover Kunnen Komen?"
-    },
-    {
-      "artist": "Dire Straits",
-      "played_at": "2026-12-21T16:11:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Money For Nothing"
-    },
-    {
-      "artist": "Spice Girls",
-      "played_at": "2026-12-21T16:15:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Wannabe"
-    },
-    {
-      "artist": "Daft Punk",
-      "played_at": "2026-12-21T16:20:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Around The World"
-    },
-    {
-      "artist": "Pegassi",
-      "played_at": "2026-12-21T16:32:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Yoyoyo"
-    },
-    {
       "artist": "Bart Peeters",
       "played_at": "2026-12-21T16:48:00+01:00",
       "source": "stubru",
@@ -645,13 +351,6 @@
       "title": "Fix You"
     },
     {
-      "artist": "Florence + The Machine",
-      "played_at": "2026-12-22T02:55:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Dog Days Are Over"
-    },
-    {
       "artist": "Eddie Vedder",
       "played_at": "2026-12-22T03:14:00+01:00",
       "source": "stubru",
@@ -664,13 +363,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Wereldkampioen"
-    },
-    {
-      "artist": "Mac Miller",
-      "played_at": "2026-12-22T03:49:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "The Spins"
     },
     {
       "artist": "Blondie",
@@ -890,13 +582,6 @@
       "title": "Ella Elle L'a"
     },
     {
-      "artist": "Anotr Feat. 54 Ultra",
-      "played_at": "2026-12-22T07:29:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Talk To You"
-    },
-    {
       "artist": "Boney M",
       "played_at": "2026-12-22T07:44:00+01:00",
       "source": "stubru",
@@ -951,13 +636,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Circles"
-    },
-    {
-      "artist": "Justice Feat. Tame Impala, Sza & King Gizzard & The Lizard Wizard",
-      "played_at": "2026-12-22T08:54:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Flower In A Hurricane"
     },
     {
       "artist": "The Cure",
@@ -1189,13 +867,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Coming Up Roses"
-    },
-    {
-      "artist": "Avicii",
-      "played_at": "2026-12-22T12:55:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Levels"
     },
     {
       "artist": "Temper City",
@@ -1597,13 +1268,6 @@
       "title": "99 Problems"
     },
     {
-      "artist": "Bazart",
-      "played_at": "2026-12-22T21:38:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Begin Opnieuw"
-    },
-    {
       "artist": "Charlotte De Witte",
       "played_at": "2026-12-22T21:41:00+01:00",
       "source": "stubru",
@@ -1702,13 +1366,6 @@
       "title": "Locked Out Of Heaven"
     },
     {
-      "artist": "Coldplay",
-      "played_at": "2026-12-23T00:06:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Viva La Vida"
-    },
-    {
       "artist": "Ella Langley",
       "played_at": "2026-12-23T00:15:00+01:00",
       "source": "stubru",
@@ -1735,13 +1392,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Ben Je Klaar?"
-    },
-    {
-      "artist": "Kingfishr",
-      "played_at": "2026-12-23T00:35:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "How Lonely"
     },
     {
       "artist": "Faithless",
@@ -1940,13 +1590,6 @@
       "title": "Count On Me"
     },
     {
-      "artist": "Fleetwood Mac",
-      "played_at": "2026-12-23T04:53:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Go Your Own Way"
-    },
-    {
       "artist": "Shakira",
       "played_at": "2026-12-23T05:13:00+01:00",
       "source": "stubru",
@@ -1959,13 +1602,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Dit Is Wat Mijn Mama Zei"
-    },
-    {
-      "artist": "Shakira X Burna Boy",
-      "played_at": "2026-12-23T05:16:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Dai Dai"
     },
     {
       "artist": "Harry Styles",
@@ -1987,13 +1623,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Balance Ton Quoi"
-    },
-    {
-      "artist": "Linkin Park",
-      "played_at": "2026-12-23T05:34:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Numb"
     },
     {
       "artist": "Freya Skye",
@@ -2050,13 +1679,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Walk On Water"
-    },
-    {
-      "artist": "Aretha Franklin",
-      "played_at": "2026-12-23T06:36:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "I Say A Little Prayer"
     },
     {
       "artist": "Wet Leg",
@@ -2148,13 +1770,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "All The Small Things"
-    },
-    {
-      "artist": "Omdat Het Kan & Average Rob",
-      "played_at": "2026-12-23T08:10:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "On Met La Patate"
     },
     {
       "artist": "The Rolling Stones",
@@ -2288,13 +1903,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Roller Coaster"
-    },
-    {
-      "artist": "Zara Larsson",
-      "played_at": "2026-12-23T10:56:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Midnight Sun"
     },
     {
       "artist": "Van Halen",
@@ -2836,13 +2444,6 @@
       "title": "Freed From Desire"
     },
     {
-      "artist": "Blur",
-      "played_at": "2026-12-23T21:57:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Song 2"
-    },
-    {
       "artist": "Dvbbs & Borgeous",
       "played_at": "2026-12-23T22:03:00+01:00",
       "source": "stubru",
@@ -2862,13 +2463,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Back In Black"
-    },
-    {
-      "artist": "Mariah Carey",
-      "played_at": "2026-12-23T23:08:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "All I Want For Christmas Is You"
     },
     {
       "artist": "Harry Styles",
@@ -2904,13 +2498,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "I'm Not Alone"
-    },
-    {
-      "artist": "Olivia Dean",
-      "played_at": "2026-12-23T23:42:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Man I Need"
     },
     {
       "artist": "Mika",
@@ -2997,13 +2584,6 @@
       "title": "Drivers License"
     },
     {
-      "artist": "Eiffel 65",
-      "played_at": "2026-12-24T01:18:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Blue (da Ba Dee)"
-    },
-    {
       "artist": "Deep Purple",
       "played_at": "2026-12-24T01:28:00+01:00",
       "source": "stubru",
@@ -3016,13 +2596,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Cassandra"
-    },
-    {
-      "artist": "Xavier Rudd",
-      "played_at": "2026-12-24T01:42:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Follow The Sun"
     },
     {
       "artist": "Aitch",
@@ -3058,13 +2631,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Hart In Brand"
-    },
-    {
-      "artist": "Coldplay",
-      "played_at": "2026-12-24T03:14:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Christmas Lights"
     },
     {
       "artist": "Fontaines D.c.",
@@ -3137,13 +2703,6 @@
       "title": "Sk8er Boi"
     },
     {
-      "artist": "José Feliciano",
-      "played_at": "2026-12-24T04:34:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Feliz Navidad"
-    },
-    {
       "artist": "Carly Rae Jepsen",
       "played_at": "2026-12-24T04:37:00+01:00",
       "source": "stubru",
@@ -3207,13 +2766,6 @@
       "title": "Ain't In La"
     },
     {
-      "artist": "Chris Rea",
-      "played_at": "2026-12-24T05:44:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Driving Home For Christmas"
-    },
-    {
       "artist": "Slayyyter",
       "played_at": "2026-12-24T05:48:00+01:00",
       "source": "stubru",
@@ -3254,13 +2806,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Santé"
-    },
-    {
-      "artist": "Olivia Dean",
-      "played_at": "2026-12-24T06:24:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "So Easy (to Fall In Love)"
     },
     {
       "artist": "Alannah Myles",
@@ -3480,13 +3025,6 @@
       "title": "Blinding Lights"
     },
     {
-      "artist": "Used & Judith",
-      "played_at": "2026-12-24T10:03:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "I Found You"
-    },
-    {
       "artist": "T.a.t.u.",
       "played_at": "2026-12-24T10:11:00+01:00",
       "source": "stubru",
@@ -3506,13 +3044,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Adore U"
-    },
-    {
-      "artist": "Fontaines D.c. & Rosalía",
-      "played_at": "2026-12-24T10:25:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Where Is Gone?"
     },
     {
       "artist": "Goldband",
@@ -3655,11 +3186,536 @@
       "title": "Home Again"
     },
     {
-      "artist": "Shay",
-      "played_at": "2026-12-09T21:52:00+01:00",
+      "artist": "Stone",
+      "played_at": "2026-12-24T12:28:00+01:00",
       "source": "stubru",
       "spotify_uri": "",
-      "title": "Liquide (feat. Niska)"
+      "title": "My Thoughts Go"
+    },
+    {
+      "artist": "Olivia Dean",
+      "played_at": "2026-12-24T12:42:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Man I Need"
+    },
+    {
+      "artist": "Keane",
+      "played_at": "2026-12-24T12:48:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Somewhere Only We Know"
+    },
+    {
+      "artist": "Abba",
+      "played_at": "2026-12-24T12:51:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Waterloo"
+    },
+    {
+      "artist": "Arsenal",
+      "played_at": "2026-12-24T13:03:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Melvin"
+    },
+    {
+      "artist": "Rage Against The Machine",
+      "played_at": "2026-12-24T13:15:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Killing In The Name"
+    },
+    {
+      "artist": "Shakira X Burna Boy",
+      "played_at": "2026-12-24T13:15:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Dai Dai"
+    },
+    {
+      "artist": "Disclosure Feat. Eliza Doolittle",
+      "played_at": "2026-12-24T13:24:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "You & Me (flume Remix)"
+    },
+    {
+      "artist": "John Lennon",
+      "played_at": "2026-12-24T13:34:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Imagine"
+    },
+    {
+      "artist": "Dean Martin",
+      "played_at": "2026-12-24T13:44:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Let It Snow! Let It Snow! Let It Snow!"
+    },
+    {
+      "artist": "Panic! At The Disco",
+      "played_at": "2026-12-24T13:46:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "House Of Memories"
+    },
+    {
+      "artist": "Olivia Rodrigo",
+      "played_at": "2026-12-24T13:52:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Drop Dead"
+    },
+    {
+      "artist": "Anotr Feat. 54 Ultra",
+      "played_at": "2026-12-24T14:03:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Talk To You"
+    },
+    {
+      "artist": "Good Neighbours",
+      "played_at": "2026-12-24T14:10:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Home"
+    },
+    {
+      "artist": "José Feliciano",
+      "played_at": "2026-12-24T14:12:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Feliz Navidad"
+    },
+    {
+      "artist": "Sam Fender",
+      "played_at": "2026-12-24T14:15:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Dancing In The Dark (live)"
+    },
+    {
+      "artist": "Fleetwood Mac",
+      "played_at": "2026-12-24T14:21:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Go Your Own Way"
+    },
+    {
+      "artist": "Celine Dion",
+      "played_at": "2026-12-24T14:31:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "My Heart Will Go On"
+    },
+    {
+      "artist": "Arctic Monkeys",
+      "played_at": "2026-12-24T14:35:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "505"
+    },
+    {
+      "artist": "Mac Miller",
+      "played_at": "2026-12-24T14:41:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "The Spins"
+    },
+    {
+      "artist": "Maksim & Babet",
+      "played_at": "2026-12-24T14:48:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Hoe Dan Ook"
+    },
+    {
+      "artist": "Prince",
+      "played_at": "2026-12-24T14:50:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "1999"
+    },
+    {
+      "artist": "Justice Feat. Tame Impala, Sza & King Gizzard & The Lizard Wizard",
+      "played_at": "2026-12-24T15:03:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Flower In A Hurricane"
+    },
+    {
+      "artist": "Sia Feat. The Weeknd & Diplo",
+      "played_at": "2026-12-24T15:09:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Elastic Heart"
+    },
+    {
+      "artist": "R.e.m.",
+      "played_at": "2026-12-24T15:12:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Losing My Religion"
+    },
+    {
+      "artist": "Linkin Park",
+      "played_at": "2026-12-24T15:18:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Numb"
+    },
+    {
+      "artist": "De Ketnet Wrappers",
+      "played_at": "2026-12-24T15:22:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Het Ketnet Kerstlied 2024"
+    },
+    {
+      "artist": "Queen",
+      "played_at": "2026-12-24T15:26:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Crazy Little Thing Called Love"
+    },
+    {
+      "artist": "Zara Larsson",
+      "played_at": "2026-12-24T15:34:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Midnight Sun"
+    },
+    {
+      "artist": "Lost Frequencies Feat. Calum Scott",
+      "played_at": "2026-12-24T15:38:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Where Are You Now"
+    },
+    {
+      "artist": "Zwangere Guy",
+      "played_at": "2026-12-24T15:44:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Gorik Pt. 2"
+    },
+    {
+      "artist": "Mariah Carey",
+      "played_at": "2026-12-24T15:47:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "All I Want For Christmas Is You"
+    },
+    {
+      "artist": "Florence + The Machine",
+      "played_at": "2026-12-24T15:50:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Dog Days Are Over"
+    },
+    {
+      "artist": "Blur",
+      "played_at": "2026-12-24T15:55:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Song 2"
+    },
+    {
+      "artist": "Avicii",
+      "played_at": "2026-12-24T16:03:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Levels"
+    },
+    {
+      "artist": "Used & Judith",
+      "played_at": "2026-12-24T16:10:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "I Found You"
+    },
+    {
+      "artist": "Chris Rea",
+      "played_at": "2026-12-24T16:13:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Driving Home For Christmas"
+    },
+    {
+      "artist": "Green Day",
+      "played_at": "2026-12-24T16:19:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Time Of Your Life (good Riddance)"
+    },
+    {
+      "artist": "Fontaines D.c. & Rosalía",
+      "played_at": "2026-12-24T16:28:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Where Is Gone?"
+    },
+    {
+      "artist": "Omdat Het Kan & Average Rob",
+      "played_at": "2026-12-24T16:34:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "On Met La Patate"
+    },
+    {
+      "artist": "Xavier Rudd",
+      "played_at": "2026-12-24T16:39:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Follow The Sun"
+    },
+    {
+      "artist": "Eiffel 65",
+      "played_at": "2026-12-24T16:46:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Blue (da Ba Dee)"
+    },
+    {
+      "artist": "Bazart",
+      "played_at": "2026-12-24T16:50:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Begin Opnieuw"
+    },
+    {
+      "artist": "Don Mclean",
+      "played_at": "2026-12-24T16:54:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "American Pie"
+    },
+    {
+      "artist": "Coldplay",
+      "played_at": "2026-12-24T17:03:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Viva La Vida"
+    },
+    {
+      "artist": "Hugh Jackman",
+      "played_at": "2026-12-24T17:13:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "From Now On"
+    },
+    {
+      "artist": "Alice Mae",
+      "played_at": "2026-12-24T17:17:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Not That Deep"
+    },
+    {
+      "artist": "John Lennon/yoko Ono",
+      "played_at": "2026-12-24T18:03:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Happy X-mas (war Is Over)"
+    },
+    {
+      "artist": "Sam Fender",
+      "played_at": "2026-12-24T18:06:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "You Can't Always Get What You Want"
+    },
+    {
+      "artist": "Julian Casablancas",
+      "played_at": "2026-12-24T18:09:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "I Wish It Was Christmas Today"
+    },
+    {
+      "artist": "Phoebe Bridgers",
+      "played_at": "2026-12-24T18:12:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Lost Boys"
+    },
+    {
+      "artist": "Fleetwood Mac",
+      "played_at": "2026-12-24T18:16:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Everywhere"
+    },
+    {
+      "artist": "Cmat & Elton John",
+      "played_at": "2026-12-24T18:20:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Step Into Christmas"
+    },
+    {
+      "artist": "The National",
+      "played_at": "2026-12-24T18:24:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Bloodbuzz Ohio"
+    },
+    {
+      "artist": "Weezer",
+      "played_at": "2026-12-24T18:28:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "We Wish You A Merry Christmas"
+    },
+    {
+      "artist": "Olivia Dean",
+      "played_at": "2026-12-24T18:29:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "So Easy (to Fall In Love)"
+    },
+    {
+      "artist": "Coldplay",
+      "played_at": "2026-12-24T18:32:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Christmas Lights"
+    },
+    {
+      "artist": "Finneas",
+      "played_at": "2026-12-24T18:36:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "My Moon My Man"
+    },
+    {
+      "artist": "Green Day",
+      "played_at": "2026-12-24T18:40:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Xmas Time Of The Year"
+    },
+    {
+      "artist": "Aretha Franklin",
+      "played_at": "2026-12-24T18:42:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "I Say A Little Prayer"
+    },
+    {
+      "artist": "Mud",
+      "played_at": "2026-12-24T18:45:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Lonely This Christmas"
+    },
+    {
+      "artist": "Kingfishr",
+      "played_at": "2026-12-24T18:49:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "How Lonely"
+    },
+    {
+      "artist": "Eels",
+      "played_at": "2026-12-24T18:52:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Christmas Is Going To The Dogs"
+    },
+    {
+      "artist": "London Grammar",
+      "played_at": "2026-12-24T18:55:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Nightcall"
+    },
+    {
+      "artist": "Blink-182",
+      "played_at": "2026-12-24T19:03:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "I Won't Be Home For Christmas"
+    },
+    {
+      "artist": "Elbow",
+      "played_at": "2026-12-24T19:06:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Lippy Kids (live Op Rock Werchter 2011)"
+    },
+    {
+      "artist": "Lana Del Rey",
+      "played_at": "2026-12-24T19:12:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Calico Christmas"
+    },
+    {
+      "artist": "Fleet Foxes",
+      "played_at": "2026-12-24T19:16:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "White Winter Hymnal"
+    },
+    {
+      "artist": "Kt Tunstall",
+      "played_at": "2026-12-24T19:19:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Christmas (baby Please Come Home)"
+    },
+    {
+      "artist": "J.bernardt",
+      "played_at": "2026-12-24T19:21:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Children"
+    },
+    {
+      "artist": "Smashing Pumpkins",
+      "played_at": "2026-12-24T19:25:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Christmastime"
+    },
+    {
+      "artist": "Kate Bush",
+      "played_at": "2026-12-24T19:28:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Wuthering Heights"
+    },
+    {
+      "artist": "Olivia Rodrigo",
+      "played_at": "2026-12-24T19:32:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Take Me Home (4 Christmas)"
+    },
+    {
+      "artist": "Hozier",
+      "played_at": "2026-12-24T19:35:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Too Sweet"
+    },
+    {
+      "artist": "The Fall",
+      "played_at": "2026-12-24T19:40:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Hark The Herald Angels Sing"
+    },
+    {
+      "artist": "Leon Bridges & Norah Jones",
+      "played_at": "2026-12-24T19:43:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "This Christmas I'm Coming Home"
     },
     {
       "artist": "Hamza Feat. Offset",
@@ -3667,6 +3723,13 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Sadio"
+    },
+    {
+      "artist": "Shay",
+      "played_at": "2026-12-09T21:52:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Liquide (feat. Niska)"
     },
     {
       "artist": "Amir Sacco",
@@ -3865,13 +3928,6 @@
       "title": "Best Friend"
     },
     {
-      "artist": "The Source & Candi Staton",
-      "played_at": "2026-12-16T10:20:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "You Got The Love"
-    },
-    {
       "artist": "Zwangere Guy & The Atomic Orchestra",
       "played_at": "2026-12-16T14:49:00+01:00",
       "source": "stubru",
@@ -4040,27 +4096,6 @@
       "title": "Mr Blue Sky"
     },
     {
-      "artist": "Bts",
-      "played_at": "2026-12-20T13:28:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Swim"
-    },
-    {
-      "artist": "Calvin Harris Feat. Clementine Douglas",
-      "played_at": "2026-12-20T13:43:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Blessings"
-    },
-    {
-      "artist": "Mika",
-      "played_at": "2026-12-20T13:48:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Love Today"
-    },
-    {
       "artist": "Kitschkrieg Feat. Blumengarten & Shirin David",
       "played_at": "2026-12-21T04:06:00+01:00",
       "source": "stubru",
@@ -4069,15 +4104,51 @@
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAACiIyF/o2/YlTR86VPK6//372bRAzz",
+  "snapshot_id": "AAACiqw7WHBnXP0590GJ3bMoqdvO+Pig",
   "sources": {
     "stubru": {
       "archive_gaps": [],
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-24T12:28:49.806012+01:00"
+      "last_success_at": "2026-12-24T19:44:09.397525+01:00"
     }
   },
   "uris": [
+    "spotify:track:3mjpUhSiUbEvaPdxikuEZI",
+    "spotify:track:1pKYYY0dkg23sQQXi0Q5zN",
+    "spotify:track:7qpvLstF3L1UgyEDBV4pjx",
+    "spotify:track:6rn3BcvEuRzjz4YfhrfL6H",
+    "spotify:track:6lXKNdOsnaLv9LwulZbxNl",
+    "spotify:track:3y6DzVmGrnOEftEgBKb3fq",
+    "spotify:track:5vmRQ3zELMLUQPo2FLQ76x",
+    "spotify:track:4KmkJjHTNlr1jFY56Lyz4E",
+    "spotify:track:7ouMYWpwJ422jRcDASZB7P",
+    "spotify:track:06c2L1gFGjdtqIDZ9lleH5",
+    "spotify:track:5RrQSeygvX64f3RtrkXNFZ",
+    "spotify:track:2v7ywbUzCgcVohHaKUcacV",
+    "spotify:track:6CGMZijOAZvTXG21T8t6R0",
+    "spotify:track:4DEcdqqKokU7UAE4wCGQEy",
+    "spotify:track:6O20JhBJPePEkBdrB5sqRx",
+    "spotify:track:2zpyzN6xxDwgNVFogR0s63",
+    "spotify:track:75yY1Ghs6E32WC4kSikXRJ",
+    "spotify:track:5lmMeytpSOBTzFYRS32fwA",
+    "spotify:track:2LMloFiV7DHpBhITOaBSam",
+    "spotify:track:3nAp4IvdMPPWEH9uuXFFV5",
+    "spotify:track:4th0mPYPuZUs564oCu5I1U",
+    "spotify:track:3axKeTi33ZxlHrNYdlaSEs",
+    "spotify:track:3ZZq9396zv8pcn5GYVhxUi",
+    "spotify:track:0mflMxspEfB0VbI1kyLiAv",
+    "spotify:track:4BcS4LomxUnQpzx4hCaJTs",
+    "spotify:track:0kINWIY7BToJACjRzIOqsz",
+    "spotify:track:6RX5iL93VZ5fKmyvNXvF1r",
+    "spotify:track:7s25THrKz86DM225dOYwnr",
+    "spotify:track:2X485T9Z5Ly0xyaghN73ed",
+    "spotify:track:2ytVeoA2wq5lgVHBWQIMoa",
+    "spotify:track:1QV6tiMFM6fSOKOGLMHYYg",
+    "spotify:track:41fl1aHm371uXzcWVQEBJr",
+    "spotify:track:2IxoxL1FHw0RxN5r6y5mjF",
+    "spotify:track:78nx0HDJIFD5xDq2L5420Z",
+    "spotify:track:68lbSrXDORS51pmyjZv712",
+    "spotify:track:1kIgA49bo8f2qyyKoJ9u2d",
     "spotify:track:7nzsY8vlnKdvGOEE0rjAXZ",
     "spotify:track:1H7Gi9dWxZipTpGf59JWeN",
     "spotify:track:3rWRug4G3BjW33bxFwrEr9",
@@ -5041,43 +5112,7 @@
     "spotify:track:6HxweNytuEQdmGeVtZPZz3",
     "spotify:track:0ECgwmbxVP0XhANfzBgoCp",
     "spotify:track:3l3SbRkrK1aQ5Dk1h7vroV",
-    "spotify:track:6yyt5haoLPB88BmRDYXONo",
-    "spotify:track:7MXlTgQeo3IVlMpLnZuhxc",
-    "spotify:track:6FRKxwDHTDGr1lqQ0SEprH",
-    "spotify:track:5lN1EH25gdiqT1SFALMAq1",
-    "spotify:track:4UhwL20wG8qzjeKjftPVWp",
-    "spotify:track:6aKWBLAFHXHUjsJJri2ota",
-    "spotify:track:2FKBsPfpn5rMmWGuWlCgiI",
-    "spotify:track:6IGA5YrFiEr5ANrMqKkR6H",
-    "spotify:track:7qhNiOVggMw2y3ypxAyyZT",
-    "spotify:track:6MdqqkQ8sSC0WB4i8PyRuQ",
-    "spotify:track:2aibwv5hGXSgw7Yru8IYTO",
-    "spotify:track:0eMxgAHmuvoqpLyYQrbKvQ",
-    "spotify:track:65OR4ywy8Cgs3FDHK82Idl",
-    "spotify:track:507j66jaEEUU11uFSTOHFM",
-    "spotify:track:7HXzuAd8UNJj2yCAS0NWbB",
-    "spotify:track:4GXfHWaCNsNegzWiRcF36r",
-    "spotify:track:7qOBKhD1a54OvLvVee2tGf",
-    "spotify:track:7y5zXpTN4J7K0PngQYa655",
-    "spotify:track:4A48ckONJNoXU5smWT9CeG",
-    "spotify:track:5rfOARz6QO73wPATyMtQQZ",
-    "spotify:track:7J4dPn4Xg9Op0e8N2tjqkX",
-    "spotify:track:6PibHvet9AnoCfRucgp6z7",
-    "spotify:track:50OwsqDRzbY8caW1LtVcjC",
-    "spotify:track:5a1RHWu2BbmqVh9vl2tULE",
-    "spotify:track:4E7WCyQAldKeTR7vwpRMTP",
-    "spotify:track:5PspYmmQ8nKESNTcBY2LlX",
-    "spotify:track:7B2ygRXyWZulEpO4G1CHZf",
-    "spotify:track:0WYx7R0IaaMTBq7x98rqfa",
-    "spotify:track:6C7S3LAPokFppY2ttt6VSi",
-    "spotify:track:7J9bfRJYMHLAWpAvwSxCxG",
-    "spotify:track:69rHKcrQpYGfToPThOV1UB",
-    "spotify:track:45Z3m6yazmAi4jZuW0tzW0",
-    "spotify:track:1AXsHbdIYx2OyKmdOcIL5T",
-    "spotify:track:2U4Yi7LH63EiAf6094S087",
-    "spotify:track:0gzqZ9d1jIKo9psEIthwXe",
-    "spotify:track:3BovdzfaX4jb5KFQwoPfAw",
-    "spotify:track:5bzDWaYC3FPQ4qjWh4GQOv"
+    "spotify:track:6yyt5haoLPB88BmRDYXONo"
   ],
   "version": 1
 }
