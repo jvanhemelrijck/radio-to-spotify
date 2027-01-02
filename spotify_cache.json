@@ -209,6 +209,12 @@
       "title": "Back To The Beginning",
       "uri": "spotify:track:0vyNxE8W1tkbOA9s64UfGa"
     },
+    "abba::chiquitita": {
+      "artist": "Abba",
+      "checked_at": "2027-01-02T21:44:57.993369+01:00",
+      "title": "Chiquitita",
+      "uri": "spotify:track:762B4bOcXF7I2Y8UlKTyTy"
+    },
     "abba::dancing queen": {
       "artist": "Abba",
       "checked_at": "2026-12-21T06:40:21.551472+01:00",
@@ -5735,6 +5741,12 @@
       "title": "Heroes",
       "uri": "spotify:track:0WkxEasbtL1Z6KKxerPDtG"
     },
+    "david bowie::lazarus": {
+      "artist": "David Bowie",
+      "checked_at": "2027-01-02T21:44:57.993369+01:00",
+      "title": "Lazarus",
+      "uri": "spotify:track:7rFN0DhIFPjAWG1EaHO2F0"
+    },
     "david bowie::let s dance": {
       "artist": "David Bowie",
       "checked_at": "2026-11-02T19:22:00.845006+01:00",
@@ -9479,6 +9491,12 @@
       "title": "On Melancholy Hill",
       "uri": "spotify:track:0q6LuUqGLUiCPP1cbdwFs3"
     },
+    "gorki::anja": {
+      "artist": "Gorki",
+      "checked_at": "2027-01-02T21:44:57.993369+01:00",
+      "title": "Anja",
+      "uri": "spotify:track:5rsaTHqEvSWKL8Tbz87cB2"
+    },
     "gorki::berejager": {
       "artist": "Gorki",
       "checked_at": "2026-11-23T21:13:38.847891+01:00",
@@ -10499,6 +10517,12 @@
       "title": "Fear Of The Dark",
       "uri": "spotify:track:6p8eFfPw3nQkf37aT3AkmK"
     },
+    "iron maiden::hallowed be thy name": {
+      "artist": "Iron Maiden",
+      "checked_at": "2027-01-02T21:44:57.993369+01:00",
+      "title": "Hallowed Be Thy Name",
+      "uri": "spotify:track:469rBLYJUZHMJLtq2Wch3h"
+    },
     "iron maiden::number of the beast": {
       "artist": "Iron Maiden",
       "checked_at": "2026-10-29T22:07:13.517943+01:00",
@@ -11476,6 +11500,12 @@
       "checked_at": "2026-12-05T08:45:30.584687+01:00",
       "title": "Atmosphere",
       "uri": "spotify:track:0NBgmP6Yg5xZYsnIZ0pGdo"
+    },
+    "joy division::disorder": {
+      "artist": "Joy Division",
+      "checked_at": "2027-01-02T21:44:57.993369+01:00",
+      "title": "Disorder",
+      "uri": "spotify:track:2WEw8oFZiANQzWdGElO3Mf"
     },
     "joy division::love will tear us apart": {
       "artist": "Joy Division",
@@ -13150,6 +13180,12 @@
       "checked_at": "2026-10-30T06:49:25.708800+01:00",
       "title": "Numb/encore",
       "uri": "spotify:track:7dyluIqv7QYVTXXZiMWPHW"
+    },
+    "linkin park::breaking the habit": {
+      "artist": "Linkin Park",
+      "checked_at": "2027-01-02T21:44:57.993369+01:00",
+      "title": "Breaking The Habit",
+      "uri": "spotify:track:3dxiWIBVJRlqh9xk144rf4"
     },
     "linkin park::crawling": {
       "artist": "Linkin Park",
@@ -16351,8 +16387,14 @@
     },
     "omd::electricity": {
       "artist": "Omd",
-      "checked_at": "2026-12-05T00:14:40.606830+01:00",
+      "checked_at": "2027-01-02T21:44:57.993369+01:00",
       "title": "Electricity",
+      "uri": null
+    },
+    "omd::enola gay": {
+      "artist": "Omd",
+      "checked_at": "2027-01-02T21:44:57.993369+01:00",
+      "title": "Enola Gay",
       "uri": null
     },
     "omdat het kan and average rob::on met la patate": {
@@ -17381,6 +17423,12 @@
       "title": "Beautiful James",
       "uri": "spotify:track:0SUMFBC9EV9dCgEMUy6ImI"
     },
+    "placebo::every you every me": {
+      "artist": "Placebo",
+      "checked_at": "2027-01-02T21:44:57.993369+01:00",
+      "title": "Every You Every Me",
+      "uri": "spotify:track:2Srd8Jgif3kc6ou6Z4pSYJ"
+    },
     "placebo::pure morning": {
       "artist": "Placebo",
       "checked_at": "2027-01-02T07:14:20.678582+01:00",
@@ -17794,6 +17842,12 @@
       "checked_at": "2026-12-04T14:53:15.379027+01:00",
       "title": "Take Me With You",
       "uri": "spotify:track:0iMYJE4NWjmlAE7e5WS5qS"
+    },
+    "prince::the cross": {
+      "artist": "Prince",
+      "checked_at": "2027-01-02T21:44:57.993369+01:00",
+      "title": "The Cross",
+      "uri": "spotify:track:60vEugO8qAECUVj1KpiQaP"
     },
     "prince::the most beautiful girl in the world": {
       "artist": "Prince",
@@ -21275,6 +21329,12 @@
       "title": "Psycho Killer",
       "uri": "spotify:track:7dSCxR4LqkmxoBrq9MzVSD"
     },
+    "talking heads::road to nowhere": {
+      "artist": "Talking Heads",
+      "checked_at": "2027-01-02T21:44:57.993369+01:00",
+      "title": "Road To Nowhere",
+      "uri": "spotify:track:6JTCH5tFwpTXIyPeWRaUK7"
+    },
     "talking heads::slippery people live": {
       "artist": "Talking Heads",
       "checked_at": "2026-11-24T20:30:02.966629+01:00",
@@ -22133,6 +22193,12 @@
       "title": "People Are Strange",
       "uri": "spotify:track:1Jmqubf9kGkWeYQXQKImL5"
     },
+    "the doors::roadhouse blues": {
+      "artist": "The Doors",
+      "checked_at": "2027-01-02T21:44:57.993369+01:00",
+      "title": "Roadhouse Blues",
+      "uri": "spotify:track:1Q5kgpp4pmyGqPwNBzkSrw"
+    },
     "the drums::let s go surfing": {
       "artist": "The Drums",
       "checked_at": "2026-10-27T21:42:19.724225+01:00",
@@ -22636,6 +22702,12 @@
       "checked_at": "2026-10-30T06:49:25.708800+01:00",
       "title": "Message In A Bottle",
       "uri": "spotify:track:1oYYd2gnWZYrt89EBXdFiO"
+    },
+    "the police::roxanne": {
+      "artist": "The Police",
+      "checked_at": "2027-01-02T21:44:57.993369+01:00",
+      "title": "Roxanne",
+      "uri": "spotify:track:3EYOJ48Et32uATr9ZmLnAo"
     },
     "the police::so lonely": {
       "artist": "The Police",
@@ -24196,6 +24268,12 @@
       "checked_at": "2026-11-01T21:30:07.162309+01:00",
       "title": "Jump",
       "uri": "spotify:track:6Fba9RZtC6vTY814JToDtP"
+    },
+    "van morrison::brown eyed girl": {
+      "artist": "Van Morrison",
+      "checked_at": "2027-01-02T21:44:57.993369+01:00",
+      "title": "Brown Eyed Girl",
+      "uri": "spotify:track:4CNL4GBNTdVIU5Nk6hB4LC"
     },
     "van morrison::have i told you lately": {
       "artist": "Van Morrison",

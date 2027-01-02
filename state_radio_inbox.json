@@ -1,258 +1,6 @@
 {
   "pending": [
     {
-      "artist": "Tamino",
-      "played_at": "2026-12-27T05:56:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Tummy"
-    },
-    {
-      "artist": "Damian Marley",
-      "played_at": "2026-12-27T05:59:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Welcome To Jamrock"
-    },
-    {
-      "artist": "Dj Licious",
-      "played_at": "2026-12-27T06:06:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Calling"
-    },
-    {
-      "artist": "Post Malone",
-      "played_at": "2026-12-27T06:09:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Better Now"
-    },
-    {
-      "artist": "Lucy Pearl",
-      "played_at": "2026-12-27T06:13:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Don't Mess With My Man"
-    },
-    {
-      "artist": "Florence + The Machine",
-      "played_at": "2026-12-27T06:16:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Free"
-    },
-    {
-      "artist": "Blackstreet & Dr. Dre",
-      "played_at": "2026-12-27T06:20:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "No Diggity"
-    },
-    {
-      "artist": "Romeo Elvis",
-      "played_at": "2026-12-27T06:28:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Soleil"
-    },
-    {
-      "artist": "Drake Feat Wizkid & Kyla",
-      "played_at": "2026-12-27T06:31:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "One Dance"
-    },
-    {
-      "artist": "Bastille",
-      "played_at": "2026-12-27T06:38:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Things We Lost In The Fire"
-    },
-    {
-      "artist": "Beastie Boys",
-      "played_at": "2026-12-27T06:45:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Body Movin'"
-    },
-    {
-      "artist": "Omd",
-      "played_at": "2026-12-27T07:03:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Electricity"
-    },
-    {
-      "artist": "Talking Heads",
-      "played_at": "2026-12-27T07:07:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Road To Nowhere"
-    },
-    {
-      "artist": "Killing Joke",
-      "played_at": "2026-12-27T07:11:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Love Like Blood"
-    },
-    {
-      "artist": "Abba",
-      "played_at": "2026-12-27T07:15:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Chiquitita"
-    },
-    {
-      "artist": "Omd",
-      "played_at": "2026-12-27T07:22:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Enola Gay"
-    },
-    {
-      "artist": "The Doors",
-      "played_at": "2026-12-27T07:25:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Roadhouse Blues"
-    },
-    {
-      "artist": "Moloko",
-      "played_at": "2026-12-27T07:29:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "The Time Is Now"
-    },
-    {
-      "artist": "Joy Division",
-      "played_at": "2026-12-27T07:33:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Disorder"
-    },
-    {
-      "artist": "The Beatles",
-      "played_at": "2026-12-27T07:37:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Lucy In The Sky With Diamonds"
-    },
-    {
-      "artist": "The Stooges",
-      "played_at": "2026-12-27T07:42:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "I Wanna Be Your Dog"
-    },
-    {
-      "artist": "The Police",
-      "played_at": "2026-12-27T07:45:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Roxanne"
-    },
-    {
-      "artist": "Van Morrison",
-      "played_at": "2026-12-27T07:48:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Brown Eyed Girl"
-    },
-    {
-      "artist": "Iron Maiden",
-      "played_at": "2026-12-27T07:51:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Hallowed Be Thy Name"
-    },
-    {
-      "artist": "Foo Fighters",
-      "played_at": "2026-12-27T08:03:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Learn To Fly"
-    },
-    {
-      "artist": "Prince",
-      "played_at": "2026-12-27T08:09:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "The Cross"
-    },
-    {
-      "artist": "4 Non Blondes",
-      "played_at": "2026-12-27T08:15:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "What's Up?"
-    },
-    {
-      "artist": "The Police",
-      "played_at": "2026-12-27T08:20:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Message In A Bottle"
-    },
-    {
-      "artist": "Placebo",
-      "played_at": "2026-12-27T08:25:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Every You Every Me"
-    },
-    {
-      "artist": "Gorki",
-      "played_at": "2026-12-27T08:29:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Anja"
-    },
-    {
-      "artist": "David Bowie",
-      "played_at": "2026-12-27T08:32:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Lazarus"
-    },
-    {
-      "artist": "Moby",
-      "played_at": "2026-12-27T08:36:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Go"
-    },
-    {
-      "artist": "Spandau Ballet",
-      "played_at": "2026-12-27T08:43:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Gold"
-    },
-    {
-      "artist": "The Black Keys",
-      "played_at": "2026-12-27T08:48:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Little Black Submarines"
-    },
-    {
-      "artist": "Bill Withers",
-      "played_at": "2026-12-27T08:52:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Ain't No Sunshine"
-    },
-    {
-      "artist": "Linkin Park",
-      "played_at": "2026-12-27T08:56:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Breaking The Habit"
-    },
-    {
       "artist": "Pennywise",
       "played_at": "2026-12-27T09:03:00+01:00",
       "source": "stubru",
@@ -1021,13 +769,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Angels"
-    },
-    {
-      "artist": "Ac/dc",
-      "played_at": "2026-12-27T19:23:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "You Shook Me All Night Long"
     },
     {
       "artist": "Peter Gabriel",
@@ -2654,18 +2395,18 @@
       "title": "Midlife Crisis"
     },
     {
-      "artist": "Pink Floyd",
-      "played_at": "2026-12-28T19:45:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Hey You"
-    },
-    {
       "artist": "Simon & Garfunkel",
       "played_at": "2026-12-28T19:45:00+01:00",
       "source": "stubru",
       "spotify_uri": "",
       "title": "Cecilia"
+    },
+    {
+      "artist": "Pink Floyd",
+      "played_at": "2026-12-28T19:45:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Hey You"
     },
     {
       "artist": "Muse",
@@ -4934,13 +4675,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Hold On, We're Going Home"
-    },
-    {
-      "artist": "Dj Rolando",
-      "played_at": "2026-12-30T03:48:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Jaguar"
     },
     {
       "artist": "Coely Feat Dvtch Norris",
@@ -7442,13 +7176,6 @@
       "title": "A Day In The Life"
     },
     {
-      "artist": "Oasis",
-      "played_at": "2026-12-31T14:20:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Champagne Supernova"
-    },
-    {
       "artist": "Pearl Jam",
       "played_at": "2026-12-31T14:29:00+01:00",
       "source": "stubru",
@@ -7729,13 +7456,6 @@
       "title": "A Forest"
     },
     {
-      "artist": "Ki/ki",
-      "played_at": "2026-12-31T20:03:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "What’s A Girl To Do In ‘25"
-    },
-    {
       "artist": "Ijsland",
       "played_at": "2026-12-31T20:05:00+01:00",
       "source": "stubru",
@@ -7762,13 +7482,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Au Seve"
-    },
-    {
-      "artist": "Hugel & Solto",
-      "played_at": "2026-12-31T20:27:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Jamaican (bam Bam)"
     },
     {
       "artist": "Mall Grab & Milky",
@@ -8121,18 +7834,18 @@
       "title": "Dynamite"
     },
     {
-      "artist": "Vengaboys",
-      "played_at": "2026-12-31T23:56:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Parada De Tettas"
-    },
-    {
       "artist": "Sebastian Ingrosso",
       "played_at": "2026-12-31T23:56:00+01:00",
       "source": "stubru",
       "spotify_uri": "",
       "title": "Calling (original Instrumental Radio Edit)"
+    },
+    {
+      "artist": "Vengaboys",
+      "played_at": "2026-12-31T23:56:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Parada De Tettas"
     },
     {
       "artist": "Ed Sheeran",
@@ -8161,13 +7874,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Like A G6"
-    },
-    {
-      "artist": "Beave",
-      "played_at": "2027-01-01T00:21:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Zoolander"
     },
     {
       "artist": "Laurent Garnier",
@@ -8518,13 +8224,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Electric Feel"
-    },
-    {
-      "artist": "Netsky",
-      "played_at": "2027-01-01T05:32:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Love Has Gone"
     },
     {
       "artist": "Ghost",
@@ -9325,13 +9024,6 @@
       "title": "Mystery"
     },
     {
-      "artist": "Noah Kahan",
-      "played_at": "2027-01-01T16:32:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Draw You Out"
-    },
-    {
       "artist": "Marshall Jefferson & Solardo",
       "played_at": "2027-01-01T16:36:00+01:00",
       "source": "stubru",
@@ -9591,13 +9283,6 @@
       "title": "Parachute"
     },
     {
-      "artist": "Amenra",
-      "played_at": "2027-01-01T20:25:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Don't Want You To Go Now"
-    },
-    {
       "artist": "Soldier's Heart",
       "played_at": "2027-01-01T20:30:00+01:00",
       "source": "stubru",
@@ -9624,13 +9309,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "De Bom"
-    },
-    {
-      "artist": "Michael Gray",
-      "played_at": "2027-01-01T20:55:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "The Weekend"
     },
     {
       "artist": "Balthazar",
@@ -9787,13 +9465,6 @@
       "title": "Latch"
     },
     {
-      "artist": "Used & Judith",
-      "played_at": "2027-01-02T04:40:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "I Found You"
-    },
-    {
       "artist": "Red Hot Chili Peppers",
       "played_at": "2027-01-02T04:43:00+01:00",
       "source": "stubru",
@@ -9806,13 +9477,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Zdarlight"
-    },
-    {
-      "artist": "Teddy Swims",
-      "played_at": "2027-01-02T04:52:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Mr. Know It All"
     },
     {
       "artist": "Glints",
@@ -9869,13 +9533,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Best Friend"
-    },
-    {
-      "artist": "Dom Dolla, Solomun, Skepta",
-      "played_at": "2027-01-02T05:39:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Danger Danger"
     },
     {
       "artist": "Kaleo",
@@ -9962,13 +9619,6 @@
       "title": "Every Teardrop Is A Waterfall"
     },
     {
-      "artist": "Royal Blood",
-      "played_at": "2027-01-02T06:37:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Dead Company"
-    },
-    {
       "artist": "Edward Sharpe & The Magnetic Zeros",
       "played_at": "2027-01-02T06:40:00+01:00",
       "source": "stubru",
@@ -10039,25 +9689,11 @@
       "title": "Lekker Met De Meiden"
     },
     {
-      "artist": "Nothing But Thieves",
-      "played_at": "2027-01-02T07:27:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Baby Kool (evelyn)"
-    },
-    {
       "artist": "Peggy Gou",
       "played_at": "2027-01-02T07:31:00+01:00",
       "source": "stubru",
       "spotify_uri": "",
       "title": "(it Goes Like) Nanana"
-    },
-    {
-      "artist": "Black Box Revelation",
-      "played_at": "2027-01-02T07:35:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Wicked"
     },
     {
       "artist": "M.i.a.",
@@ -10200,13 +9836,6 @@
       "title": "Jolene"
     },
     {
-      "artist": "Angèle",
-      "played_at": "2027-01-02T09:28:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Au Revoir"
-    },
-    {
       "artist": "Mumford & Sons",
       "played_at": "2027-01-02T09:31:00+01:00",
       "source": "stubru",
@@ -10263,25 +9892,11 @@
       "title": "Dopamine"
     },
     {
-      "artist": "J.bernardt",
-      "played_at": "2027-01-02T10:05:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Children"
-    },
-    {
       "artist": "Angie Stone",
       "played_at": "2027-01-02T10:09:00+01:00",
       "source": "stubru",
       "spotify_uri": "",
       "title": "Wish I Didn't Miss You"
-    },
-    {
-      "artist": "Kingfishr",
-      "played_at": "2027-01-02T10:13:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "The Sun Will Never Settle"
     },
     {
       "artist": "London Grammar",
@@ -10382,13 +9997,6 @@
       "title": "Bohemian Like You"
     },
     {
-      "artist": "Dressed Like Boys",
-      "played_at": "2027-01-02T11:12:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Ly"
-    },
-    {
       "artist": "Moderat",
       "played_at": "2027-01-02T11:15:00+01:00",
       "source": "stubru",
@@ -10417,13 +10025,6 @@
       "title": "Geen Rem"
     },
     {
-      "artist": "Justice Feat Djo",
-      "played_at": "2027-01-02T11:29:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "The Night's Coming"
-    },
-    {
       "artist": "Mac Miller",
       "played_at": "2027-01-02T11:34:00+01:00",
       "source": "stubru",
@@ -10436,13 +10037,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "The Chain"
-    },
-    {
-      "artist": "Teddybear",
-      "played_at": "2027-01-02T11:41:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Chaussures Roses"
     },
     {
       "artist": "Netsky Feat Becky Hill",
@@ -10478,13 +10072,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "It Won't Always Be Like This"
-    },
-    {
-      "artist": "Dikke Feat Mathieu Terryn",
-      "played_at": "2027-01-02T12:07:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Oude Medailles"
     },
     {
       "artist": "Aloe Blacc",
@@ -10550,13 +10137,6 @@
       "title": "Moderation"
     },
     {
-      "artist": "Sienna Spiro",
-      "played_at": "2027-01-02T12:44:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "The End Of The World"
-    },
-    {
       "artist": "Chet Faker",
       "played_at": "2027-01-02T12:47:00+01:00",
       "source": "stubru",
@@ -10590,13 +10170,6 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "As It Was"
-    },
-    {
-      "artist": "Slayyyter",
-      "played_at": "2027-01-02T13:06:00+01:00",
-      "source": "stubru",
-      "spotify_uri": "",
-      "title": "Brand New Chanel$"
     },
     {
       "artist": "Khalid",
@@ -10949,11 +10522,515 @@
       "title": "My Love (mirage Remix)"
     },
     {
-      "artist": "Hamza Feat. Offset",
-      "played_at": "2026-12-09T21:52:00+01:00",
+      "artist": "Olivia Dean",
+      "played_at": "2027-01-02T16:19:00+01:00",
       "source": "stubru",
       "spotify_uri": "",
-      "title": "Sadio"
+      "title": "So Easy (to Fall In Love)"
+    },
+    {
+      "artist": "Black Box Revelation",
+      "played_at": "2027-01-02T16:22:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Wicked"
+    },
+    {
+      "artist": "Grace Jones",
+      "played_at": "2027-01-02T16:26:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Pull Up To The Bumper"
+    },
+    {
+      "artist": "Michael Kiwanuka",
+      "played_at": "2027-01-02T16:31:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Hero"
+    },
+    {
+      "artist": "Angèle",
+      "played_at": "2027-01-02T16:34:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Au Revoir"
+    },
+    {
+      "artist": "Daft Punk",
+      "played_at": "2027-01-02T16:38:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Harder, Better, Faster, Stronger"
+    },
+    {
+      "artist": "Major Lazer Feat Amber Coffman",
+      "played_at": "2027-01-02T16:44:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Get Free"
+    },
+    {
+      "artist": "D.o.d & Armand Van Helden Feat Sam Harper",
+      "played_at": "2027-01-02T16:49:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Twice As Nice"
+    },
+    {
+      "artist": "Spin Doctors",
+      "played_at": "2027-01-02T16:52:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Two Princes"
+    },
+    {
+      "artist": "Redlight",
+      "played_at": "2027-01-02T16:56:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Get Out My Head"
+    },
+    {
+      "artist": "Sam Fender",
+      "played_at": "2027-01-02T17:03:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Getting Started"
+    },
+    {
+      "artist": "Amenra",
+      "played_at": "2027-01-02T17:07:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Don't Want You To Go Now"
+    },
+    {
+      "artist": "Dj Fresh",
+      "played_at": "2027-01-02T17:11:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Gold Dust (shy Fx Re-edit)"
+    },
+    {
+      "artist": "The Chemical Brothers",
+      "played_at": "2027-01-02T17:14:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Galvanize (chris Lake Remix)"
+    },
+    {
+      "artist": "Phoebe Bridgers",
+      "played_at": "2027-01-02T17:19:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Lost Boys"
+    },
+    {
+      "artist": "Dressed Like Boys",
+      "played_at": "2027-01-02T17:24:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Pinnacles (live Op Dww 2026)"
+    },
+    {
+      "artist": "Michael Gray",
+      "played_at": "2027-01-02T17:27:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "The Weekend"
+    },
+    {
+      "artist": "Ão",
+      "played_at": "2027-01-02T17:31:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Talvez"
+    },
+    {
+      "artist": "Oasis",
+      "played_at": "2027-01-02T17:35:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Champagne Supernova"
+    },
+    {
+      "artist": "Netsky",
+      "played_at": "2027-01-02T17:40:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Love Has Gone"
+    },
+    {
+      "artist": "Dom Dolla, Solomun, Skepta",
+      "played_at": "2027-01-02T17:44:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Danger Danger"
+    },
+    {
+      "artist": "Indeep",
+      "played_at": "2027-01-02T17:47:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Last Night A Dj Saved My Life"
+    },
+    {
+      "artist": "Beave",
+      "played_at": "2027-01-02T17:51:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Zoolander"
+    },
+    {
+      "artist": "Marlon Hoffstadt",
+      "played_at": "2027-01-02T17:54:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "I Got You"
+    },
+    {
+      "artist": "Dua Lipa",
+      "played_at": "2027-01-02T18:03:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Houdini"
+    },
+    {
+      "artist": "Kingfishr",
+      "played_at": "2027-01-02T18:06:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "The Sun Will Never Settle"
+    },
+    {
+      "artist": "Foo Fighters",
+      "played_at": "2027-01-02T18:09:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Back & Forth"
+    },
+    {
+      "artist": "Anyma, Argy & Son Of Son",
+      "played_at": "2027-01-02T18:13:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Voices In My Head"
+    },
+    {
+      "artist": "Queen",
+      "played_at": "2027-01-02T18:15:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Another One Bites The Dust"
+    },
+    {
+      "artist": "Nothing But Thieves",
+      "played_at": "2027-01-02T18:19:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Baby Kool (evelyn)"
+    },
+    {
+      "artist": "Hugel & Solto",
+      "played_at": "2027-01-02T18:22:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Jamaican (bam Bam)"
+    },
+    {
+      "artist": "Royal Blood",
+      "played_at": "2027-01-02T18:25:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Dead Company"
+    },
+    {
+      "artist": "Dj Rolando",
+      "played_at": "2027-01-02T18:28:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Jaguar"
+    },
+    {
+      "artist": "Barry Can't Swim & Sammy Virji",
+      "played_at": "2027-01-02T18:32:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "I Could Be Madonna"
+    },
+    {
+      "artist": "Editors",
+      "played_at": "2027-01-02T18:35:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Karma Climb"
+    },
+    {
+      "artist": "Kendrick Lamar",
+      "played_at": "2027-01-02T18:39:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Humble"
+    },
+    {
+      "artist": "Teddybear",
+      "played_at": "2027-01-02T18:43:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Chaussures Roses"
+    },
+    {
+      "artist": "Ghost",
+      "played_at": "2027-01-02T18:46:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Call Me Little Sunshine"
+    },
+    {
+      "artist": "Fugees",
+      "played_at": "2027-01-02T18:50:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Ready Or Not"
+    },
+    {
+      "artist": "Ki/ki",
+      "played_at": "2027-01-02T18:54:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "What’s A Girl To Do In ‘25"
+    },
+    {
+      "artist": "Oscar And The Wolf",
+      "played_at": "2027-01-02T18:56:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Somebody Without U"
+    },
+    {
+      "artist": "The Beaches",
+      "played_at": "2027-01-02T19:03:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Blame Brett"
+    },
+    {
+      "artist": "Noonzy",
+      "played_at": "2027-01-02T19:06:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Look At That"
+    },
+    {
+      "artist": "Froukje",
+      "played_at": "2027-01-02T19:09:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Als Ik God Was"
+    },
+    {
+      "artist": "Noah Kahan",
+      "played_at": "2027-01-02T19:12:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Draw You Out"
+    },
+    {
+      "artist": "Underscores",
+      "played_at": "2027-01-02T19:16:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Do It"
+    },
+    {
+      "artist": "Fish Go Deep Feat Tracey K",
+      "played_at": "2027-01-02T19:19:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "The Cure And The Cause"
+    },
+    {
+      "artist": "Slayyyter",
+      "played_at": "2027-01-02T19:22:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Brand New Chanel$"
+    },
+    {
+      "artist": "Fred Again..",
+      "played_at": "2027-01-02T19:26:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Billie (loving Arms)"
+    },
+    {
+      "artist": "Madra Salach",
+      "played_at": "2027-01-02T19:29:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Searrach"
+    },
+    {
+      "artist": "Used & Judith",
+      "played_at": "2027-01-02T19:34:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "I Found You"
+    },
+    {
+      "artist": "Turnstile",
+      "played_at": "2027-01-02T19:37:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Blackout (live)"
+    },
+    {
+      "artist": "Justice Feat Djo",
+      "played_at": "2027-01-02T19:40:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "The Night's Coming"
+    },
+    {
+      "artist": "Zhu",
+      "played_at": "2027-01-02T19:45:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Faded"
+    },
+    {
+      "artist": "Bicep, Lauren Duffus & Soarr",
+      "played_at": "2027-01-02T19:47:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Gas"
+    },
+    {
+      "artist": "Blackstreet & Dr. Dre",
+      "played_at": "2027-01-02T19:51:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "No Diggity"
+    },
+    {
+      "artist": "Harry Styles",
+      "played_at": "2027-01-02T19:55:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Aperture"
+    },
+    {
+      "artist": "Angèle",
+      "played_at": "2027-01-02T20:03:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Bruxelles Je T'aime"
+    },
+    {
+      "artist": "Chris Stassy & Kettama",
+      "played_at": "2027-01-02T20:07:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Don't Play Around"
+    },
+    {
+      "artist": "Fontaines D.c.",
+      "played_at": "2027-01-02T20:12:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "It's Amazing To Be Young"
+    },
+    {
+      "artist": "J.bernardt",
+      "played_at": "2027-01-02T20:15:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Children"
+    },
+    {
+      "artist": "Tinashe",
+      "played_at": "2027-01-02T20:19:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Melatonin"
+    },
+    {
+      "artist": "Magnus",
+      "played_at": "2027-01-02T20:23:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "French Movies"
+    },
+    {
+      "artist": "Sienna Spiro",
+      "played_at": "2027-01-02T20:26:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "The End Of The World"
+    },
+    {
+      "artist": "Taylor Swift Feat Florence + The Machine",
+      "played_at": "2027-01-02T20:29:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Florida!!!"
+    },
+    {
+      "artist": "Sean Paul",
+      "played_at": "2027-01-02T20:32:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Temperature"
+    },
+    {
+      "artist": "Teddy Swims",
+      "played_at": "2027-01-02T20:36:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Mr. Know It All"
+    },
+    {
+      "artist": "Sombr",
+      "played_at": "2027-01-02T20:39:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "12 To 12 (live)"
+    },
+    {
+      "artist": "Dikke Feat Mathieu Terryn",
+      "played_at": "2027-01-02T20:44:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Oude Medailles"
+    },
+    {
+      "artist": "Rosalía",
+      "played_at": "2027-01-02T20:47:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Malamente"
+    },
+    {
+      "artist": "Ac/dc",
+      "played_at": "2027-01-02T20:50:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "You Shook Me All Night Long"
+    },
+    {
+      "artist": "Dressed Like Boys",
+      "played_at": "2027-01-02T20:53:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Ly"
+    },
+    {
+      "artist": "Twenty One Pilots",
+      "played_at": "2027-01-02T20:56:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Rawfear"
     },
     {
       "artist": "Shay",
@@ -10961,6 +11038,13 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Liquide (feat. Niska)"
+    },
+    {
+      "artist": "Hamza Feat. Offset",
+      "played_at": "2026-12-09T21:52:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Sadio"
     },
     {
       "artist": "Amir Sacco",
@@ -11402,40 +11486,84 @@
       "source": "stubru",
       "spotify_uri": "",
       "title": "Tints"
+    },
+    {
+      "artist": "Omd",
+      "played_at": "2026-12-27T07:03:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Electricity"
+    },
+    {
+      "artist": "Omd",
+      "played_at": "2026-12-27T07:22:00+01:00",
+      "source": "stubru",
+      "spotify_uri": "",
+      "title": "Enola Gay"
     }
   ],
   "playlist_id": "6vhASaOMrNzRuXymBNIE5S",
-  "snapshot_id": "AAACvsm3/hHztubVliPDN/coibEPM8TX",
+  "snapshot_id": "AAACwP97mPUHNrY5QpsQaKahH3PF+xU8",
   "sources": {
     "stubru": {
       "archive_gaps": [
         {
-          "attempts": 2,
+          "attempts": 3,
           "first_failed_at": "2027-01-02T07:14:20.678582+01:00",
-          "last_attempt_at": "2027-01-02T16:19:43.418643+01:00",
+          "last_attempt_at": "2027-01-02T21:44:57.993369+01:00",
           "last_error": "Archive returned no trustworthy tracks for stubru; no tracks at 2027-01-01 23:15; no tracks at 2027-01-01 23:25; no tracks at 2027-01-01 23:05",
           "query_at": "2027-01-01T23:15:16.589754+01:00"
         },
         {
-          "attempts": 2,
+          "attempts": 3,
           "first_failed_at": "2027-01-02T07:14:20.678582+01:00",
-          "last_attempt_at": "2027-01-02T16:19:43.418643+01:00",
+          "last_attempt_at": "2027-01-02T21:44:57.993369+01:00",
           "last_error": "Archive returned no trustworthy tracks for stubru; no tracks at 2027-01-01 23:55; no tracks at 2027-01-02 00:05; no tracks at 2027-01-01 23:45",
           "query_at": "2027-01-01T23:55:16.589754+01:00"
         },
         {
-          "attempts": 2,
+          "attempts": 3,
           "first_failed_at": "2027-01-02T07:14:20.678582+01:00",
-          "last_attempt_at": "2027-01-02T16:19:43.418643+01:00",
+          "last_attempt_at": "2027-01-02T21:44:57.993369+01:00",
           "last_error": "Archive returned no trustworthy tracks for stubru; no tracks at 2027-01-02 00:35; no tracks at 2027-01-02 00:45; no tracks at 2027-01-02 00:25",
           "query_at": "2027-01-02T00:35:16.589754+01:00"
         }
       ],
       "consecutive_failures": 0,
-      "last_success_at": "2027-01-02T16:19:43.418643+01:00"
+      "last_success_at": "2027-01-02T21:44:57.993369+01:00"
     }
   },
   "uris": [
+    "spotify:track:3dxiWIBVJRlqh9xk144rf4",
+    "spotify:track:1k1Bqnv2R0uJXQN4u6LKYt",
+    "spotify:track:1PXsUXSM3LF2XNSkmIldPb",
+    "spotify:track:0e8C9dPERvvARURkNOFrrC",
+    "spotify:track:7rFN0DhIFPjAWG1EaHO2F0",
+    "spotify:track:5rsaTHqEvSWKL8Tbz87cB2",
+    "spotify:track:2Srd8Jgif3kc6ou6Z4pSYJ",
+    "spotify:track:0jWgAnTrNZmOGmqgvHhZEm",
+    "spotify:track:60vEugO8qAECUVj1KpiQaP",
+    "spotify:track:469rBLYJUZHMJLtq2Wch3h",
+    "spotify:track:4CNL4GBNTdVIU5Nk6hB4LC",
+    "spotify:track:3EYOJ48Et32uATr9ZmLnAo",
+    "spotify:track:672N8DGGTOLCOgWe0koX5g",
+    "spotify:track:5wLkhxwU7B9DNglfZAIrQ8",
+    "spotify:track:2WEw8oFZiANQzWdGElO3Mf",
+    "spotify:track:6caODjFlH5iakvYJIrhATv",
+    "spotify:track:1Q5kgpp4pmyGqPwNBzkSrw",
+    "spotify:track:762B4bOcXF7I2Y8UlKTyTy",
+    "spotify:track:0SEfEDcVisRq8z4gU6r86b",
+    "spotify:track:6JTCH5tFwpTXIyPeWRaUK7",
+    "spotify:track:4wuNGlUzeYpwfxWBZNkdBd",
+    "spotify:track:7eIDpnS0pjkhMhEHYzgoT6",
+    "spotify:track:1zi7xx7UVEFkmKfv06H8x0",
+    "spotify:track:5SNfvgi4TUwx4Si0lFn3G2",
+    "spotify:track:7H7SHw3YWXhb4zYqyoPNa1",
+    "spotify:track:2J2hVpwVV25EK8Bvd3OgCK",
+    "spotify:track:7dt6x5M1jzdTEt8oCbisTK",
+    "spotify:track:6R98E4dBymDvsXRPZlPk3e",
+    "spotify:track:22AbXxQbMdVqEz7xJjhccG",
+    "spotify:track:3McYbdoWDLg4UynlqfAugA",
     "spotify:track:6DvoavWjwjNzFBb2JkjtG8",
     "spotify:track:0f2zcrhhHT59aIGQvRlTZ1",
     "spotify:track:3RmKpob8xzv1pzHEQrMJah",
@@ -12405,37 +12533,7 @@
     "spotify:track:6sZo5nJIsFWXefRCCexpx0",
     "spotify:track:73aOM4jyU3begiIYxYUd89",
     "spotify:track:3dguTZXAoNIKhmcCVdkez9",
-    "spotify:track:3L9mOOGtByXTKSQOyyko9o",
-    "spotify:track:3oWZwdnnwsCwMukQbPsEiy",
-    "spotify:track:1JlrnS4a8lc0nDlMAGVlCR",
-    "spotify:track:5EcPtaqxmPvgLcB5gRPF2j",
-    "spotify:track:38Y0M7Cntq31Co4AttUwgE",
-    "spotify:track:0HNXnhNZZtRZFLhP4hfyCP",
-    "spotify:track:7g4DqXfKdAJN9CWkAwdDqp",
-    "spotify:track:2rxmKecLx6jH3INIaBOKVr",
-    "spotify:track:3dPQuX8Gs42Y7b454ybpMR",
-    "spotify:track:1WEIW8ClVWVqYYyRMcRKmY",
-    "spotify:track:1ybhXkz4S8k9fdBZNBan7L",
-    "spotify:track:4SD5ttMTZP2HF3EP9bWe4W",
-    "spotify:track:2G3tDcFvdXRGNh7grCcWtU",
-    "spotify:track:1cSXzDZt8vzuUp2XREQEJN",
-    "spotify:track:3658efiUNlPuoyC3R2cjzR",
-    "spotify:track:1uhdYhrlIn7zA22ukBeNNH",
-    "spotify:track:32si4rKuL1538iHsdB2pAD",
-    "spotify:track:6yrZoKcoa7EIx7e7uCCmPW",
-    "spotify:track:1oYYd2gnWZYrt89EBXdFiO",
-    "spotify:track:0FZd4IaxB12sUTKSUUGwWq",
-    "spotify:track:0V3wPSX9ygBnCm8psDIegu",
-    "spotify:track:6H3kDe7CGoWYBabAeVWGiD",
-    "spotify:track:4iXpWOc7dW65GjgR2Trjco",
-    "spotify:track:6NP6BCW2M2I4vdcnXMAvjl",
-    "spotify:track:1KGi9sZVMeszgZOWivFpxs",
-    "spotify:track:2yYASbXnAV71CLbNY1HCWf",
-    "spotify:track:1BaIVLMY6I560ac8pw3rYW",
-    "spotify:track:4anDsZBavxjw3Ktw6ICGYd",
-    "spotify:track:373gDROnujxNTFa1FojYIl",
-    "spotify:track:6Sy9BUbgFse0n0LPA5lwy5",
-    "spotify:track:6kiWnEjFCdUPrZY8p2WUyY"
+    "spotify:track:3L9mOOGtByXTKSQOyyko9o"
   ],
   "version": 1
 }
